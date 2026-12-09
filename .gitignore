@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 # Local PostgreSQL cluster, downloaded binaries and credentials.
 legislation/.local/
+# Generated single-case knowledge graph outputs.
+/dataset/fundamental_rights/graph_extraction/
