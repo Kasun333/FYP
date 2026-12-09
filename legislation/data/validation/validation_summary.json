@@ -1,0 +1,785 @@
+{
+  "generated_at": "2026-12-09T05:40:58+00:00",
+  "note": "Automatic checks only. Nothing in this dataset is legally verified until reviewed by a person.",
+  "documents": {
+    "instruments": 26,
+    "files": 26,
+    "by_type": {
+      "AMENDMENT_ACT": 15,
+      "PRINCIPAL_ACT": 2,
+      "CONSTITUTION": 6,
+      "ORDINANCE": 1,
+      "REGULATION": 1,
+      "RULE": 1
+    },
+    "classification_needs_review": 0,
+    "non_original_only": 6
+  },
+  "files": {
+    "all_checks_passed": true,
+    "checks": [
+      {
+        "file_id": "F-0aa11c6055ca7059",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-151621b12fda37c4",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-19b6a53ef5db1ed8",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-1cd89eba422a01f7",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-28cf397e8386492a",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-34e9c8094201bf98",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-37201bda17437a65",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-476c4a08024d9ca4",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-47e9f791ad2e376d",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-4ff29ec67b4a27fe",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-5368857ef2863d84",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-62c0acba061f998c",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-6a0a343b6875cd38",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-6b88011768c57bb9",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-6ed146bd3f556223",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-7ff89c994d34cb98",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-9ca4f2742e64b3cf",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-9e762dcf13d28d49",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-a3b3e91de155fb5a",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-a933a147c5831e16",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-bad76a1f9f15436c",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-c4613bd05bd84418",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-dd266196bb900c19",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-e857f11ec026b424",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-ea86abbc18f5b60f",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      },
+      {
+        "file_id": "F-ec7d8b731da63f00",
+        "exists": true,
+        "sha256_ok": true,
+        "opens": true,
+        "page_count_ok": true
+      }
+    ]
+  },
+  "extraction": {
+    "text_layer": {
+      "DIGITAL": 17,
+      "SCANNED": 3,
+      "MIXED": 6
+    },
+    "pages_total": 2446,
+    "pages_ocr": 142,
+    "ocr_mean_confidence": 88.4,
+    "ocr_pages_below_threshold": 12
+  },
+  "metadata_completeness": {
+    "title": "26/26",
+    "number": "12/26",
+    "year": "20/26",
+    "long_title": "19/26",
+    "official_citation": "23/26",
+    "certification_or_publication_date": "19/26",
+    "commencement_info": "7/26"
+  },
+  "structure": {
+    "LK-ACT-1980-62": {
+      "sections": 2,
+      "numbering": {
+        "count": 2,
+        "first": 1,
+        "last": 2,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 0,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "OCR section label 'l' read as '1' (page 2)",
+        "publisher back-cover page(s) [3] excluded from the instrument text"
+      ],
+      "schedules": 0
+    },
+    "LK-ACT-2006-10": {
+      "sections": 218,
+      "numbering": {
+        "count": 218,
+        "first": 1,
+        "last": 218,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 4,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "quotation left open before section 38 (page 123); closed implicitly"
+      ],
+      "schedules": 5
+    },
+    "LK-ACT-2007-10": {
+      "sections": 47,
+      "numbering": {
+        "count": 47,
+        "first": 1,
+        "last": 49,
+        "gaps": [
+          "38->41"
+        ],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 1,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "quotation left open before section 12 (page 17); closed implicitly",
+        "quotation left open before section 13 (page 21); closed implicitly",
+        "quotation left open before section 41 (page 47); closed implicitly",
+        "Section numbering jumps from 38 to 41 (page 47) - possible missing section or OCR misreading",
+        "quotation left open before section 46 (page 53); closed implicitly"
+      ],
+      "schedules": 0
+    },
+    "LK-ACT-2008-09": {
+      "sections": 56,
+      "numbering": {
+        "count": 56,
+        "first": 1,
+        "last": 56,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 0,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "quotation left open before section 20 (page 17); closed implicitly",
+        "quotation left open before section 56 (page 40); closed implicitly"
+      ],
+      "schedules": 0
+    },
+    "LK-ACT-2009-19": {
+      "sections": 27,
+      "numbering": {
+        "count": 27,
+        "first": 1,
+        "last": 27,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 0,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [],
+      "schedules": 0
+    },
+    "LK-ACT-2011-22": {
+      "sections": 56,
+      "numbering": {
+        "count": 56,
+        "first": 1,
+        "last": 57,
+        "gaps": [
+          "14->16"
+        ],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 1,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "quotation left open before section 9 (page 11); closed implicitly",
+        "quotation left open before section 13 (page 12); closed implicitly",
+        "Section numbering jumps from 14 to 16 (page 17) - possible missing section or OCR misreading"
+      ],
+      "schedules": 0
+    },
+    "LK-ACT-2012-08": {
+      "sections": 30,
+      "numbering": {
+        "count": 30,
+        "first": 1,
+        "last": 30,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 0,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "quotation left open before section 10 (page 13); closed implicitly",
+        "quotation left open before section 13 (page 15); closed implicitly",
+        "quotation left open before section 16 (page 22); closed implicitly",
+        "quotation marks left open at end of document"
+      ],
+      "schedules": 0
+    },
+    "LK-ACT-2013-18": {
+      "sections": 42,
+      "numbering": {
+        "count": 42,
+        "first": 1,
+        "last": 42,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 0,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [],
+      "schedules": 0
+    },
+    "LK-ACT-2014-08": {
+      "sections": 48,
+      "numbering": {
+        "count": 48,
+        "first": 1,
+        "last": 48,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 0,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [],
+      "schedules": 0
+    },
+    "LK-ACT-2015-09": {
+      "sections": 41,
+      "numbering": {
+        "count": 41,
+        "first": 1,
+        "last": 41,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 0,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "quotation left open before section 27 (page 34); closed implicitly"
+      ],
+      "schedules": 0
+    },
+    "LK-ACT-2017-24": {
+      "sections": 203,
+      "numbering": {
+        "count": 203,
+        "first": 1,
+        "last": 203,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 0,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [],
+      "schedules": 6
+    },
+    "LK-CONST-1978-AMD-17": {
+      "sections": 21,
+      "numbering": {
+        "count": 21,
+        "first": 1,
+        "last": 21,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 0,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "quotation left open before section 3 (page 9); closed implicitly",
+        "quotation left open before section 12 (page 29); closed implicitly",
+        "quotation left open before section 17 (page 35); closed implicitly",
+        "quotation marks left open at end of document"
+      ],
+      "schedules": 0
+    },
+    "LK-CONST-1978-AMD-18": {
+      "sections": 37,
+      "numbering": {
+        "count": 37,
+        "first": 1,
+        "last": 37,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 6,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [],
+      "schedules": 0
+    },
+    "LK-CONST-1978-AMD-19": {
+      "sections": 51,
+      "numbering": {
+        "count": 51,
+        "first": 1,
+        "last": 51,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 2,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "quotation left open before section 24 (page 32); closed implicitly"
+      ],
+      "schedules": 0
+    },
+    "LK-CONST-1978-AMD-20": {
+      "sections": 60,
+      "numbering": {
+        "count": 60,
+        "first": 1,
+        "last": 60,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 8,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "quotation left open before section 7 (page 6); closed implicitly",
+        "publisher back-cover page(s) [40] excluded from the instrument text"
+      ],
+      "schedules": 0
+    },
+    "LK-CONST-1978-AMD-21": {
+      "sections": 32,
+      "numbering": {
+        "count": 32,
+        "first": 1,
+        "last": 32,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 0,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "publisher back-cover page(s) [50] excluded from the instrument text"
+      ],
+      "schedules": 0
+    },
+    "LK-CONST-1978-AMD-22": {
+      "sections": 4,
+      "numbering": {
+        "count": 4,
+        "first": 1,
+        "last": 4,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 0,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "publisher back-cover page(s) [6] excluded from the instrument text"
+      ],
+      "schedules": 0
+    },
+    "LK-CONST-1978-CONSOL-AMD17": {
+      "sections": 242,
+      "numbering": {
+        "count": 242,
+        "first": 1,
+        "last": 172,
+        "gaps": [
+          "115->117"
+        ],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 28,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [
+        178,
+        179
+      ],
+      "parse_warnings": [
+        "Numbered Articles absent from snapshot extraction (may include repealed placeholders): 116"
+      ],
+      "schedules": 9
+    },
+    "LK-CONST-1978-CONSOL-AMD18": {
+      "sections": 240,
+      "numbering": {
+        "count": 240,
+        "first": 1,
+        "last": 172,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 115,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [],
+      "schedules": 9
+    },
+    "LK-CONST-1978-CONSOL-AMD19": {
+      "sections": 264,
+      "numbering": {
+        "count": 264,
+        "first": 1,
+        "last": 172,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 76,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [
+        204,
+        205
+      ],
+      "parse_warnings": [],
+      "schedules": 9
+    },
+    "LK-CONST-1978-CONSOL-AMD20": {
+      "sections": 241,
+      "numbering": {
+        "count": 241,
+        "first": 1,
+        "last": 172,
+        "gaps": [
+          "115->117",
+          "116->118"
+        ],
+        "duplicates": [],
+        "out_of_order": [
+          "117->116"
+        ]
+      },
+      "empty_sections": [],
+      "sections_without_heading": 73,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [
+        194,
+        195
+      ],
+      "parse_warnings": [],
+      "schedules": 9
+    },
+    "LK-CONST-1978-CONSOL-AMD21": {
+      "sections": 264,
+      "numbering": {
+        "count": 264,
+        "first": 1,
+        "last": 172,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 82,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [
+        266,
+        267
+      ],
+      "parse_warnings": [],
+      "schedules": 9
+    },
+    "LK-CONST-1978": {
+      "sections": 171,
+      "numbering": {
+        "count": 171,
+        "first": 1,
+        "last": 172,
+        "gaps": [
+          "126->128"
+        ],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 6,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [
+        61,
+        63
+      ],
+      "parse_warnings": [
+        "Source numbering anomaly on PDF page 41: printed 117 between Articles 126 and 128; passage retained in editorial_notes as UNRESOLVED_ARTICLE_LABEL, not assigned to Article 127."
+      ],
+      "schedules": 6
+    },
+    "LK-ORD-1871-10": {
+      "sections": 3,
+      "numbering": {
+        "count": 3,
+        "first": 1,
+        "last": 8,
+        "gaps": [
+          "2->8"
+        ],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 0,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "Section numbering jumps from 2 to 8 (page 9) at the usual section indent - possible OCR misreading of the number; verify against the scan"
+      ],
+      "schedules": 0
+    },
+    "LK-REG-2024-G2371-13": {
+      "sections": 1,
+      "numbering": {
+        "count": 1,
+        "first": null,
+        "last": null,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 1,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "no numbered units found; body kept as one unnumbered provision"
+      ],
+      "schedules": 0
+    },
+    "LK-RULE-2024-G2400-40": {
+      "sections": 2,
+      "numbering": {
+        "count": 2,
+        "first": 1,
+        "last": 2,
+        "gaps": [],
+        "duplicates": [],
+        "out_of_order": []
+      },
+      "empty_sections": [],
+      "sections_without_heading": 2,
+      "page_reference_errors": [],
+      "pages_needing_ocr_review": [],
+      "parse_warnings": [
+        "quotation marks left open at end of document"
+      ],
+      "schedules": 0
+    }
+  },
+  "relationships": {
+    "AMENDS": 17,
+    "affected_provisions": 913,
+    "op.REPEAL": 57,
+    "without_commencement_info": 13,
+    "op.OTHER": 27,
+    "affected_found_in_target": 675,
+    "op.SUBSTITUTION": 598,
+    "op.ADDITION": 92,
+    "op.INSERTION": 123,
+    "affected_not_found_in_target": 174,
+    "op.DELETION": 4,
+    "op.RENUMBERING": 3,
+    "op.MODIFICATION": 9,
+    "REPEALS": 2,
+    "CONSOLIDATES": 5,
+    "MADE_UNDER": 2
+  },
+  "missing_documents": {
+    "NOT_FOUND_AT_SOURCE": 2,
+    "UNAVAILABLE": 16,
+    "FAILED": 1,
+    "MANUAL_ACQUISITION": 6,
+    "TARGET_UNRESOLVED": 1,
+    "REFERENCED_NOT_IN_DATASET": 5
+  },
+  "duplicates": 16,
+  "manual_review_items": 258,
+  "manual_review_by_check": {
+    "structure.parse_warning": 32,
+    "structure.numbering": 6,
+    "metadata": 8,
+    "ocr": 10,
+    "relationship.target": 1,
+    "relationship.operation": 27,
+    "relationship.target_provision": 174
+  }
+}

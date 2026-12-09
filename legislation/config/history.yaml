@@ -1,0 +1,23 @@
+# Settings for point-in-time reconstruction.
+
+default_commencement:
+  # Used ONLY when an amending Act contains no commencement clause. Every version that depends on
+  # it is marked MEDIUM confidence and carries this basis text, so it can be reviewed.
+  rule: SPEAKER_CERTIFICATE_DATE
+  basis: >-
+    no commencement clause found - default rule applied: the Act is taken to operate from the date of
+    the Speaker's certificate (Constitution, Article 80(1): a Bill becomes law when the Speaker's
+    certificate is endorsed on it) [REQUIRES_VERIFICATION]
+
+transitional_patterns:
+  headings: "saving|savings|transitional|validation|retrospective|continuance"
+  text:
+    - "shall continue to apply"
+    - "notwithstanding the repeal"
+    - "notwithstanding the amendment"
+    - "shall not affect"
+    - "without prejudice to"
+    - "pending (?:proceedings|appeals?|applications?)"
+    - "shall be deemed to have been (?:made|done|issued|granted) under"
+    - "commenced before the (?:commencement|date)"
+    - "events occurring prior to"

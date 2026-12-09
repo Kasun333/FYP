@@ -1,0 +1,86 @@
+{
+  "checked_at": "2026-12-09T05:12:12.017196+00:00",
+  "revision_id": "e59c0e0f6558a2d2d88c7fb92f4d15b21cc8695be0331d4b7092585a8fe18c94",
+  "counts": {
+    "artifact": 7,
+    "snapshot": 5,
+    "provision": 275,
+    "instrument": 12,
+    "source_file": 12,
+    "relationship": 11,
+    "source_record": 23,
+    "summary_source": 1,
+    "file_provenance": 23,
+    "instrument_date": 13,
+    "instrument_file": 12,
+    "source_document": 12,
+    "source_provision": 2646,
+    "temporal_caution": 1,
+    "amendment_catalog": 22,
+    "amendment_summary": 17,
+    "application_audit": 219,
+    "provision_version": 1652,
+    "snapshot_comparison": 1047,
+    "early_base_provision": 164,
+    "early_summary_change": 46,
+    "subprovision_version": 5538,
+    "amendment_instruction": 219,
+    "early_amendment_event": 16,
+    "early_change_reference": 75,
+    "transitional_provision": 12,
+    "early_base_subprovision": 646
+  },
+  "database_tests_passed": 30,
+  "regression_tests_passed": 108,
+  "regression_tests_skipped": 25,
+  "note": "Opt-in database checks passed separately. Early research text does not establish legal applicability.",
+  "sample_sql_statements_executed": 19,
+  "examples": [
+    {
+      "provision": "s109",
+      "as_of": "1998-01-01",
+      "status": "PROVISIONAL_REFERENCE_TEXT",
+      "confidence": "LOW",
+      "applicability_established": false,
+      "summary_changes_mentioning_article": [],
+      "unresolved_scope": [
+        {
+          "reason": "Description or scope/date evidence incomplete; may affect any article",
+          "amendment_number": 2
+        }
+      ]
+    },
+    {
+      "provision": "s18",
+      "as_of": "1998-01-01",
+      "status": "SUMMARY_CHANGE_REQUIRES_TEXT",
+      "confidence": "LOW",
+      "applicability_established": false,
+      "summary_changes_mentioning_article": [
+        {
+          "operation": "Amendment",
+          "description": "Amendment of Article 18 to make Tamil as an official language and English as a link language.",
+          "certified_on": "1987-11-14",
+          "reference_role": "UNVERIFIED_MENTION",
+          "summary_source": "USER-SUMMARY-dd4ba3da72c39c77",
+          "amendment_number": 13
+        }
+      ],
+      "unresolved_scope": [
+        {
+          "reason": "Description or scope/date evidence incomplete; may affect any article",
+          "amendment_number": 2
+        }
+      ]
+    },
+    {
+      "provision": "s11",
+      "as_of": "2005-01-01",
+      "status": "IN_FORCE",
+      "confidence": "LOW",
+      "applicability_established": null,
+      "summary_changes_mentioning_article": null,
+      "unresolved_scope": null
+    }
+  ]
+}

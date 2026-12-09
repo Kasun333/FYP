@@ -1,0 +1,60 @@
+# Source configuration. URLs here are entry points that were verified during Phase 1 (2026-12-07).
+# Document URLs are NEVER written here by hand - they always come from the source's own listing.
+
+http:
+  user_agent: "LKLegisDataset/0.1 (academic research; non-commercial)"
+  timeout_seconds: 60
+  max_retries: 4
+  backoff_seconds: 3          # doubled after each failed attempt
+  min_interval_seconds:       # politeness delay between requests to the same host
+    default: 1.5
+    www.parliament.lk: 1.5
+    documents.gov.lk: 1.5
+    archive.org: 1.0
+
+sources:
+  lankalaw_constitution:
+    institution: "LankaLaw (third-party host of constitutional documents)"
+    authority: SECONDARY_REPRODUCTION
+    base_url: "https://lankalaw.net"
+    entry_page: "https://lankalaw.net/legislations/constitution-of-sri-lanka/"
+    scope: "User-requested Constitution page and its direct PDF links only; not a general website crawl."
+  parliament_lk:
+    institution: "Parliament of Sri Lanka"
+    authority: PRIMARY
+    base_url: "https://www.parliament.lk"
+    acts_listing: "/en/business-of-parliament/acts-listing"   # ?year=&page=&itemCount=16
+    constitution_pages: "/en/constitution/"                   # + slug, e.g. 1978-constitution
+    items_per_page: 16
+    language: ENGLISH
+
+  documents_gov_lk:
+    institution: "Department of Government Printing, Sri Lanka"
+    authority: PRIMARY
+    base_url: "https://documents.gov.lk"
+    # The site has no public REST API. Listings are loaded by a Next.js server action that is
+    # POSTed to the page URL. The action id is a build hash and is re-detected automatically.
+    action_name: "TableDataAction"
+    action_page: "/web/acts"
+    file_proxy: "/api/content-file-proxy?file=/"
+    # Only endpoints the website itself uses (do not send anything else to apiEndpoint).
+    endpoints:
+      acts:        {page: "/web/acts",           api: "http://gvp-api:4500/website-data/act/get-all"}
+      extra_gazettes: {page: "/web/extra_gazettes", api: "http://gvp-api:4500/website-data/extra-gazette/get-all"}
+    page_size: 100
+    language: ENGLISH
+
+  archive_org:
+    institution: "Internet Archive (scan of an official Government of Ceylon print)"
+    authority: SECONDARY_SCAN
+    base_url: "https://archive.org"
+    metadata_url: "/metadata/"
+    download_url: "/download/"
+
+# Sources deliberately NOT crawled (see docs/legislation/phase1_source_discovery_report.md):
+excluded_sources:
+  lankalaw.net: "Excluded from general bulk discovery. User explicitly requested the bounded Constitution-page collection; see lankalaw_constitution."
+  commonlii.org: "robots.txt disallows AI crawlers; Cloudflare challenge."
+  srilankalaw.lk: "robots.txt disallows PDFs; commercial consolidations."
+  lawnet.gov.lk: "Unreachable (TLS certificate mismatch) on 2026-12-07."
+  dlib.presidentsoffice.gov.lk: "Unreachable (expired TLS certificate) on 2026-12-07."

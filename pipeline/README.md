@@ -99,6 +99,26 @@ The cleaning steps, in order:
 
 Nothing legally meaningful is deleted: names, dates, case numbers, statute sections and citations are left as printed, OCR errors included. The raw text is still in `pages.jsonl`.
 
+## Fundamental Rights subset
+
+`python pipeline/analysis/export_fr_cases.py` (from the project root) copies the
+existing selection in `dataset/fr_cases.csv` into `dataset/fundamental_rights/`.
+Run `python pipeline/analysis/fr_cases.py` first if the classification CSV does not
+yet exist or needs refreshing after the cleaned dataset changes.
+
+The export includes tiers 1–5 and excludes `not_fr_mention`. These are heuristic
+classifications, with their evidence retained in the export manifest.
+
+- `pdfs/<case_id>.pdf`: original PDFs, renamed by stable case ID, with unchanged bytes.
+- `text_clean/<case_id>.txt`: matching cleaned text files.
+- `cases_clean.jsonl`: selected full records, including page maps and cleaning metadata.
+- `manifest.csv`: case names, classification evidence, relative export paths, original
+  source paths/URLs, and SHA-256 hashes.
+- `summary.json`: counts, classification tiers, and selection notes.
+
+All sources are checked before copying, and every copy is verified by SHA-256.
+Source files remain in place. The script refuses to overwrite an existing export.
+
 ## Known limitations
 
 - **Sinhala/Tamil passages** are missing from the publisher's text layer. Their pages are flagged `needs_ocr` in `pages.jsonl`.

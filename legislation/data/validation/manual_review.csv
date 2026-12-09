@@ -1,0 +1,259 @@
+﻿item,check,reason
+LK-ACT-1980-62,structure.parse_warning,OCR section label 'l' read as '1' (page 2)
+LK-ACT-1980-62,structure.parse_warning,publisher back-cover page(s) [3] excluded from the instrument text
+LK-ACT-2006-10,structure.parse_warning,quotation left open before section 38 (page 123); closed implicitly
+LK-ACT-2007-10,structure.numbering,gaps=['38->41'] duplicates=[] out_of_order=[]
+LK-ACT-2007-10,structure.parse_warning,quotation left open before section 12 (page 17); closed implicitly
+LK-ACT-2007-10,structure.parse_warning,quotation left open before section 13 (page 21); closed implicitly
+LK-ACT-2007-10,structure.parse_warning,quotation left open before section 41 (page 47); closed implicitly
+LK-ACT-2007-10,structure.parse_warning,Section numbering jumps from 38 to 41 (page 47) - possible missing section or OCR misreading
+LK-ACT-2007-10,structure.parse_warning,quotation left open before section 46 (page 53); closed implicitly
+LK-ACT-2008-09,structure.parse_warning,quotation left open before section 20 (page 17); closed implicitly
+LK-ACT-2008-09,structure.parse_warning,quotation left open before section 56 (page 40); closed implicitly
+LK-ACT-2011-22,structure.numbering,gaps=['14->16'] duplicates=[] out_of_order=[]
+LK-ACT-2011-22,structure.parse_warning,quotation left open before section 9 (page 11); closed implicitly
+LK-ACT-2011-22,structure.parse_warning,quotation left open before section 13 (page 12); closed implicitly
+LK-ACT-2011-22,structure.parse_warning,Section numbering jumps from 14 to 16 (page 17) - possible missing section or OCR misreading
+LK-ACT-2012-08,structure.parse_warning,quotation left open before section 10 (page 13); closed implicitly
+LK-ACT-2012-08,structure.parse_warning,quotation left open before section 13 (page 15); closed implicitly
+LK-ACT-2012-08,structure.parse_warning,quotation left open before section 16 (page 22); closed implicitly
+LK-ACT-2012-08,structure.parse_warning,quotation marks left open at end of document
+LK-ACT-2015-09,structure.parse_warning,quotation left open before section 27 (page 34); closed implicitly
+LK-CONST-1978-AMD-17,structure.parse_warning,quotation left open before section 3 (page 9); closed implicitly
+LK-CONST-1978-AMD-17,structure.parse_warning,quotation left open before section 12 (page 29); closed implicitly
+LK-CONST-1978-AMD-17,structure.parse_warning,quotation left open before section 17 (page 35); closed implicitly
+LK-CONST-1978-AMD-17,structure.parse_warning,quotation marks left open at end of document
+LK-CONST-1978-AMD-19,structure.parse_warning,quotation left open before section 24 (page 32); closed implicitly
+LK-CONST-1978-AMD-20,structure.parse_warning,quotation left open before section 7 (page 6); closed implicitly
+LK-CONST-1978-AMD-20,structure.parse_warning,publisher back-cover page(s) [40] excluded from the instrument text
+LK-CONST-1978-AMD-21,structure.parse_warning,publisher back-cover page(s) [50] excluded from the instrument text
+LK-CONST-1978-AMD-22,structure.parse_warning,publisher back-cover page(s) [6] excluded from the instrument text
+LK-CONST-1978-CONSOL-AMD17,metadata,Parliament-published consolidation; publisher describes this as an unofficial edition. Not an original enactment.
+LK-CONST-1978-CONSOL-AMD17,structure.numbering,gaps=['115->117'] duplicates=[] out_of_order=[]
+LK-CONST-1978-CONSOL-AMD17,structure.parse_warning,Numbered Articles absent from snapshot extraction (may include repealed placeholders): 116
+LK-CONST-1978-CONSOL-AMD17 page 178,ocr,low OCR confidence / little text
+LK-CONST-1978-CONSOL-AMD17 page 179,ocr,low OCR confidence / little text
+LK-CONST-1978-CONSOL-AMD18,metadata,Parliament-published consolidation; publisher describes this as an unofficial edition. Not an original enactment.
+LK-CONST-1978-CONSOL-AMD19,metadata,Parliament-published consolidation; publisher describes this as an unofficial edition. Not an original enactment.
+LK-CONST-1978-CONSOL-AMD19 page 204,ocr,low OCR confidence / little text
+LK-CONST-1978-CONSOL-AMD19 page 205,ocr,low OCR confidence / little text
+LK-CONST-1978-CONSOL-AMD20,metadata,Parliament-published consolidation; publisher describes this as an unofficial edition. Not an original enactment.
+LK-CONST-1978-CONSOL-AMD20,structure.numbering,"gaps=['115->117', '116->118'] duplicates=[] out_of_order=['117->116']"
+LK-CONST-1978-CONSOL-AMD20 page 194,ocr,low OCR confidence / little text
+LK-CONST-1978-CONSOL-AMD20 page 195,ocr,low OCR confidence / little text
+LK-CONST-1978-CONSOL-AMD21,metadata,Parliament-published consolidation; publisher describes this as an unofficial edition. Not an original enactment.
+LK-CONST-1978-CONSOL-AMD21 page 266,ocr,low OCR confidence / little text
+LK-CONST-1978-CONSOL-AMD21 page 267,ocr,low OCR confidence / little text
+LK-CONST-1978,metadata,only a REVISED_EDITION representation is available - the original publication must be acquired separately
+LK-CONST-1978,metadata,"'[Cap. N]' revised-edition page headers on 15 pages: this file is a Revised Legislative Enactments reproduction (may contain editorial notes), not the original print"
+LK-CONST-1978,structure.numbering,gaps=['126->128'] duplicates=[] out_of_order=[]
+LK-CONST-1978,structure.parse_warning,"Source numbering anomaly on PDF page 41: printed 117 between Articles 126 and 128; passage retained in editorial_notes as UNRESOLVED_ARTICLE_LABEL, not assigned to Article 127."
+LK-CONST-1978 page 61,ocr,low OCR confidence / little text
+LK-CONST-1978 page 63,ocr,low OCR confidence / little text
+LK-ORD-1871-10,metadata,page range inside a bound volume was located automatically - verify
+LK-ORD-1871-10,structure.numbering,gaps=['2->8'] duplicates=[] out_of_order=[]
+LK-ORD-1871-10,structure.parse_warning,Section numbering jumps from 2 to 8 (page 9) at the usual section indent - possible OCR misreading of the number; verify against the scan
+LK-REG-2024-G2371-13,structure.parse_warning,no numbered units found; body kept as one unnumbered provision
+LK-RULE-2024-G2400-40,structure.parse_warning,quotation marks left open at end of document
+R-0261dd87766db330,relationship.target,target not identifiable: 'Monetary Law Act'
+LK-ACT-2007-10 s.2,relationship.operation,"amending instruction not recognised: (1) in paragraph (d) of that subsection by the substitution for all the words “(ii) the gross rent paid for such place of residence, whichever is high"
+LK-ACT-2007-10 -> LK-ACT-2006-10 s.24A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2007-10 -> LK-ACT-2006-10 s.24B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2007-10 s.12,relationship.operation,amending instruction not recognised: (iv) in paragraph (D) of the proviso to that paragraph:—
+LK-ACT-2007-10 s.45,relationship.operation,amending instruction not recognised: (1) by the substitution for Part IV of that Schedule of the following P art— “Part IV The rates of income tax applicable to certain profits from emplo
+LK-ACT-2008-09 -> LK-ACT-2006-10 s.21A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2008-09 -> LK-ACT-2006-10 s.24C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2008-09 -> LK-ACT-2006-10 s.24D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2008-09 -> LK-ACT-2006-10 s.40A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2008-09 s.33,relationship.operation,"amending instruction not recognised: 33. Section 102 of the principal enactment is hereby amended in subsection (3) of that section, by the substitution for the words “the Commissioner-Ge"
+LK-ACT-2008-09 -> LK-ACT-2006-10 s.132A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2008-09 -> LK-ACT-2006-10 s.161A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2008-09 s.54,relationship.operation,"amending instruction not recognised: 54. The Fifth Schedule to the principal enactment is hereby amended in item 15 of that Schedule, by the substitution for the words and figures “in acc"
+LK-ACT-2009-19 -> LK-ACT-2006-10 s.24A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2009-19 -> LK-ACT-2006-10 s.24A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2009-19 -> LK-ACT-2006-10 s.40A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2009-19 -> LK-ACT-2006-10 s.40B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 s.3,relationship.operation,"amending instruction not recognised: (2) by the substitution in paragraph (e) of that section for the words "" the profits and income of a charitable institution, of the words and figures"""
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.16A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.16B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.16C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.17A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 s.12,relationship.operation,"amending instruction not recognised: 12. Section 21A of the principal enactment is hereby amended in paragraph (b) of subsection (2) of that section, by the substitution for the words and"
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.21A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 s.16,relationship.operation,"amending instruction not recognised: (2) in subsection (5) of that section, by the addition immediately after sub-paragraph (iv) of the proviso to paragraph (a) of that subsection, of the"
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.48A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.59A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.59B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.117A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.132A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 s.35,relationship.operation,"amending instruction not recognised: (c) in sub-paragraph (iii) thereof, by the substitution for the words and figures “exceeds 1,000,000 rupees” and “at the rate of ten per centum”, resp"
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.177A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.204A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2011-22 s.51,relationship.operation,"amending instruction not recognised: (2) by the substitution for PART - B of that Schedule of the following new PART :- “PART - B 1.(a) For the year of assessment commencing on April 1, 2"
+LK-ACT-2011-22 -> LK-ACT-2006-10 s.208A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2012-08 -> LK-ACT-2006-10 s.16C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2012-08 -> LK-ACT-2006-10 s.16C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2012-08 -> LK-ACT-2006-10 s.16C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2012-08 -> LK-ACT-2006-10 s.16D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2012-08 -> LK-ACT-2006-10 s.17A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2012-08 -> LK-ACT-2006-10 s.17A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2012-08 -> LK-ACT-2006-10 s.17A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2012-08 -> LK-ACT-2006-10 s.59C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2012-08 -> LK-ACT-2006-10 s.48B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2012-08 -> LK-ACT-2006-10 s.59B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2012-08 -> LK-ACT-2006-10 s.59C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.16C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.16C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.16C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.16C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.16D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.16E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.17A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.17A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.17A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.17A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.40A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.40B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.46A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.48C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.56A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.56B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.56C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.56D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.59B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.59B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.59D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.59E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.104A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.204A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.204A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 -> LK-ACT-2006-10 s.208A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2013-18 s.38,relationship.operation,"amending instruction not recognised: 38. The First Schedule to the principal enactment, as last amended by Act, No. 8 of 2012, is hereby further amended by the substitution for PART V of "
+LK-ACT-2013-18 s.39,relationship.operation,"amending instruction not recognised: 39. The Second Schedule to the principal enactment, as last amended by Act, No. 8 of 2012, is hereby further amended by the addition, immediately afte"
+LK-ACT-2014-08 s.5,relationship.operation,"amending instruction not recognised: (1) by the substitution in paragraph (a) of that section, for all the words from  “to the Government of Sri Lanka”  to the words, “to any other undert"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.16D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.16E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.17A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.40A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.40C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.56C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.59B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.59D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.59F,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.59G,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.59H,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.117A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 -> LK-ACT-2006-10 s.117A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2014-08 s.35,relationship.operation,"amending instruction not recognised: (2) by the substitution in paragraph (c) of that subsection, for the words and figure ''section 95 .""; of the words and figure ''section 95 ; or""; and"
+LK-ACT-2015-09 s.8,relationship.operation,"amending instruction not recognised: (a) by the substitution for the words and figures in sub-paragraph (v) of that paragraph “the Value Added Tax Act, No. 14 of  2002; or” of the words a"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.40B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.40C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.48D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.56D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.56D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.59B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.59B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.59F,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.59I,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.59J,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.59K,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.59L,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.59M,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-ACT-2015-09 -> LK-ACT-2006-10 s.105B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-17 s.3,relationship.operation,"amending instruction not recognised: 3. Article 52 of the Constitution is hereby amended by Anticle 52ofthe = the repeal of paragraph (7) of that Article, and the substitution therefor of"
+LK-CONST-1978-AMD-17 s.6,relationship.operation,"amending instruction not recognised: 6. Article 89 of the Constitution is hereby amended in paragraph (j) of that Article, by the substitution for the words and figures “Article 116”. of "
+LK-CONST-1978-AMD-17 -> LK-CONST-1978 s.89,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-17 -> LK-CONST-1978 s.41C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-17 -> LK-CONST-1978 s.111,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-17 -> LK-CONST-1978 s.111A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-17 s.15,relationship.operation,amending instruction not recognised: 15. Article 116 of the Constitution is hereby re-numbered as Article 111C of the Constitution.
+LK-CONST-1978-AMD-17 s.19,relationship.operation,"amending instruction not recognised: 19. Article 154R of the Constitution is hereby amended in sub-paragraph (c) of paragraph (1) of that Article, by the substitution for the words “three"
+LK-CONST-1978-AMD-17 -> LK-CONST-1978 s.154R,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-17 s.21,relationship.operation,"amending instruction not recognised: (1) in paragraph (2) of that Article, by the substitution for the words “shall be appointed by the President”. of the words “shall, subject to the pro"
+LK-CONST-1978-AMD-18 s.7,relationship.operation,"amending instruction not recognised: (2) in paragraph (4) thereof, by the substitution for the words “removed from office by the President on the recommendation of the Constitutional Coun"
+LK-CONST-1978-AMD-18 s.7,relationship.operation,"amending instruction not recognised: (3) in paragraph (7) thereof, by the substitution for the words “for the duration of such period on the recommendation of the Constitutional Council a"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.61E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.61F,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 s.16,relationship.operation,"amending instruction not recognised: (1) in paragraph (1) thereof, by the substitution for the words:— (a) “consisting of five members” of the words “consisting of three members”; and (b)"
+LK-CONST-1978-AMD-18 s.16,relationship.operation,"amending instruction not recognised: (2) in paragraph (7) thereof, “for the period of such leave. Every such appointment shall be made on the recommendation of the Constitutional Council."
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.104B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.104B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.104E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.111D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.111E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.111E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.154R,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.155A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.155A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.155FF,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.155FFF,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.155G,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.155H,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.155J,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.155K,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.155L,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-18 -> LK-CONST-1978 s.155M,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.14A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.31,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.31,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.31,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.61A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.61E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.85,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 s.20,relationship.operation,"amending instruction not recognised: (1) by the substitution for items (v), (va) and (vc) of that sub-paragraph, of the following items:- “(v) a member of the Constitutional Council, refe"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.104B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.104E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.111D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.111E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 s.33,relationship.operation,"amending instruction not recognised: 33. Article 134 of the Constitution is hereby amended by the substitution for the figures “121, 122, 125,”, of the figures “121, 125,”."
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.154R,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.155A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.155A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.155B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.155C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.155F,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-19 -> LK-CONST-1978 s.155FF,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.31,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.33A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.61D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.61E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.85,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.104B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.104B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.104B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.111D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.111E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 s.30,relationship.operation,"amending instruction not recognised: 30. Article 134 of the Constitution is hereby amended in paragraph (1) of that Article, by the substitution for the figures “121, 125,”, of the figure"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.153A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.153B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.153C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.153D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.153E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.153F,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.153G,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.153H,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.154R,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.155A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.155A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.155B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.155B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.155C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.155F,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.155G,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.155H,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.155J,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.155K,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.155L,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-20 -> LK-CONST-1978 s.155M,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-21 -> LK-CONST-1978 s.61E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-21 -> LK-CONST-1978 s.61F,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-21 -> LK-CONST-1978 s.104B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-21 -> LK-CONST-1978 s.111D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-21 -> LK-CONST-1978 s.111D,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-21 -> LK-CONST-1978 s.111E,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-21 -> LK-CONST-1978 s.111M,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-21 -> LK-CONST-1978 s.154R,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-21 -> LK-CONST-1978 s.155A,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-21 -> LK-CONST-1978 s.155B,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-21 -> LK-CONST-1978 s.155C,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"
+LK-CONST-1978-AMD-21 -> LK-CONST-1978 s.155M,relationship.target_provision,"affected provision not present in the parsed target text (may have been inserted by a later amendment not yet in the dataset, or a parsing gap)"

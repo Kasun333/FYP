@@ -1,0 +1,79 @@
+{
+  "schema_version": "0.1.0",
+  "legislation_id": "LK-CONST-1978",
+  "id_basis": "year printed under the title",
+  "title": "The Constitution of the Democratic Socialist Republic of Sri Lanka",
+  "short_title": null,
+  "long_title": null,
+  "official_citation": null,
+  "number": null,
+  "year": 1978,
+  "jurisdiction": "Sri Lanka",
+  "classification": {
+    "value": "CONSTITUTION",
+    "subtype": null,
+    "confidence": 0.95,
+    "method": "title_rule",
+    "evidence": [
+      "title: 'The Constitution of the Democratic Socialist Republic of Sri Lanka'"
+    ],
+    "needs_review": false,
+    "provenance_level": "MACHINE_INFERRED"
+  },
+  "parent_instrument_id": null,
+  "gazette_reference": null,
+  "language_versions": [
+    {
+      "language": "ENGLISH",
+      "title_in_language": "The Constitution of the Democratic Socialist Republic of Sri Lanka",
+      "files": [
+        {
+          "file_id": "F-34e9c8094201bf98",
+          "page_start": null,
+          "page_end": null,
+          "representation": "REVISED_EDITION",
+          "segmentation": null
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "date_type": "COMMENCEMENT",
+      "value": "1978-09-07",
+      "raw_text": "[7th September. 1978.]",
+      "provision_ref": null,
+      "depends_on": "bracketed date printed under the title (revised-edition convention: date of operation)",
+      "evidence": {
+        "file_id": "F-34e9c8094201bf98",
+        "page": 2,
+        "text": "[7th September. 1978.]"
+      },
+      "provenance_level": "MACHINE_INFERRED"
+    }
+  ],
+  "legal_status": [
+    {
+      "status": "UNKNOWN",
+      "provision_ref": null,
+      "as_of": null,
+      "basis": null,
+      "verification_source": null,
+      "verified_by": null,
+      "verified_date": null,
+      "provenance_level": null
+    }
+  ],
+  "source_record_keys": [
+    "lankalaw_constitution:52d225b30731b728",
+    "parliament_lk:constitution:1978ConstitutionWithoutAmendments.pdf"
+  ],
+  "sample_key": "constitution_1978",
+  "review_flags": [
+    "only a REVISED_EDITION representation is available - the original publication must be acquired separately",
+    "'[Cap. N]' revised-edition page headers on 15 pages: this file is a Revised Legislative Enactments reproduction (may contain editorial notes), not the original print"
+  ],
+  "metadata_checks": {},
+  "created_at": "2026-12-07T14:08:06+00:00",
+  "updated_at": "2026-12-08T13:11:59+00:00"
+}

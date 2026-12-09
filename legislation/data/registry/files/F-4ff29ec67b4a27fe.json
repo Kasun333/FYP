@@ -1,0 +1,61 @@
+{
+  "schema_version": "0.1.0",
+  "file_id": "F-4ff29ec67b4a27fe",
+  "sha256": "4ff29ec67b4a27fe9a66636bb65ca06e75dc228cc3b915a5c8817665cb23e2ac",
+  "size_bytes": 8338292,
+  "media_type": "application/pdf",
+  "original_filename": "constitution.pdf",
+  "stored_path": "raw/parliament_lk/F-4ff29ec67b4a27fe__constitution.pdf",
+  "page_count": 306,
+  "pdf_metadata": {
+    "format": "PDF 1.6",
+    "author": "PS02",
+    "creator": "Adobe Acrobat 10.0.0",
+    "producer": "Adobe Acrobat 10.0.0",
+    "creationDate": "D:20230329141804+05'30'",
+    "modDate": "D:20230329141804+05'30'"
+  },
+  "representation": "CONSOLIDATED",
+  "language": "ENGLISH",
+  "first_stored_at": "2026-12-08T10:09:17+00:00",
+  "provenance": [
+    {
+      "source_name": "parliament_lk",
+      "institution": "Parliament of Sri Lanka",
+      "authority": "PRIMARY",
+      "source_record_key": "parliament_lk:constitution-chain:4ab1e6003031b7a5",
+      "source_page_url": "https://www.parliament.lk/en/constitution/main",
+      "document_url": "https://www.parliament.lk/files/pdf/constitution.pdf",
+      "retrieved_at": "2026-12-08T10:09:17+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "source_name": "parliament_lk",
+      "institution": "Parliament of Sri Lanka",
+      "authority": "PRIMARY",
+      "source_record_key": "parliament_lk:constitution-chain:c5efe25d5e56db16",
+      "source_page_url": "https://www.parliament.lk/en/constitution/twenty-first-amendment",
+      "document_url": "https://www.parliament.lk/files/pdf/constitution/constitution-upto-21st.pdf",
+      "retrieved_at": "2026-12-08T10:09:24+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "source_name": "lankalaw_constitution",
+      "institution": "LankaLaw (third-party host of constitutional documents)",
+      "authority": "SECONDARY_REPRODUCTION",
+      "source_record_key": "lankalaw_constitution:0bec039a74d94e6b",
+      "source_page_url": "https://lankalaw.net/legislations/constitution-of-sri-lanka/",
+      "document_url": "https://lankalaw.net/wp-content/uploads/2024/02/constitution-Latest.pdf",
+      "retrieved_at": "2026-12-08T13:11:46+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf"
+    }
+  ],
+  "text_layer": "MIXED",
+  "pages_needing_ocr": [
+    266,
+    267
+  ]
+}

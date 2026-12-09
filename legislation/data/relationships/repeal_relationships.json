@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-12-08T12:40:09+00:00",
+  "extractor": "rules-v0.1",
+  "provenance_level": "MACHINE_INFERRED",
+  "note": "Automatically extracted. Not legally verified. verification_status=PENDING until a person checks it.",
+  "relationships": [
+    {
+      "schema_version": "0.1.0",
+      "relationship_id": "R-a95d9c6a192faf2f",
+      "relationship_type": "REPEALS",
+      "source_id": "LK-ACT-2017-24",
+      "target_id": "LK-ACT-2006-10",
+      "target_citation": "The Inland Revenue Act, No. 10 of 2006",
+      "target_in_dataset": true,
+      "affected_provisions": [],
+      "effective_date": "2018-04-01",
+      "commencement_dependency": null,
+      "evidence": {
+        "file_id": "F-e857f11ec026b424",
+        "page": 209,
+        "text": "The Inland Revenue Act, No. 10 of 2006 is hereby repealed"
+      },
+      "extractor": "rules-v0.1",
+      "provenance_level": "MACHINE_INFERRED",
+      "verification_status": "PENDING",
+      "notes": []
+    },
+    {
+      "schema_version": "0.1.0",
+      "relationship_id": "R-a767563a0540e750",
+      "relationship_type": "REPEALS",
+      "source_id": "LK-ORD-1871-10",
+      "target_id": "LK-ORD-1842-02",
+      "target_citation": "THE Ordinance No. 2 of 1842",
+      "target_in_dataset": false,
+      "affected_provisions": [],
+      "effective_date": null,
+      "commencement_dependency": "date of passing (see ENACTMENT dates)",
+      "evidence": {
+        "file_id": "F-151621b12fda37c4",
+        "page": 9,
+        "text": "THE Ordinance No. 2 of 1842, intituled ‘‘4n Ordinance to amend the Law respecting the Concealment of the Birth of Children,” is hereby repealed, save and except as to any offence committed before the passing of this Ordinance"
+      },
+      "extractor": "rules-v0.1",
+      "provenance_level": "MACHINE_INFERRED",
+      "verification_status": "PENDING",
+      "notes": [
+        "savings clause: , save and except as to any offence committed before the passing of this Ordinance"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Migration checksums must survive checkout on Windows and Linux.
+legislation/src/lklegis/postgres/*.sql text eol=lf
+# These supplied sources have recorded byte-level provenance hashes.
+legislation/data/constitution/user_supplied/** -text

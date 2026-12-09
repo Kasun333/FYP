@@ -1,0 +1,23 @@
+# PDF processing settings. Changing any value here changes the config hash recorded in outputs,
+# so re-running the pipeline reprocesses affected documents (reproducibility).
+
+text_layer:
+  min_chars_per_page: 80          # fewer characters than this on a page with images => treat as scanned
+  min_english_quality: 0.70       # share of words that look like English; lower => garbled text layer
+  sample_dictionary_words: 400    # common English/legal words used for the quality check
+
+ocr:
+  engine: tesseract
+  tesseract_path: "C:/Program Files/Tesseract-OCR/tesseract.exe"
+  languages: eng
+  dpi: 300
+  psm: 3                          # fully automatic page segmentation
+  low_confidence_page: 70         # mean word confidence (0-100) below this => manual review
+  low_confidence_word: 40
+  split_gap_ratio: 0.03           # split OCR lines at horizontal gaps wider than 3% of page width
+                                  # (keeps marginal notes separate from body text)
+
+structure:
+  parser_version: "0.1.0"
+  # A section number is a number with an optional capital-letter suffix: 5, 5A, 12BB
+  section_number_regex: "\\d{1,4}[A-Z]{0,3}"

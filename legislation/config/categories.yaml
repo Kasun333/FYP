@@ -1,0 +1,31 @@
+# Document categories and identifier conventions.
+# Identifiers are dataset conventions - they never replace the official citation, which is kept verbatim.
+
+instrument_types:
+  CONSTITUTION:   {id_prefix: "LK-CONST",  unit: "Article"}
+  PRINCIPAL_ACT:  {id_prefix: "LK-ACT",    unit: "Section"}
+  AMENDMENT_ACT:  {id_prefix: "LK-ACT",    unit: "Section"}
+  ORDINANCE:      {id_prefix: "LK-ORD",    unit: "Section"}
+  LAW:            {id_prefix: "LK-LAW",    unit: "Section"}     # National State Assembly Laws 1972-77
+  REGULATION:     {id_prefix: "LK-REG",    unit: "Regulation"}
+  RULE:           {id_prefix: "LK-RULE",   unit: "Rule"}
+  ORDER:          {id_prefix: "LK-ORDER",  unit: "Paragraph"}
+  OTHER:          {id_prefix: "LK-OTHER",  unit: "Section"}
+
+# Identifier patterns
+#   Acts / Ordinances / Laws : <prefix>-<year>-<number, at least 2 digits>     LK-ACT-2006-10
+#   Constitutional amendment : LK-CONST-<constitution year>-AMD-<n>           LK-CONST-1978-AMD-21
+#   Subsidiary legislation   : <prefix>-<year>-G<gazette no>-<sub no>[-<seq>] LK-REG-2024-G2371-13
+#                              (subsidiary instruments rarely have official numbers; the Gazette
+#                               number is their official publication reference)
+
+# Keywords used ONLY as weak evidence. Classification uses document text (long title, citation clause).
+classification_rules:
+  amendment_title_markers: ["(AMENDMENT)", "AMENDMENT TO THE CONSTITUTION"]
+  repeal_title_markers: ["(REPEAL)"]
+  amending_long_title: "^AN ACT TO AMEND"
+  citation_clauses:
+    REGULATION: "these regulations may be cited as"
+    RULE: "these rules may be cited as"
+    ORDER: "this order may be cited as"
+  review_threshold: 0.75     # classifications with lower confidence are flagged for manual review

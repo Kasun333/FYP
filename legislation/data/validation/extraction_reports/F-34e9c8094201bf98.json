@@ -1,0 +1,39 @@
+{
+  "file_id": "F-34e9c8094201bf98",
+  "original_filename": "1978ConstitutionWithoutAmendments.pdf",
+  "page_count": 64,
+  "text_layer": "MIXED",
+  "methods": {
+    "pymupdf_text_layer": 62,
+    "tesseract_ocr": 2
+  },
+  "ocr": {
+    "engine": "tesseract",
+    "version": "tesseract v5.4.0.20240606",
+    "languages": "eng",
+    "dpi": 300,
+    "psm": 3,
+    "split_gap_ratio": 0.03,
+    "line_splitting": "margin-column-v5",
+    "processed_at": "2026-12-07T14:13:34+00:00"
+  },
+  "pages_needing_review": [
+    {
+      "page": 61,
+      "reasons": [
+        "no usable text layer (scanned page)",
+        "OCR produced almost no text"
+      ]
+    },
+    {
+      "page": 63,
+      "reasons": [
+        "no usable text layer (scanned page)",
+        "low OCR confidence (37.4)"
+      ]
+    }
+  ],
+  "pages_with_notes": [],
+  "mean_ocr_conf": 64.3,
+  "generated_at": "2026-12-07T14:13:34+00:00"
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": "0.1.0",
+  "legislation_id": "LK-ACT-2012-08",
+  "id_basis": "number/year from the short-title clause",
+  "title": "Inland Revenue (Amendment) Act, No. 8 of 2012",
+  "short_title": "Inland Revenue (Amendment) Act, No. 8 of 2012",
+  "long_title": "AN ACT TO AMEND THE INLAND REVENUE ACT, NO. 10 OF 2006",
+  "official_citation": "Inland Revenue (Amendment) Act, No. 8 of 2012",
+  "number": "8",
+  "year": 2012,
+  "jurisdiction": "Sri Lanka",
+  "classification": {
+    "value": "AMENDMENT_ACT",
+    "subtype": "AMENDING",
+    "confidence": 0.96,
+    "method": "title+long_title_rule",
+    "evidence": [
+      "short title contains '(Amendment)'",
+      "long title begins 'An Act to amend'"
+    ],
+    "needs_review": false,
+    "provenance_level": "MACHINE_INFERRED"
+  },
+  "parent_instrument_id": null,
+  "gazette_reference": null,
+  "language_versions": [
+    {
+      "language": "ENGLISH",
+      "title_in_language": "Inland Revenue (Amendment) Act, No. 8 of 2012",
+      "files": [
+        {
+          "file_id": "F-c4613bd05bd84418",
+          "page_start": null,
+          "page_end": null,
+          "representation": "ORIGINAL",
+          "segmentation": null
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "date_type": "CERTIFICATION",
+      "value": "2012-03-30",
+      "raw_text": "[Certified on 30th March, 2012]",
+      "provision_ref": null,
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-c4613bd05bd84418",
+        "page": 1,
+        "text": "[Certified on 30th March, 2012]"
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    },
+    {
+      "date_type": "PUBLICATION",
+      "value": "2012-03-30",
+      "raw_text": "Published as a Supplement to Part II of the Gazette of the Democratic Socialist Republic of Sri Lanka of March 30, 2012",
+      "provision_ref": null,
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-c4613bd05bd84418",
+        "page": 1,
+        "text": "Published as a Supplement to Part II of the Gazette of the Democratic Socialist Republic of Sri Lanka of March 30, 2012"
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    },
+    {
+      "date_type": "COMMENCEMENT",
+      "value": "2012-04-01",
+      "raw_text": "shall come into operation on April 1, 2012",
+      "provision_ref": null,
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-c4613bd05bd84418",
+        "page": 2,
+        "text": "shall come into operation on April 1, 2012"
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    }
+  ],
+  "legal_status": [
+    {
+      "status": "UNKNOWN",
+      "provision_ref": null,
+      "as_of": null,
+      "basis": null,
+      "verification_source": null,
+      "verified_by": null,
+      "verified_date": null,
+      "provenance_level": null
+    }
+  ],
+  "source_record_keys": [
+    "documents_gov_lk:acts:637e9df8-ba26-4e4f-bd92-28ddf622726c:ENGLISH",
+    "parliament_lk:act:G5863:ENGLISH"
+  ],
+  "sample_key": null,
+  "review_flags": [],
+  "metadata_checks": {
+    "listing_number_matches[documents_gov_lk]": true,
+    "listing_number_matches[parliament_lk]": true
+  },
+  "created_at": "2026-12-08T05:30:41+00:00",
+  "updated_at": "2026-12-08T05:35:59+00:00"
+}

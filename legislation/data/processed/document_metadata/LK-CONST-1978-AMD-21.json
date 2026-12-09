@@ -1,0 +1,93 @@
+{
+  "schema_version": "0.1.0",
+  "legislation_id": "LK-CONST-1978-AMD-21",
+  "id_basis": "ordinal 'Twenty First' in the short title; amends the 1978 Constitution",
+  "title": "Twenty First Amendment to the Constitution",
+  "short_title": "Twenty First Amendment to the Constitution",
+  "long_title": "AN ACT TO AMEND THE CONSTITUTION OF THE DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA",
+  "official_citation": "Twenty First Amendment to the Constitution",
+  "number": null,
+  "year": null,
+  "jurisdiction": "Sri Lanka",
+  "classification": {
+    "value": "AMENDMENT_ACT",
+    "subtype": "CONSTITUTIONAL_AMENDMENT",
+    "confidence": 0.97,
+    "method": "title+long_title_rule",
+    "evidence": [
+      "short title: 'Twenty First Amendment to the Constitution'",
+      "long title begins 'An Act to amend the Constitution'"
+    ],
+    "needs_review": false,
+    "provenance_level": "MACHINE_INFERRED"
+  },
+  "parent_instrument_id": null,
+  "gazette_reference": null,
+  "language_versions": [
+    {
+      "language": "ENGLISH",
+      "title_in_language": "Twenty First Amendment to the Constitution",
+      "files": [
+        {
+          "file_id": "F-a933a147c5831e16",
+          "page_start": null,
+          "page_end": null,
+          "representation": "ORIGINAL",
+          "segmentation": null
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "date_type": "CERTIFICATION",
+      "value": "2022-10-31",
+      "raw_text": "[Certified on 31st of October, 2022]",
+      "provision_ref": null,
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-a933a147c5831e16",
+        "page": 1,
+        "text": "[Certified on 31st of October, 2022]"
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    },
+    {
+      "date_type": "PUBLICATION",
+      "value": "2022-11-04",
+      "raw_text": "Published as a Supplement to Part II of the Gazette of the Democratic Socialist Republic of Sri Lanka of November 04, 2022",
+      "provision_ref": null,
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-a933a147c5831e16",
+        "page": 1,
+        "text": "Published as a Supplement to Part II of the Gazette of the Democratic Socialist Republic of Sri Lanka of November 04, 2022"
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    }
+  ],
+  "legal_status": [
+    {
+      "status": "UNKNOWN",
+      "provision_ref": null,
+      "as_of": null,
+      "basis": null,
+      "verification_source": null,
+      "verified_by": null,
+      "verified_date": null,
+      "provenance_level": null
+    }
+  ],
+  "source_record_keys": [
+    "documents_gov_lk:acts:e75645c2-8856-4c81-a1a1-7e4525726e4d:ENGLISH",
+    "lankalaw_constitution:9072f3d41d1e586d",
+    "parliament_lk:act:G6261:ENGLISH"
+  ],
+  "sample_key": null,
+  "review_flags": [],
+  "metadata_checks": {
+    "constitution_managed": true
+  },
+  "created_at": "2026-12-07T14:08:06+00:00",
+  "updated_at": "2026-12-08T13:11:59+00:00"
+}

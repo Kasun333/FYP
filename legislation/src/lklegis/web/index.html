@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sri Lanka · Legislation Explorer</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to legislation</a>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">§</span><div>Legislation Explorer<small>SRI LANKA · RESEARCH DATASET</small></div></div>
+    <span class="local-label">Local dataset <span class="divider">/</span> Read only</span>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Instrument library">
+      <div class="sidebar-title"><h2>Legislation library</h2><span id="library-count" class="count">…</span></div>
+      <label for="search">Find an instrument</label>
+      <input id="search" type="search" placeholder="Title, year or Act number…" autocomplete="off">
+      <label for="type-filter" class="sr-only">Instrument type</label>
+      <select id="type-filter"><option value="">All instrument types</option></select>
+      <nav id="instrument-list" class="instrument-list" aria-label="Instruments"><p class="muted">Loading your dataset…</p></nav>
+      <p class="sidebar-note">Original instruments and amendments are stored separately. Select one to explore its collected text.</p>
+    </aside>
+    <main id="main">
+      <div id="error" class="notice error" role="alert" hidden></div>
+      <section class="overview" aria-label="Dataset overview" id="overview"></section>
+      <div id="workspace" hidden>
+        <header class="document-header">
+          <div id="document-tags" class="tags"></div>
+          <h1 id="document-title"></h1>
+          <div class="document-meta"><span id="document-id"></span><span id="document-source"></span></div>
+        </header>
+        <div id="constitution-coverage" hidden></div>
+        <div class="tabs" role="tablist" aria-label="Explore this instrument">
+          <button id="tab-provision" role="tab" aria-controls="panel-provision" aria-selected="true" data-tab="provision">Provisions & case date</button>
+          <button id="tab-history" role="tab" aria-controls="panel-history" aria-selected="false" tabindex="-1" data-tab="history">Amendment history</button>
+          <button id="tab-relationships" role="tab" aria-controls="panel-relationships" aria-selected="false" tabindex="-1" data-tab="relationships">Relationships</button>
+        </div>
+        <div class="section-picker">
+          <div id="focus-control" hidden><label for="focus-select">View</label><select id="focus-select"><option value="fr">Fundamental rights</option><option value="related">FR + related articles</option><option value="all">Whole Constitution</option></select></div>
+          <label for="section-select">Provision</label>
+          <select id="section-select"></select>
+          <span id="section-count" class="muted"></span>
+        </div>
+        <section id="panel-provision" role="tabpanel" aria-labelledby="tab-provision">
+          <form id="date-form" class="card date-card">
+            <div><h2>Which version applies at a case date?</h2><p class="muted">Choose a date relevant to the case to reconstruct this provision.</p></div>
+            <div class="date-fields">
+              <div><label for="case-date">Case date</label><input id="case-date" type="date" required value="2015-06-15"></div>
+              <div><label for="known-on">Known on <span class="optional">optional</span></label><input id="known-on" type="date"><small>Only include Acts certified by this date.</small></div>
+              <button type="submit" class="primary" id="lookup-button">Find version</button>
+            </div>
+            <p class="form-note">For the Constitution: select the latest snapshot whose amendment cutoff is on or before the case date, then apply later eligible amendments. By default, later retrospective changes are included. The system does not decide which case date legally governs.</p>
+          </form>
+          <div id="coverage-note" class="notice" hidden></div>
+          <div id="lookup-status" class="muted" role="status" aria-live="polite"></div>
+          <div id="result"></div>
+        </section>
+        <section id="panel-history" role="tabpanel" aria-labelledby="tab-history" hidden>
+          <div class="panel-heading"><h2>Provision history</h2><p class="muted">Saved effective-date intervals and the source instructions behind them.</p></div>
+          <div id="history-content"></div>
+        </section>
+        <section id="panel-relationships" role="tabpanel" aria-labelledby="tab-relationships" hidden>
+          <div class="panel-heading"><h2>Connected legislation</h2><p class="muted">Extracted links involving the selected instrument. Expand a link to see its evidence.</p></div>
+          <div id="relationships-content"></div>
+        </section>
+        <footer>Research prototype · Machine-extracted and reconstructed content · Verification pending</footer>
+      </div>
+    </main>
+  </div>
+  <noscript>This explorer needs JavaScript. Start it with “python -m lklegis serve” and open the local address in a browser.</noscript>
+</body>
+</html>

@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-12-09T05:40:58+00:00",
+  "principal": "LK-CONST-1978",
+  "source_file_id": "F-34e9c8094201bf98",
+  "parser_version": "0.3.1",
+  "old_article_count": 158,
+  "new_article_count": 171,
+  "recovered_labels": [
+    "31",
+    "42",
+    "43",
+    "44",
+    "61",
+    "84",
+    "85",
+    "89",
+    "99",
+    "104",
+    "105",
+    "111",
+    "112"
+  ],
+  "old_parse_warnings": [
+    "Article numbering jumps from 30 to 32 (page 10) - possible missing section or OCR misreading",
+    "Article numbering jumps from 41 to 45 (page 15) - possible missing section or OCR misreading",
+    "Article numbering jumps from 60 to 62 (page 20) - possible missing section or OCR misreading",
+    "quotation left open before article 64 (page 20); closed implicitly",
+    "Article numbering jumps from 83 to 86 (page 26) - possible missing section or OCR misreading",
+    "Article numbering jumps from 88 to 90 (page 29) - possible missing section or OCR misreading",
+    "quotation left open before article 100 (page 34); closed implicitly",
+    "Article numbering jumps from 98 to 100 (page 34) - possible missing section or OCR misreading",
+    "Article numbering jumps from 103 to 106 (page 35) - possible missing section or OCR misreading",
+    "Article numbering jumps from 110 to 113 (page 37) - possible missing section or OCR misreading",
+    "Article numbering jumps from 126 to 128 (page 42) - possible missing section or OCR misreading"
+  ],
+  "remaining_parse_warnings": [
+    "Source numbering anomaly on PDF page 41: printed 117 between Articles 126 and 128; passage retained in editorial_notes as UNRESOLVED_ARTICLE_LABEL, not assigned to Article 127."
+  ],
+  "unresolved_source_label": {
+    "printed": "117",
+    "expected": "127",
+    "pdf_page": 41,
+    "assigned_to_127": false
+  },
+  "raw_extraction_unchanged": true,
+  "raw_extraction_sha256": "eecb04468f7a4cdbc1955bb61a795fc83d2a1ca8d51d8f25611c9ce515034d22",
+  "source_integrity_passed": true,
+  "database_revision": "cbc357856383fcec6aa9872673e7fce0a8d863f86f885b9b83ccf7dee612db67",
+  "database_verified_at": "2026-12-09T05:43:55+00:00",
+  "verification": {
+    "main_run_passed": 133,
+    "temporary_folder_errors_retried_and_passed": 7,
+    "total_distinct_tests_passed": 140
+  },
+  "database_examples": [
+    {
+      "article": "52",
+      "date": "1990-01-01",
+      "status": "PROVISIONAL_REFERENCE_TEXT",
+      "text_length": 2101
+    },
+    {
+      "article": "42",
+      "date": "1990-01-01",
+      "status": "PROVISIONAL_REFERENCE_TEXT",
+      "text_length": 246
+    },
+    {
+      "article": "109",
+      "date": "1998-01-01",
+      "status": "PROVISIONAL_REFERENCE_TEXT",
+      "text_length": 833
+    },
+    {
+      "article": "127",
+      "date": "1990-01-01",
+      "status": "REFERENCE_TEXT_UNAVAILABLE",
+      "text_length": 0
+    }
+  ]
+}

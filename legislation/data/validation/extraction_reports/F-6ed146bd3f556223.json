@@ -1,0 +1,31 @@
+{
+  "file_id": "F-6ed146bd3f556223",
+  "original_filename": "constitution-upto-18th.pdf",
+  "page_count": 210,
+  "text_layer": "MIXED",
+  "methods": {
+    "pymupdf_text_layer": 209,
+    "tesseract_ocr": 1
+  },
+  "ocr": {
+    "engine": "tesseract",
+    "version": "tesseract v5.4.0.20240606",
+    "languages": "eng",
+    "dpi": 300,
+    "psm": 3,
+    "split_gap_ratio": 0.03,
+    "line_splitting": "margin-column-v5",
+    "processed_at": "2026-12-08T10:12:52+00:00"
+  },
+  "pages_needing_review": [],
+  "pages_with_notes": [
+    {
+      "page": 181,
+      "reasons": [
+        "garbled text layer (english_quality=0.693)"
+      ]
+    }
+  ],
+  "mean_ocr_conf": 73.1,
+  "generated_at": "2026-12-08T10:12:54+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "file_id": "F-9ca4f2742e64b3cf",
+  "original_filename": "constitution-upto-19th.pdf",
+  "page_count": 242,
+  "text_layer": "MIXED",
+  "methods": {
+    "pymupdf_text_layer": 235,
+    "blank": 5,
+    "tesseract_ocr": 2
+  },
+  "ocr": {
+    "engine": "tesseract",
+    "version": "tesseract v5.4.0.20240606",
+    "languages": "eng",
+    "dpi": 300,
+    "psm": 3,
+    "split_gap_ratio": 0.03,
+    "line_splitting": "margin-column-v5",
+    "processed_at": "2026-12-08T10:12:56+00:00"
+  },
+  "pages_needing_review": [
+    {
+      "page": 204,
+      "reasons": [
+        "no usable text layer (scanned page)",
+        "OCR produced almost no text"
+      ]
+    },
+    {
+      "page": 205,
+      "reasons": [
+        "no usable text layer (scanned page)",
+        "low OCR confidence (39.9)"
+      ]
+    }
+  ],
+  "pages_with_notes": [],
+  "mean_ocr_conf": 65.3,
+  "generated_at": "2026-12-08T10:12:57+00:00"
+}

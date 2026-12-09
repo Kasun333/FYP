@@ -1,0 +1,39 @@
+{
+  "file_id": "F-4ff29ec67b4a27fe",
+  "original_filename": "constitution.pdf",
+  "page_count": 306,
+  "text_layer": "MIXED",
+  "methods": {
+    "pymupdf_text_layer": 304,
+    "tesseract_ocr": 2
+  },
+  "ocr": {
+    "engine": "tesseract",
+    "version": "tesseract v5.4.0.20240606",
+    "languages": "eng",
+    "dpi": 300,
+    "psm": 3,
+    "split_gap_ratio": 0.03,
+    "line_splitting": "margin-column-v5",
+    "processed_at": "2026-12-08T10:13:00+00:00"
+  },
+  "pages_needing_review": [
+    {
+      "page": 266,
+      "reasons": [
+        "no usable text layer (scanned page)",
+        "OCR produced almost no text"
+      ]
+    },
+    {
+      "page": 267,
+      "reasons": [
+        "no usable text layer (scanned page)",
+        "OCR produced almost no text"
+      ]
+    }
+  ],
+  "pages_with_notes": [],
+  "mean_ocr_conf": 96.7,
+  "generated_at": "2026-12-08T10:13:01+00:00"
+}

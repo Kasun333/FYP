@@ -1,0 +1,124 @@
+{
+  "schema_version": "0.1.0",
+  "legislation_id": "LK-ORD-1871-10",
+  "id_basis": "number/year from the ordinance heading (OCR)",
+  "title": "An Ordinance to amend the Law respecting the Concealment of the , Birth of Children.",
+  "short_title": null,
+  "long_title": "An Ordinance to amend the Law respecting the Concealment of the , Birth of Children.",
+  "official_citation": "Ordinance No. 10 of 1871",
+  "number": "10",
+  "year": 1871,
+  "jurisdiction": "Sri Lanka",
+  "classification": {
+    "value": "ORDINANCE",
+    "subtype": "AMENDING",
+    "confidence": 0.92,
+    "method": "enacting_form_rule",
+    "evidence": [
+      "enacting form 'An Ordinance to ...'"
+    ],
+    "needs_review": false,
+    "provenance_level": "MACHINE_INFERRED"
+  },
+  "parent_instrument_id": null,
+  "gazette_reference": null,
+  "language_versions": [
+    {
+      "language": "ENGLISH",
+      "title_in_language": "An Ordinance to amend the Law respecting the Concealment of the , Birth of Children.",
+      "files": [
+        {
+          "file_id": "F-151621b12fda37c4",
+          "page_start": 9,
+          "page_end": 9,
+          "representation": "ORIGINAL",
+          "segmentation": {
+            "number": 10,
+            "year": 1871,
+            "page_start": 9,
+            "page_end": 9,
+            "start": {
+              "page": 9,
+              "line_index": 3,
+              "heading_text": "‘Mo. 10.— 1871."
+            },
+            "next_heading": {
+              "page": 10,
+              "line_index": 0,
+              "heading_text": "Mo. 11.—1871,"
+            },
+            "method": "ocr_heading_detection ('No. N.—YEAR' followed by 'An Ordinance')",
+            "provenance_level": "MACHINE_INFERRED",
+            "needs_review": true
+          }
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "date_type": "COMMENCEMENT",
+      "value": null,
+      "raw_text": "shall come into operation from the date of the passing thereof",
+      "provision_ref": null,
+      "depends_on": "date of passing (see ENACTMENT dates)",
+      "evidence": {
+        "file_id": "F-151621b12fda37c4",
+        "page": 9,
+        "text": "shall come into operation from the date of the passing thereof"
+      },
+      "provenance_level": "MACHINE_INFERRED"
+    },
+    {
+      "date_type": "ENACTMENT",
+      "value": "1871-10-25",
+      "raw_text": "Passed in Council, the Twenty-fifth day of October, One thousand Eight hundred : and Seventy-one.",
+      "provision_ref": "passed in Legislative Council",
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-151621b12fda37c4",
+        "page": 9,
+        "text": "Passed in Council, the Twenty-fifth day of October, One thousand Eight hundred : and Seventy-one. "
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    },
+    {
+      "date_type": "ENACTMENT",
+      "value": "1871-10-30",
+      "raw_text": "Assented to by His Excellency the Governor, the Thirtieth day of October, One thousand Eight hundred and Seventy-one, and",
+      "provision_ref": "assented to by the Governor",
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-151621b12fda37c4",
+        "page": 9,
+        "text": "Assented to by His Excellency the Governor, the Thirtieth day of October, One thousand Eight hundred and Seventy-one, and"
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    }
+  ],
+  "legal_status": [
+    {
+      "status": "UNKNOWN",
+      "provision_ref": null,
+      "as_of": null,
+      "basis": null,
+      "verification_source": null,
+      "verified_by": null,
+      "verified_date": null,
+      "provenance_level": null
+    }
+  ],
+  "source_record_keys": [
+    "archive_org:tdl.45754-ceylon-ordinances-enacted-during-the-sessions-of-1871:TVA_BOK_0045754_Ceylon_1872.pdf"
+  ],
+  "sample_key": "ordinances_1871_volume",
+  "review_flags": [
+    "page range inside a bound volume was located automatically - verify"
+  ],
+  "metadata_checks": {
+    "title_source": "long title (ordinances of this period have no short title)",
+    "citation_basis": "standard citation form derived from the heading (MACHINE_INFERRED)"
+  },
+  "created_at": "2026-12-07T14:08:06+00:00",
+  "updated_at": "2026-12-08T05:35:59+00:00"
+}

@@ -1,0 +1,63 @@
+# Phase 3 prototype sample (English only).
+# Each entry tells a collector WHAT to look for. The actual document URL is always taken from the
+# live source listing at run time - no URLs or numbers are assumed to exist.
+
+samples:
+  - key: constitution_1978
+    purpose: "Original 1978 Constitution (not a consolidation)"
+    collector: parliament_constitution
+    page_slug: "1978-constitution"
+    link_contains: "1978ConstitutionWithoutAmendments"
+    expected_type: CONSTITUTION
+
+  - key: constitution_amendment_21
+    purpose: "Constitutional amendment as a separate Amendment Act"
+    collector: parliament_acts
+    year: 2022
+    title_regex: "Twenty[\\s-]*First\\s+Amendment"
+    expected_type: AMENDMENT_ACT
+
+  - key: inland_revenue_act_2006
+    purpose: "Principal Act (born-digital); target of the 2015 amendment below"
+    collector: govdocs_acts
+    year: 2006
+    act_no: 10
+    expected_type: PRINCIPAL_ACT
+
+  - key: inland_revenue_amendment_2015
+    purpose: "Amendment Act amending the 2006 Principal Act"
+    collector: govdocs_acts
+    year: 2015
+    act_no: 9
+    expected_type: AMENDMENT_ACT
+
+  - key: monetary_law_amendment_1980
+    purpose: "Scanned Act without text layer (OCR test)"
+    collector: govdocs_acts
+    year: 1980
+    act_no: 62
+    expected_type: AMENDMENT_ACT
+
+  - key: ordinances_1871_volume
+    purpose: "Colonial Ordinance inside a bound annual volume (page-range segmentation + OCR)"
+    collector: archive_org
+    identifier: "tdl.45754-ceylon-ordinances-enacted-during-the-sessions-of-1871"
+    file_format: "Image Container PDF"
+    container_volume: true
+    volume_year: 1871
+    select_ordinances: [10]        # prototype: segment only Ordinance No. 10 of 1871
+    expected_type: ORDINANCE
+
+  - key: judicature_regulations_2024
+    purpose: "Regulation published in an Extraordinary Gazette"
+    collector: govdocs_extra_gazettes
+    gazette_no: "2371/13"
+    date: "2024-02-13"
+    expected_type: REGULATION
+
+  - key: tax_appeals_rules_2024
+    purpose: "Rules published in an Extraordinary Gazette"
+    collector: govdocs_extra_gazettes
+    gazette_no: "2400/40"
+    date: "2024-09-06"
+    expected_type: RULE

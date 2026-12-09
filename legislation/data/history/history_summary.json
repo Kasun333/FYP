@@ -1,0 +1,59 @@
+{
+  "LK-CONST-1978": {
+    "instructions": 219,
+    "status_counts": {
+      "INCORPORATED_IN_SNAPSHOT": 217,
+      "APPLIED_BY_LOCATION": 1,
+      "APPLIED_EXACT": 1
+    },
+    "applied_with_text_verification": 1,
+    "applied_by_location_only": 1,
+    "applied_fuzzy_match": 0,
+    "act_wide": 0,
+    "failed_or_unrecognised": 0,
+    "sections": 275,
+    "sections_with_more_than_one_version": 275,
+    "sections_with_text_changes": 223,
+    "version_confidence": {
+      "LOW": 610,
+      "MEDIUM": 1042
+    },
+    "chain_complete": false,
+    "repeal": null,
+    "transitional_provisions": 13
+  },
+  "LK-ACT-2006-10": {
+    "instructions": 687,
+    "status_counts": {
+      "APPLIED_BY_LOCATION": 171,
+      "APPLIED_EXACT": 259,
+      "FAILED_OLD_WORDING_NOT_FOUND": 88,
+      "FAILED_LOCATION_NOT_FOUND": 31,
+      "NOT_APPLIED_UNRECOGNISED": 16,
+      "APPLIED_FIRST_OF_SEVERAL": 10,
+      "SKIPPED_MARGINAL_NOTE": 9,
+      "APPLIED_FUZZY": 24,
+      "APPLIED_WHOLE_PROVISION": 24,
+      "FAILED_NO_NEW_WORDING": 2,
+      "APPLIED_NEW_PROVISION": 44,
+      "APPLIED_REPEAL": 3,
+      "FAILED_TARGET_ABSENT": 1,
+      "APPLIED_ACT_WIDE": 5
+    },
+    "applied_with_text_verification": 330,
+    "applied_by_location_only": 181,
+    "applied_fuzzy_match": 24,
+    "act_wide": 5,
+    "failed_or_unrecognised": 138,
+    "sections": 267,
+    "sections_with_more_than_one_version": 267,
+    "sections_with_text_changes": 164,
+    "version_confidence": {
+      "MEDIUM": 652,
+      "LOW": 163
+    },
+    "chain_complete": true,
+    "repeal": "2018-04-01",
+    "transitional_provisions": 27
+  }
+}

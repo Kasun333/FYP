@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+logs/
+.pytest_cache/
+
+# Original PDFs are kept locally and are reproducible from the registry (URLs + SHA-256 checksums).
+data/raw/
+# Large, fully reproducible intermediates and caches
+data/registry/state/ocr_cache/
+data/processed/extracted_text/*.json
+*.part
+.tmp-*

@@ -1,0 +1,17 @@
+# Amendment chains to collect completely, so that point-in-time (historical) versions of provisions
+# can be reconstructed. Candidates are discovered from BOTH official listings by title keyword and
+# year range; whether a candidate really amends/repeals the principal Act is decided later from its
+# TEXT (relationship extraction), never from its title.
+
+chains:
+  - principal: LK-CONST-1978
+    name: "Constitution of Sri Lanka (whole Constitution, FR-focused view)"
+    collector: constitution
+    title_keywords: ["Constitution"]
+    years: [1978, 2026]
+    sources: [parliament_constitution, govdocs_acts]
+  - principal: LK-ACT-2006-10
+    name: "Inland Revenue Act, No. 10 of 2006"
+    title_keywords: ["Inland Revenue"]
+    years: [2006, 2019]          # enactment -> a little after the expected repeal (to catch the repealing Act)
+    sources: [govdocs_acts, parliament_acts]

@@ -1,0 +1,79 @@
+{
+  "checked_at": "2026-12-08T14:01:32.636219+00:00",
+  "database": "constitution_research",
+  "schema": "constitution",
+  "host": "127.0.0.1",
+  "port": 55432,
+  "server_version": "18.7",
+  "revision_id": "6a0861c6ed95d60dd72afaccd143b184c2b8cb0bb843a4a41a34dcbcc567694a",
+  "coverage_checked_on": "2026-12-08",
+  "counts": {
+    "artifact": 7,
+    "snapshot": 5,
+    "provision": 275,
+    "instrument": 12,
+    "source_file": 12,
+    "relationship": 11,
+    "source_record": 23,
+    "summary_source": 1,
+    "file_provenance": 23,
+    "instrument_date": 13,
+    "instrument_file": 12,
+    "source_document": 12,
+    "source_provision": 2646,
+    "temporal_caution": 1,
+    "amendment_catalog": 22,
+    "amendment_summary": 17,
+    "application_audit": 219,
+    "provision_version": 1652,
+    "snapshot_comparison": 1047,
+    "subprovision_version": 5538,
+    "amendment_instruction": 219,
+    "transitional_provision": 12
+  },
+  "validation": {
+    "database_tests_passed": 24,
+    "project_suite_passed": 106,
+    "project_suite_skipped": 21,
+    "skip_reason": "PostgreSQL tests opt in; all 24 database tests were run and passed separately",
+    "article_interval_boundary_comparisons": 3029,
+    "sample_sql_queries_executed": 13,
+    "source_assets_hash_verified": 13,
+    "html_connected_to_database": false
+  },
+  "example_results": [
+    {
+      "provision": "s12",
+      "as_of": "1992-07-27",
+      "sub_provision": [
+        "1"
+      ],
+      "status": "HISTORICAL_COVERAGE_GAP",
+      "baseline": null,
+      "confidence": "LOW",
+      "text": null
+    },
+    {
+      "provision": "s12",
+      "as_of": "2009-03-18",
+      "sub_provision": [
+        "1"
+      ],
+      "status": "IN_FORCE",
+      "baseline": {
+        "as_of": "2001-10-03",
+        "file_id": "F-1cd89eba422a01f7",
+        "date_evidence": "AS AMENDED UP TO 03rd OCTOBER, 2001)",
+        "instrument_id": "LK-CONST-1978-CONSOL-AMD17",
+        "normalization": "Editorial footnote numbers, square-bracket wrappers and asterisk markers removed for replay; source structure retains printed text.",
+        "provision_page": 20,
+        "ordinal_evidence": "up to the Seventeenth Amendment",
+        "extraction_method": "pymupdf_text_layer",
+        "through_amendment": 17,
+        "publisher_unofficial_edition": true
+      },
+      "confidence": "LOW",
+      "text": "(1) All persons are equal before the law and are entitled to the euqal protection of the law."
+    }
+  ]
+}

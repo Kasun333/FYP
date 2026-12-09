@@ -1,0 +1,46 @@
+{
+  "file_id": "F-1cd89eba422a01f7",
+  "original_filename": "constitution-upto-17th.pdf",
+  "page_count": 211,
+  "text_layer": "MIXED",
+  "methods": {
+    "pymupdf_text_layer": 208,
+    "tesseract_ocr": 3
+  },
+  "ocr": {
+    "engine": "tesseract",
+    "version": "tesseract v5.4.0.20240606",
+    "languages": "eng",
+    "dpi": 300,
+    "psm": 3,
+    "split_gap_ratio": 0.03,
+    "line_splitting": "margin-column-v5",
+    "processed_at": "2026-12-08T10:13:09+00:00"
+  },
+  "pages_needing_review": [
+    {
+      "page": 178,
+      "reasons": [
+        "no usable text layer (scanned page)",
+        "low OCR confidence (42.6)"
+      ]
+    },
+    {
+      "page": 179,
+      "reasons": [
+        "no usable text layer (scanned page)",
+        "low OCR confidence (42.7)"
+      ]
+    }
+  ],
+  "pages_with_notes": [
+    {
+      "page": 182,
+      "reasons": [
+        "garbled text layer (english_quality=0.688)"
+      ]
+    }
+  ],
+  "mean_ocr_conf": 52.7,
+  "generated_at": "2026-12-08T10:13:11+00:00"
+}

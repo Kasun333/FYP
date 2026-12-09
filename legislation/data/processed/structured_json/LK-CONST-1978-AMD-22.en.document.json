@@ -1,0 +1,188 @@
+{
+  "schema_version": "0.1.0",
+  "legislation_id": "LK-CONST-1978-AMD-22",
+  "title": "Twenty Second Amendment to the Constitution",
+  "document_type": "AMENDMENT_ACT",
+  "document_subtype": "CONSTITUTIONAL_AMENDMENT",
+  "number": null,
+  "year": null,
+  "official_citation": "Twenty Second Amendment to the Constitution",
+  "jurisdiction": "Sri Lanka",
+  "language": "English",
+  "source": [
+    {
+      "source_name": "parliament_lk",
+      "institution": "Parliament of Sri Lanka",
+      "authority": "PRIMARY",
+      "source_record_key": "parliament_lk:constitution-chain:114775657ca032e0",
+      "source_page_url": "https://www.parliament.lk/en/constitution/twenty-second-amendment",
+      "document_url": "https://www.parliament.lk/uploads/acts/gbills/english/6433.pdf",
+      "retrieved_at": "2026-12-08T10:09:11+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf"
+    }
+  ],
+  "dates": [
+    {
+      "date_type": "CERTIFICATION",
+      "value": "2026-09-25",
+      "raw_text": "[Certified on 25th of September, 2026]",
+      "provision_ref": null,
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-a3b3e91de155fb5a",
+        "page": 1,
+        "text": "[Certified on 25th of September, 2026]"
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    },
+    {
+      "date_type": "PUBLICATION",
+      "value": "2026-09-25",
+      "raw_text": "Published as a Supplement to Part II of the Gazette of the Democratic Socialist Republic of Sri Lanka of September 25, 2026",
+      "provision_ref": null,
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-a3b3e91de155fb5a",
+        "page": 1,
+        "text": "Published as a Supplement to Part II of the Gazette of the Democratic Socialist Republic of Sri Lanka of September 25, 2026"
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    }
+  ],
+  "legal_status": [
+    {
+      "status": "UNKNOWN",
+      "provision_ref": null,
+      "as_of": null,
+      "basis": null,
+      "verification_source": null,
+      "verified_by": null,
+      "verified_date": null,
+      "provenance_level": null
+    }
+  ],
+  "file_metadata": {
+    "file_id": "F-a3b3e91de155fb5a",
+    "filename": "6433.pdf",
+    "sha256": "a3b3e91de155fb5ad08fff361ab377e97619d2730feee061ecccbc0dd9c58750",
+    "page_count": 6,
+    "page_range": null,
+    "representation": "ORIGINAL",
+    "is_scanned": false,
+    "extraction_method": "pymupdf_text_layer"
+  },
+  "classification": {
+    "value": "AMENDMENT_ACT",
+    "subtype": "CONSTITUTIONAL_AMENDMENT",
+    "confidence": 0.97,
+    "method": "title+long_title_rule",
+    "evidence": [
+      "short title: 'Twenty Second Amendment to the Constitution'",
+      "long title begins 'An Act to amend the Constitution'"
+    ],
+    "needs_review": false,
+    "provenance_level": "MACHINE_INFERRED"
+  },
+  "relationships": {
+    "amends": [
+      "LK-CONST-1978"
+    ],
+    "amended_by": [],
+    "repeals": [],
+    "repealed_by": [],
+    "made_under": [],
+    "subsidiary_instruments": [],
+    "provenance_level": "MACHINE_INFERRED",
+    "verification_status": "PENDING",
+    "details_file": "data/relationships/legislation_relationships.json"
+  },
+  "structure": {
+    "schema_version": "0.1.0",
+    "legislation_id": "LK-CONST-1978-AMD-22",
+    "version_id": "LK-CONST-1978-AMD-22/en",
+    "language": "ENGLISH",
+    "source_file": {
+      "file_id": "F-a3b3e91de155fb5a",
+      "page_start": null,
+      "page_end": null,
+      "representation": "ORIGINAL",
+      "segmentation": null
+    },
+    "unit_name": "Section",
+    "title_block": "PARLIAMENT  OF  THE  DEMOCRATIC\nSOCIALIST  REPUBLIC  OF\nSRI  LANKA\nTWENTY SECOND AMENDMENT\nTO THE CONSTITUTION\n[Certified on 25th of September, 2026]\nPrinted on the Order of Government\nPublished as a Supplement to Part II of the Gazette of the\nDemocratic Socialist Republic of Sri Lanka of September 25, 2026\nPRINTED AT THE DEPARTMENT OF GOVERNMENT PRINTING, SRI LANKA\n______________________________________________________________________________\nTO BE PURCHASED AT THE GOVERNMENT PUBLICATIONS BUREAU, COLOMBO 5\nPrice : Rs. 20.00 Postage : Rs. 150.00\nTwenty Second Amendment to the Constitution\n[Certified on 25th of September, 2026]\nL. D.- O 24/2026\nAn Act to amend the Constitution of the\nDemocratic Socialist Republic of Sri Lanka",
+    "long_title": "An Act to amend the Constitution of the Democratic Socialist Republic of Sri Lanka",
+    "preamble": null,
+    "enacting_formula": "BE it enacted by the Parliament of the Democratic Socialist\nRepublic of Sri Lanka as follows:-",
+    "body": [
+      {
+        "provision_id": "LK-CONST-1978-AMD-22/en/s1",
+        "kind": "SECTION",
+        "unit_name": "Section",
+        "label": "1",
+        "heading": "Short title",
+        "text": "1. This Act may be cited as the Twenty Second Amendment\nto the Constitution.",
+        "own_text": "1. This Act may be cited as the Twenty Second Amendment\nto the Constitution.",
+        "page_start": 3,
+        "page_end": 3,
+        "extraction_method": "pymupdf_text_layer",
+        "ocr_mean_conf": null,
+        "children": []
+      },
+      {
+        "provision_id": "LK-CONST-1978-AMD-22/en/s2",
+        "kind": "SECTION",
+        "unit_name": "Section",
+        "label": "2",
+        "heading": "Amendment of\nArticle 107 of the\nConstitution of\nthe Democratic\nSocialist\nRepublic of\nSri Lanka",
+        "text": "2. Article 107 of the Constitution of the Democratic\nSocialist Republic of Sri Lanka (hereinafter referred to\nas the “Constitution”) is hereby amended by the repeal of\nparagraph (5) thereof and the substitution therefor of the\nfollowing paragraph:-\n“(5) The age of retirement of Judges of the\nSupreme Court shall be sixty-seven years and of\nJudges of the Court of Appeal shall be sixty-five\nyears:\nProvided however, the date of retirement of the\nChief Justice shall be either the date on which the\nChief Justice attains the age of sixty-seven years or\nthe date on which a period of six years is completed\nfrom the date of appointment as the Chief Justice,\nwhichever occurs earlier:\nProvided further, that the term limit of six years\nset out in the first proviso shall not apply to any\nperson holding the office of Chief Justice as at the\ndate of coming into operation of this Act.”.",
+        "own_text": "2. Article 107 of the Constitution of the Democratic\nSocialist Republic of Sri Lanka (hereinafter referred to\nas the “Constitution”) is hereby amended by the repeal of\nparagraph (5) thereof and the substitution therefor of the\nfollowing paragraph:-\n“(5) The age of retirement of Judges of the\nSupreme Court shall be sixty-seven years and of\nJudges of the Court of Appeal shall be sixty-five\nyears:\nProvided however, the date of retirement of the\nChief Justice shall be either the date on which the\nChief Justice attains the age of sixty-seven years or\nthe date on which a period of six years is completed\nfrom the date of appointment as the Chief Justice,\nwhichever occurs earlier:\nProvided further, that the term limit of six years\nset out in the first proviso shall not apply to any\nperson holding the office of Chief Justice as at the\ndate of coming into operation of this Act.”.",
+        "page_start": 3,
+        "page_end": 3,
+        "extraction_method": "pymupdf_text_layer",
+        "ocr_mean_conf": null,
+        "children": []
+      },
+      {
+        "provision_id": "LK-CONST-1978-AMD-22/en/s3",
+        "kind": "SECTION",
+        "unit_name": "Section",
+        "label": "3",
+        "heading": "Amendment of\nArticle 137 of the\nConstitution",
+        "text": "3. Article 137 of the Constitution is hereby amended\nby the substitution for the words “not more than nineteen\nother Judges” of the words “not more than twenty four other\nJudges” .\nTwenty Second Amendment to the Constitution",
+        "own_text": "3. Article 137 of the Constitution is hereby amended\nby the substitution for the words “not more than nineteen\nother Judges” of the words “not more than twenty four other\nJudges” .\nTwenty Second Amendment to the Constitution",
+        "page_start": 3,
+        "page_end": 4,
+        "extraction_method": "pymupdf_text_layer",
+        "ocr_mean_conf": null,
+        "children": []
+      },
+      {
+        "provision_id": "LK-CONST-1978-AMD-22/en/s4",
+        "kind": "SECTION",
+        "unit_name": "Section",
+        "label": "4",
+        "heading": "Sinhala text to\nprevail in case of\ninconsistency",
+        "text": "4. In the event of any inconsistency between the Sinhala\nand Tamil texts of this Act, the Sinhala text shall prevail.",
+        "own_text": "4. In the event of any inconsistency between the Sinhala\nand Tamil texts of this Act, the Sinhala text shall prevail.",
+        "page_start": 4,
+        "page_end": 4,
+        "extraction_method": "pymupdf_text_layer",
+        "ocr_mean_conf": null,
+        "children": []
+      }
+    ],
+    "schedules": [],
+    "closing_text": null,
+    "editorial_notes": [],
+    "unattached_margin_notes": [],
+    "parse_warnings": [
+      "publisher back-cover page(s) [6] excluded from the instrument text"
+    ],
+    "parser_version": "0.3.0",
+    "config_hash": "42f3f98fa282-p0.3.0",
+    "generated_at": "2026-12-08T10:28:47+00:00"
+  },
+  "review_flags": [],
+  "generated_at": "2026-12-09T05:40:56+00:00"
+}

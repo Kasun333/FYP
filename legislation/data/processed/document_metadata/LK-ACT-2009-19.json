@@ -1,0 +1,93 @@
+{
+  "schema_version": "0.1.0",
+  "legislation_id": "LK-ACT-2009-19",
+  "id_basis": "number/year from the short-title clause",
+  "title": "Inland Revenue (Amendment) Act, No. 19 of 2009",
+  "short_title": "Inland Revenue (Amendment) Act, No. 19 of 2009",
+  "long_title": "AN ACT TO AMEND THE INLAND REVENUE ACT, NO. 10 OF 2006",
+  "official_citation": "Inland Revenue (Amendment) Act, No. 19 of 2009",
+  "number": "19",
+  "year": 2009,
+  "jurisdiction": "Sri Lanka",
+  "classification": {
+    "value": "AMENDMENT_ACT",
+    "subtype": "AMENDING",
+    "confidence": 0.96,
+    "method": "title+long_title_rule",
+    "evidence": [
+      "short title contains '(Amendment)'",
+      "long title begins 'An Act to amend'"
+    ],
+    "needs_review": false,
+    "provenance_level": "MACHINE_INFERRED"
+  },
+  "parent_instrument_id": null,
+  "gazette_reference": null,
+  "language_versions": [
+    {
+      "language": "ENGLISH",
+      "title_in_language": "Inland Revenue (Amendment) Act, No. 19 of 2009",
+      "files": [
+        {
+          "file_id": "F-47e9f791ad2e376d",
+          "page_start": null,
+          "page_end": null,
+          "representation": "ORIGINAL",
+          "segmentation": null
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "date_type": "CERTIFICATION",
+      "value": "2009-03-31",
+      "raw_text": "[Certified on 31st March, 2009]",
+      "provision_ref": null,
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-47e9f791ad2e376d",
+        "page": 1,
+        "text": "[Certified on 31st March, 2009]"
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    },
+    {
+      "date_type": "PUBLICATION",
+      "value": "2009-04-03",
+      "raw_text": "Published as a Supplement to Part II of the Gazette of the Democratic Socialist Republic of Sri Lanka of April 03, 2009",
+      "provision_ref": null,
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-47e9f791ad2e376d",
+        "page": 1,
+        "text": "Published as a Supplement to Part II of the Gazette of the Democratic Socialist Republic of Sri Lanka of April 03, 2009"
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    }
+  ],
+  "legal_status": [
+    {
+      "status": "UNKNOWN",
+      "provision_ref": null,
+      "as_of": null,
+      "basis": null,
+      "verification_source": null,
+      "verified_by": null,
+      "verified_date": null,
+      "provenance_level": null
+    }
+  ],
+  "source_record_keys": [
+    "documents_gov_lk:acts:5da38a3e-8a9e-40d6-bd9e-11ac692dc93e:ENGLISH",
+    "parliament_lk:act:G2636:ENGLISH"
+  ],
+  "sample_key": null,
+  "review_flags": [],
+  "metadata_checks": {
+    "listing_number_matches[documents_gov_lk]": true,
+    "listing_number_matches[parliament_lk]": true
+  },
+  "created_at": "2026-12-08T05:30:41+00:00",
+  "updated_at": "2026-12-08T05:35:59+00:00"
+}

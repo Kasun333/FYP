@@ -1,0 +1,93 @@
+{
+  "schema_version": "0.1.0",
+  "legislation_id": "LK-CONST-1978-AMD-18",
+  "id_basis": "ordinal 'Eighteenth' in the short title; amends the 1978 Constitution",
+  "title": "Eighteenth Amendment to the Constitution",
+  "short_title": "Eighteenth Amendment to the Constitution",
+  "long_title": "AN ACT TO AMEND THE CONSTITUTION OF THE DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA",
+  "official_citation": "Eighteenth Amendment to the Constitution",
+  "number": null,
+  "year": null,
+  "jurisdiction": "Sri Lanka",
+  "classification": {
+    "value": "AMENDMENT_ACT",
+    "subtype": "CONSTITUTIONAL_AMENDMENT",
+    "confidence": 0.97,
+    "method": "title+long_title_rule",
+    "evidence": [
+      "short title: 'Eighteenth Amendment to the Constitution'",
+      "long title begins 'An Act to amend the Constitution'"
+    ],
+    "needs_review": false,
+    "provenance_level": "MACHINE_INFERRED"
+  },
+  "parent_instrument_id": null,
+  "gazette_reference": null,
+  "language_versions": [
+    {
+      "language": "ENGLISH",
+      "title_in_language": "Eighteenth Amendment to the Constitution",
+      "files": [
+        {
+          "file_id": "F-bad76a1f9f15436c",
+          "page_start": null,
+          "page_end": null,
+          "representation": "ORIGINAL",
+          "segmentation": null
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "date_type": "CERTIFICATION",
+      "value": "2010-09-09",
+      "raw_text": "[Certified on 09th September, 2010]",
+      "provision_ref": null,
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-bad76a1f9f15436c",
+        "page": 1,
+        "text": "[Certified on 09th September, 2010]"
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    },
+    {
+      "date_type": "PUBLICATION",
+      "value": "2010-09-09",
+      "raw_text": "Published as a Supplement to Part II of the Gazette of the Democratic Socialist Republic of Sri Lanka of September 09, 2010",
+      "provision_ref": null,
+      "depends_on": null,
+      "evidence": {
+        "file_id": "F-bad76a1f9f15436c",
+        "page": 1,
+        "text": "Published as a Supplement to Part II of the Gazette of the Democratic Socialist Republic of Sri Lanka of September 09, 2010"
+      },
+      "provenance_level": "MACHINE_EXTRACTED"
+    }
+  ],
+  "legal_status": [
+    {
+      "status": "UNKNOWN",
+      "provision_ref": null,
+      "as_of": null,
+      "basis": null,
+      "verification_source": null,
+      "verified_by": null,
+      "verified_date": null,
+      "provenance_level": null
+    }
+  ],
+  "source_record_keys": [
+    "documents_gov_lk:acts:37146297-bf66-4f4e-81a3-bebc3756036e:ENGLISH",
+    "lankalaw_constitution:fb4beeaa61826849",
+    "parliament_lk:constitution-chain:6990dcc66f635a34"
+  ],
+  "sample_key": null,
+  "review_flags": [],
+  "metadata_checks": {
+    "constitution_managed": true
+  },
+  "created_at": "2026-12-08T10:13:02+00:00",
+  "updated_at": "2026-12-08T13:11:59+00:00"
+}
