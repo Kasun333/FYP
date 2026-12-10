@@ -30,6 +30,15 @@ def unique_json_keys(pairs: list[tuple]) -> dict:
     return result
 
 
+def token_summary(response: dict) -> str:
+    counts = []
+    for field, label in (("prompt_eval_count", "prompt"), ("eval_count", "generated")):
+        count = response.get(field)
+        if isinstance(count, int):
+            counts.append(f"{count:,} {label} tokens")
+    return " | " + ", ".join(counts) if counts else ""
+
+
 @dataclass(frozen=True)
 class OllamaSettings:
     model: str
@@ -61,7 +70,7 @@ class Ollama:
         raw_dir = self.case_dir / "raw_outputs" / "qwen" / key
         raw_dir.mkdir(exist_ok=True)
         error = ""
-        for attempt in range(self.settings.retries + 1):
+        for attempt in range(1, self.settings.retries + 2):
             prefix = raw_dir / uuid4().hex
             content = json.dumps(payload, ensure_ascii=False)
             if error:
@@ -83,23 +92,28 @@ class Ollama:
                 json.dumps(request_body, ensure_ascii=False).encode("utf-8"),
                 {"Content-Type": "application/json"},
             )
+            label = f"{key} attempt {attempt}/{self.settings.retries + 1}"
+            api_result = {}
             try:
                 with self.connection.open(request, timeout=self.settings.timeout_seconds) as response:
                     raw = response.read()
                 raw_path = prefix.with_suffix(".json")
                 with raw_path.open("xb") as stream:
                     stream.write(raw)
-                api_result = json.loads(raw)
-                if not isinstance(api_result, dict):
+                decoded = json.loads(raw)
+                if not isinstance(decoded, dict):
                     raise ValueError("Ollama response is not a JSON object.")
+                api_result = decoded
                 if not api_result.get("done") or api_result.get("done_reason") not in (None, "stop"):
                     raise ValueError(f"Ollama did not finish normally: {api_result.get('done_reason')}")
                 result = json.loads(api_result["message"]["content"], object_pairs_hook=unique_json_keys)
                 issues = schema_issues(result, schema)
                 if issues:
                     raise ValueError(issues[0])
+                checked_result = check(result)
+                print(f"{key} accepted{token_summary(api_result)}", flush=True)
                 return {
-                    "result": check(result),
+                    "result": checked_result,
                     "raw_file": raw_path.relative_to(self.case_dir).as_posix(),
                     "raw_sha256": digest(raw),
                 }
@@ -109,10 +123,10 @@ class Ollama:
                 error = f"Ollama HTTP {exc.code}; see the archived response."
             except (OSError, HTTPException, ValueError, KeyError, TypeError) as exc:
                 error = str(exc)
-            write_json(prefix.with_suffix(".error.json"), {"attempt": attempt + 1, "error": error})
-            print(f"{key} attempt {attempt + 1} failed: {error}", flush=True)
-            if attempt < self.settings.retries:
-                time.sleep(min(2 ** attempt, 8))
+            write_json(prefix.with_suffix(".error.json"), {"attempt": attempt, "error": error})
+            print(f"{label} failed: {error}{token_summary(api_result)}", flush=True)
+            if attempt <= self.settings.retries:
+                time.sleep(min(2 ** (attempt - 1), 8))
         raise RuntimeError(f"{key} failed after {self.settings.retries + 1} attempts: {error}")
 
 
@@ -184,14 +198,15 @@ def extract_chunks(client: Ollama, case: Case, manifest: dict, all_blocks: dict)
         raise ValueError("Extraction settings changed. Archive the case folder or choose a different output root.")
     write_json(run_path, run)
     results = []
-    for entry in manifest["chunks"]:
+    chunk_count = len(manifest["chunks"])
+    for index, entry in enumerate(manifest["chunks"], 1):
         chunk_id = entry["chunk_id"]
         blocks = all_blocks[chunk_id]
         path = client.case_dir / "extracted" / f"{chunk_id}.json"
         input_sha256 = fingerprint([run, entry])
         cached = read_cached(client, path, input_sha256)
         if cached is not None:
-            print(f"Reusing {chunk_id}", flush=True)
+            print(f"Reusing {chunk_id} ({index}/{chunk_count})", flush=True)
             results.append(cached)
             continue
         overlap = read_json(client.case_dir / "chunks" / entry["meta_file"])["overlap_block_ids"]
@@ -212,7 +227,7 @@ def extract_chunks(client: Ollama, case: Case, manifest: dict, all_blocks: dict)
                 record["source"] = [ground_quote(case, chunk_id, blocks, quote) for quote in record["source"]]
             return result
 
-        print(f"Extracting {chunk_id}", flush=True)
+        print(f"Extracting {chunk_id} ({index}/{chunk_count})", flush=True)
         response = client.generate(chunk_id, prompt, payload, CHUNK_SCHEMA, check)
         results.append(save_cached(path, input_sha256, response))
     return results

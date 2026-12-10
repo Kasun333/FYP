@@ -94,12 +94,14 @@ positions. Printed page and paragraph numbers are nullable.
    Set it to one cleaned `.txt` path listed in the Fundamental Rights manifest.
    The configured sample is `SLLR-1978-V1-009`. Its docket number is
    `S.C. APPLICATION NO. 17/79`.
-2. Keep `STOP_AFTER = "chunks"` and run the module from the repository root
+2. Keep `STOP_AFTER = "chunks"` and run the script from the repository root
    with Python 3.10 or later.
 
    ```powershell
-   python -m pipeline.graph_extraction.run_case
+   python .\pipeline\graph_extraction\run_case.py
    ```
+
+   You can also open `run_case.py` in VS Code and use **Run Python File**.
 
 3. Review the generated `chunks/chunk_*.txt` files and adjacent `.meta.json`
    files in VS Code. Check that paragraphs remain readable, splitting and overlap
@@ -112,13 +114,17 @@ positions. Printed page and paragraph numbers are nullable.
    python -m pip install -r pipeline/graph_extraction/requirements.txt
    ```
 
-5. Set `STOP_AFTER = "validate"` and run the same module command. Set it to
+5. Set `STOP_AFTER = "validate"` and run the same script. Set it to
    `"extract"` or `"merge"` to stop at either intermediate stage.
 
 The initial settings use 1,250 estimated text tokens per chunk, up to 200 for
 overlap, an 8,192-token model context and a 4,096-token output budget. Thinking
-is disabled. Ollama receives requests on loopback. The saved responses include
-token usage and timings for evaluating the RTX 4060 laptop setup during the trial.
+is disabled. Ollama receives requests on loopback. The terminal shows chunk
+progress and reported token counts. At the end it prints the wall time for
+each stage that ran and the total for that invocation. Extraction time includes
+any retries and cache checks during that run. The same durations are saved in
+`reports/pipeline_report.json`, and the raw replies contain Ollama's detailed
+timings.
 
 ## Output files
 

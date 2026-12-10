@@ -18,8 +18,10 @@ number stays in `case_metadata.case_number`. The default sample has dataset ID
 2. From the repository root, run the following command with Python 3.10 or later.
 
    ```powershell
-   python -m pipeline.graph_extraction.run_case
+   python .\pipeline\graph_extraction\run_case.py
    ```
+
+   VS Code's **Run Python File** also works with `run_case.py`.
 
 3. Review `chunks/chunk_*.txt` and the adjacent `.meta.json` files in
    `dataset/fundamental_rights/graph_extraction/<case_id>/`. The cleaner already
@@ -36,12 +38,13 @@ number stays in `case_metadata.case_number`. The default sample has dataset ID
    python -m pip install -r pipeline/graph_extraction/requirements.txt
    ```
 
-5. Set `STOP_AFTER = "validate"` and run the same module command. Choose
+5. Set `STOP_AFTER = "validate"` and run the same script. Choose
    `"extract"` to stop after chunk extraction or `"merge"` to stop after merging.
    The runner sends one chunk at a time to Ollama on loopback. The initial settings
    are 1,250 estimated text tokens per chunk, up to 200 for overlap, an 8,192-token
-   context window and a 4,096-token output budget with thinking disabled. Measure
-   actual token usage and performance in the saved Ollama responses during the trial.
+   context window and a 4,096-token output budget with thinking disabled. The
+   terminal reports token counts after each reply and prints stage timings
+   and total elapsed time at the end of the run.
 
 ## Case folder
 
