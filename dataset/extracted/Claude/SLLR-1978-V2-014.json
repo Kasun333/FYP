@@ -1,0 +1,44 @@
+{
+  "authority": {
+    "case_identifier": "S.C. 89/78 - H.C. Kandy",
+    "court": "Court of Appeal",
+    "court_level": "Court of Appeal",
+    "judges": ["Colin-Thome, J.", "Rodrigo, J.", "Tambiah, J."],
+    "parties": {
+      "appellants_or_petitioners": ["Perera (accused-appellant)"],
+      "respondents": ["Republic of Sri Lanka"]
+    },
+    "judgment_date": "1979-01-23",
+    "hearing_dates": ["1978-12-12"],
+    "case_type": "Criminal Appeal",
+    "outcome": "Appeal allowed; the jury's verdict of murder held unreasonable, the death sentence quashed under section 350(7) of the Administration of Justice Law and the accused ordered kept in safe custody at the Mental Hospital, Angoda, with a copy of the judgment sent to the Minister of Justice",
+    "counsel": ["H. R. Herat for the accused-appellant", "D. S. Wijesinghe, Deputy Solicitor-General, for the State"],
+    "procedural_history": [
+      "The accused was indicted in the High Court of Kandy for the murder of U. Don Loku Appuhamy on 23.5.1975, and the trial began on 20.12.1976.",
+      "On the psychiatrist's evidence of unsoundness of mind the trial Judge ordered him kept in a mental hospital pending an order of the Minister of Justice, and on 3.8.1977 the case proceeded after Dr. Rajakaruna found him fit to plead.",
+      "The trial ended on 4.8.1977, the jury unanimously found him guilty of murder and not insane, and he was sentenced to death; he appealed."
+    ],
+    "cases_cited": [
+      {"case_name": "R. v. Podola", "citation": "(1959) 2 W.L.R. 718", "treatment": "followed"},
+      {"case_name": "The King v. Don Nikulas Buiya", "citation": "(1942) 43 N.L.R. 385", "treatment": "followed"}
+    ],
+    "other_authorities": []
+  },
+  "facts": [
+    "On 23.5.1975 at about 7 a.m. the accused appeared with a gun and shot twice his father's elder brother, U. Don Loku Appuhamy, who was standing near his house talking to Kiribanda.",
+    "No motive was alleged and no altercation preceded the shooting, and the defence did not contest the facts but pleaded insanity at the time of the act.",
+    "Dr. Rajakaruna observed the accused from 20.12.1976 at Angoda Mental Hospital, found hallucinations of hearing, inappropriate mood and a suicide attempt, and gave a history of mental illness from 1973 with irregular treatment.",
+    "Dr. Rajakaruna said it was very probable that at the time of the offence the accused was incapable by unsoundness of mind of knowing the nature of his act or that it was wrong or contrary to law.",
+    "The accused's father, Don Stephen Perera, said the accused had been admitted several times to the Psychiatric Unit of the Kandy Hospital and had set fire to their house.",
+    "A sub-post master, Loku Banda Heekanda, and a cultivator, N. Pediris, said the accused had a reputation for being insane in the village."
+  ],
+  "laws": [
+    {"statute": "Penal Code (Cap. 19)", "sections": ["77"], "application": "Exempts an act done by a person of unsound mind incapable of knowing its nature or that it is wrong or contrary to law."},
+    {"statute": "Evidence Ordinance", "sections": ["105"], "application": "Places the burden of proving the exception of insanity on the accused."},
+    {"statute": "Administration of Justice Law No. 44 of 1973", "sections": ["350(7)"], "application": "Allowed the Court to quash the sentence and order custody where the accused committed the act but was insane at the time."}
+  ],
+  "legal_issues": [
+    {"issue": "On whom does the burden lie, and to what standard, when insanity is pleaded to a murder charge?", "holding": "On the accused, who discharges it by tendering a preponderance or balance of evidence to the jury's satisfaction, following R. v. Podola and The King v. Don Nikulas Buiya."},
+    {"issue": "Whether the jury's verdict of murder was reasonable given the evidence of insanity.", "holding": "No. The psychiatrist's evidence, the hospital admissions, the attempted suicide, the house burning and the village reputation discharged the burden, so the verdict was unreasonable and the accused was ordered to be kept in a mental hospital."}
+  ]
+}

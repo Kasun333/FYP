@@ -1,0 +1,41 @@
+{
+  "authority": {
+    "case_identifier": "C.A. (S.C.) 4-5/78 - D.C. (Criminal) Balapitiya 494",
+    "court": "Court of Appeal",
+    "court_level": "Court of Appeal",
+    "judges": ["Ratwatte, J.", "Abdul Cader, J."],
+    "parties": {
+      "appellants_or_petitioners": ["Sirisena (1st accused-appellant)", "another (2nd accused-appellant)"],
+      "respondents": ["Republic of Sri Lanka"]
+    },
+    "judgment_date": "1979-08-10",
+    "hearing_dates": ["1979-07-23"],
+    "case_type": "Criminal Appeal",
+    "outcome": "Court found clear non-compliance with section 186(2) as the verdict was returned outside the 24-hour limit; the final order is not stated in the available text",
+    "counsel": ["No appearances for the accused-appellants", "N. M. Zuhair, State Counsel, for the Attorney-General"],
+    "procedural_history": [
+      "Three accused were charged in the District Court of Balapitiya on three counts under sections 447, 317 and 315 of the Penal Code.",
+      "The District Judge convicted the 1st and 2nd accused on counts 1, 2 and 3 and they appealed to the Court of Appeal."
+    ],
+    "cases_cited": [
+      {"case_name": "Dias and Another v. Suwaris and Another", "citation": "(1978) 79(2) N.L.R. 258 (S.C. 894/77 - D.C. Panadura 519)", "treatment": "followed"},
+      {"case_name": "Banda v. David", "citation": "50 N.L.R. 375", "treatment": "distinguished"}
+    ],
+    "other_authorities": []
+  },
+  "facts": [
+    "Three accused were charged on three counts under sections 447, 317 and 315 of the Penal Code in the District Court of Balapitiya.",
+    "The evidence concluded on 6.8.76 and the District Judge returned his verdict on 20.8.76, after postponing addresses on the application of the accused's counsel.",
+    "The accused were absent and unrepresented at the appeal hearing.",
+    "State Counsel argued that addresses were part of the evidence because law reports or gazettes shown in addresses were documents within section 3 and section 57 of the Evidence Ordinance, so the verdict on the day addresses ended was in time."
+  ],
+  "laws": [
+    {"statute": "Administration of Justice Law No. 44 of 1973", "sections": ["184(4)", "186(1)", "186(2)", "213(4)"], "application": "Sections 184(4) and 213(4) distinguish evidence from summing up, so the 24-hour limit in section 186(2) runs from the conclusion of the taking of evidence, not addresses."},
+    {"statute": "Evidence Ordinance", "sections": ["3", "57"], "application": "Definition of evidence and proof of facts of which courts take notice; the Court held law reports cited in addresses are not marked documents and do not make addresses evidence."},
+    {"statute": "Criminal Procedure Code", "sections": ["190", "214(1)"], "application": "The old provisions allowed a verdict within 24 hours after the cases for prosecution and defence closed; section 186(2) of the Law differs in using the conclusion of evidence."}
+  ],
+  "legal_issues": [
+    {"issue": "Whether 'evidence' in section 186(2) of the Administration of Justice Law includes counsel's addresses, so that the 24-hour limit runs from the end of addresses.", "holding": "No. The Law treats evidence and addresses as separate stages, taking evidence means recording witnesses' evidence, and law reports cited in addresses are not documents in evidence, so the 24 hours run from the conclusion of evidence."},
+    {"issue": "Why the 24-hour limit is important.", "holding": "A Judge should record the verdict while the witnesses' demeanour and evidence are fresh in his mind, and an accused should not wait in an ordeal for a verdict."}
+  ]
+}

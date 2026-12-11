@@ -1,0 +1,43 @@
+{
+  "authority": {
+    "case_identifier": "C.A. (S.C.) Application No. 802/77 - D.C. Colombo D/2203/Spl.",
+    "court": "Court of Appeal",
+    "court_level": "Court of Appeal",
+    "judges": ["Soza, J.", "Ranasinghe, J."],
+    "parties": {
+      "appellants_or_petitioners": ["Peiris (plaintiff, petitioner)"],
+      "respondents": ["Peiris (defendant, respondent)"]
+    },
+    "judgment_date": "1978-10-03",
+    "hearing_dates": ["1978-09-26"],
+    "case_type": "Revision",
+    "outcome": "Application allowed; District Judge's judgment and decree of 19.8.1977 set aside and the case sent back for decree nisi to be entered in favour of the plaintiff",
+    "counsel": ["N. S. A. Goonetilleke for the petitioner", "No appearance for the respondent"],
+    "procedural_history": [
+      "The plaintiff sued in the District Court of Colombo for a declaration that her marriage was null and void for lack of consent and duress, the defendant filed no answer and the case proceeded ex parte.",
+      "On 19.8.1977 the District Judge dismissed the action, holding against the plaintiff on consent and that the grounds fell outside those in the Marriage Registration Ordinance under section 626(1) of the Administration of Justice (Amendment) Law No. 25 of 1975.",
+      "The plaintiff applied to the Court of Appeal in revision."
+    ],
+    "cases_cited": [
+      {"case_name": "Gunatilleke v. Millie Nona", "citation": "(1937) 33 N.L.R. 291", "treatment": "cited"}
+    ],
+    "other_authorities": ["Lee, Roman Dutch Law, 5th Edition, p. 93"]
+  },
+  "facts": [
+    "The plaintiff filed an action in the District Court of Colombo seeking a declaration that her marriage to the defendant was null and void on grounds of lack of consent and duress.",
+    "The defendant did not file an answer and the case went to trial ex parte.",
+    "On 19 August 1977 the District Judge dismissed the action, holding against the plaintiff on consent and that nullity grounds outside the Marriage Registration Ordinance could not found the suit.",
+    "The District Judge did not consider the ground of duress because he felt bound by his interpretation of section 626 of the Administration of Justice (Amendment) Law No. 25 of 1975."
+  ],
+  "laws": [
+    {"statute": "Administration of Justice (Amendment) Law No. 25 of 1975", "sections": ["626(1)", "670", "674"], "application": "Section 626(1) allows nullity on grounds in the Marriage Registration Ordinance but is procedural and does not exclude Roman Dutch Law grounds; section 670 saves the court's inherent powers."},
+    {"statute": "Administration of Justice Law No. 44 of 1973", "sections": ["26"], "application": "Gives the District Court jurisdiction in all matrimonial matters, including nullity of marriage."},
+    {"statute": "Civil Procedure Code", "sections": ["607(2)"], "application": "Allows a nullity decree on any ground rendering the marriage void under the law applicable in Ceylon, i.e. Roman Dutch Law including duress."},
+    {"statute": "Civil Procedure (Special Provisions) Law No. 19 of 1977", "sections": ["4(1)", "5(1)"], "application": "Deems the Civil Procedure Code never repealed and requires pending actions to proceed as if instituted under it, so section 607 applied at trial."},
+    {"statute": "Marriage Registration Ordinance", "sections": ["15", "16", "18", "46"], "application": "Sets out the statutory nullity grounds (age, prohibited degrees, prior marriage, irregular solemnization) that the District Judge treated as exhaustive."}
+  ],
+  "legal_issues": [
+    {"issue": "Whether section 626(1) of the Administration of Justice (Amendment) Law restricted nullity of marriage suits to grounds in the Marriage Registration Ordinance.", "holding": "No. The section is procedural, does not expressly exclude Roman Dutch Law grounds, and the District Court's matrimonial jurisdiction extends to them as the law will not fail for want of procedure."},
+    {"issue": "Whether section 607 of the Civil Procedure Code governed the action after Law No. 19 of 1977.", "holding": "Yes. The Code is deemed never repealed and pending actions proceed as if instituted under it, so duress, mistake, fraud and immaturity under Roman Dutch Law could found nullity and the plaintiff was entitled to decree nisi."}
+  ]
+}

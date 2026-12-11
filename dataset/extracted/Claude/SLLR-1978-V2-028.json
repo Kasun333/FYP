@@ -1,0 +1,38 @@
+{
+  "authority": {
+    "case_identifier": "C.A. (S.C.) 458-468/76 - M.C. Anuradhapura No. 58498",
+    "court": "Court of Appeal",
+    "court_level": "Court of Appeal",
+    "judges": ["Ratwatte, J.", "Atukorale, J."],
+    "parties": {
+      "appellants_or_petitioners": ["Y. A. Bazeer and others (accused-appellants)"],
+      "respondents": ["Perera (respondent, for the prosecution)"]
+    },
+    "judgment_date": "1979-12-07",
+    "hearing_dates": ["1979-11-07"],
+    "case_type": "Criminal Appeal",
+    "outcome": "Appeal allowed; convictions and sentences on count 1 quashed and the appellants acquitted",
+    "counsel": ["E. R. S. R. Coomaraswamy with M. L. M. Ameen, Dudley Fernando and A. M. M. S. Abdul Cader for the appellants", "Sarath de Abrew, State Counsel, for the respondent"],
+    "procedural_history": [
+      "The appellants were charged in the Magistrate's Court of Anuradhapura on two counts under the Fauna and Flora Protection Ordinance, convicted on count 1 and fined the maximum Rs. 500 each, and acquitted on count 2.",
+      "They appealed against the conviction and sentence on count 1."
+    ],
+    "cases_cited": [],
+    "other_authorities": []
+  },
+  "facts": [
+    "The appellants were charged on count 1 with jointly and unlawfully entering the limits of the Wilpattu National Park as specified in Government Gazette No. 14,860 of 27.6.1969, in contravention of section 5(1) of the Fauna and Flora Protection Ordinance, an offence under section 10.",
+    "Gazette No. 14,860 contains a Minister of State's Order altering the limits of the Wilpattu East Intermediate Zone, defined in the Order of Gazette No. 10,35? of 22 February 1952, and declaring it a National Park.",
+    "The Gazette's Schedule describes the boundaries of the Wilpattu East Intermediate Zone, part of whose western boundary is the eastern and part of the northern boundary of the Wilpattu National Park.",
+    "The Gazette therefore does not set out the limits of the Wilpattu National Park itself, and no other Gazette was produced at the trial.",
+    "The appellants were convicted on count 1 and acquitted on count 2."
+  ],
+  "laws": [
+    {"statute": "Fauna and Flora Protection Ordinance (Cap. 469)", "sections": ["2(1)", "2(4)", "5(1)", "10", "72(1)"], "application": "A National Park is constituted and its limits fixed only by a Minister's Order published in the Gazette, so the relevant Gazette must be produced to prove entry into the Park under section 5(1)."},
+    {"statute": "Evidence Ordinance", "sections": ["57"], "application": "The Minister's Order does not fall within the classes of documents of which courts must take judicial notice, so its contents cannot be proved by oral evidence."}
+  ],
+  "legal_issues": [
+    {"issue": "Whether naming in the charge a Gazette that defines a different National Park (Wilpattu East Intermediate Zone) vitiates the conviction.", "holding": "Yes. The charge specified the wrong Gazette, which alone was sufficient to vitiate the conviction."},
+    {"issue": "Whether oral evidence of the Gazette's contents can prove the existence and boundaries of a National Park without producing the Gazette.", "holding": "No. The constitution of a National Park must be by published Order, the Gazette must be produced, oral evidence of its contents is inadmissible, and failure to produce it is fatal to the prosecution."}
+  ]
+}

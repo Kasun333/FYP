@@ -17,6 +17,17 @@ class Parties(BaseModel):
     )
 
 
+class CaseCitation(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    case_name: str = Field(description="Party v. Party, OCR-corrected.")
+    citation: str | None = Field(default=None, description="Year and report as written.")
+    treatment: str = Field(
+        default="cited",
+        description="followed, applied, approved, distinguished, doubted, disapproved, overruled or cited.",
+    )
+
+
 class Authority(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
@@ -28,6 +39,10 @@ class Authority(BaseModel):
         default=None,
         description="Court name, e.g., Supreme Court of Sri Lanka.",
     )
+    court_level: str | None = Field(
+        default=None,
+        description="Supreme Court, Court of Appeal, High Court, District Court, Magistrate's Court or Other.",
+    )
     judges: list[str] = Field(
         default_factory=list,
         description="List of judge names, including titles like J., P.C., CJ.",
@@ -35,15 +50,35 @@ class Authority(BaseModel):
     parties: Parties = Field(default_factory=Parties)
     judgment_date: str | None = Field(
         default=None,
-        description="YYYY-MM-DD if determinable, else exact text from judgment.",
+        description="Delivery date, YYYY-MM-DD (not the hearing dates).",
+    )
+    hearing_dates: list[str] = Field(
+        default_factory=list,
+        description="Argument/hearing dates from the heading.",
     )
     case_type: str | None = Field(
         default=None,
-        description="e.g., Fundamental Rights, Writ, Civil Appeal, Criminal Appeal.",
+        description="One of the fixed case-type values listed in the prompt.",
     )
-    citations: list[str] = Field(
+    outcome: str | None = Field(
+        default=None,
+        description="Final disposition, e.g. 'Appeal dismissed with costs'.",
+    )
+    counsel: list[str] = Field(
         default_factory=list,
-        description="List of previous cases cited and legal authorities referenced.",
+        description="Counsel with the side they appeared for.",
+    )
+    procedural_history: list[str] = Field(
+        default_factory=list,
+        description="Ordered statements of how the case reached this court.",
+    )
+    cases_cited: list[CaseCitation] = Field(
+        default_factory=list,
+        description="Previous cases referred to, each once.",
+    )
+    other_authorities: list[str] = Field(
+        default_factory=list,
+        description="Textbooks, treatises and foreign sources relied on.",
     )
 
 
@@ -57,6 +92,17 @@ class LawReference(BaseModel):
         default_factory=list,
         description="Specific articles, sections, or subsections mentioned.",
     )
+    application: str | None = Field(
+        default=None,
+        description="One sentence: what the provision was relied on for in this case.",
+    )
+
+
+class LegalIssue(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    issue: str = Field(description="The question decided, stated neutrally.")
+    holding: str = Field(description="The court's answer and key reason, or 'Not decided'.")
 
 
 class LegalExtraction(BaseModel):
@@ -65,4 +111,4 @@ class LegalExtraction(BaseModel):
     authority: Authority
     facts: list[str] = Field(default_factory=list)
     laws: list[LawReference] = Field(default_factory=list)
-    legal_issues: list[str] = Field(default_factory=list)
+    legal_issues: list[LegalIssue] = Field(default_factory=list)
