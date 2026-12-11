@@ -38,7 +38,7 @@ number stays in `case_metadata.case_number`. The default sample has dataset ID
    python -m pip install -r pipeline/graph_extraction/requirements.txt
    ```
 
-5. Use the default `STOP_AFTER = "merge"` and `RUN_VERSION = "v5"` to produce the
+5. Use the default `STOP_AFTER = "merge"` and `RUN_VERSION = "v7"` to produce the
    final JSON named after the input file, such as `merged/SLLR-1978-V1-009.json`.
    The runner also writes the complete graph in `merged/full/`. Independent
    validation compares that full graph with a second model's extraction.
@@ -50,7 +50,7 @@ number stays in `case_metadata.case_number`. The default sample has dataset ID
 
 ## Case folder
 
-Set `RUN_VERSION` to choose the run folder. The sample defaults to `v5`.
+Set `RUN_VERSION` to choose the run folder. The sample defaults to `v7`.
 Keep the label to resume, and choose a new one for a fresh run or changed
 settings. Each label has its own output and reports.
 
@@ -60,7 +60,7 @@ settings. Each label has its own output and reports.
 | `raw_outputs/qwen/<chunk_id>/` | Original Ollama response body for each attempt and separate error details |
 | `extracted/` | Validated chunk JSON with expanded evidence and raw-response checksums |
 | `merged/` | `<source_stem>.json` is the final case graph in the shared format. |
-| `merged/full/` | The complete v5 graph with all evidence, aliases and attribution fields. |
+| `merged/full/` | The complete graph with all evidence, aliases and attribution fields. |
 | `merged/entity_registry.json` and `merged/id_mapping.json` | Trace how chunk records were merged. |
 | `reports/export_report.json` | Record counts, final ID mappings, evidence offsets and label warnings. |
 | `reference/case_reference.json` | Manually supplied independent extraction of the same judgment |
@@ -68,6 +68,7 @@ settings. Each label has its own output and reports.
 | `reports/coverage/` | Passages reviewed and new fact IDs, by chunk |
 | `reports/invocations/` | Timing and status for each invocation |
 | `review/` | Possible duplicate entities and facts, and proposed cross-chunk fact relationships |
+| `review/relationship_review.json` | Relationship corrections and warnings with the original endpoints and labels |
 | `reports/` | Stage status and settings, source, model, schema and prompt fingerprints |
 
 After adding the reference, run `python pipeline/graph_extraction/compare_case.py`
@@ -80,9 +81,13 @@ Python supplies passage IDs with the first extraction request and expands the
 IDs into exact source records. A focused follow-up reviews selected passages
 for missed conditional reasoning, evidentiary limits, exceptions and orders.
 When `RUN_VERSION = "v3"`, fact-producing requests also use the attribution
-and polarity checks. v5 uses focused labeling instructions, extracts the
-specific relationship vocabulary, and logs semantic warnings for review.
-The final projection retains the same number of records in each graph array.
+and polarity checks. v7 uses v5's extraction prompts and final schema with
+v6's retry handling. The Python merge checks for reversed cause and outcome,
+and relabels links with evidence of a sequence, legal support or a contradiction.
+It preserves the original cited passages and flags uncertain claims. The final
+projection keeps all merged records. Invalid graph references go straight to
+the smaller recovery passes, which supply previously accepted IDs. Coverage
+additions choose one required target and can include extra evidence passages.
 If a whole-graph reply hits its output
 limit or fails an enabled check or evidence lookup, the
 runner requests entities, facts, and then relationships

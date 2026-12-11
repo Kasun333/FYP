@@ -201,6 +201,7 @@ dataset/fundamental_rights/graph_extraction/runs/<version>/<case_id>/
     case_reference.json          Added manually after independent extraction
   review/
     merge_review.json
+    relationship_review.json     Relationship corrections and warnings
   reports/                       Stage status and source/model settings
     coverage/                    Target passages and facts added per chunk
     invocations/                 Timing and status for every invocation
@@ -209,8 +210,8 @@ dataset/fundamental_rights/graph_extraction/runs/<version>/<case_id>/
 
 Set `RUN_VERSION` in `run_case.py`. The baseline is archived as `v1` and the
 original passage-first run as `v2`. Select `v3` to use the strict attribution
-and polarity checks. The default `v5` run extracts the shared labels and
-writes the final file automatically. Keep the version to resume
+and polarity checks. The default `v7` run uses the v5 final format and writes it
+automatically. Keep the version to resume
 or use a new label for a fresh run or changed settings. Each version keeps its
 own JSON, raw replies, and reports outside the old top-level case folder.
 Store manual audit notes and reference comparison reports inside that version.
@@ -233,7 +234,7 @@ so an interrupted coverage call can resume from the existing graph.
 
 ## Reading the graph
 
-### Final JSON from the v5 runner
+### Final JSON
 
 The normal runner writes `merged/<source_stem>.json` in the shared case JSON
 format. It preserves each merged entity, fact, relationship and citation.
@@ -242,6 +243,20 @@ graph in `merged/full/<source_stem>.json` keeps all evidence spans, aliases,
 attribution and polarity. The comparison script reads the full graph when
 present. The ID mapping and any wording-based label warnings are recorded in
 `reports/export_report.json`.
+
+v7 returns to the v5 extraction prompts and keeps v6's retry handling. The
+Python merge recognizes reversed wording such as “the dismissal is the
+consequence of the finding,” and requires evidence that the finding and
+disposition are the referenced facts. It reclassifies an explicit sequence as
+`PRECEDES`, a stated judicial reason as `SUPPORTS`, or opposing propositions
+as `CONTRADICTS` when the specific evidence supports that label. The review
+file preserves original endpoints and labels and flags uncertain causal
+claims. Every merged edge and its original evidence remain available.
+
+An invalid ID in a whole-chunk response triggers the three smaller
+fallback requests immediately. Those requests constrain references to the
+IDs accepted in earlier passes. A coverage addition chooses its required
+target separately from supplementary evidence.
 
 ### Historical v4 export
 

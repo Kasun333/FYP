@@ -10,6 +10,7 @@ from pathlib import Path
 
 from .common import Case, fingerprint, merged_graph_path, write_json
 from .extract import LINK_PROMPT, Ollama, model_blocks, read_cached, read_fact_prompt, save_cached
+from .relationship_review import review_relationships
 from .schema import LINK_SCHEMA, TARGET_LINK_SCHEMA
 from .validate import ground_quote
 
@@ -298,7 +299,8 @@ def verify_cross_chunk_links(
 
 def merge_case(
     case: Case, chunks: list[dict], chunk_blocks: dict, rows: list[dict], case_dir: Path,
-    verifier: Ollama | None = None, *, graph_path: Path | None = None,
+    verifier: Ollama | None = None, *, graph_path: Path | None = None, refine_links: bool = False,
+    evidence_based_links: bool = False,
 ) -> tuple[dict, dict]:
     if [(chunk["case_id"], chunk["chunk_id"]) for chunk in chunks] != [
         (case.case_id, chunk_id) for chunk_id in chunk_blocks
@@ -339,6 +341,14 @@ def merge_case(
         "fact_relationships": list(relationships.values()),
         "citations": merge_citations(chunks, case, rows),
     }
+    if refine_links:
+        relationship_review = review_relationships(
+            graph["facts"], graph["fact_relationships"], evidence_based=evidence_based_links,
+        )
+        write_json(case_dir / "review" / "relationship_review.json", {
+            "case_id": case.case_id, "relationships_reviewed": len(graph["fact_relationships"]),
+            "entries": relationship_review,
+        })
     write_json(case_dir / "merged" / "entity_registry.json", {
         "case_id": case.case_id,
         "entities": [{"entity_id": key, "mentions": values} for key, values in mentions.items()],

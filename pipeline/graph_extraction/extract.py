@@ -15,7 +15,7 @@ from uuid import uuid4
 from .chunking import SENTENCE_GAP
 from .common import Case, digest, fingerprint, read_json, write_json
 from .fact_labels import fact_label_issues
-from .schema import QUOTE_ID, SCHEMA_VERSION, array, citation, entity, fact, graph_fields, obj, relationship, schema_issues
+from .schema import QUOTE_ID, SCHEMA_VERSION, array, choice, citation, entity, fact, graph_fields, obj, relationship, schema_issues
 from .validate import EvidenceLocationError, evidence_records, ground_quote, validate_references
 
 PROMPT_DIR = Path(__file__).with_name("prompts")
@@ -25,6 +25,7 @@ RECOVERY_PROMPT = PROMPT_DIR / "extract_by_record_v1.txt"
 COVERAGE_PROMPT = PROMPT_DIR / "review_coverage_v1.txt"
 FACT_LABEL_PROMPT = PROMPT_DIR / "fact_labels_v3.txt"
 EXPORT_LABEL_PROMPT = PROMPT_DIR / "final_json_labels_v5.txt"
+RELATIONSHIP_PROMPT = PROMPT_DIR / "relationship_rules_v6.txt"
 API_ROOT = "http://127.0.0.1:11434"
 RECORD_RETRY_HINT = (
     "The previous reply exceeded the budget. Return only the requested record type. "
@@ -55,6 +56,10 @@ class EvidenceReferenceError(ValueError):
     """The model's evidence table contains missing or ambiguous IDs."""
 
 
+class GraphReferenceError(ValueError):
+    """The graph contains a duplicate ID or an invalid reference."""
+
+
 class FactLabelError(ValueError):
     """Fact labels conflict with the wording of the claim or its evidence."""
 
@@ -63,6 +68,8 @@ def read_fact_prompt(path: Path, settings: OllamaSettings) -> str:
     prompt = path.read_text(encoding="utf-8")
     if settings.target_labels:
         prompt += "\n\n" + EXPORT_LABEL_PROMPT.read_text(encoding="utf-8")
+        if settings.review_relationships and not settings.refine_relationships and path != COVERAGE_PROMPT:
+            prompt += "\n\n" + RELATIONSHIP_PROMPT.read_text(encoding="utf-8")
     elif settings.check_fact_labels:
         prompt += "\n\n" + FACT_LABEL_PROMPT.read_text(encoding="utf-8")
     return prompt
@@ -95,11 +102,15 @@ class OllamaSettings:
     timeout_seconds: int = 600
     check_fact_labels: bool = False
     target_labels: bool = False
+    review_relationships: bool = False
+    refine_relationships: bool = False
 
     @property
     def extraction_revision(self) -> int | None:
         if self.target_labels:
-            return 5
+            if self.refine_relationships:
+                return 7
+            return 6 if self.review_relationships else 5
         return 3 if self.check_fact_labels else None
 
 
@@ -187,6 +198,10 @@ class Ollama:
             except EvidenceReferenceError as exc:
                 error = str(exc)
                 recovery_reason = "evidence_reference"
+            except GraphReferenceError as exc:
+                error = str(exc)
+                if self.settings.review_relationships:
+                    recovery_reason = "invalid_graph_reference"
             except FactLabelError as exc:
                 error = str(exc)
                 recovery_reason = "fact_labels"
@@ -272,7 +287,7 @@ def save_cached(path: Path, input_sha256: str, response: dict) -> dict:
 def ground_passages(result: dict, quotes: dict, graph: dict, *, check_labels: bool) -> dict:
     issues = validate_references(graph)
     if issues:
-        raise ValueError(issues[0])
+        raise GraphReferenceError(issues[0])
     for record in result.get("entities", []):
         record["aliases"] = [alias for alias in record["aliases"] if alias.strip()]
     for label, record in evidence_records(result):
@@ -330,6 +345,12 @@ def recover_chunk(client: Ollama, identity: dict, indexed: list[dict], quotes: d
                 {key: item[key] for key in ("entity_id", "name", "aliases", "description")}
                 for item in graph["entities"]
             ]
+            if client.settings.review_relationships:
+                participants = schema["properties"]["facts"]["items"]["properties"]["participants"]
+                if graph["entities"]:
+                    participants["items"]["properties"]["entity_id"] = choice(*(e["entity_id"] for e in graph["entities"]))
+                else:
+                    participants["maxItems"] = 0
         if stage == "links":
             fact_fields = ("fact_id", "description", "legal_status", "attribution", "polarity")
             if target:
@@ -338,6 +359,13 @@ def recover_chunk(client: Ollama, identity: dict, indexed: list[dict], quotes: d
                 {key: item[key] for key in fact_fields}
                 for item in graph["facts"]
             ]
+            if client.settings.review_relationships:
+                links = schema["properties"]["fact_relationships"]
+                if len(graph["facts"]) < 2:
+                    links["maxItems"] = 0
+                else:
+                    endpoints = choice(*(f["fact_id"] for f in graph["facts"]))
+                    links["items"]["properties"].update(source_fact_id=endpoints, target_fact_id=endpoints)
         stage_key = fingerprint([input_sha256, payload, prompt, schema, RECORD_RETRY_HINT])
         key = f"{chunk_id}_{stage}"
         path = cache_dir / f"{key}.{stage_key}.json"
@@ -411,16 +439,20 @@ def review_coverage(client: Ollama, identity: dict, indexed: list[dict], quotes:
         ids_by_span = {
             (quote["start_char"], quote["end_char"]): key for key, quote in available_quotes.items()
         }
-        for existing, fact in zip(payload["facts"], graph["facts"]):
+        for existing, record in zip(payload["facts"], graph["facts"]):
             existing["passage_ids"] = [
-                ids_by_span[span] for quote in fact["source"]
+                ids_by_span[span] for quote in record["source"]
                 if (span := (quote["start_char"], quote["end_char"])) in ids_by_span
             ]
 
     def check(additions: dict) -> dict:
-        for fact in additions["facts"]:
-            if targets.isdisjoint(fact["source"]):
-                raise ValueError(f"{fact['fact_id']} must cite a target passage.")
+        for record in additions["facts"]:
+            if client.settings.review_relationships:
+                target_id = record.pop("target_passage")
+                if target_id not in record["source"]:
+                    record["source"].insert(0, target_id)
+            if targets.isdisjoint(record["source"]):
+                raise ValueError(f"{record['fact_id']} must cite a target passage.")
         combined = {**graph, "entities": graph["entities"] + additions["entities"],
                     "facts": graph["facts"] + additions["facts"]}
         return ground_passages(additions, available_quotes, combined, check_labels=client.settings.check_fact_labels)
@@ -428,6 +460,17 @@ def review_coverage(client: Ollama, identity: dict, indexed: list[dict], quotes:
     chunk_id = identity["chunk_id"]
     print(f"Checking coverage for {chunk_id} ({len(targets)} target passages)", flush=True)
     schema = TARGET_COVERAGE_SCHEMA if client.settings.target_labels else COVERAGE_SCHEMA
+    if client.settings.review_relationships:
+        context_id = choice(*available_quotes)
+        context_sources = {**array(context_id, minimum=1), "uniqueItems": True}
+        fields = fact(context_sources, target_labels=True)["properties"]
+        fields["source"] = {**array(context_id), "uniqueItems": True}
+        schema = obj(entities=array(entity(context_sources, target_labels=True)),
+                     facts=array(obj(**fields, target_passage=choice(*sorted(targets)))))
+        prompt += (
+            "\n\nFor each added fact choose one target_passage from the schema. "
+            "Use its other source IDs for any additional context that supports the same proposition."
+        )
     response = client.generate(f"{chunk_id}_coverage", prompt, payload, schema, check)
     additions = response["result"]
     graph["entities"] += additions["entities"]
