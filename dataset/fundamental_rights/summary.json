@@ -1,15 +1,15 @@
 {
-  "case_count": 344,
-  "pdf_count": 344,
-  "clean_text_count": 344,
+  "case_count": 813,
+  "pdf_count": 813,
+  "clean_text_count": 813,
   "classification_source": "dataset/fr_cases.csv",
   "classification_note": "Existing heuristic FR classifications, tiers 1-5; not independently legally reviewed. Cases marked not_fr_mention are excluded.",
   "excluded_mentions": 14,
   "tiers": {
-    "1 fr_case_number": 143,
-    "2 article_126": 76,
+    "1 fr_case_number": 588,
+    "2 article_126": 99,
     "3 fr_catchwords": 112,
-    "4 fr_procedure": 8,
+    "4 fr_procedure": 9,
     "5 fr_articles": 5
   },
   "pdf_note": "Original PDF bytes preserved; filenames use stable case IDs.",

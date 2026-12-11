@@ -104,3 +104,7 @@ FROM (
         '33', DATE '1985-01-01'
     ) AS result
 ) q;
+
+SELECT constitution.article_research_at(
+    '12', DATE '1979-01-01', ARRAY['1']
+);

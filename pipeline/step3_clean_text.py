@@ -93,6 +93,15 @@ def strip_page_furniture(lines: list[str], printed: int | None, layout: str) -> 
     """Remove running header/footer lines from one page. Returns (body lines, n removed)."""
     n0 = len(lines)
     lines = [l for l in lines if not RE_WEBSITE_LINE.match(l)]
+    if layout == "court_judgment":
+        # Standalone court PDFs have no report title block. Never trim everything
+        # before a page number: that can remove the court and the case number.
+        body = [line for i, line in enumerate(lines) if not (
+            (i < 4 or i >= len(lines) - 4) and (
+                re.fullmatch(r"(?:Page\s*)?\d+\s*(?:(?:of|/)\s*\d+)?", line, re.I)
+            )
+        )]
+        return body, n0 - len(body)
 
     if layout == "web_retyped":
         out, skip = [], set()
@@ -390,7 +399,10 @@ def clean_case(case_id: str, case_name: str, pages: list[dict], layout: str,
 
     # Boundaries
     texts = [l for _, l in lines]
-    start, end, method, cut_anchors = find_boundaries(texts, case_name)
+    if layout == "court_judgment":
+        start, end, method, cut_anchors = 0, len(texts), "standalone_judgment_all_pages", []
+    else:
+        start, end, method, cut_anchors = find_boundaries(texts, case_name)
     cut_titles = [dict(page=lines[a][0], title=" ".join(texts[title_start(texts, a, floor=end):a]))
                   for a in cut_anchors]
     chars_before = sum(len(t) for t in texts[:start])
@@ -400,12 +412,16 @@ def clean_case(case_id: str, case_name: str, pages: list[dict], layout: str,
     # OCR repairs, line by line
     fixed = []
     for p, l in kept:
+        if layout == "court_judgment":
+            # Observed broken font mappings in modern English court PDFs.
+            l = re.sub(r"(?<=[A-Za-z])\u019f(?=[A-Za-z])", "ti", l)
+            l = re.sub(r"(?<=[A-Za-z])\u01a9(?=[A-Za-z])", "tt", l)
         l = normalise_chars(l)
         l, n_digit = RE_DIGIT_RUN.subn(lambda m: m.group().replace(" ", ""), l)
         l, n_merge = joiner.fix_line(l)
         stats["digit_runs_joined"] += n_digit
         stats["word_pieces_rejoined"] += n_merge
-        if not re.search(r"[A-Za-z0-9]", l):
+        if not any(c.isalnum() for c in l):
             stats["junk_lines_removed"] += 1
             continue
         fixed.append((p, l))
@@ -430,6 +446,9 @@ def clean_case(case_id: str, case_name: str, pages: list[dict], layout: str,
         cut_off_case_titles=cut_titles)
     record = dict(case_id=case_id, case_name=case_name, text=text, pages=page_map,
                   boundary=boundary, stats=dict(stats))
+    if layout == "court_judgment":
+        record["layout"] = layout
+        record["classification_header"] = "\n".join(pg["text"] for pg in pages[:3])
     return record, stats
 
 
@@ -449,10 +468,23 @@ def iter_case_pages(path):
 
 
 def main() -> None:
+    global DATASET_DIR, MANIFEST_CSV, EXTRACTION_REPORT_CSV, PAGES_JSONL
+    global TEXT_CLEAN_DIR, CASES_CLEAN_JSONL, CLEAN_REPORT_CSV, CUT_CASES_CSV
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--only", nargs="*", help="process only these case_ids (for testing)")
     ap.add_argument("--no-txt", action="store_true", help="skip writing dataset/text_clean/*.txt")
+    ap.add_argument("--dataset-dir", help="read and write an isolated extraction batch")
     args = ap.parse_args()
+    if args.dataset_dir:
+        from pathlib import Path
+        DATASET_DIR = Path(args.dataset_dir)
+        MANIFEST_CSV = DATASET_DIR / "manifest.csv"
+        EXTRACTION_REPORT_CSV = DATASET_DIR / "extraction_report.csv"
+        PAGES_JSONL = DATASET_DIR / "pages.jsonl"
+        TEXT_CLEAN_DIR = DATASET_DIR / "text_clean"
+        CASES_CLEAN_JSONL = DATASET_DIR / "cases_clean.jsonl"
+        CLEAN_REPORT_CSV = DATASET_DIR / "clean_report.csv"
+        CUT_CASES_CSV = DATASET_DIR / "cut_off_cases.csv"
 
     manifest = pd.read_csv(MANIFEST_CSV)
     manifest = manifest[manifest.include].set_index("case_id")
@@ -522,6 +554,8 @@ def main() -> None:
     if not args.only:
         rep.to_csv(CLEAN_REPORT_CSV, index=False, encoding="utf-8")
         cut.to_csv(CUT_CASES_CSV, index=False, encoding="utf-8")
+    else:
+        rep.to_csv(DATASET_DIR / "clean_report.sample.csv", index=False, encoding="utf-8")
     print(f"\nWrote {out_path}" + ("" if args.only else f", {CLEAN_REPORT_CSV}")
           + ("" if args.no_txt else f", {TEXT_CLEAN_DIR}/"))
     print(f"  cases: {len(rep)}")

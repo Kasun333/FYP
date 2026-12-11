@@ -2,3 +2,10 @@
 legislation/src/lklegis/postgres/*.sql text eol=lf
 # These supplied sources have recorded byte-level provenance hashes.
 legislation/data/constitution/user_supplied/** -text
+# Full case corpora exceed GitHub's regular-file limit; retain content via LFS.
+dataset/pages.jsonl filter=lfs diff=lfs merge=lfs -text
+dataset/cases_clean.jsonl filter=lfs diff=lfs merge=lfs -text
+# Export manifests record hashes of these generated text files.
+dataset/text/*.txt -text
+dataset/text_clean/*.txt -text
+dataset/fundamental_rights/text_clean/*.txt -text

@@ -1,0 +1,51 @@
+{
+  "new_pdfs": 1659,
+  "included_cases": 1633,
+  "exclusions": {
+    "exact duplicate": 26
+  },
+  "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "existing_fr_count": 344,
+  "baseline_sha256": {
+    "manifest.csv": "491e5e6283a0c97c492c1136a526147ecf92785aa302b6816e0864483f40f889",
+    "pages.jsonl": "b103518ba41a9388429ab25664ddee62ba27a11e764bfde24dcf32a525804cc6",
+    "cases_clean.jsonl": "73815bdc5e5732ba9ccb9c3ea804ca1f4ac56dae83232ba298540f677efa6cb5",
+    "extraction_report.csv": "3571d095413a4f7c316ab6585de41f9493875f4db1fd315cc081a390f309c1c0",
+    "clean_report.csv": "9b1660b469020bab88e80cea2514a4f8e168ee40fab1b391bb8919f7dbec5dbe",
+    "cut_off_cases.csv": "b6c6304da63151ea82f22342a863f1eb6064a20ec7b7a6415ce7fd5eb1eee552",
+    "fr_cases.csv": "e286fb504e4f487fb3b7197bfc24a16f01eac20bb041a4803c9f6874ab8b2a89",
+    "fundamental_rights/manifest.csv": "d2e4b1e4c76107c03701753677f41452a014094af859c90b2fdbf234bba4b416",
+    "fundamental_rights/cases_clean.jsonl": "f42e60a942ee9579f88f20ae955f1a37691768aa94b25f70cd14f73e953532ee",
+    "fundamental_rights/summary.json": "e3444db2cf1f87439653c73a3e3ef4381599cc8d114579743082937023194631"
+  },
+  "metadata_note": "year is the supplied folder year, not an inferred incident year; case_name is the filename label; source URLs unavailable",
+  "ocr_recovered": [
+    "SLLR-2024-X-immigration-37-5aa46bce",
+    "SLLR-2024-X-sc-hc-la-89-2022-pdf-9b6bbcff"
+  ],
+  "reviewed_ocr_repairs": [
+    {
+      "case_id": "SLLR-2024-X-sc-appeal-88-2018-pdf-c395d8b8",
+      "page": 1,
+      "reason": "Visual review: title page includes an image of party names and case numbers missing from its text layer"
+    },
+    {
+      "case_id": "SLLR-2025-X-sc-appeal-89-2017-ade7581f",
+      "page": 1,
+      "reason": "Visual review: title page includes an image of party names and case numbers missing from its text layer"
+    }
+  ],
+  "merged": true
+}

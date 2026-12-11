@@ -6,6 +6,7 @@ Uses fr_cases.csv produced by fr_cases.py; does not change classifications.
 from __future__ import annotations
 
 import csv
+import argparse
 import hashlib
 import json
 import re
@@ -34,6 +35,9 @@ def digest(path: Path) -> str:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--update", action="store_true", help="add cases, retaining and verifying every existing case")
+    args = parser.parse_args()
     output = DATASET_DIR / "fundamental_rights"
     classifications = read_csv(DATASET_DIR / "fr_cases.csv")
     unknown = {r["tier"] for r in classifications} - FR_TIERS - {"not_fr_mention"}
@@ -92,24 +96,39 @@ def main() -> None:
             "clean_text_sha256": digest(clean),
         }))
 
-    # Never overwrite an existing export: reruns may use a changed selection.
-    output.mkdir(exist_ok=False)
-    (output / "pdfs").mkdir()
-    (output / "text_clean").mkdir()
+    if output.exists() and args.update:
+        previous = read_csv(output / "manifest.csv")
+        if not {r["case_id"] for r in previous} <= ids:
+            raise ValueError("Update would remove existing FR cases; review selection first")
+        by_id = {row["case_id"]: row for _, _, row in exports}
+        for old in previous:
+            new = by_id[old["case_id"]]
+            for key in ("pdf_sha256", "clean_text_sha256"):
+                if old[key] != new[key]:
+                    raise ValueError(f"Existing source changed: {old['case_id']} ({key})")
+        for _, _, row in exports:
+            for key, hash_key in (("pdf_path", "pdf_sha256"), ("clean_text_path", "clean_text_sha256")):
+                path = output / row[key]
+                if path.exists() and digest(path) != row[hash_key]:
+                    raise ValueError(f"Existing export changed: {path}")
+    output.mkdir(exist_ok=args.update)
+    (output / "pdfs").mkdir(exist_ok=args.update)
+    (output / "text_clean").mkdir(exist_ok=args.update)
     for pdf, clean, row in exports:
         for source, relative, expected in (
             (pdf, row["pdf_path"], row["pdf_sha256"]),
             (clean, row["clean_text_path"], row["clean_text_sha256"]),
         ):
             destination = output / relative
-            shutil.copy2(source, destination)
+            if not destination.exists():
+                shutil.copy2(source, destination)
             if digest(destination) != expected:
                 raise ValueError(f"Copy verification failed: {destination}")
-    with (output / "manifest.csv").open("w", encoding="utf-8", newline="") as handle:
+    with (output / "manifest.csv.tmp").open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(exports[0][2]))
         writer.writeheader()
         writer.writerows(row for _, _, row in exports)
-    with (output / "cases_clean.jsonl").open("w", encoding="utf-8") as handle:
+    with (output / "cases_clean.jsonl.tmp").open("w", encoding="utf-8") as handle:
         for row in selected:
             handle.write(json.dumps(records[row["case_id"]], ensure_ascii=False) + "\n")
     summary = {
@@ -126,9 +145,11 @@ def main() -> None:
         "pdf_note": "Original PDF bytes preserved; filenames use stable case IDs.",
         "copy_verification": "SHA-256 verified for every PDF and cleaned text file",
     }
-    (output / "summary.json").write_text(
+    (output / "summary.json.tmp").write_text(
         json.dumps(summary, indent=2) + "\n", encoding="utf-8",
     )
+    for filename in ("manifest.csv", "cases_clean.jsonl", "summary.json"):
+        (output / (filename + ".tmp")).replace(output / filename)
     print(f"Exported {len(selected)} FR cases to {output}")
     print("All PDF and cleaned-text copies verified with SHA-256.")
 

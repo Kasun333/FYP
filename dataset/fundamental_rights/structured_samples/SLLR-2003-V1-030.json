@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "case_id": "SLLR-2003-V1-030",
+  "extraction_scope": "One case extracted from the existing cleaned judgment, with claims, findings and cited-case discussion distinguished. No external legal verification or database import performed.",
+  "source": {
+    "text_file": "dataset/text_clean/SLLR-2003-V1-030.txt",
+    "pdf_file": "dataset/fundamental_rights/pdfs/SLLR-2003-V1-030.pdf",
+    "manifest_file": "dataset/fundamental_rights/manifest.csv",
+    "page_reference_convention": "PDF pages are one-based; printed pages are the law report page numbers.",
+    "text_sha256": "34ff7806f6aa27c5c8e9c7d59e21074c33488da37cbb327441a7b1c5be315099"
+  },
+  "authority": {
+    "case_name": "Janapriya v. Sri Jayawardenapura General Hospital and Others",
+    "court": "Supreme Court of Sri Lanka",
+    "case_number": "SC Application 531/92",
+    "report_citation": "[2003] 1 Sri L.R. 243",
+    "report_citation_basis": "Year and volume from the dataset manifest/source filename; opening printed page 243 from the judgment. Not independently verified against an external reporter index.",
+    "judges": [
+      {"name": "G. P. S. de Silva", "title": "Chief Justice", "role": "Agreed with the judgment"},
+      {"name": "Kulatunga", "title": "Justice", "role": "Delivered the judgment"},
+      {"name": "Ramanathan", "title": "Justice", "role": "Agreed with the judgment"}
+    ],
+    "parties": [
+      {"role": "Petitioner", "name": "Janapriya", "description": "Consultant Surgeon at General Hospital, Galle; full personal name not given in this text."},
+      {"role": "First respondent", "name": "Board of Management of Sri Jayawardenapura General Hospital", "description": "Hospital Board responsible for the disputed appointment; institutional spelling varies in the source."},
+      {"role": "Second respondent", "name": "Dr. D. D. Ranasinghe", "description": "Resident Surgeon at SJGH and a candidate for the third Consultant Surgeon post; name identified in the headnote."},
+      {"role": "Third respondent", "name": "Secretary, Ministry of Health and Women's Affairs", "description": "Conveyed the challenged direction to the Board."},
+      {"role": "Fourth respondent", "name": "Attorney-General", "description": "Provided legal advice concerning the direction."}
+    ],
+    "dates": {
+      "challenged_direction_date": "1992-07-27",
+      "hearing_date_as_reported_in_header": "1993-11-17",
+      "judgment_date": "1994-01-12",
+      "report_year": 2003,
+      "note": "The incident, hearing, judgment and report dates are separate. The headnote's malformed 27.71992 is corroborated by 27.07.92 in the judgment body."
+    },
+    "relevant_authority_ids": ["law-1", "law-2", "law-3", "law-4", "law-5", "law-6", "citation-1", "citation-2"],
+    "evidence": [
+      {"pdf_page": 1, "printed_page": 243},
+      {"pdf_page": 2, "printed_page": 244},
+      {"pdf_page": 3, "printed_page": 245},
+      {"pdf_page": 4, "printed_page": 246},
+      {"pdf_page": 8, "printed_page": 250},
+      {"pdf_page": 14, "printed_page": 256},
+      {"pdf_page": 18, "printed_page": 260}
+    ]
+  },
+  "facts": [
+    {
+      "id": "fact-1",
+      "statement": "The petitioner, a Consultant Surgeon at General Hospital, Galle, claimed that his qualifications and service made him eligible from June 1988 to apply for a Consultant Surgeon post at SJGH.",
+      "characterization": "Petitioner's position recorded by the court",
+      "evidence": [{"pdf_page": 4, "printed_page": 246}]
+    },
+    {
+      "id": "fact-2",
+      "statement": "The second respondent had served as SJGH Resident Surgeon on contract since 18 December 1984 and had also acted as Consultant Surgeon. He held foreign surgical qualifications and substantial surgical experience, but his lack of PGIM Board certification had repeatedly been used against his appointment.",
+      "characterization": "Employment history and recruitment treatment discussed in the judgment",
+      "evidence": [{"pdf_page": 4, "printed_page": 246}, {"pdf_page": 5, "printed_page": 247}, {"pdf_page": 16, "printed_page": 258}]
+    },
+    {
+      "id": "fact-3",
+      "statement": "An advertisement dated 11 June 1986 led to a disputed recruitment process. A Court of Appeal settlement dated 22 January 1987, amended on 6 February 1987, provided for interviewing eight eligible original applicants without readvertising. Dr. Premaratne was selected after the March 1987 interview; following his departure abroad and failure to resume duties, the post became vacant again, described in the present claim as a vacancy arising in or about 1991.",
+      "characterization": "Procedural and employment background; the characterization of a new 1991 vacancy formed part of the petitioner's argument",
+      "evidence": [{"pdf_page": 4, "printed_page": 246}, {"pdf_page": 8, "printed_page": 250}, {"pdf_page": 10, "printed_page": 252}, {"pdf_page": 11, "printed_page": 253}]
+    },
+    {
+      "id": "fact-4",
+      "statement": "An inquiry by retired Court of Appeal judge D. G. Jayalath concluded that the recruitment process had unfairly excluded the second respondent and had not complied with the earlier settlement. The Attorney-General advised a fresh interview of the original applicants. The Board gave a further undertaking to the Court of Appeal on 13 January 1992 to honour the settlement.",
+      "characterization": "Inquiry findings, legal advice and procedural history reported by the court",
+      "evidence": [{"pdf_page": 12, "printed_page": 254}, {"pdf_page": 13, "printed_page": 255}]
+    },
+    {
+      "id": "fact-5",
+      "statement": "On 27 July 1992 the third respondent conveyed a direction to interview the applicants who had responded to the 1986 advertisement. The petitioner challenged the absence of a fresh advertisement because it prevented him from applying. He sought a declaration of infringement of Article 12(1) and an order to readvertise.",
+      "characterization": "Challenged administrative act and relief sought",
+      "evidence": [{"pdf_page": 3, "printed_page": 245}, {"pdf_page": 4, "printed_page": 246}, {"pdf_page": 14, "printed_page": 256}]
+    },
+    {
+      "id": "fact-6",
+      "statement": "The second respondent argued that the direction remedied his earlier unfair exclusion and that his circumstances differed from the petitioner's. The court found him qualified for the post and criticized the continued insistence on PGIM certification and the absence of clear recruitment schemes.",
+      "characterization": "Second respondent's argument followed by the court's findings and observations",
+      "evidence": [{"pdf_page": 15, "printed_page": 257}, {"pdf_page": 16, "printed_page": 258}, {"pdf_page": 17, "printed_page": 259}]
+    }
+  ],
+  "laws": [
+    {
+      "id": "law-1",
+      "instrument": "Constitution of Sri Lanka",
+      "type": "Constitutional provision",
+      "provision": "Article 12(1)",
+      "database_provision_key": "s12",
+      "database_sub_path": ["1"],
+      "role": "FR claim and court's final determination",
+      "relevance": "The petitioner alleged that denial of an opportunity to apply violated equality. The court concluded that he had not established an infringement.",
+      "evidence": [{"pdf_page": 4, "printed_page": 246}, {"pdf_page": 18, "printed_page": 260}]
+    },
+    {
+      "id": "law-2",
+      "instrument": "SJGH Board Act, No. 54 of 1983 (title varies in the source)",
+      "type": "Statute",
+      "provision": "Section 7(2)(c)",
+      "role": "Statutory framework advanced in the second respondent's argument",
+      "relevance": "The Board's power to appoint and employ hospital staff and make rules concerning appointments supported the argument that Ministry rules for other teaching hospitals did not automatically govern SJGH.",
+      "evidence": [{"pdf_page": 7, "printed_page": 249}]
+    },
+    {
+      "id": "law-3",
+      "instrument": "SJGH Board Act, No. 54 of 1983 (title varies in the source)",
+      "type": "Statute",
+      "provision": "Section 9",
+      "role": "Statutory basis identified for ministerial directions to the Board",
+      "relevance": "The judgment describes ministerial directions to remedy the recruitment dispute under this section, including the direction challenged in the FR application.",
+      "evidence": [{"pdf_page": 2, "printed_page": 244}, {"pdf_page": 11, "printed_page": 253}, {"pdf_page": 12, "printed_page": 254}]
+    },
+    {
+      "id": "law-4",
+      "instrument": "Ministry of Health Circular No. 1389 dated 20 September 1979, concerning the Post-Graduate Institute of Medicine",
+      "type": "Administrative circular",
+      "provision": "Paragraphs 6 and 7 were central; paragraphs 1, 2(a), 4, 5 and 8 were also reproduced",
+      "role": "Disputed qualification requirements and cited precedent's invalidity ruling",
+      "relevance": "The circular addressed recognition of foreign qualifications and preference for PGIM qualifications. The court discussed Weligodapola's majority ruling that the classification in paragraphs 6 and 7 violated Article 12(1), and Fernando J.'s narrower view that the circular was void to the relevant extent. It is not treated here as an unqualified valid recruitment requirement.",
+      "evidence": [{"pdf_page": 6, "printed_page": 248}, {"pdf_page": 7, "printed_page": 249}, {"pdf_page": 12, "printed_page": 254}, {"pdf_page": 16, "printed_page": 258}]
+    },
+    {
+      "id": "law-5",
+      "instrument": "Establishments Code",
+      "type": "Administrative code",
+      "provision_as_extracted": "Cap. 11 13:1:2",
+      "role": "Reasoning supporting the second respondent's eligibility",
+      "relevance": "The court referred to the principle that an acting appointee must satisfy the qualifications for substantive appointment under the approved recruitment scheme, and assumed that this principle applied to SJGH.",
+      "normalization_note": "Chapter label retained as extracted; '11' may represent Roman 'II'. Verify the PDF/code before creating a canonical provision identifier.",
+      "evidence": [{"pdf_page": 15, "printed_page": 257}]
+    },
+    {
+      "id": "law-6",
+      "instrument": "Gazette No. 662/11 dated 17 May 1991, rules for medical personnel of the Government Health Services",
+      "type": "Gazetted rules described in the judgment",
+      "provision": "Consultant qualification requirement discussed in Gunasinghe; no rule number supplied",
+      "role": "Cited-case discussion, not independently identified as the rule determining Janapriya's claim",
+      "relevance": "Discussed to illustrate uncertainty over SJGH recruitment qualifications. In Gunasinghe the court had treated the qualification requirement as applicable because the Board had acquiesced in Health Service rules.",
+      "evidence": [{"pdf_page": 17, "printed_page": 259}]
+    }
+  ],
+  "legal_issues": [
+    {
+      "id": "issue-1",
+      "question": "Did directing the Board to interview only the 1986 applicants, without a fresh advertisement, violate the petitioner's equality right under Article 12(1)?",
+      "classification": "Principal issue",
+      "treatment": "The court held that the petitioner had failed to establish an infringement.",
+      "evidence": [{"pdf_page": 4, "printed_page": 246}, {"pdf_page": 14, "printed_page": 256}, {"pdf_page": 18, "printed_page": 260}]
+    },
+    {
+      "id": "issue-2",
+      "question": "Was the second respondent eligible for the Consultant Surgeon post despite lacking PGIM Board certification, and could that certification requirement justify excluding him?",
+      "classification": "Supporting eligibility and equality issue",
+      "treatment": "The court found him qualified and criticized continued use of the certification requirement in light of Weligodapola.",
+      "evidence": [{"pdf_page": 7, "printed_page": 249}, {"pdf_page": 15, "printed_page": 257}, {"pdf_page": 16, "printed_page": 258}]
+    },
+    {
+      "id": "issue-3",
+      "question": "Did the earlier Court of Appeal settlement and the Board's renewed undertaking justify returning to the original applicants, or did the later vacancy require a fresh recruitment process?",
+      "classification": "Competing arguments concerning the basis for the challenged direction",
+      "treatment": "The petitioner argued that the settlement had been exhausted by the 1987 appointment; the second respondent relied on earlier unfair exclusion and the remedial purpose of the direction. These formed the context of the dismissal; the judgment did not state a general rule permitting appointments without advertisement.",
+      "evidence": [{"pdf_page": 10, "printed_page": 252}, {"pdf_page": 13, "printed_page": 255}, {"pdf_page": 14, "printed_page": 256}, {"pdf_page": 15, "printed_page": 257}, {"pdf_page": 18, "printed_page": 260}]
+    },
+    {
+      "id": "issue-4",
+      "question": "Was the difference in treatment between the petitioner and the second respondent discriminatory, given the second respondent's service history and earlier exclusion from appointment?",
+      "classification": "Equality comparison raised in submissions and addressed through the court's factual assessment",
+      "treatment": "The second respondent argued that they were not similarly situated. The court found him qualified, criticized his treatment and ultimately rejected the petitioner's Article 12(1) claim.",
+      "evidence": [{"pdf_page": 15, "printed_page": 257}, {"pdf_page": 16, "printed_page": 258}, {"pdf_page": 18, "printed_page": 260}]
+    }
+  ],
+  "citations_cases_referred": [
+    {
+      "id": "citation-1",
+      "case_name": "Weligodapola v. Secretary, Ministry of Women's Affairs",
+      "citation": "(1989) 2 Sri L.R. 63",
+      "treatment": "Relied on and discussed",
+      "relevance": "Invalidity of discriminatory classifications concerning foreign medical qualifications under Circular 1389; also discusses permissible internal promotion policies and staff retention. The judgment distinguishes the majority's ruling from Fernando J.'s narrower view.",
+      "evidence": [{"pdf_page": 3, "printed_page": 245}, {"pdf_page": 12, "printed_page": 254}, {"pdf_page": 16, "printed_page": 258}]
+    },
+    {
+      "id": "citation-2",
+      "case_name": "Gunasinghe v. Sri Jayawardenapura Hospital Board",
+      "citation": "SC Application No. 55/92; SCM 22 July 1993",
+      "source_name_variant": "Sri Jayawardenepura General Hospital Board appears in the judgment body",
+      "treatment": "Discussed as an example of uncertainty in recruitment requirements",
+      "relevance": "Concerned appointment of a Consultant Cardio-Thoracic Surgeon and application of Health Service qualification rules at SJGH. Janapriya notes that Gunasinghe's judgment did not refer to Weligodapola; it does not say Gunasinghe was overruled.",
+      "evidence": [{"pdf_page": 3, "printed_page": 245}, {"pdf_page": 17, "printed_page": 259}]
+    }
+  ],
+  "related_proceedings": [
+    {
+      "court": "Court of Appeal",
+      "case_identifier_as_usually_printed": "CA Application No. 1087/86",
+      "relationship": "Second respondent's earlier recruitment litigation, settlement and application to relist; procedural history rather than an additional named precedent in the cases-referred list.",
+      "settlement_date": "1987-01-22",
+      "settlement_amendment_date": "1987-02-06",
+      "renewed_undertaking_date": "1992-01-13",
+      "source_warning": "Printed page 255 gives 1086/86, whereas other passages give 1087/86. The discrepancy is preserved and needs source verification.",
+      "evidence": [{"pdf_page": 10, "printed_page": 252}, {"pdf_page": 12, "printed_page": 254}, {"pdf_page": 13, "printed_page": 255}, {"pdf_page": 14, "printed_page": 256}]
+    }
+  ],
+  "decision": {
+    "outcome": "Application dismissed",
+    "holding": "The petitioner failed to establish infringement of his rights under Article 12(1).",
+    "costs": {"currency": "LKR", "amount": 3500, "payable_by": "Petitioner", "payable_to": "Second respondent"},
+    "additional_observation": "The court urged the authorities to address anomalies in appointments of medical specialists.",
+    "evidence": [{"pdf_page": 18, "printed_page": 260}]
+  }
+}
