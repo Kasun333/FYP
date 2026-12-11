@@ -1,4 +1,4 @@
-# Single-case knowledge graph extraction
+# Knowledge graph extraction
 
 The [extraction pipeline guide](../../docs/graph_extraction/extraction_pipeline.md)
 shows an example judgment chunk, how its blocks become evidence in the case graph,
@@ -100,6 +100,49 @@ passage IDs to exact source text. Accepted passes are saved in
 using the remaining context budget, allowing room for the retry instruction.
 If a process was forcibly terminated,
 remove its empty `.running` directory after checking the process has stopped.
+
+## Batch extraction with v8
+
+From the repository root, run the batch with the same Python environment and local
+Ollama model used for the single-case run.
+
+```powershell
+python .\pipeline\graph_extraction\run_batch.py
+```
+
+The runner discovers the judgments in `dataset/fundamental_rights/text_clean/`
+and processes the first 10 one at a time in filename order. The checklist shows
+the entire dataset. To expand the trial, use `--limit 50` for the first 50 cases
+or `--all` for every case. The limit includes previously completed cases. You
+can also change the default in `CASE_LIMIT` in `run_batch.py`.
+
+The runner reads case titles and IDs from the manifest. Each case starts with
+its own passages, requests and working directory. Python merges the chunks for
+that case and writes the same final schema as the single-case runner.
+
+Open `dataset/fundamental_rights/extracted_case_graphs/v8/extraction_progress.csv`
+in Excel. The two columns are **Case Name** and **Extractor Note**. The case name
+includes the stable dataset ID. The note says **Pending**, **Extracted** with a
+fingerprint of the source and final JSON, or **Failed** with an error message.
+The runner records **Extracted** once it has saved the final JSON and checked its
+schema and references. Close the CSV in Excel before running the batch so Python
+can save updates on Windows.
+
+The versioned folder contains one Git-trackable `<case_id>.json` per completed
+judgment. The local work directory under `graph_extraction/runs/v8/<case_id>/`
+contains chunks, raw replies, the full merged graph, and reports. The shared
+JSON is the compact final export, with all merged entities, facts, fact
+relationships and citations. Independent comparison remains a separate step.
+
+Rerun the same command after an interruption or a case failure. Completed
+exports with a matching fingerprint are skipped. The runner also reuses verified
+completed v8 merges and resumes unfinished cases from their accepted chunks.
+If the server or model is unavailable, the batch stops and can be resumed once
+Ollama is ready. If a batch was forcibly terminated, remove the empty
+`.running` directory beside the CSV after confirming the process has stopped.
+
+To refresh the checklist and copy any completed local v8 exports without
+starting Ollama, run the command with `--sync-only`.
 
 ## Graph rules
 

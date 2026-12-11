@@ -49,6 +49,10 @@ COVERAGE_CUES = re.compile(
 )
 
 
+class OllamaUnavailableError(RuntimeError):
+    """The local server or requested model is unavailable."""
+
+
 class PassageRecoveryNeeded(RuntimeError):
     """The full-graph reply needs a retry using indexed source passages."""
 
@@ -131,9 +135,13 @@ class Ollama:
             with self.connection.open(f"{API_ROOT}/api/tags", timeout=10) as response:
                 installed = {entry["name"]: entry["digest"] for entry in json.load(response)["models"]}
         except OSError as exc:
-            raise RuntimeError(f"Cannot reach local Ollama at {API_ROOT}. Start Ollama before extraction.") from exc
+            raise OllamaUnavailableError(
+                f"Cannot reach local Ollama at {API_ROOT}. Start Ollama before extraction."
+            ) from exc
         if settings.model not in installed:
-            raise ValueError(f"Ollama model {settings.model!r} is unavailable. Installed tags: {', '.join(sorted(installed))}")
+            raise OllamaUnavailableError(
+                f"Ollama model {settings.model!r} is unavailable. Installed tags: {', '.join(sorted(installed))}"
+            )
         self.model_digest = installed[settings.model]
 
     def generate(self, key: str, prompt: str, payload: dict, schema: dict, check, *,
