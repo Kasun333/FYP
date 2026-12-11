@@ -42,18 +42,29 @@ def validate_references(graph: dict, scope: str = "") -> list[str]:
     return issues
 
 
-def ground_quote(case: Case, chunk_id: str, blocks: dict, quote: dict) -> dict:
+class EvidenceLocationError(ValueError):
+    """A quoted excerpt could not be located uniquely in its cited block."""
+
+
+def ground_quote(case: Case, chunk_id: str, blocks: dict, quote: dict, *, allow_outer_quotes=False) -> dict:
     block = blocks.get(quote["block_id"])
     if block is None:
-        raise ValueError(f"Unknown evidence block {quote['block_id']} in {chunk_id}")
+        raise EvidenceLocationError(f"Unknown evidence block {quote['block_id']} in {chunk_id}")
     text = case.text[block["start_char"]:block["end_char"]]
     evidence = quote["evidence_text"]
     offset = text.find(evidence)
+    if offset < 0 and allow_outer_quotes and (evidence[:1], evidence[-1:]) in {('"', '"'), ('“', '”')}:
+        # A model may put quotation marks around an otherwise verbatim excerpt.
+        inner = evidence[1:-1]
+        if inner.strip():
+            evidence = inner
+            offset = text.find(evidence)
     if offset < 0 or text.find(evidence, offset + 1) >= 0:
-        raise ValueError(f"Evidence must be a unique exact quote in {quote['block_id']}: {evidence[:120]!r}")
+        raise EvidenceLocationError(f"Evidence must be a unique exact quote in {quote['block_id']}: {evidence[:120]!r}")
     start = block["start_char"] + offset
     return {
         **quote,
+        "evidence_text": evidence,
         "case_id": case.case_id,
         "chunk_id": chunk_id,
         "source_line": block["source_line"],

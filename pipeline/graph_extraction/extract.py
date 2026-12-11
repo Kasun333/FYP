@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import time
 from dataclasses import dataclass
 from http.client import HTTPException
@@ -11,14 +12,60 @@ from urllib.error import HTTPError
 from urllib.request import ProxyHandler, Request, build_opener
 from uuid import uuid4
 
+from .chunking import SENTENCE_GAP
 from .common import Case, digest, fingerprint, read_json, write_json
-from .schema import CHUNK_SCHEMA, SCHEMA_VERSION, schema_issues
-from .validate import evidence_records, ground_quote, validate_references
+from .fact_labels import fact_label_issues
+from .schema import QUOTE_ID, SCHEMA_VERSION, array, citation, entity, fact, graph_fields, obj, relationship, schema_issues
+from .validate import EvidenceLocationError, evidence_records, ground_quote, validate_references
 
 PROMPT_DIR = Path(__file__).with_name("prompts")
-EXTRACT_PROMPT = PROMPT_DIR / "extract_v1.txt"
+EXTRACT_PROMPT = PROMPT_DIR / "extract_passages_v1.txt"
 LINK_PROMPT = PROMPT_DIR / "verify_links_v1.txt"
+RECOVERY_PROMPT = PROMPT_DIR / "extract_by_record_v1.txt"
+COVERAGE_PROMPT = PROMPT_DIR / "review_coverage_v1.txt"
+FACT_LABEL_PROMPT = PROMPT_DIR / "fact_labels_v3.txt"
+EXPORT_LABEL_PROMPT = PROMPT_DIR / "final_json_labels_v5.txt"
 API_ROOT = "http://127.0.0.1:11434"
+RECORD_RETRY_HINT = (
+    "The previous reply exceeded the budget. Return only the requested record type. "
+    "Use short descriptions and passage IDs only for evidence. Preserve distinct propositions."
+)
+PASSAGE_SOURCE = {**array(QUOTE_ID, minimum=1), "uniqueItems": True}
+PASSAGE_GRAPH_SCHEMA = obj(**graph_fields(PASSAGE_SOURCE))
+COVERAGE_SCHEMA = obj(entities=array(entity(PASSAGE_SOURCE)), facts=array(fact(PASSAGE_SOURCE)))
+TARGET_PASSAGE_SCHEMA = obj(**graph_fields(PASSAGE_SOURCE, target_labels=True))
+TARGET_COVERAGE_SCHEMA = obj(
+    entities=array(entity(PASSAGE_SOURCE, target_labels=True)),
+    facts=array(fact(PASSAGE_SOURCE, target_labels=True)),
+)
+COVERAGE_CUES = re.compile(
+    r"\b(?:if|unless|provided that|subject to|except|might have been different|"
+    r"no (?:material|evidence)|leave (?:the|that) question|"
+    r"did not deal with|decline to decide|dismiss(?:ed|al)?|costs|"
+    r"we (?:hold|find|conclude|are of the view)|it appears to us)\b",
+    re.IGNORECASE,
+)
+
+
+class PassageRecoveryNeeded(RuntimeError):
+    """The full-graph reply needs a retry using indexed source passages."""
+
+
+class EvidenceReferenceError(ValueError):
+    """The model's evidence table contains missing or ambiguous IDs."""
+
+
+class FactLabelError(ValueError):
+    """Fact labels conflict with the wording of the claim or its evidence."""
+
+
+def read_fact_prompt(path: Path, settings: OllamaSettings) -> str:
+    prompt = path.read_text(encoding="utf-8")
+    if settings.target_labels:
+        prompt += "\n\n" + EXPORT_LABEL_PROMPT.read_text(encoding="utf-8")
+    elif settings.check_fact_labels:
+        prompt += "\n\n" + FACT_LABEL_PROMPT.read_text(encoding="utf-8")
+    return prompt
 
 
 def unique_json_keys(pairs: list[tuple]) -> dict:
@@ -46,6 +93,14 @@ class OllamaSettings:
     output_tokens: int = 4096
     retries: int = 2
     timeout_seconds: int = 600
+    check_fact_labels: bool = False
+    target_labels: bool = False
+
+    @property
+    def extraction_revision(self) -> int | None:
+        if self.target_labels:
+            return 5
+        return 3 if self.check_fact_labels else None
 
 
 class Ollama:
@@ -66,10 +121,13 @@ class Ollama:
             raise ValueError(f"Ollama model {settings.model!r} is unavailable. Installed tags: {', '.join(sorted(installed))}")
         self.model_digest = installed[settings.model]
 
-    def generate(self, key: str, prompt: str, payload: dict, schema: dict, check) -> dict:
+    def generate(self, key: str, prompt: str, payload: dict, schema: dict, check, *,
+                 allow_passage_recovery=False, length_retry_hint: str | None = None) -> dict:
         raw_dir = self.case_dir / "raw_outputs" / "qwen" / key
         raw_dir.mkdir(exist_ok=True)
         error = ""
+        retried_length = False
+        output_budget = self.settings.output_tokens
         for attempt in range(1, self.settings.retries + 2):
             prefix = raw_dir / uuid4().hex
             content = json.dumps(payload, ensure_ascii=False)
@@ -84,7 +142,7 @@ class Ollama:
                 "options": {
                     "temperature": 0,
                     "num_ctx": self.settings.context_tokens,
-                    "num_predict": self.settings.output_tokens,
+                    "num_predict": output_budget,
                 },
             }
             request = Request(
@@ -94,6 +152,7 @@ class Ollama:
             )
             label = f"{key} attempt {attempt}/{self.settings.retries + 1}"
             api_result = {}
+            recovery_reason = None
             try:
                 with self.connection.open(request, timeout=self.settings.timeout_seconds) as response:
                     raw = response.read()
@@ -116,15 +175,44 @@ class Ollama:
                     "result": checked_result,
                     "raw_file": raw_path.relative_to(self.case_dir).as_posix(),
                     "raw_sha256": digest(raw),
+                    "output_budget": output_budget,
                 }
             except HTTPError as exc:
                 with prefix.with_suffix(".http-error").open("xb") as stream:
                     stream.write(exc.read())
                 error = f"Ollama HTTP {exc.code}; see the archived response."
+            except EvidenceLocationError as exc:
+                error = str(exc)
+                recovery_reason = "evidence_location"
+            except EvidenceReferenceError as exc:
+                error = str(exc)
+                recovery_reason = "evidence_reference"
+            except FactLabelError as exc:
+                error = str(exc)
+                recovery_reason = "fact_labels"
             except (OSError, HTTPException, ValueError, KeyError, TypeError) as exc:
                 error = str(exc)
-            write_json(prefix.with_suffix(".error.json"), {"attempt": attempt, "error": error})
+            failure = {"attempt": attempt, "error": error, "output_budget": output_budget}
+            if api_result.get("done_reason") == "length":
+                recovery_reason = "output_limit"
+            if allow_passage_recovery and recovery_reason:
+                failure["passage_recovery"] = recovery_reason
+            write_json(prefix.with_suffix(".error.json"), failure)
             print(f"{label} failed: {error}{token_summary(api_result)}", flush=True)
+            if allow_passage_recovery and recovery_reason:
+                raise PassageRecoveryNeeded(error)
+            if length_retry_hint and api_result.get("done_reason") == "length":
+                if retried_length or attempt > self.settings.retries:
+                    raise RuntimeError(f"{key} exceeded the output budget. See the saved replies in {raw_dir}.")
+                retried_length = True
+                error = length_retry_hint
+                count = api_result.get("prompt_eval_count")
+                if isinstance(count, int) and count > 0:
+                    # Leave room for chat framing and the retry instruction.
+                    output_budget = self.settings.context_tokens - count - 256
+                    if output_budget <= 0:
+                        raise RuntimeError(f"{key} has insufficient context for another reply. See {raw_dir}.")
+                    print(f"Retrying {key} with up to {output_budget:,} output tokens.", flush=True)
             if attempt <= self.settings.retries:
                 time.sleep(min(2 ** (attempt - 1), 8))
         raise RuntimeError(f"{key} failed after {self.settings.retries + 1} attempts: {error}")
@@ -159,10 +247,17 @@ def read_cached(client: Ollama, path: Path, input_sha256: str) -> dict | None:
     if not path.exists():
         return None
     cached = read_json(path)
-    raw_path = client.case_dir / cached["raw_file"]
     if cached["input_sha256"] != input_sha256:
         raise ValueError(f"Cached output belongs to a different run: {path}")
-    if digest(raw_path.read_bytes()) != cached["raw_sha256"] or fingerprint(cached["result"]) != cached["result_sha256"]:
+    sources = cached.get("raw_responses", [cached])
+    if "recovery_prompt_sha256" in cached:
+        prompt = read_fact_prompt(RECOVERY_PROMPT, client.settings)
+        if cached["recovery_prompt_sha256"] != digest(prompt.encode("utf-8")):
+            raise ValueError(f"Recovery prompt differs from the accepted result: {path}")
+    if not sources or any(
+        digest((client.case_dir / source["raw_file"]).read_bytes()) != source["raw_sha256"]
+        for source in sources
+    ) or fingerprint(cached["result"]) != cached["result_sha256"]:
         raise ValueError(f"Cached extraction or its raw response was modified: {path}")
     return cached["result"]
 
@@ -174,12 +269,187 @@ def save_cached(path: Path, input_sha256: str, response: dict) -> dict:
     return response["result"]
 
 
+def ground_passages(result: dict, quotes: dict, graph: dict, *, check_labels: bool) -> dict:
+    issues = validate_references(graph)
+    if issues:
+        raise ValueError(issues[0])
+    for record in result.get("entities", []):
+        record["aliases"] = [alias for alias in record["aliases"] if alias.strip()]
+    for label, record in evidence_records(result):
+        try:
+            record["source"] = [quotes[key] for key in record["source"]]
+        except KeyError as exc:
+            raise EvidenceReferenceError(f"{label} cites unknown passage {exc}") from exc
+    if check_labels:
+        issues = fact_label_issues(result.get("facts", []))
+        if issues:
+            raise FactLabelError(" ".join(issues[:3]))
+    return result
+
+
+def passage_index(case: Case, chunk_id: str, blocks: dict) -> tuple[list[dict], dict]:
+    """Give the model ready-to-cite passages, in original judgment order."""
+    indexed = []
+    quotes = {}
+    for block_id, block in blocks.items():
+        text = case.text[block["start_char"]:block["end_char"]]
+        sentences = SENTENCE_GAP.split(text)
+        # If an excerpt repeats, use the whole block so its location stays unambiguous.
+        if any(text.find(part, text.find(part) + 1) != -1 for part in sentences):
+            sentences = [text]
+        passages = []
+        for sentence in sentences:
+            key = f"Q{len(quotes) + 1}"
+            quotes[key] = ground_quote(case, chunk_id, blocks, {"block_id": block_id, "evidence_text": sentence})
+            passages.append({"id": key, "text": sentence})
+        indexed.append({"block_id": block_id, "page": block["page"], "passages": passages})
+    return indexed, quotes
+
+
+def recover_chunk(client: Ollama, identity: dict, indexed: list[dict], quotes: dict, input_sha256: str) -> dict:
+    chunk_id = identity["chunk_id"]
+    print(f"Recovering {chunk_id} using the full chunk for each record type.", flush=True)
+    check_labels = client.settings.check_fact_labels
+    target = client.settings.target_labels
+    prompt = read_fact_prompt(RECOVERY_PROMPT, client.settings)
+    stages = {
+        "entities": obj(entities=array(entity(PASSAGE_SOURCE, target_labels=target))),
+        "facts": obj(facts=array(fact(PASSAGE_SOURCE, target_labels=target))),
+        "links": obj(fact_relationships=array(relationship(PASSAGE_SOURCE, target_labels=target)),
+                     citations=array(citation(PASSAGE_SOURCE, target_labels=target))),
+    }
+    graph = {"case_id": identity["case_id"], "chunk_id": chunk_id, "entities": [], "facts": [],
+             "fact_relationships": [], "citations": []}
+    raw_responses = []
+    cache_dir = client.case_dir / "extracted" / "recovery"
+    cache_dir.mkdir(exist_ok=True)
+    for stage, schema in stages.items():
+        payload = {**identity, "task": stage, "blocks": indexed}
+        if stage == "facts":
+            payload["entities"] = [
+                {key: item[key] for key in ("entity_id", "name", "aliases", "description")}
+                for item in graph["entities"]
+            ]
+        if stage == "links":
+            fact_fields = ("fact_id", "description", "legal_status", "attribution", "polarity")
+            if target:
+                fact_fields += ("fact_type", "source_type")
+            payload["facts"] = [
+                {key: item[key] for key in fact_fields}
+                for item in graph["facts"]
+            ]
+        stage_key = fingerprint([input_sha256, payload, prompt, schema, RECORD_RETRY_HINT])
+        key = f"{chunk_id}_{stage}"
+        path = cache_dir / f"{key}.{stage_key}.json"
+
+        part = read_cached(client, path, stage_key)
+        if part is None:
+            print(f"Extracting {chunk_id} {stage}", flush=True)
+            saved = client.generate(
+                key, prompt, payload, schema,
+                lambda part: ground_passages(part, quotes, {**graph, **part}, check_labels=check_labels),
+                length_retry_hint=RECORD_RETRY_HINT,
+            )
+            part = save_cached(path, stage_key, saved)
+        else:
+            print(f"Reusing {chunk_id} {stage}", flush=True)
+            saved = read_json(path)
+        graph.update(part)
+        raw_responses.append({field: saved[field] for field in ("raw_file", "raw_sha256")})
+    return {"result": graph, "raw_responses": raw_responses, "recovery_prompt": RECOVERY_PROMPT.name,
+            "recovery_prompt_sha256": digest(prompt.encode("utf-8"))}
+
+
+def needs_passage_recovery(client: Ollama, chunk_id: str) -> bool:
+    directory = client.case_dir / "raw_outputs" / "qwen" / chunk_id
+    for error_path in directory.glob("*.error.json"):
+        failure = read_json(error_path)
+        # Runs archived before recovery reasons were recorded only contain the message.
+        message = failure.get("error", "")
+        if failure.get("passage_recovery") or message.startswith((
+            "Evidence must be a unique exact quote in ", "Unknown evidence block ",
+            "Duplicate evidence ID: ", "Ollama did not finish normally: length",
+        )) or " references missing evidence ID " in message:
+            reply = read_json(error_path.with_suffix("").with_suffix(".json"))
+            if reply.get("model") == client.settings.model:
+                return True
+    return False
+
+
+def review_coverage(client: Ollama, identity: dict, indexed: list[dict], quotes: dict, graph: dict,
+                    prompt: str) -> tuple[dict, list[dict]]:
+    passages = [p for block in indexed for p in block["passages"]]
+    target_positions = [i for i, passage in enumerate(passages) if COVERAGE_CUES.search(passage["text"])]
+    targets = {passages[i]["id"] for i in target_positions}
+    cited_spans = {(q["start_char"], q["end_char"]) for fact in graph["facts"] for q in fact["source"]}
+    summary = {
+        "chunk_id": identity["chunk_id"],
+        "status": "no_targets",
+        "targets": [
+            {"passage_id": key, **quote,
+             "previously_cited_by_fact": (quote["start_char"], quote["end_char"]) in cited_spans}
+            for key, quote in quotes.items() if key in targets
+        ],
+        "added_fact_ids": [],
+    }
+    if not targets:
+        return summary, []
+
+    context = {j for i in target_positions for j in range(max(0, i - 1), min(len(passages), i + 2))}
+    payload = {
+        **identity,
+        "passages": [{**passages[i], "target": passages[i]["id"] in targets} for i in sorted(context)],
+        "entities": [{k: e[k] for k in ("entity_id", "name", "aliases")} for e in graph["entities"]],
+        "facts": [
+            {k: f[k] for k in ("fact_id", "description", "legal_status", "attribution", "polarity")}
+            for f in graph["facts"]
+        ],
+    }
+    available_quotes = {passages[i]["id"]: quotes[passages[i]["id"]] for i in context}
+    if client.settings.target_labels:
+        # Show where existing facts are grounded so the review can focus on gaps.
+        ids_by_span = {
+            (quote["start_char"], quote["end_char"]): key for key, quote in available_quotes.items()
+        }
+        for existing, fact in zip(payload["facts"], graph["facts"]):
+            existing["passage_ids"] = [
+                ids_by_span[span] for quote in fact["source"]
+                if (span := (quote["start_char"], quote["end_char"])) in ids_by_span
+            ]
+
+    def check(additions: dict) -> dict:
+        for fact in additions["facts"]:
+            if targets.isdisjoint(fact["source"]):
+                raise ValueError(f"{fact['fact_id']} must cite a target passage.")
+        combined = {**graph, "entities": graph["entities"] + additions["entities"],
+                    "facts": graph["facts"] + additions["facts"]}
+        return ground_passages(additions, available_quotes, combined, check_labels=client.settings.check_fact_labels)
+
+    chunk_id = identity["chunk_id"]
+    print(f"Checking coverage for {chunk_id} ({len(targets)} target passages)", flush=True)
+    schema = TARGET_COVERAGE_SCHEMA if client.settings.target_labels else COVERAGE_SCHEMA
+    response = client.generate(f"{chunk_id}_coverage", prompt, payload, schema, check)
+    additions = response["result"]
+    graph["entities"] += additions["entities"]
+    graph["facts"] += additions["facts"]
+    summary.update(status="reviewed", added_fact_ids=[f["fact_id"] for f in additions["facts"]])
+    return summary, [response]
+
+
 def extract_chunks(client: Ollama, case: Case, manifest: dict, all_blocks: dict) -> list[dict]:
     try:
         import jsonschema  # noqa: F401
     except ImportError as exc:
         raise RuntimeError("Install pipeline/graph_extraction/requirements.txt before extraction.") from exc
-    prompt = EXTRACT_PROMPT.read_text(encoding="utf-8")
+    check_labels = client.settings.check_fact_labels
+    target = client.settings.target_labels
+    schema = TARGET_PASSAGE_SCHEMA if target else PASSAGE_GRAPH_SCHEMA
+    coverage_schema = TARGET_COVERAGE_SCHEMA if target else COVERAGE_SCHEMA
+    prompt = read_fact_prompt(EXTRACT_PROMPT, client.settings)
+    coverage_prompt = read_fact_prompt(COVERAGE_PROMPT, client.settings)
+    recovery_prompt_bytes = RECOVERY_PROMPT.read_bytes()
+    if client.settings.extraction_revision is not None:
+        recovery_prompt_bytes = read_fact_prompt(RECOVERY_PROMPT, client.settings).encode("utf-8")
     run = {
         "manifest_sha256": manifest["manifest_sha256"],
         "model": client.settings.model,
@@ -191,17 +461,29 @@ def extract_chunks(client: Ollama, case: Case, manifest: dict, all_blocks: dict)
         "prompt": EXTRACT_PROMPT.name,
         "prompt_sha256": digest(prompt.encode("utf-8")),
         "schema_version": SCHEMA_VERSION,
-        "schema_sha256": fingerprint(CHUNK_SCHEMA),
+        "schema_sha256": fingerprint(schema),
+        "recovery_prompt_sha256": digest(recovery_prompt_bytes),
+        "length_retry_hint_sha256": fingerprint(RECORD_RETRY_HINT),
+        "coverage_prompt": COVERAGE_PROMPT.name,
+        "coverage_prompt_sha256": digest(coverage_prompt.encode("utf-8")),
+        "coverage_schema_sha256": fingerprint(coverage_schema),
+        "coverage_cues_sha256": fingerprint(COVERAGE_CUES.pattern),
     }
+    if client.settings.extraction_revision is not None:
+        run["extraction_revision"] = client.settings.extraction_revision
     run_path = client.case_dir / "reports" / "extraction_run.json"
-    if run_path.exists() and read_json(run_path) != run:
-        raise ValueError("Extraction settings changed. Archive the case folder or choose a different output root.")
+    resuming = run_path.exists()
+    if resuming and read_json(run_path) != run:
+        raise ValueError("Extraction settings changed. Set a new RUN_VERSION for this case.")
     write_json(run_path, run)
     results = []
+    base_dir = client.case_dir / "extracted" / "before_coverage"
+    base_dir.mkdir(exist_ok=True)
+    coverage_dir = client.case_dir / "reports" / "coverage"
+    coverage_dir.mkdir(exist_ok=True)
     chunk_count = len(manifest["chunks"])
     for index, entry in enumerate(manifest["chunks"], 1):
         chunk_id = entry["chunk_id"]
-        blocks = all_blocks[chunk_id]
         path = client.case_dir / "extracted" / f"{chunk_id}.json"
         input_sha256 = fingerprint([run, entry])
         cached = read_cached(client, path, input_sha256)
@@ -209,25 +491,41 @@ def extract_chunks(client: Ollama, case: Case, manifest: dict, all_blocks: dict)
             print(f"Reusing {chunk_id} ({index}/{chunk_count})", flush=True)
             results.append(cached)
             continue
-        overlap = read_json(client.case_dir / "chunks" / entry["meta_file"])["overlap_block_ids"]
-        payload = {
-            "case_id": case.case_id,
-            "case_title": case.title,
-            "chunk_id": chunk_id,
-            "blocks": model_blocks(case, blocks, overlap),
-        }
 
-        def check(result: dict) -> dict:
-            if result["case_id"] != case.case_id or result["chunk_id"] != chunk_id:
-                raise ValueError("Model returned the wrong case or chunk ID.")
-            issues = validate_references(result)
-            if issues:
-                raise ValueError(issues[0])
-            for _, record in evidence_records(result):
-                record["source"] = [ground_quote(case, chunk_id, blocks, quote) for quote in record["source"]]
-            return result
-
-        print(f"Extracting {chunk_id} ({index}/{chunk_count})", flush=True)
-        response = client.generate(chunk_id, prompt, payload, CHUNK_SCHEMA, check)
-        results.append(save_cached(path, input_sha256, response))
+        indexed, quotes = passage_index(case, chunk_id, all_blocks[chunk_id])
+        identity = {"case_id": case.case_id, "case_title": case.title, "chunk_id": chunk_id}
+        base_path = base_dir / path.name
+        graph = read_cached(client, base_path, input_sha256)
+        if graph is None:
+            print(f"Extracting {chunk_id} ({index}/{chunk_count})", flush=True)
+            response = None
+            if not (resuming and needs_passage_recovery(client, chunk_id)):
+                try:
+                    response = client.generate(
+                        chunk_id, prompt, {**identity, "blocks": indexed}, schema,
+                        lambda result: {
+                            "case_id": case.case_id, "chunk_id": chunk_id,
+                            **ground_passages(result, quotes, result, check_labels=check_labels),
+                        },
+                        allow_passage_recovery=True,
+                    )
+                except PassageRecoveryNeeded:
+                    pass  # The raw response and error are archived before recovery starts.
+            if response is None:
+                response = recover_chunk(client, identity, indexed, quotes, input_sha256)
+            graph = save_cached(base_path, input_sha256, response)
+            sources = response.get("raw_responses", [response])
+        else:
+            print(f"Reusing initial extraction for {chunk_id}", flush=True)
+            base = read_json(base_path)
+            sources = base.get("raw_responses", [base])
+        summary, coverage_sources = review_coverage(client, identity, indexed, quotes, graph, coverage_prompt)
+        write_json(coverage_dir / path.name, summary)
+        results.append(save_cached(path, input_sha256, {
+            "result": graph,
+            "raw_responses": [
+                {field: source[field] for field in ("raw_file", "raw_sha256")}
+                for source in [*sources, *coverage_sources]
+            ],
+        }))
     return results

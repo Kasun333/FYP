@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import sys
 from contextlib import contextmanager
+from datetime import datetime, timezone
 from pathlib import Path
 from time import perf_counter
 
@@ -13,19 +14,24 @@ if not __package__:
     __package__ = "pipeline.graph_extraction"
 
 from .chunking import write_chunks
-from .common import OUTPUT_ROOT, case_workspace, load_case, read_json, read_manifest, write_json
-from .extract import Ollama, OllamaSettings, extract_chunks, read_chunk_blocks
+from .common import OUTPUT_ROOT, case_workspace, load_case, merged_graph_path, read_json, read_manifest, write_json
+from .export_case import write_final_graph
+from .extract import EXTRACT_PROMPT, Ollama, OllamaSettings, extract_chunks, read_chunk_blocks
 from .merge import merge_case
-from .validate import validate_case
 
 # Edit this one path to switch cases. Relative paths start at the repository root.
 CASE_PATH = Path("dataset/fundamental_rights/text_clean/SLLR-1978-V1-009.txt")
-STOP_AFTER = "merge"  # "chunks", "extract", "merge" or "validate"
+STOP_AFTER = "merge"  # "chunks", "extract" or "merge"
 CASE_OUTPUT_ROOT = OUTPUT_ROOT
+RUN_VERSION = "v5"  # Reuse this label to resume. Pick a new label for a fresh extraction.
 
 CHUNK_TOKENS = 1250
 OVERLAP_TOKENS = 200
-OLLAMA = OllamaSettings(model="qwen3.5:9b-q4_K_M", context_tokens=8192, output_tokens=4096)
+OLLAMA = OllamaSettings(
+    model="qwen3.5:9b-q4_K_M", context_tokens=16384, output_tokens=8192,
+    check_fact_labels=(RUN_VERSION == "v3"),
+    target_labels=(RUN_VERSION not in {"v1", "v2", "v3", "v4"}),
+)
 VERIFY_CROSS_CHUNK_LINKS = False
 
 
@@ -47,15 +53,28 @@ def format_duration(seconds: float) -> str:
 
 def run_case() -> None:
     started = perf_counter()
-    if STOP_AFTER not in {"chunks", "extract", "merge", "validate"}:
+    if STOP_AFTER not in {"chunks", "extract", "merge"}:
         raise ValueError(f"Unrecognized STOP_AFTER: {STOP_AFTER}")
+    if RUN_VERSION == "v4":
+        raise ValueError("v4 is reserved for the offline export. Use v5 or a fresh run label.")
     rows = read_manifest()
     case = load_case(CASE_PATH, rows)
-    with case_workspace(CASE_OUTPUT_ROOT, case.case_id) as case_dir:
+    with case_workspace(CASE_OUTPUT_ROOT, case.case_id, version=RUN_VERSION) as case_dir:
+        extraction_report = case_dir / "reports" / "extraction_run.json"
+        if extraction_report.exists():
+            previous = read_json(extraction_report)
+            expected_revision = OLLAMA.extraction_revision
+            if previous.get("extraction_revision") != expected_revision or previous.get("prompt") != EXTRACT_PROMPT.name:
+                raise ValueError("This folder uses a different extraction revision. Set a new RUN_VERSION.")
         report_path = case_dir / "reports" / "pipeline_report.json"
+        history_dir = report_path.parent / "invocations"
+        history_dir.mkdir(exist_ok=True)
+        invocation = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S-%fZ")
         stage_seconds: dict[str, float] = {}
         report = {
             "case_id": case.case_id,
+            "run_version": RUN_VERSION,
+            "invocation": invocation,
             "source_file": case.metadata["source_file"],
             "source_sha256": case.source_sha256,
             "stop_after": STOP_AFTER,
@@ -79,7 +98,7 @@ def run_case() -> None:
                     client = Ollama(OLLAMA, case_dir)
                     extractions = extract_chunks(client, case, manifest, blocks)
                 report["last_completed_stage"] = stage
-            if STOP_AFTER in {"merge", "validate"}:
+            if STOP_AFTER == "merge":
                 stage = "merge"
                 write_json(report_path, report)
                 print(f"Merging {case.case_id}", flush=True)
@@ -87,18 +106,19 @@ def run_case() -> None:
                     merge_config = case_dir / "reports" / "merge_config.json"
                     config = {"verify_cross_chunk_links": VERIFY_CROSS_CHUNK_LINKS}
                     if merge_config.exists() and read_json(merge_config) != config:
-                        raise ValueError("Merge settings changed. Archive the case folder or choose a different output root.")
+                        raise ValueError("Merge settings changed. Set a new RUN_VERSION for this case.")
                     write_json(merge_config, config)
                     verifier = client if VERIFY_CROSS_CHUNK_LINKS else None
-                    graph, review = merge_case(case, extractions, blocks, rows, case_dir, verifier)
-                report["last_completed_stage"] = stage
-            if STOP_AFTER == "validate":
-                stage = "validate"
-                write_json(report_path, report)
-                with measure_stage(stage_seconds, stage):
-                    validation = validate_case(case, graph, blocks, {row["case_id"] for row in rows}, case_dir, review)
-                    if not validation["valid"]:
-                        raise ValueError("Graph validation failed. See validated/validation_report.json.")
+                    final_path = merged_graph_path(case_dir, case.case_id, case.metadata["source_file"])
+                    full_path = None
+                    if OLLAMA.target_labels:
+                        full_path = final_path.parent / "full" / final_path.name
+                        full_path.parent.mkdir(exist_ok=True)
+                    graph, _ = merge_case(case, extractions, blocks, rows, case_dir, verifier, graph_path=full_path)
+                    if full_path is not None:
+                        write_final_graph(graph, final_path, full_path, case_dir / "reports" / "export_report.json")
+                        report["merged_graph"] = final_path.relative_to(case_dir).as_posix()
+                        report["full_graph"] = full_path.relative_to(case_dir).as_posix()
                 report["last_completed_stage"] = stage
         except (Exception, KeyboardInterrupt) as exc:
             report.update(status="failed", failed_stage=stage, error=str(exc) or type(exc).__name__)
@@ -110,7 +130,8 @@ def run_case() -> None:
             total_seconds = round(perf_counter() - started, 3)
             report["total_elapsed_seconds"] = total_seconds
             write_json(report_path, report)
-            labels = {"chunks": "Chunking", "extract": "Extraction", "merge": "Merging", "validate": "Validation"}
+            write_json(history_dir / f"{invocation}.json", report)
+            labels = {"chunks": "Chunking", "extract": "Extraction", "merge": "Merging"}
             print("\nTiming for this run", flush=True)
             for name, seconds in stage_seconds.items():
                 label = labels[name]

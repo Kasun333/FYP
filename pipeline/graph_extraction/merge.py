@@ -8,9 +8,9 @@ from collections import defaultdict
 from itertools import combinations, product
 from pathlib import Path
 
-from .common import Case, fingerprint, write_json
-from .extract import LINK_PROMPT, Ollama, model_blocks, read_cached, save_cached
-from .schema import LINK_SCHEMA
+from .common import Case, fingerprint, merged_graph_path, write_json
+from .extract import LINK_PROMPT, Ollama, model_blocks, read_cached, read_fact_prompt, save_cached
+from .schema import LINK_SCHEMA, TARGET_LINK_SCHEMA
 from .validate import ground_quote
 
 
@@ -115,6 +115,7 @@ def fact_key(fact: dict) -> tuple:
         normalized(fact["description"]), normalized(fact["predicate"]["raw_predicate"]),
         fact["legal_status"], normalized(fact["attribution"]), fact["polarity"],
         tuple(sorted({participant_key(p) for p in fact["participants"]})),
+        fact.get("fact_type"), fact.get("source_type"), fact.get("export_legal_status"),
     )
 
 
@@ -266,8 +267,10 @@ def verify_cross_chunk_links(
         ],
         "blocks": model_blocks(case, ordered_blocks),
     }
-    prompt = LINK_PROMPT.read_text(encoding="utf-8")
-    input_sha256 = fingerprint([client.model_digest, prompt, LINK_SCHEMA, payload])
+    target_labels = client.settings.target_labels
+    schema = TARGET_LINK_SCHEMA if target_labels else LINK_SCHEMA
+    prompt = read_fact_prompt(LINK_PROMPT, client.settings) if target_labels else LINK_PROMPT.read_text(encoding="utf-8")
+    input_sha256 = fingerprint([client.model_digest, prompt, schema, payload])
     label = f"links_{left}_{right}"
     cache_path = client.case_dir / "extracted" / f"{label}.{input_sha256}.json"
     cached = read_cached(client, cache_path, input_sha256)
@@ -289,13 +292,13 @@ def verify_cross_chunk_links(
         return response
 
     print(f"Checking fact relationships across {left} and {right}", flush=True)
-    response = client.generate(label, prompt, payload, LINK_SCHEMA, check)
+    response = client.generate(label, prompt, payload, schema, check)
     return save_cached(cache_path, input_sha256, response)["fact_relationships"]
 
 
 def merge_case(
     case: Case, chunks: list[dict], chunk_blocks: dict, rows: list[dict], case_dir: Path,
-    verifier: Ollama | None = None,
+    verifier: Ollama | None = None, *, graph_path: Path | None = None,
 ) -> tuple[dict, dict]:
     if [(chunk["case_id"], chunk["chunk_id"]) for chunk in chunks] != [
         (case.case_id, chunk_id) for chunk_id in chunk_blocks
@@ -336,11 +339,13 @@ def merge_case(
         "fact_relationships": list(relationships.values()),
         "citations": merge_citations(chunks, case, rows),
     }
-    write_json(case_dir / "merged" / "case_merged.json", graph)
     write_json(case_dir / "merged" / "entity_registry.json", {
         "case_id": case.case_id,
         "entities": [{"entity_id": key, "mentions": values} for key, values in mentions.items()],
     })
     write_json(case_dir / "merged" / "id_mapping.json", {"case_id": case.case_id, "chunks": mapping})
     write_json(case_dir / "review" / "merge_review.json", review)
+    if graph_path is None:
+        graph_path = merged_graph_path(case_dir, case.case_id, case.metadata.get("source_file"))
+    write_json(graph_path, graph)
     return graph, review

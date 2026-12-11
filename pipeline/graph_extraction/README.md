@@ -13,7 +13,7 @@ number stays in `case_metadata.case_number`. The default sample has dataset ID
 ## First trial
 
 1. Set `CASE_PATH` in `run_case.py` to your judgment's cleaned `.txt` file. An
-   absolute path or a repository-relative path works. Keep `STOP_AFTER = "chunks"`
+   absolute path or a repository-relative path works. Set `STOP_AFTER = "chunks"`
    to review chunking first.
 2. From the repository root, run the following command with Python 3.10 or later.
 
@@ -24,7 +24,7 @@ number stays in `case_metadata.case_number`. The default sample has dataset ID
    VS Code's **Run Python File** also works with `run_case.py`.
 
 3. Review `chunks/chunk_*.txt` and the adjacent `.meta.json` files in
-   `dataset/fundamental_rights/graph_extraction/<case_id>/`. The cleaner already
+   `dataset/fundamental_rights/graph_extraction/runs/<version>/<case_id>/`. The cleaner already
    emits one logical block per line and adds page markers. Chunking retains the
    original spelling and punctuation, splits oversized blocks and uses overlap
    when a complete preceding block fits. The token counts are estimates. Offsets
@@ -38,31 +38,59 @@ number stays in `case_metadata.case_number`. The default sample has dataset ID
    python -m pip install -r pipeline/graph_extraction/requirements.txt
    ```
 
-5. Set `STOP_AFTER = "validate"` and run the same script. Choose
-   `"extract"` to stop after chunk extraction or `"merge"` to stop after merging.
+5. Use the default `STOP_AFTER = "merge"` and `RUN_VERSION = "v5"` to produce the
+   final JSON named after the input file, such as `merged/SLLR-1978-V1-009.json`.
+   The runner also writes the complete graph in `merged/full/`. Independent
+   validation compares that full graph with a second model's extraction.
    The runner sends one chunk at a time to Ollama on loopback. The initial settings
-   are 1,250 estimated text tokens per chunk, up to 200 for overlap, an 8,192-token
-   context window and a 4,096-token output budget with thinking disabled. The
+   are 1,250 estimated text tokens per chunk, up to 200 for overlap, a 16,384-token
+   context window and an 8,192-token output budget with thinking disabled. The
    terminal reports token counts after each reply and prints stage timings
    and total elapsed time at the end of the run.
 
 ## Case folder
 
+Set `RUN_VERSION` to choose the run folder. The sample defaults to `v5`.
+Keep the label to resume, and choose a new one for a fresh run or changed
+settings. Each label has its own output and reports.
+
 | Path | Contents |
 | --- | --- |
 | `chunks/` | Human-readable text, block metadata and `manifest.json` |
 | `raw_outputs/qwen/<chunk_id>/` | Original Ollama response body for each attempt and separate error details |
-| `extracted/` | Validated chunk JSON with evidence coordinates and raw-response checksums |
-| `merged/` | `case_merged.json`, `entity_registry.json` and `id_mapping.json` |
-| `validated/` | `case_final.json` when validation passes and `validation_report.json` |
+| `extracted/` | Validated chunk JSON with expanded evidence and raw-response checksums |
+| `merged/` | `<source_stem>.json` is the final case graph in the shared format. |
+| `merged/full/` | The complete v5 graph with all evidence, aliases and attribution fields. |
+| `merged/entity_registry.json` and `merged/id_mapping.json` | Trace how chunk records were merged. |
+| `reports/export_report.json` | Record counts, final ID mappings, evidence offsets and label warnings. |
+| `reference/case_reference.json` | Manually supplied independent extraction of the same judgment |
+| `reports/reference_comparison.json` | Agreement scores and differences from running `compare_case.py` separately |
+| `reports/coverage/` | Passages reviewed and new fact IDs, by chunk |
+| `reports/invocations/` | Timing and status for each invocation |
 | `review/` | Possible duplicate entities and facts, and proposed cross-chunk fact relationships |
 | `reports/` | Stage status and settings, source, model, schema and prompt fingerprints |
 
-Rerunning with the same settings reuses checked chunk files and successful chunk
-responses. Original model replies are saved separately for every attempt. Failed
-chunks stop the run before merging. To change the input text, chunking or model
-settings once their outputs exist, point `CASE_OUTPUT_ROOT` at another directory
-or archive the current case folder first. If a process was forcibly terminated,
+After adding the reference, run `python pipeline/graph_extraction/compare_case.py`
+with the version directory containing `merged/` and `reference/`.
+The [reference format and scoring rules](../../docs/graph_extraction/extraction_pipeline.md#independent-validation-after-extraction)
+describe how to interpret the scores and inspect disagreements.
+
+Rerunning the same version with the same settings reuses accepted chunk files.
+Python supplies passage IDs with the first extraction request and expands the
+IDs into exact source records. A focused follow-up reviews selected passages
+for missed conditional reasoning, evidentiary limits, exceptions and orders.
+When `RUN_VERSION = "v3"`, fact-producing requests also use the attribution
+and polarity checks. v5 uses focused labeling instructions, extracts the
+specific relationship vocabulary, and logs semantic warnings for review.
+The final projection retains the same number of records in each graph array.
+If a whole-graph reply hits its output
+limit or fails an enabled check or evidence lookup, the
+runner requests entities, facts, and then relationships
+and citations in three passes over the same complete chunk. Python assigns
+passage IDs to exact source text. Accepted passes are saved in
+`extracted/recovery/` and reused on resume. A truncated pass can retry once
+using the remaining context budget, allowing room for the retry instruction.
+If a process was forcibly terminated,
 remove its empty `.running` directory after checking the process has stopped.
 
 ## Graph rules

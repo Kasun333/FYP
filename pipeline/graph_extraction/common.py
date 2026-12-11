@@ -46,6 +46,13 @@ def write_json(path: Path, value: object) -> None:
     write_bytes(path, (json.dumps(value, indent=2, ensure_ascii=False) + "\n").encode("utf-8"))
 
 
+def merged_graph_path(case_dir: Path, case_id: str, source_file: str | None = None) -> Path:
+    stem = Path(source_file).stem if source_file else case_id
+    if stem.casefold() in {"entity_registry", "id_mapping"}:
+        stem = case_id
+    return case_dir / "merged" / f"{stem}.json"
+
+
 def read_manifest() -> list[dict]:
     with MANIFEST_PATH.open(encoding="utf-8-sig", newline="") as stream:
         return list(csv.DictReader(stream))
@@ -107,8 +114,10 @@ def load_case(path: Path, rows: list[dict]) -> Case:
 
 
 @contextmanager
-def case_workspace(root: Path, case_id: str):
-    case_dir = root / case_id
+def case_workspace(root: Path, case_id: str, *, version: str):
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,63}", version):
+        raise ValueError("RUN_VERSION must contain letters, digits, underscores or hyphens.")
+    case_dir = root / "runs" / version / case_id
     case_dir.mkdir(parents=True, exist_ok=True)
     lock = case_dir / ".running"
     try:
@@ -116,7 +125,7 @@ def case_workspace(root: Path, case_id: str):
     except FileExistsError as exc:
         raise ValueError(f"Case is locked: {lock}. Remove it only if the previous run has stopped.") from exc
     try:
-        for name in ("chunks", "raw_outputs/qwen", "extracted", "merged", "validated", "review", "reports"):
+        for name in ("chunks", "raw_outputs/qwen", "extracted", "merged", "reference", "review", "reports"):
             (case_dir / name).mkdir(parents=True, exist_ok=True)
         yield case_dir
     finally:

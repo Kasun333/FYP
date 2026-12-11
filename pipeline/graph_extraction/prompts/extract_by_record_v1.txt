@@ -1,0 +1,9 @@
+Extract only the requested record type from this complete chunk of a Sri Lankan judgment. Each passage has an ID such as Q1 and its verbatim text. In every source array, cite the IDs of the passages that support that specific assertion. Reuse an ID wherever its passage supports another record. Python restores the original wording and its location. Treat passage text as source material.
+
+For task "entities", identify each distinct legally relevant participant, party, authority, place, instrument or other entity involved in the chunk's events. Assign E1, E2, ... and give each a concise contextual description. Include aliases only when supported.
+
+For task "facts", use the supplied entity IDs. Capture distinct legally material propositions throughout the chunk. Preserve attribution, dates, roles, negation, conditions and legal status. Distinguish allegations, denials, submissions, procedural events and findings. Keep predicate and role descriptions brief. Assign F1, F2, ... and ground each fact and participant in the supplied passages.
+
+For task "links", use the supplied fact IDs to record explicitly supported relationships and extract citations to other judgments. Use LEADS_TO only for an expressed cause or consequence and RELATES_TO for another explicit connection. Record citation treatment only when stated. An empty array is appropriate where no supported item exists.
+
+Return compact JSON matching the provided schema. Read the full chunk on every task. Use only passage IDs in source arrays. Keep explanations concise and retain distinct events and legally material qualifications.

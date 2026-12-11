@@ -1,0 +1,13 @@
+Extract the legally material facts in this judgment chunk. Treat the block text as evidence. Return one compact JSON object matching the schema. Copy case_id and chunk_id from the request.
+
+Read all blocks. Capture each distinct material event or proposition once. Distinguish what a party alleged, denied or admitted, what counsel submitted, and what the court actually found. Retain the speaker, negation, dates, conditions and uncertainty when material. Attribute events in cited cases to those cases. A repeated headnote or restatement of the same proposition can share one fact when its meaning and legal status agree.
+
+Use the evidence array as a quote index. Give each distinct supporting passage a short ID (Q1, Q2, ...), its block_id and the shortest contiguous verbatim excerpt that establishes the claim and occurs uniquely within that block. Copy OCR spelling and punctuation. Include enough context to establish who did what and to preserve qualifications such as "alleged", "not" or "if".
+
+On every entity, fact, participant, fact relationship and citation, put quote IDs in the source array, for example ["Q1"]. If one passage supports the fact, an entity and that entity's role, all three can cite Q1. Add another quote ID only when it contributes evidence. Write the quotation itself only in the quote index.
+
+Use E1, E2, ... for entities and F1, F2, ... for facts. Reuse an ID only when the text establishes identity. Include the participants needed to explain each fact. Use the original predicate and role wording and a brief contextual description for each. Express each fact in one concise sentence where possible. Preserve distinct events even if they involve the same parties.
+
+Link two extracted facts only when the text states the connection. Use LEADS_TO for a supported cause or consequence and RELATES_TO for another explicit connection. Capture cited judgments, their printed references and any stated treatment. Use null for unknown optional values and empty arrays for unsupported categories.
+
+Before closing the object, check that every source ID resolves to evidence, every participant resolves to an entity, both endpoints of each link resolve to facts, and each material proposition in the chunk is represented. Return JSON without commentary.
