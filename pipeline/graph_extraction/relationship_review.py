@@ -16,6 +16,25 @@ PART_WHOLE_CLAIM = re.compile(
     r"\b(?P<subject>\w+)\s+(?:forms?|formed|constitutes?|constituted|is|was)\s+"
     r"(?P<negative>not\s+)?part of (?:the\s+)?(?P<whole>\w+)\b", re.I,
 )
+CHUNK_FACT_ID = re.compile(r"(?<![\w:-])F[-_]?\d+(?![\w:-])")
+SCOPED_FACT_ID = re.compile(r"(?<![\w:-])SLLR-[A-Z0-9-]+:F-[0-9a-f]{20}(?![\w:-])")
+
+
+def scope_description_ids(description: str, chunk_facts: dict[str, str]) -> tuple[str, list[str]]:
+    unresolved = []
+
+    def replace(match: re.Match) -> str:
+        local_id = match[0]
+        if local_id in chunk_facts:
+            return chunk_facts[local_id]
+        unresolved.append(local_id)
+        return "unresolved fact"
+
+    return CHUNK_FACT_ID.sub(replace, description), list(dict.fromkeys(unresolved))
+
+
+def final_description_ids(description: str, final_facts: dict[str, str]) -> str:
+    return SCOPED_FACT_ID.sub(lambda match: final_facts.get(match[0], "unresolved fact"), description)
 
 
 def terms(text: str) -> set[str]:

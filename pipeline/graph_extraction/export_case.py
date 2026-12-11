@@ -15,6 +15,7 @@ if not __package__:
 from .common import CASE_ID_FORMAT, case_workspace, digest, load_case, merged_graph_path, read_json, read_manifest, write_json
 from .fact_labels import COURT_STATEMENT, NEGATIVE_WORDING, PARTY_STATEMENT, fact_label_issues
 from .merge import normalized
+from .relationship_review import final_description_ids
 from .schema import (
     EXPORT_ENTITY_TYPES as ENTITY_TYPES,
     EXPORT_FACT_TYPES as FACT_TYPES,
@@ -131,7 +132,8 @@ def project_fact(record: dict, identifier: str, entity_ids: dict, quote: dict, l
     }
 
 
-def write_final_graph(graph: dict, final_path: Path, full_path: Path, report_path: Path) -> None:
+def write_final_graph(graph: dict, final_path: Path, full_path: Path, report_path: Path, *,
+                      remap_description_ids: bool = False) -> None:
     """Write all merged records in the shared format with a mapping to their full evidence."""
     issues = schema_issues(graph, TARGET_GROUNDED_SCHEMA) or validate_references(graph)
     if issues:
@@ -146,7 +148,9 @@ def write_final_graph(graph: dict, final_path: Path, full_path: Path, report_pat
         "facts": [],
         "fact_relationships": [
             {"source_fact_id": fact_ids[row["source_fact_id"]], "target_fact_id": fact_ids[row["target_fact_id"]],
-             "raw_relationship": row["raw_relationship"], "description": row["description"],
+             "raw_relationship": row["raw_relationship"],
+             "description": final_description_ids(row["description"], fact_ids)
+             if remap_description_ids else row["description"],
              "evidence_text": row["source"][0]["evidence_text"]}
             for row in graph["fact_relationships"]
         ],

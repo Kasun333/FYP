@@ -15,6 +15,7 @@ from uuid import uuid4
 from .chunking import SENTENCE_GAP
 from .common import Case, digest, fingerprint, read_json, write_json
 from .fact_labels import fact_label_issues
+from .qualifications import preserve_unproved_conditions
 from .schema import QUOTE_ID, SCHEMA_VERSION, array, choice, citation, entity, fact, graph_fields, obj, relationship, schema_issues
 from .validate import EvidenceLocationError, evidence_records, ground_quote, validate_references
 
@@ -104,10 +105,13 @@ class OllamaSettings:
     target_labels: bool = False
     review_relationships: bool = False
     refine_relationships: bool = False
+    preserve_qualifications: bool = False
 
     @property
     def extraction_revision(self) -> int | None:
         if self.target_labels:
+            if self.preserve_qualifications:
+                return 8
             if self.refine_relationships:
                 return 7
             return 6 if self.review_relationships else 5
@@ -563,6 +567,8 @@ def extract_chunks(client: Ollama, case: Case, manifest: dict, all_blocks: dict)
             base = read_json(base_path)
             sources = base.get("raw_responses", [base])
         summary, coverage_sources = review_coverage(client, identity, indexed, quotes, graph, coverage_prompt)
+        if client.settings.preserve_qualifications:
+            summary["grounded_qualifications"] = preserve_unproved_conditions(graph, quotes)
         write_json(coverage_dir / path.name, summary)
         results.append(save_cached(path, input_sha256, {
             "result": graph,

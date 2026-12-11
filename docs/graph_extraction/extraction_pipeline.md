@@ -210,7 +210,7 @@ dataset/fundamental_rights/graph_extraction/runs/<version>/<case_id>/
 
 Set `RUN_VERSION` in `run_case.py`. The baseline is archived as `v1` and the
 original passage-first run as `v2`. Select `v3` to use the strict attribution
-and polarity checks. The default `v7` run uses the v5 final format and writes it
+and polarity checks. The default `v8` run uses the v5 final format and writes it
 automatically. Keep the version to resume
 or use a new label for a fresh run or changed settings. Each version keeps its
 own JSON, raw replies, and reports outside the old top-level case folder.
@@ -252,6 +252,18 @@ disposition are the referenced facts. It reclassifies an explicit sequence as
 as `CONTRADICTS` when the specific evidence supports that label. The review
 file preserves original endpoints and labels and flags uncertain causal
 claims. Every merged edge and its original evidence remain available.
+
+v8 retains those rules and checks qualifying passages after the coverage
+request. When a single court passage states a condition that might have
+changed the outcome and records that no evidence established it, the full
+passage is kept. An incomplete endorsement fact citing only that passage
+can be repaired in place. Otherwise the passage is recorded as a separate
+fact. The coverage report records the original wording of a repaired fact.
+
+The merge resolves fact IDs in relationship descriptions using the IDs from
+the originating chunk. The final JSON displays the same IDs in descriptions
+and endpoint fields. The relationship review records original descriptions
+and unresolved IDs.
 
 An invalid ID in a whole-chunk response triggers the three smaller
 fallback requests immediately. Those requests constrain references to the

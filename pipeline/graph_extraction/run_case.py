@@ -23,7 +23,7 @@ from .merge import merge_case
 CASE_PATH = Path("dataset/fundamental_rights/text_clean/SLLR-1978-V1-009.txt")
 STOP_AFTER = "merge"  # "chunks", "extract" or "merge"
 CASE_OUTPUT_ROOT = OUTPUT_ROOT
-RUN_VERSION = "v7"  # Reuse this label to resume. Pick a new label for a fresh extraction.
+RUN_VERSION = "v8"  # Reuse this label to resume. Pick a new label for a fresh extraction.
 
 CHUNK_TOKENS = 1250
 OVERLAP_TOKENS = 200
@@ -33,6 +33,7 @@ OLLAMA = OllamaSettings(
     target_labels=(RUN_VERSION not in {"v1", "v2", "v3", "v4"}),
     review_relationships=(RUN_VERSION not in {"v1", "v2", "v3", "v4", "v5"}),
     refine_relationships=(RUN_VERSION not in {"v1", "v2", "v3", "v4", "v5", "v6"}),
+    preserve_qualifications=(RUN_VERSION not in {"v1", "v2", "v3", "v4", "v5", "v6", "v7"}),
 )
 VERIFY_CROSS_CHUNK_LINKS = False
 
@@ -58,7 +59,7 @@ def run_case() -> None:
     if STOP_AFTER not in {"chunks", "extract", "merge"}:
         raise ValueError(f"Unrecognized STOP_AFTER: {STOP_AFTER}")
     if RUN_VERSION == "v4":
-        raise ValueError("v4 is reserved for the offline export. Use v7 or a fresh run label.")
+        raise ValueError("v4 is reserved for the offline export. Use v8 or a fresh run label.")
     rows = read_manifest()
     case = load_case(CASE_PATH, rows)
     with case_workspace(CASE_OUTPUT_ROOT, case.case_id, version=RUN_VERSION) as case_dir:
@@ -111,6 +112,9 @@ def run_case() -> None:
                         config["review_relationships"] = True
                     if OLLAMA.refine_relationships:
                         config["evidence_based_links"] = True
+                    remap_ids = OLLAMA.extraction_revision == 8
+                    if remap_ids:
+                        config["remap_description_ids"] = True
                     if merge_config.exists() and read_json(merge_config) != config:
                         raise ValueError("Merge settings changed. Set a new RUN_VERSION for this case.")
                     write_json(merge_config, config)
@@ -123,10 +127,13 @@ def run_case() -> None:
                     graph, _ = merge_case(
                         case, extractions, blocks, rows, case_dir, verifier,
                         graph_path=full_path, refine_links=OLLAMA.review_relationships,
-                        evidence_based_links=OLLAMA.refine_relationships,
+                        evidence_based_links=OLLAMA.refine_relationships, remap_description_ids=remap_ids,
                     )
                     if full_path is not None:
-                        write_final_graph(graph, final_path, full_path, case_dir / "reports" / "export_report.json")
+                        write_final_graph(
+                            graph, final_path, full_path, case_dir / "reports" / "export_report.json",
+                            remap_description_ids=remap_ids,
+                        )
                         report["merged_graph"] = final_path.relative_to(case_dir).as_posix()
                         report["full_graph"] = full_path.relative_to(case_dir).as_posix()
                 report["last_completed_stage"] = stage

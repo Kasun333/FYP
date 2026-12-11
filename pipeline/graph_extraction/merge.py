@@ -10,7 +10,7 @@ from pathlib import Path
 
 from .common import Case, fingerprint, merged_graph_path, write_json
 from .extract import LINK_PROMPT, Ollama, model_blocks, read_cached, read_fact_prompt, save_cached
-from .relationship_review import review_relationships
+from .relationship_review import review_relationships, scope_description_ids
 from .schema import LINK_SCHEMA, TARGET_LINK_SCHEMA
 from .validate import ground_quote
 
@@ -187,15 +187,24 @@ def merge_facts(case: Case, chunks: list[dict], mapping: dict) -> tuple[dict, di
     return facts, chunks_for_fact, [{"fact_ids": list(pair)} for pair in sorted(review_pairs)]
 
 
-def add_relationship(links: dict, relation: dict) -> None:
+def add_relationship(links: dict, relation: dict, *, description_facts: dict | None = None) -> dict | None:
     key = (
         relation["source_fact_id"], relation["target_fact_id"], relation["canonical_relationship"],
         normalized(relation["raw_relationship"]), normalized(relation["description"]),
     )
     if key in links:
         combine_sources(links[key], relation)
-    else:
-        links[key] = {**relation, "source": list(relation["source"])}
+        return None
+
+    links[key] = {**relation, "source": list(relation["source"])}
+    if description_facts is not None:
+        original = relation["description"]
+        scoped, unresolved = scope_description_ids(original, description_facts)
+        if scoped != original:
+            links[key]["description"] = scoped
+            return {"position": len(links), "original_description": original,
+                    "merged_description": scoped, "unresolved_chunk_fact_ids": unresolved}
+    return None
 
 
 def merge_citations(chunks: list[dict], case: Case, rows: list[dict]) -> list[dict]:
@@ -300,7 +309,7 @@ def verify_cross_chunk_links(
 def merge_case(
     case: Case, chunks: list[dict], chunk_blocks: dict, rows: list[dict], case_dir: Path,
     verifier: Ollama | None = None, *, graph_path: Path | None = None, refine_links: bool = False,
-    evidence_based_links: bool = False,
+    evidence_based_links: bool = False, remap_description_ids: bool = False,
 ) -> tuple[dict, dict]:
     if [(chunk["case_id"], chunk["chunk_id"]) for chunk in chunks] != [
         (case.case_id, chunk_id) for chunk_id in chunk_blocks
@@ -310,20 +319,26 @@ def merge_case(
     entities, mentions, entity_review = merge_entities(case, chunks, mapping)
     facts, chunks_for_fact, fact_review = merge_facts(case, chunks, mapping)
     relationships = {}
+    description_id_changes = []
     for chunk in chunks:
         chunk_id = chunk["chunk_id"]
+        chunk_facts = mapping[chunk_id]["facts"]
         for link in chunk["fact_relationships"]:
-            add_relationship(relationships, {
+            change = add_relationship(relationships, {
                 **link,
-                **{key: mapping[chunk_id]["facts"][link[key]] for key in ("source_fact_id", "target_fact_id")},
-            })
+                **{key: chunk_facts[link[key]] for key in ("source_fact_id", "target_fact_id")},
+            }, description_facts=chunk_facts if remap_description_ids else None)
+            if change:
+                description_id_changes.append({"chunk_id": chunk_id, **change})
     groups = cross_chunk_candidates(facts, chunks_for_fact, chunk_blocks, relationships)
     for group in groups:
         group["status"] = "needs_review"
         if verifier is not None:
             accepted = verify_cross_chunk_links(verifier, case, facts, chunk_blocks, group)
             for link in accepted:
-                add_relationship(relationships, link)
+                change = add_relationship(relationships, link, description_facts={} if remap_description_ids else None)
+                if change:
+                    description_id_changes.append(change)
             group["status"] = "model_checked"
             group["accepted_relationships"] = accepted
     review = {
@@ -345,10 +360,13 @@ def merge_case(
         relationship_review = review_relationships(
             graph["facts"], graph["fact_relationships"], evidence_based=evidence_based_links,
         )
-        write_json(case_dir / "review" / "relationship_review.json", {
+        report = {
             "case_id": case.case_id, "relationships_reviewed": len(graph["fact_relationships"]),
             "entries": relationship_review,
-        })
+        }
+        if remap_description_ids:
+            report["description_id_changes"] = description_id_changes
+        write_json(case_dir / "review" / "relationship_review.json", report)
     write_json(case_dir / "merged" / "entity_registry.json", {
         "case_id": case.case_id,
         "entities": [{"entity_id": key, "mentions": values} for key, values in mentions.items()],
