@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 # Local PostgreSQL cluster, downloaded binaries and credentials.
 legislation/.local/
+/databases/*/*.dump
 # Local import staging duplicates canonical dataset outputs; keep audit reports.
 /dataset/imports/*/text/
 /dataset/imports/*/text_clean/
