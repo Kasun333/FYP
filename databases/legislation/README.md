@@ -1,5 +1,7 @@
 # Constitution PostgreSQL database
 
+The portable backup is `databases/legislation/constitution_research.dump`. This folder also contains the [SQL query examples](constitution_queries.sql). The existing [versioned migrations and importer](../../legislation/src/lklegis/postgres) ship with the legislation package. See the [database directory guide](../README.md) to refresh or restore an archive.
+
 This database imports the existing Constitution collection and history engine outputs. It does not collect new legislation or connect to the HTML explorer. Inland Revenue legislation and case datasets are excluded.
 
 ## Local connection and VS Code
@@ -15,7 +17,7 @@ The workspace setup uses PostgreSQL 18.7, downloaded from EDB with its published
 | Password | Read `password` in `legislation/.local/postgresql.json` locally |
 | Schema | `constitution` |
 
-In your PostgreSQL extension in VS Code, add a connection with those settings, expand the database's `constitution` schema, and browse Tables or Views. Start with `amendments`, `article_versions`, and `fr_article_versions`. Open `legislation/sql/constitution_queries.sql` to run the date lookups. Keep the local credential file private; `.local/` is excluded from Git and the setup restricts its credential file to the Windows user.
+In your PostgreSQL extension in VS Code, add a connection with those settings, expand the database's `constitution` schema, and browse Tables or Views. Start with `amendments`, `article_versions`, and `fr_article_versions`. Open `databases/legislation/constitution_queries.sql` to run the date lookups. Keep the local credential file private; `.local/` is excluded from Git and the setup restricts its credential file to the Windows user.
 
 Run these commands from the FYP workspace root:
 

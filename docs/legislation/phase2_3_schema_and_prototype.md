@@ -9,7 +9,7 @@ the HTML explorer. The schema preserves source bytes and evidence, separate cert
 and effective dates, amendment instructions, snapshot cutoffs, historical article versions,
 parsed subarticles, transitional conditions and quality audits. Imports are atomic and
 retain prior dataset revisions. SQL range constraints prevent overlapping article intervals.
-See [Constitution PostgreSQL setup and schema](constitution_postgresql.md) for connection
+See [Constitution PostgreSQL setup and schema](../../databases/legislation/README.md) for connection
 details, incident-date queries and coverage limitations. Earlier design proposals below
 should be read alongside this implemented extension.
 
