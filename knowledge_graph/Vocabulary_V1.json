@@ -1,0 +1,65 @@
+
+{
+  "fact_types": [
+    "ACTION",
+    "EVENT",
+    "STATE",
+    "LEGAL_ACTION",
+    "PROCEDURAL_EVENT",
+    "DECISION",
+    "CONTENTION",
+    "OTHER"
+  ],
+
+  "entity_types": [
+    "PERSON",
+    "ORGANIZATION",
+    "GOVERNMENT_BODY",
+    "COURT",
+    "LOCATION",
+    "STATUTE",
+    "LEGAL_INSTRUMENT",
+    "LEGAL_PROVISION",
+    "OBJECT",
+    "GROUP",
+    "OTHER"
+  ],
+
+  "fact_relationship_types": [
+    "SUPPORTS",
+    "PRECEDES",
+    "LEADS_TO",
+    "RESULTS_IN",
+    "CAUSES",
+    "DEPENDS_ON",
+    "CONTRADICTS",
+    "CONTRADICTED_BY",
+    "OTHER"
+  ],
+
+  "citation_treatments": [
+    "FOLLOWED",
+    "REFERRED_TO",
+    "DISTINGUISHED",
+    "RELIED_ON",
+    "APPROVED",
+    "CRITICISED",
+    "DEPARTED_FROM",
+    "OTHER"
+  ],
+
+  "source_types": [
+    "PETITIONER_ALLEGATION",
+    "RESPONDENT_ARGUMENT",
+    "COURT_FINDING",
+    "NEUTRAL"
+  ],
+
+  "legal_statuses": [
+    "ESTABLISHED",
+    "ALLEGED",
+    "ARGUED",
+    "HELD",
+    "ORDERED"
+  ]
+}

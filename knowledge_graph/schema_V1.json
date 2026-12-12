@@ -1,0 +1,80 @@
+
+{
+  "case_id": "SLLR-1978-V1-014",
+  "case_title": "Example judgment title",
+
+  "case_metadata": {
+    "court": "Supreme Court of Sri Lanka",
+    "judgment_date": "YYYY-MM-DD",
+    "case_number": null
+  },
+
+  "entities": [
+    {
+      "entity_id": "E1",
+      "name": "Example Authority",
+      "raw_entity_type": "Statutory Authority",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "Description of the entity based on the judgment."
+    }
+  ],
+
+  "facts": [
+    {
+      "fact_id": "F1",
+
+      "fact_type": "CONTENTION",
+
+      "description": "The petitioner challenged the authority's decision.",
+
+      "source_type": "PETITIONER_ALLEGATION",
+
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "Exact supporting text from the judgment."
+      },
+
+      "predicate": {
+        "raw_predicate": "CHALLENGED",
+        "description": "The petitioner legally contested the authority's decision."
+      },
+
+      "legal_status": "ALLEGED",
+
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "Petitioner",
+          "role_description": "The person who initiated the legal challenge."
+        }
+      ]
+    }
+  ],
+
+  "fact_relationships": [
+    {
+      "source_fact_id": "F1",
+      "target_fact_id": "F2",
+
+      "raw_relationship": "RESULTED_IN",
+
+      "relationship_type": "RESULTS_IN",
+
+      "description": "The first fact is stated to have resulted in the second fact.",
+
+      "evidence_text": "Supporting text from the judgment."
+    }
+  ],
+
+  "citations": [
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Example cited judgment",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "The passage explaining how the cited case was treated."
+    }
+  ]
+}
+
+
