@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-12-10T16:43:33.148418+00:00",
+  "cases": 344,
+  "case_article_rows": 1245,
+  "cases_with_article_candidates": 342,
+  "incident_date_status_counts": {
+    "MULTIPLE_YEARS_REQUIRES_REVIEW": 91,
+    "NOT_IDENTIFIED": 121,
+    "CANDIDATE_REQUIRES_REVIEW": 131,
+    "SOURCE_PASSAGE_CHECKED": 1
+  },
+  "article_presence_counts": {
+    "YES": 1245
+  },
+  "subarticle_presence_counts": {
+    "YES": 775,
+    "NOT_REQUESTED": 442,
+    "NO": 28
+  },
+  "strict_status_counts": {
+    "DATE_NOT_RESOLVED": 766,
+    "HISTORICAL_COVERAGE_GAP": 385,
+    "IN_FORCE": 71,
+    "SUB_PROVISION_NOT_FOUND": 3,
+    "HISTORICAL_COVERAGE_GAP | IN_FORCE": 20
+  },
+  "research_status_counts": {
+    "DATE_NOT_RESOLVED": 766,
+    "PROVISIONAL_REFERENCE_TEXT": 373,
+    "SUB_PROVISION_NOT_FOUND": 13,
+    "REFERENCE_TEXT_WITH_SUMMARIES": 2,
+    "IN_FORCE": 71,
+    "IN_FORCE | PROVISIONAL_REFERENCE_TEXT": 19,
+    "IN_FORCE | REFERENCE_TEXT_WITH_SUMMARIES": 1
+  },
+  "database_revision": "48f868114483ddf9bc54ecc59165077fdc2ad8933c69e1f41c2292e30f2f5863",
+  "coverage_checked_on": "2026-12-08",
+  "input_sha256": {
+    "dataset\\fundamental_rights\\cases_clean.jsonl": "f42e60a942ee9579f88f20ae955f1a37691768aa94b25f70cd14f73e953532ee",
+    "dataset\\fundamental_rights\\manifest.csv": "d2e4b1e4c76107c03701753677f41452a014094af859c90b2fdbf234bba4b416",
+    "pipeline\\analysis\\fr_case_incident_overrides.csv": "f65e56950254a2aa39e02b00c9de212bf3ce09ebb48154376c9e7888b5b62dd9",
+    "pipeline\\analysis\\fr_case_articles.py": "26ef49c07c0a5bd6118da04c5373259bd2a140efb3aeab95a4bd1cb6f7357cc9"
+  },
+  "scope": "FR claim/decision candidates, including headnote primary issues; general discussion citations excluded.",
+  "limitations": [
+    "Machine extraction is not a verified list of legally applied articles.",
+    "Report years and header/hearing dates are not used as incident dates.",
+    "Unresolved incident years are left blank; candidate years and passages are retained for review.",
+    "Database presence does not establish date-specific applicability. Summary text is not verbatim legal wording.",
+    "A whole-year check considers all stored article-version and early-certification boundaries; it is not an assumed January incident date."
+  ]
+}

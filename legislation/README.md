@@ -247,8 +247,8 @@ retained, intervals cannot overlap, and dates before the earliest usable snapsho
 a historical coverage gap. Database `valid_until` dates are **exclusive**, unlike the JSON
 export's inclusive `valid_to`.
 
-See [setup, VS Code browsing, schema and limitations](../docs/legislation/constitution_postgresql.md)
-and [ready-to-run SQL queries](sql/constitution_queries.sql).
+See [setup, VS Code browsing, schema and limitations](../databases/legislation/README.md)
+and [ready-to-run SQL queries](../databases/legislation/constitution_queries.sql).
 
 The supplied Amendments 1–16 also form an early research chain. Use
 `constitution.article_research_at('109', DATE '1998-01-01')` or CLI `at 109 1998-01-01 --research`

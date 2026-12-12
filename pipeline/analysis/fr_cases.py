@@ -22,8 +22,10 @@ with tier 'not_fr_mention' so they can be reviewed.
 from __future__ import annotations
 
 import json
+import csv
 import re
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 import pandas as pd
@@ -61,6 +63,60 @@ RE_NOT_APPLICATION = re.compile(
     r"APPEAL|SPECIAL\s+LEAVE|SPL\.?\s*L\.?\s*A|\bL\.?\s?A\.?\b|LEAVE\s+TO\s+APPEAL|REFERENCE|REF\b|RULE\b"
     r"|ELECTION|DETERMINATION|BILL|CONTEMPT|HABEAS", re.I)
 
+# Modern standalone judgments have long party/address lists, not report catchwords.
+RE_MODERN_FR = re.compile(
+    r"^\s*(?:(?:Application|Case)\s+No\.?\s*[:.]?\s*)?"
+    r"(?:S\.?\s*C\.?\s*[/ .-]*[\[(]?\s*F\.?\s*/?\s*R\.?\s*A?\s*[\])]?"
+    r"|F\.?\s*/?\s*R\.?)\s*[/ .:-]*(?:(?:Applications?|Case)\.?\s*)?(?:Nos?\.?\s*[:.]?\s*)?(?:REF\s*)?"
+    r"[(/ .:-]*\d+[A-Z]?\s*[/.-]\s*\d{2,4}\b"
+    r"|^\s*S\.?\s*C\.?\s+Application\s+No\.?\s*\d+/\d{2,4}\s*\(F\.?\s*R\.?\)", re.I | re.M)
+RE_MODERN_OTHER = re.compile(
+    r"^\s*S\.?\s*C\.?\s*[/ .-]*(?:\(\s*)?"
+    r"(?:Appeal|H\.?\s*C\.?|CHC|SPL|Special\s+Leave|L\.?\s*A\.?|Rule|SD|TAB)\b", re.I | re.M)
+RE_MODERN_APPLICATION = re.compile(
+    r"(?:In\s+the\s+matter\s+of\s+an?\s+)?Application\s+(?:under\b|in\s+terms\b).{0,350}?"
+    r"Articles?\s*(?:17\s*(?:\([^)]*\))?\s*(?:and|&|,)\s*)?126\b", re.I | re.S)
+RE_MODERN_BODY_APPLICATION = re.compile(
+    r"\bThis\s+is\s+an?\s+Application\s+filed\s+under\s+Article\s*126\b", re.I)
+
+
+@lru_cache(maxsize=1)
+def classification_overrides():
+    path = Path(__file__).with_name("fr_classification_overrides.csv")
+    if not path.exists():
+        return {}
+    with path.open(encoding="utf-8", newline="") as handle:
+        return {r["case_id"]: r for r in csv.DictReader(handle)}
+
+
+def classify_modern(rec: dict) -> dict | None:
+    front = rec.get("classification_header", rec["text"][:12000])
+    front = front.replace("\u019f", "ti").replace("\u01a9", "tt")
+    # Stop before the judgment body so a cited precedent cannot supply its docket.
+    front = re.split(r"^\s*BEFORE\s*:", front,
+                     maxsplit=1, flags=re.I | re.M)[0]
+    match = RE_MODERN_FR.search(front)
+    other = RE_MODERN_OTHER.search(front)
+    application = RE_MODERN_APPLICATION.search(front)
+    override = classification_overrides().get(rec["case_id"])
+    if override:
+        evidence = override["evidence"]
+        if re.sub(r"\s+", " ", evidence).strip() not in re.sub(r"\s+", " ", rec["text"]):
+            raise ValueError(f"Classification override evidence missing: {rec['case_id']}")
+        tier = override["tier"]
+    elif match and (not other or application):
+        tier, evidence = "1 fr_case_number", match.group().strip()
+    elif (match := application or (RE_MODERN_BODY_APPLICATION.search(rec["text"][:12000]) if not other else None)):
+        tier, evidence = "2 article_126", match.group().strip()
+    elif RE_FR_WORDS.search(front) or re.search(r"Article[s]?\s+126\b", front, re.I):
+        tier, evidence = "not_fr_mention", "FR wording without an identified FR proceeding in the title pages"
+    else:
+        return None
+    return dict(case_id=rec["case_id"], year=int(rec["case_id"][5:9]), case_name=rec["case_name"],
+                court_guess=rec["court_guess"], tier=tier,
+                sc_number=match.group().strip()[:80] if match else "",
+                evidence=re.sub(r"\s+", " ", evidence).strip())
+
 
 def header_parts(text: str) -> tuple[list[str], str]:
     """Short title-block lines at the top, and the first long paragraph (the catchwords)."""
@@ -72,6 +128,8 @@ def header_parts(text: str) -> tuple[list[str], str]:
 
 
 def classify(rec: dict) -> dict | None:
+    if rec.get("layout") == "court_judgment":
+        return classify_modern(rec)
     text = rec["text"]
     header, catch = header_parts(text)
     head_txt = " | ".join(header)

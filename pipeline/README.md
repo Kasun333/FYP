@@ -119,7 +119,150 @@ classifications, with their evidence retained in the export manifest.
 All sources are checked before copying, and every copy is verified by SHA-256.
 Source files remain in place. The script refuses to overwrite an existing export.
 
+### FR claim/decision articles and Constitution coverage
+
+From the project root, with the local Constitution PostgreSQL server running:
+
+```powershell
+.\legislation\.venv\Scripts\python.exe pipeline/analysis/fr_case_articles.py
+```
+
+This reads the existing FR export and queries the active Constitution revision in
+a read-only, repeatable-read transaction. It writes the following files under
+`dataset/fundamental_rights/article_coverage/`:
+
+- `fr_case_articles.csv`: one row per case/article/subarticle candidate, with
+  claim/decision evidence, incident year/date, database presence, strict historical
+  lookup status, research lookup status, confidence and database caveats.
+- `fr_case_incident_years.csv`: one row for every selected case, including cases
+  with no primary article identified; article lists and coverage counts are included.
+- `fr_case_article_evidence.jsonl`: all extracted evidence, source offsets and PDF
+  pages, date candidates and individual date-specific database results.
+- `summary.json`: counts, source hashes and the database revision used.
+
+These are **candidates for review, not a legally verified applied-article dataset**.
+Extraction selects headnote issues/findings and explicit claim/decision language;
+general discussion, identifiable precedent quotations and foreign constitutional
+references are filtered out. OCR and incomplete case boundaries can still cause
+omissions or false matches. Normalizations retain their original citation evidence.
+
+The report year is never used as the incident year. A single inferred incident year
+is marked `CANDIDATE_REQUIRES_REVIEW`; conflicting years or missing evidence leave
+the incident year blank. Evidence-checked dates can be recorded in
+`analysis/fr_case_incident_overrides.csv`; the script rejects an override whose
+supporting phrase is absent from the case. The supplied Janapriya override records
+the challenged ministerial direction of 27 July 1992, separate from report year 2003.
+
+Database presence means the provision exists in the imported dataset, not that its
+text is established for the incident date. Subarticle presence is checked separately.
+For year-only dates, the lookup checks both ends of the year and all stored version
+start/end and early certification boundaries. Mixed statuses stay visible. Research
+reference text and appended summaries remain distinct from strict historical text;
+source caveats and confidence are retained. An unverified incident date also makes
+its associated coverage result conditional.
+
+Rerunning replaces only these generated reports. It does not import cases or change
+the Constitution database. `--output <directory>` selects a different report folder.
+Local connection settings are loaded by the existing PostgreSQL connector and are
+never included in the reports.
+
+Extraction and temporal-check regression tests:
+
+```powershell
+.\legislation\.venv\Scripts\python.exe -m unittest discover -s pipeline/tests -v
+```
+
+## Non-Constitution references in FR cases
+
+From the project root:
+
+```powershell
+.\legislation\.venv\Scripts\python.exe pipeline/analysis/fr_other_laws.py
+```
+
+This reads all records in the existing FR selection and writes
+`dataset/fundamental_rights/other_laws/`:
+
+- `other_laws_inventory.csv`: recognized title groups ranked by distinct cases
+  mentioning them, with case IDs and example passages.
+- `other_law_mentions.csv`: every recognized occurrence, its original wording,
+  text offsets, PDF/printed page, and context flags.
+- `case_other_laws.csv`: all selected cases, including zero-match cases.
+- `unresolved_law_references.csv`: additional title-shaped and numbered references
+  requiring identification and review.
+- `summary.json`: counts, source hashes and extraction limitations.
+
+These references may occur in claims, headnotes, legal discussion or quotations
+from other cases. A mention is not a finding that an instrument applied, was valid,
+or had a particular historical wording. Foreign context is flagged heuristically;
+an unflagged match does not establish jurisdiction. International instruments are
+labelled separately. Titles are detected using observed aliases; unfamiliar titles
+remain in the review file, and OCR/abbreviations may cause omissions.
+
+Title groups are not unique instrument/version identifiers. In particular,
+Emergency Regulations, Supreme Court Rules and circular families can contain
+several different instruments and years. Keep their original reference and context
+when resolving individual documents. Bare section numbers, implicit references
+and common-law doctrines are not exhaustively extracted. The report year is not
+an incident date. This command neither reads nor modifies PostgreSQL.
+
+Run its regression checks with:
+
+```powershell
+.\legislation\.venv\Scripts\python.exe -m unittest discover -s pipeline/tests -p test_fr_other_laws.py -v
+```
+
 ## Known limitations
+
+### Incremental import of the 2015-2025 standalone judgments
+
+These files are not listed in the older `LankaLawCases/cases.csv`. Use the
+incremental importer rather than rebuilding the historical manifest from that
+old index. The original PDFs and historical cleaned records are preserved.
+The batch directory must be new for `--prepare`:
+
+```powershell
+.\legislation\.venv\Scripts\python.exe pipeline/import_local_cases.py --prepare --batch dataset/imports/2015_2025_2026-12-11
+.\legislation\.venv\Scripts\python.exe pipeline/step2_extract_text.py --manifest dataset/imports/2015_2025_2026-12-11/manifest.csv --output-dir dataset/imports/2015_2025_2026-12-11 --workers 1 --tessdata "C:/Program Files/Tesseract-OCR/tessdata"
+.\legislation\.venv\Scripts\python.exe pipeline/import_local_cases.py --accept-ocr --batch dataset/imports/2015_2025_2026-12-11
+python pipeline/step3_clean_text.py --dataset-dir dataset/imports/2015_2025_2026-12-11
+# Review extraction_report.csv, source_quality.csv and cleaned cases in the batch.
+.\legislation\.venv\Scripts\python.exe pipeline/import_local_cases.py --merge --batch dataset/imports/2015_2025_2026-12-11
+.\legislation\.venv\Scripts\python.exe pipeline/analysis/fr_cases.py
+.\legislation\.venv\Scripts\python.exe pipeline/analysis/export_fr_cases.py --update
+```
+
+The import detects byte-identical and normalized-text duplicates. Each retained
+document counts once, including judgments deciding multiple joined petitions.
+The new `year` is the supplied folder year; it is not the incident year or a
+verified judgment date. Filename labels are used for `case_name` where a source
+listing is absent; unavailable source URLs are left blank.
+
+The system Python currently has the cleaner's `wordfreq` dependency; the
+legislation virtual environment does not. Use an interpreter containing pandas,
+PyMuPDF and wordfreq for cleaning. `--workers 1` also works in environments
+where Windows process-pool pipes are restricted.
+
+Two partially scanned title pages were visually reviewed and repaired with
+`repair_batch_ocr.py --batch <batch> --plan <batch>/ocr_repair_plan.json --tessdata
+"C:/Program Files/Tesseract-OCR/tessdata"` before merging. This command uses the
+existing cleaner to regenerate only affected staged records. Explicit FR
+classification exceptions live in `analysis/fr_classification_overrides.csv`;
+their quoted evidence must occur in the cleaned document or classification fails.
+
+Standalone judgments keep all pages. English OCR is attempted on image-only or
+very short text-layer pages with ink, and generated page records retain the
+original text layer and identify the OCR source. This is not multilingual OCR
+or a guarantee of perfect transcription. `source_quality.csv` records the
+initial text-layer scan; the extraction report and `ocr_recovered` field in the
+import summary describe the subsequent OCR result.
+
+The `--update` export verifies existing PDF/text hashes and refuses to remove
+existing FR cases or overwrite changed content. It retains the `article_coverage`,
+`other_laws`, and `structured_samples` directories. Those derived reports are
+separate analyses and are not automatically refreshed by a case import.
+
+### Historical extraction limitations
 
 - **Sinhala/Tamil passages** are missing from the publisher's text layer. Their pages are flagged `needs_ocr` in `pages.jsonl`.
 - **OCR errors in names and numbers** (`DEALWIS`, `2 .6 .7 1`, `t2 N.L.R.`) are not corrected, to avoid guessing.

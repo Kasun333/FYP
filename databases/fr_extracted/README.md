@@ -1,0 +1,20 @@
+# Extracted fundamental-rights judgments
+
+Connect to `fr_research` and expand **Schemas → fr → Tables** in VS Code. [queries.sql](queries.sql) includes examples for finding a case, reading its issues and holdings, and looking up cases by a cited provision.
+
+The importer reads every JSON file in `dataset/fundamental_rights/extracted`. It joins the filename's case ID to `dataset/fundamental_rights/manifest.csv` for the case name, catalogue year, source URL, and PDF and clean-text references. PDF and clean-text paths are relative to `dataset/fundamental_rights`. The extraction path is relative to the repository root. The database stores the source JSON fingerprint and the hashes recorded in the manifest.
+
+`fr.judgment` holds case-level details. Each related table links back through `case_id`. Use `ordinal` to read lists in source order. Each legal issue stays paired with its holding, and each provision links to the particular law entry that supplies its application. The extractor's dates, statute labels, citation treatments, and fact descriptions are preserved as supplied. `judgment_date` is nullable, and `judgment_date_text` retains the original string. The manifest year is separate from the judgment date. The extraction has no dedicated incident-date field.
+
+Run from the repository root with the legislation virtual environment, Psycopg 3 and Pydantic 2 installed.
+
+```powershell
+# On a fresh environment:
+.\legislation\.venv\Scripts\python.exe -m pip install -r databases/fr_extracted/requirements.txt
+
+.\legislation\.venv\Scripts\python.exe legislation/scripts/local_postgres.py start
+.\legislation\.venv\Scripts\python.exe databases/fr_extracted/manage.py import
+.\legislation\.venv\Scripts\python.exe databases/fr_extracted/manage.py verify
+```
+
+`import` creates the database and schema on first use. Later imports add new cases and replace changed cases atomically. The importer compares every stored row with the inputs before committing. Source deletions trigger a verification mismatch and roll back the import so a missing source file cannot silently erase a stored judgment. `verify` performs the comparison without changing the data. The portable backup is `databases/fr_extracted/fr_research.dump`.

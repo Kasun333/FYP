@@ -1,0 +1,51 @@
+{
+  "authority": {
+    "case_identifier": "C.A. (S.C.) No. 602/73 (F) - D.C. Kandy No. 4603/M.B.",
+    "court": "Court of Appeal",
+    "court_level": "Court of Appeal",
+    "judges": ["Soza, J.", "Rodrigo, J."],
+    "parties": {
+      "appellants_or_petitioners": ["Aboobakker & Others (1st, 3rd and 5th defendants-appellants)"],
+      "respondents": ["Rajiyah and another (plaintiffs-respondents, husband and wife; 2nd plaintiff-respondent and substituted plaintiff-respondent)"]
+    },
+    "judgment_date": "1978-12-13",
+    "hearing_dates": ["1978-10-20"],
+    "case_type": "Civil Appeal",
+    "outcome": "Appeal dismissed with costs; the plaintiffs entitled to a hypothecary decree on the debt as novated by the settlement",
+    "counsel": ["M. S. M. Nazeem for the defendant-appellant", "C. Ranganathan Q.C. with Dr. N. Tiruchelvam for the 2nd plaintiff-respondent and substituted plaintiff-respondent"],
+    "procedural_history": [
+      "The plaintiffs first sued in the District Court of Kandy in action MB 4256 on 23.1.1967 on the same bond, and after a settlement before the Debt Conciliation Board on 9.9.1968 withdrew that action on 12.12.1968, which was dismissed without costs.",
+      "When the defendants did not perform the settlement the plaintiffs filed the present suit, which went to trial ex parte against the 2nd, 4th and 6th defendants and was defended by the 1st, 3rd and 5th.",
+      "The defendants appealed to the Court of Appeal."
+    ],
+    "cases_cited": [
+      {"case_name": "Samarasinghe v. Balasuriya", "citation": "(1966) 69 N.L.R. 205", "treatment": "doubted"},
+      {"case_name": "Ebbs v. Boulnois", "citation": "(1875) 10 L.R. Ch. App. 479", "treatment": "applied"},
+      {"case_name": "The Vera Cruz", "citation": "(1884) 10 A.C. 59", "treatment": "applied"},
+      {"case_name": "Arnolis v. Hendrick", "citation": "(1972) 75 N.L.R. 532", "treatment": "applied"},
+      {"case_name": "Sawdoon Umma v. Fernando", "citation": "(1968) 71 N.L.R. 217", "treatment": "approved"},
+      {"case_name": "Nona v. Engalthina Hamy", "citation": "(1969) 72 N.L.R. 152", "treatment": "approved"}
+    ],
+    "other_authorities": ["Voet 20.1.1, 20.1.18, 20.6.2, 46.3.18", "Wille, The Law of Mortgage and Pledge in South Africa, 2nd ed.", "Pothier on Obligations, Evans Translation (1806)", "Lee, Introduction to Roman-Dutch Law, 5th ed. (1953), p. 278"]
+  },
+  "facts": [
+    "The plaintiffs, husband and wife, sued six debtors for Rs. 215,000 as balance principal and Rs. 11,108 as arrears of interest on bond No. 3310 of 3 April 1961, which hypothecated the estate Goorookelle.",
+    "Only the 1st, 3rd and 5th defendants appeared and defended, and the case went ex parte against the 2nd, 4th and 6th.",
+    "On 23.1.1967 the plaintiffs had filed action No. MB 4256 against the same defendants on the same bond.",
+    "On 9.9.1968 the parties entered a settlement before the Debt Conciliation Board, one term being that action MB 4256 would be withdrawn.",
+    "On 12.12.1968 the plaintiffs withdrew MB 4256, which the court dismissed without costs with decree entered.",
+    "The defendants failed to fulfil their obligations under the settlement and the plaintiffs filed the present suit, setting out the settlement terms in paragraph 5 of the plaint.",
+    "The plaintiffs had not obtained a certificate from the Chairman of a Conciliation Board before suing."
+  ],
+  "laws": [
+    {"statute": "Debt Conciliation Ordinance (Cap. 81)", "sections": ["29", "30", "31", "32", "37", "39", "40(1)", "43", "44", "56"], "application": "Settlement novates the debt but the proviso to section 40(1) preserves the mortgage, and section 43 permits summary decree nisi, leaving the creditor free to sue in a hypothecary action."},
+    {"statute": "Conciliation Boards Act No. 10 of 1958", "sections": ["6", "13", "14(1)"], "application": "Requires a certificate before suit for general disputes, but held inapplicable to debts already inquired into by the Debt Conciliation Board."},
+    {"statute": "Mortgage Act", "sections": ["Part II"], "application": "Procedure for a hypothecary suit, which the plaintiffs followed."}
+  ],
+  "legal_issues": [
+    {"issue": "Whether the dismissal of the earlier action MB 4256 on withdrawal operated as res judicata against the present suit.", "holding": "No. The earlier suit was on the old debt and the present one on the new debt under the settlement, so the causes of action are not identical, and the withdrawal merely honoured the settlement."},
+    {"issue": "Whether the settlement before the Debt Conciliation Board extinguishes the debt and the mortgage.", "holding": "It extinguishes the old debt by novation, replacing it with a new debt under the settlement, but the mortgage persists under the proviso to section 40(1) and the settlement's own terms; Samarasinghe v. Balasuriya was corrected."},
+    {"issue": "Whether a certificate from a Conciliation Board under the Conciliation Boards Act was needed before suing.", "holding": "No. The Debt Conciliation Ordinance is special legislation on debts and is not displaced by the general Act (generalia specialibus non derogant), and requiring a further reference could produce conflicting settlements."},
+    {"issue": "Whether the plaintiffs could obtain a hypothecary decree after the settlement.", "holding": "Yes. The mortgagee may sue in a hypothecary action under Part II of the Mortgage Act or proceed under section 43; here the plaint followed the Mortgage Act so the action was properly constituted."}
+  ]
+}

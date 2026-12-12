@@ -1,0 +1,46 @@
+{
+  "authority": {
+    "case_identifier": "S.C. 21/79 - C.A. (S.C.) 95/78 (F) - D.C. Mount Lavinia 229/RE",
+    "court": "Supreme Court",
+    "court_level": "Supreme Court",
+    "judges": ["Samarawickrame, A.C.J.", "Thamotheram, J.", "Ismail, J."],
+    "parties": {
+      "appellants_or_petitioners": ["Sivarajasingham (plaintiff-appellant)"],
+      "respondents": ["Sivasubramaniam (defendant-respondent)"]
+    },
+    "judgment_date": "1980-06-17",
+    "hearing_dates": ["1980-02-12"],
+    "case_type": "Civil Appeal",
+    "outcome": "Appeal allowed; judgment below set aside; judgment entered for ejectment of the defendant, Rs. 378 as arrears of rent at the date of action and continuing damages at Rs. 23 per month; costs of Rs. 750 in the Supreme Court and taxed costs in the trial court and Court of Appeal",
+    "counsel": ["H. L. de Silva with K. Shanmugalingam (for the plaintiff-appellant)", "A. C. Gooneratne Q.C. with D. R. P. Goonetilleke, M. F. Miskin, Mrs. H. Jayalath and K. S. Tillekeratne (for the defendant-respondent)"],
+    "procedural_history": [
+      "The plaintiff sued in the District Court of Mount Lavinia for ejectment for arrears of rent, and the trial judge held that the monthly rental from the start of the tenancy was Rs. 23, found the defendant had overpaid Rs. 84, and dismissed the action with costs.",
+      "The Court of Appeal affirmed the trial judge's judgment, and the plaintiff appealed to the Supreme Court."
+    ],
+    "cases_cited": [
+      {"case_name": "Ranasinghe v. Jayatillaka", "citation": "72 N.L.R. 126", "treatment": "applied"},
+      {"case_name": "Ranasinghe v. Fernando", "citation": "53 N.L.R. 163", "treatment": "applied"}
+    ],
+    "other_authorities": [
+      "Maxwell, Interpretation of Statutes, 12th Edition, p. 215 (rule against retrospective construction)"
+    ]
+  },
+  "facts": [
+    "On 1 September 1971 the plaintiff-appellant let a portion of premises No. 40/1, Janaki Lane, to the defendant-respondent at a monthly rental of Rs. 100.",
+    "The defendant paid Rs. 100 monthly for six months up to the end of February 1972.",
+    "From March 1972 the defendant deposited rent at Rs. 50 per month with the Municipal Council for nine months.",
+    "The defendant applied to the Rent Control Board to fix the proportionate rent, and on 31 August 1974 the Board fixed it at Rs. 23 per month.",
+    "After giving notice to quit, the plaintiff instituted the action on 24 March 1975 for ejectment on the ground that the defendant was in arrears of rent.",
+    "The defendant claimed that the rent payable from the commencement of the tenancy was only Rs. 23 and that he could set off sums paid above that.",
+    "Total payments by the defendant amounted to Rs. 1,050 (Rs. 600 plus Rs. 450) against rent due at the date of notice to quit of Rs. 1,428, leaving arrears of Rs. 378 at the date of action."
+  ],
+  "laws": [
+    {"statute": "Rent Act No. 7 of 1972", "sections": ["section 10", "section 10(4)", "section 10(9)", "section 10(10)", "section 10(14)", "section 32"], "application": "Section 10(4) requires application to the Board within 30 days of commencement to fix proportionate rent for parts let before the Act; it was held that the Board's order applies from the Act's enactment on 1 March 1972 and not retrospectively to the date of letting."},
+    {"statute": "Rent Restriction Act (Cap. 274), 1948", "sections": ["section 5(2)", "section 9(4)(b)", "section 15", "section 16A"], "application": "Showed the earlier position that a determination of authorised rent under section 16A is prima facie evidence for earlier periods, while a rent fixed under section 5(2) is not retrospective; section 9(4)(b) contemplated proportionate rent for sublet parts."}
+  ],
+  "legal_issues": [
+    {"issue": "From what date does a proportionate rent fixed by the Rent Control Board apply to a part of premises let or sublet before the commencement of the Rent Act No. 7 of 1972.", "holding": "From the date of enactment of the Act, 1 March 1972, and not from the date of the letting; there is no indication of earlier application and statutes are not construed retrospectively unless clearly intended."},
+    {"issue": "Whether section 10(10) and section 32 of the Rent Act entitle a tenant of a part let before the Act to set off payments in excess of the Board's proportionate rent for periods before the Act.", "holding": "No. Sums in excess are measured against the rent in force at the relevant period, and section 10(10) and section 10(4) refer only to sums received after the Act."},
+    {"issue": "Whether the defendant was in arrears of rent for more than three months so as to be liable to ejectment.", "holding": "Yes. On the correct computation (Rs. 100 for six months then Rs. 23 for 36 months, against payments of Rs. 1,050) arrears of Rs. 378 exceeded three months' rent."}
+  ]
+}

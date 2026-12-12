@@ -30,6 +30,7 @@ import re
 import statistics
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
+from contextlib import nullcontext
 
 import numpy as np
 import pandas as pd
@@ -108,11 +109,22 @@ def ink_ratio(page: pymupdf.Page) -> float:
     return float((255 - body.astype(np.int16)).mean() / 255) if body.size else 0.0
 
 
-def read_document(pdf_path: str) -> tuple[list[dict], str]:
+def read_document(pdf_path: str, tessdata: str | None = None) -> tuple[list[dict], str]:
     """Text layer + ink measure for every page (runs in a worker process)."""
     try:
         with pymupdf.open(FYP_DIR / pdf_path) as pdf:
-            return [dict(text=p.get_text("text"), ink=ink_ratio(p)) for p in pdf], ""
+            pages = []
+            for p in pdf:
+                original = p.get_text("text")
+                ink = ink_ratio(p)
+                text, source = original, "pdf_text_layer"
+                if tessdata and len(original.strip()) < 50 and ink >= MIN_INK_FOR_OCR:
+                    tp = p.get_textpage_ocr(language="eng", dpi=200, full=True, tessdata=tessdata)
+                    candidate = p.get_text("text", textpage=tp)
+                    if len(candidate.strip()) > len(original.strip()):
+                        text, source = candidate, "tesseract_ocr_eng_200dpi"
+                pages.append(dict(text=text, ink=ink, source=source, original=original))
+            return pages, ""
     except Exception as e:                                       # keep going; report the failure
         return [], f"{type(e).__name__}: {e}"
 
@@ -131,11 +143,18 @@ def page_metrics(text: str) -> dict:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--manifest", default=str(MANIFEST_CSV))
+    ap.add_argument("--output-dir", help="write this batch into a separate dataset directory")
+    ap.add_argument("--tessdata", help="Tesseract data directory; OCR pages with absent/very short text layers")
     ap.add_argument("--no-txt", action="store_true", help="skip writing dataset/text/*.txt")
     ap.add_argument("--limit", type=int, help="only process the first N documents (for testing)")
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1),
                     help="parallel worker processes for reading PDFs")
     args = ap.parse_args()
+    from pathlib import Path
+    output_dir = Path(args.output_dir) if args.output_dir else DATASET_DIR
+    pages_path = output_dir / "pages.jsonl"
+    report_path = output_dir / "extraction_report.csv"
+    text_dir = output_dir / "text"
 
     manifest = pd.read_csv(args.manifest)
     if args.limit:
@@ -144,9 +163,10 @@ def main() -> None:
     # Pass 1 (parallel): read every page's text layer and measure ink coverage.
     rows = list(manifest.itertuples(index=False))
     docs, errors = [], {}
-    with ProcessPoolExecutor(max_workers=args.workers) as pool:
-        for i, (row, (pages, err)) in enumerate(zip(rows, pool.map(read_document, [r.pdf_path for r in rows],
-                                                                     chunksize=8)), 1):
+    with (ProcessPoolExecutor(max_workers=args.workers) if args.workers > 1 else nullcontext()) as pool:
+        paths, tessdata = [r.pdf_path for r in rows], [args.tessdata] * len(rows)
+        results = pool.map(read_document, paths, tessdata, chunksize=8) if pool else map(read_document, paths, tessdata)
+        for i, (row, (pages, err)) in enumerate(zip(rows, results), 1):
             if err:
                 errors[row.case_id] = err
             docs.append((row, pages))
@@ -165,13 +185,15 @@ def main() -> None:
         len(re.sub(r"\s+", "", p["text"])) / p["ink"] for _, pages in docs for p in pages if p["ink"] > 0.05)
 
     # Pass 2: metrics, flags, printed page numbers; write outputs.
-    DATASET_DIR.mkdir(parents=True, exist_ok=True)
+    output_dir.mkdir(parents=True, exist_ok=True)
     if not args.no_txt:
-        TEXT_DIR.mkdir(parents=True, exist_ok=True)
+        text_dir.mkdir(parents=True, exist_ok=True)
     report = []
-    with open(PAGES_JSONL, "w", encoding="utf-8") as out:
+    with open(pages_path, "w", encoding="utf-8") as out:
         for row, pages in docs:
             web_retyped = any(RE_WEB_RETYPED.search(p["text"]) for p in pages[:2])
+            layout = "court_judgment" if getattr(row, "doc_type", "") == "court_judgment" else (
+                "web_retyped" if web_retyped else "law_report")
             detected = [None if web_retyped else find_printed_page(p["text"]) for p in pages]
             plausible, inferred, consistency = infer_page_sequence(detected)
             records = []
@@ -186,13 +208,15 @@ def main() -> None:
                     needs_ocr=needs_ocr,
                     spaced_letters=not needs_ocr and m["single_char_ratio"] > MAX_SINGLE_CHAR_RATIO,
                     unknown_words=not needs_ocr and bool(words) and m["known_word_ratio"] < MIN_KNOWN_WORD_RATIO,
-                    layout="web_retyped" if web_retyped else "law_report", source="pdf_text_layer",
+                    layout=layout, source=p["source"],
                 )
+                if p["source"] != "pdf_text_layer":
+                    rec["original_text_layer"] = p["original"]
                 out.write(json.dumps(rec, ensure_ascii=False) + "\n")
                 records.append(rec)
 
             if not args.no_txt and records:
-                with open(TEXT_DIR / f"{row.case_id}.txt", "w", encoding="utf-8") as fh:
+                with open(text_dir / f"{row.case_id}.txt", "w", encoding="utf-8") as fh:
                     fh.write(f"# {row.case_id} | {row.case_name} | {row.pdf_path}\n")
                     for r in records:
                         flag = " [NEEDS OCR]" if r["needs_ocr"] else ""
@@ -201,7 +225,7 @@ def main() -> None:
 
             report.append(dict(
                 case_id=row.case_id, include=row.include, n_pages=len(records),
-                layout="web_retyped" if web_retyped else "law_report",
+                layout=layout,
                 n_chars=sum(r["n_chars"] for r in records),
                 pages_needs_ocr=sum(r["needs_ocr"] for r in records),
                 pages_spaced_letters=sum(r["spaced_letters"] for r in records),
@@ -214,10 +238,10 @@ def main() -> None:
             ))
 
     rep = pd.DataFrame(report)
-    rep.to_csv(EXTRACTION_REPORT_CSV, index=False, encoding="utf-8")
+    rep.to_csv(report_path, index=False, encoding="utf-8")
 
     inc = rep[rep.include]
-    print(f"\nWrote {PAGES_JSONL}, {EXTRACTION_REPORT_CSV}" + ("" if args.no_txt else f", {TEXT_DIR}/"))
+    print(f"\nWrote {pages_path}, {report_path}" + ("" if args.no_txt else f", {text_dir}/"))
     print(f"  documents: {len(rep)}  (included cases: {len(inc)})   errors: {len(errors)}")
     print(f"  pages: {rep.n_pages.sum()}   included-case pages: {inc.n_pages.sum()}")
     print(f"  included pages needing OCR: {inc.pages_needs_ocr.sum()} in {(inc.pages_needs_ocr > 0).sum()} cases")

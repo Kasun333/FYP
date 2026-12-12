@@ -1,0 +1,43 @@
+{
+  "authority": {
+    "case_identifier": "C.A. (S.C.) 172/74",
+    "court": "Court of Appeal",
+    "court_level": "Court of Appeal",
+    "judges": ["Wimalaratne, P.", "Tambiah, J."],
+    "parties": {
+      "appellants_or_petitioners": ["James (petitioner, alleged ande cultivator)"],
+      "respondents": ["The Board of Review (Paddy Lands) (1st respondent)", "Babanis (6th respondent)", "another"]
+    },
+    "judgment_date": "1979-06-15",
+    "hearing_dates": ["1979-05-18"],
+    "case_type": "Writ",
+    "outcome": "Preliminary objection upheld and application for certiorari refused with costs payable by the petitioner to the 6th respondent; petitioner granted leave to appeal to the Supreme Court",
+    "counsel": ["Nimal Senanayake for the petitioner", "H. L. de Silva for the 6th respondent", "Priyantha Perera, Deputy Solicitor-General, as amicus curiae"],
+    "procedural_history": [
+      "The Assistant Commissioner of Agrarian Services, Kegalle, held an inquiry under section 4(1A) of the Paddy Lands Act and decided the petitioner was the ande cultivator and had been evicted in the Yala crop of 1968.",
+      "On the 6th respondent's appeal, the Board of Review by order of 6.10.73 held the petitioner was not the ande cultivator and set aside the Assistant Commissioner's order.",
+      "The petitioner applied to the Court of Appeal for certiorari, and the 6th respondent took a preliminary objection under section 22 of the Interpretation (Amendment) Act."
+    ],
+    "cases_cited": [
+      {"case_name": "R. v. Electricity Commissioners, ex parte London Electricity Joint Committee", "citation": "(1924) 1 K.B. 171", "treatment": "applied"},
+      {"case_name": "Smith v. East Elloe Rural District Council", "citation": "(1956) A.C. 736", "treatment": "applied"},
+      {"case_name": "Anisminic Ltd. v. Foreign Compensation Commission", "citation": "(1969) 2 A.C. 147", "treatment": "distinguished"}
+    ],
+    "other_authorities": ["S. A. de Smith, Judicial Review of Administrative Action (3rd Edition), pp. 323, 324"]
+  },
+  "facts": [
+    "The petitioner complained to the Assistant Commissioner of Agrarian Services, Kegalle, that he was the tenant cultivator of the paddy land Pahalagedera Kumbura and was evicted on 21.4.68 by Babanis, the 6th respondent.",
+    "The Assistant Commissioner decided under section 4(1A)(a) and (b) of the Paddy Lands Act that the petitioner was the ande cultivator and was evicted during the Yala crop of 1968.",
+    "The Board of Review reversed this by order of 6.10.73, giving as reasons that the petitioner delayed until 10.6.72 to complain of the eviction and had not presented himself to be entered as tenant cultivator at the revision of the paddy lands register.",
+    "The petitioner sought to quash the Board's decision as manifestly erroneous in its reasons."
+  ],
+  "laws": [
+    {"statute": "Interpretation (Amendment) Act No. 18 of 1972", "sections": ["22"], "application": "Where an enactment says a decision 'shall not be called in question in any court', no court may pronounce on its validity on any ground except the proviso (order ex facie outside power, breach of natural justice, or breach of a mandatory condition precedent); it barred the petitioner's challenge."},
+    {"statute": "Paddy Lands Act No. 1 of 1958 (as amended by Act No. 61 of 1961)", "sections": ["4(1A)", "59(3)"], "application": "Section 59(3) made the Board of Review's decision on appeal final and not to be called in question in any court, triggering section 22."},
+    {"statute": "Courts Ordinance", "sections": ["42", "45"], "application": "Section 22's proviso preserves the Supreme Court's section 42 writ power only in limited cases and its section 45 habeas corpus power."}
+  ],
+  "legal_issues": [
+    {"issue": "Whether section 22 of the Interpretation (Amendment) Act read with section 59(3) of the Paddy Lands Act bars certiorari to quash a Board of Review decision on grounds of manifest error.", "holding": "Yes. Section 22 bars any challenge on grounds other than those in the proviso, so errors of law or fact within jurisdiction cannot be reviewed; the objection was upheld."},
+    {"issue": "What 'empowered to make' in section 22 means, and whether an order the tribunal is 'not empowered to make' extends to errors of law.", "holding": "The words describe a tribunal vested with legal authority to decide, so only orders ex facie outside the enabling power are nullities; wrongly decided orders within jurisdiction are immune, and Anisminic-type review is displaced by section 22."}
+  ]
+}

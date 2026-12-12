@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-10T17:25:23.468264+00:00",
+  "cases_scanned": 344,
+  "recognized_title_groups": 87,
+  "cases_with_recognized_titles": 252,
+  "recognized_mentions": 2508,
+  "additional_review_candidates": 1023,
+  "instrument_type_groups": {
+    "REGULATION_FAMILY": 1,
+    "ACT": 33,
+    "ADMINISTRATIVE_CODE": 1,
+    "CODE": 3,
+    "ORDINANCE": 28,
+    "COURT_RULES_FAMILY": 1,
+    "ADMINISTRATIVE_CIRCULAR_FAMILY": 5,
+    "REGIONAL_TREATY": 1,
+    "INTERNATIONAL_TREATY": 2,
+    "INTERNATIONAL_DECLARATION": 1,
+    "ADMINISTRATIVE_REGULATIONS": 1,
+    "ACT_JURISDICTION_REVIEW": 3,
+    "ACT_OR_LAW": 1,
+    "LAW": 3,
+    "AMENDMENT_ACT": 1,
+    "RULES_FAMILY": 1,
+    "NUMBERED_CIRCULAR": 1
+  },
+  "input_sha256": {
+    "dataset\\fundamental_rights\\cases_clean.jsonl": "f42e60a942ee9579f88f20ae955f1a37691768aa94b25f70cd14f73e953532ee",
+    "dataset\\fundamental_rights\\manifest.csv": "d2e4b1e4c76107c03701753677f41452a014094af859c90b2fdbf234bba4b416",
+    "pipeline\\analysis\\fr_other_laws.py": "becf6bf9f73658bd5adeffd022b4f7d856b87d1430da87c344eb939cf6539d4d"
+  },
+  "scope": "Non-Constitution instrument references anywhere in the selected FR case texts, including headnotes and cited-case discussion.",
+  "limitations": [
+    "This is a candidate reference inventory, not a determination that these laws applied or were valid at the incident date.",
+    "Title groups can combine several numbers, editions, amendment years or jurisdictions. Inspect the raw reference and context.",
+    "Emergency regulations and circulars are grouped as families; no unique instrument or version is inferred.",
+    "Foreign-context flags are heuristic. Unflagged does not establish Sri Lankan jurisdiction.",
+    "Titles not covered by the observed alias catalogue are preserved as review candidates; OCR and abbreviated or unnamed references may still be missed.",
+    "Bare section/rule numbers and common-law doctrines are not exhaustively extracted. Report year is not incident year.",
+    "No database presence or temporal coverage checks are performed and no data is imported into PostgreSQL."
+  ]
+}
