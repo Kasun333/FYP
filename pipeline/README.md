@@ -214,6 +214,23 @@ Run its regression checks with:
 
 ## Known limitations
 
+### Ten-judgment FR extraction pilot
+
+The ten per-case JSON records in `dataset/fundamental_rights/structured_samples` use format 2.0. The combined `random_10_fr_judgments.json` contains the same records in the original seed-42 draw order. The sample unit is one judgment PDF, including a judgment that resolves two applications.
+
+Reviewers read the original PDF and classify passages into authority, material facts, petitioners' allegations, respondents' contentions, admitted facts, legal issues, laws applied, court reasoning, decision/holding, and citations. Secondary sources are recorded separately. An admission requires express acknowledgment or a statement that the fact was undisputed. Counsel's concessions on law belong with submissions. Judicial inferences belong with reasons. An empty array indicates that the review did not identify material for that category. Law entries record the role of each provision; cited cases retain the available citation and the court's treatment.
+
+The pipeline reads one physical PDF page at a time and records boundaries for the report headnote, reasons, separate opinions or orders as applicable. Each item can cite several pages and sections. Evidence offsets index Unicode characters in PyMuPDF page text after whitespace is collapsed to single spaces. End offsets are exclusive. Quotations preserve text-layer OCR, including errors. Numbered reasons carry the printed paragraph number where the cited passage is within one paragraph. Party numbers, numbered headnote propositions and footnote numbers have different meanings.
+
+From the project root, inspect one judgment's source chunks or validate all ten extractions and regenerate the combined JSON:
+
+```powershell
+python pipeline/analysis/export_fr_cases.py --pilot-chunks SLLR-1983-V2-020
+python pipeline/analysis/export_fr_cases.py --pilot-export
+```
+
+For a fresh review, `--pilot-annotations PATH` takes a JSON array of the ten categorized records with reviewed evidence spans (`pdf_page`, `start`, `end`). It extracts quotations from the PDFs, resolves section and paragraph references, validates the records and writes individual and combined JSON files. Each existing record also works as a complete annotation when included in that array. This is a source-assisted editorial extraction workflow. The code checks source identity, selection, record structure, duplicate entries within categories and evidence locations. Assessing whether a passage supports the legal characterization requires reading the judgment.
+
 ### Incremental import of the 2015-2025 standalone judgments
 
 These files are not listed in the older `LankaLawCases/cases.csv`. Use the
