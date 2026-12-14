@@ -25,3 +25,9 @@ Run from the repository root with the legislation virtual environment, Psycopg 3
 and chunk vectors, resumable builds, source-freshness checks, and verification.
 [bge_queries.sql](bge_queries.sql) contains inspection queries for the `retrieval`
 schema in this same database. Legal-BERT and online retrieval are separate stages.
+
+## Offline BM25 index
+
+[BM25_README.md](BM25_README.md) describes the saved lexical index over the same
+case facts, its PostgreSQL registry, verification and rebuild commands.
+[bm25_queries.sql](bm25_queries.sql) contains SQL queries for inspecting it.
