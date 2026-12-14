@@ -1,5 +1,7 @@
 __pycache__/
 *.pyc
+# Local BGE inference environment; model/download caches live in legislation/.local.
+/databases/fr_extracted/.venv-embeddings/
 # Local PostgreSQL cluster, downloaded binaries and credentials.
 legislation/.local/
 /databases/*/*.dump

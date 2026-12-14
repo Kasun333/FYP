@@ -18,3 +18,10 @@ Run from the repository root with the legislation virtual environment, Psycopg 3
 ```
 
 `import` creates the database and schema on first use. Later imports add new cases and replace changed cases atomically. The importer compares every stored row with the inputs before committing. Source deletions trigger a verification mismatch and roll back the import so a missing source file cannot silently erase a stored judgment. `verify` performs the comparison without changing the data. The portable backup is `databases/fr_extracted/fr_research.dump`.
+
+## Offline facts embeddings
+
+[BGE_README.md](BGE_README.md) describes the local BGE-M3 pipeline, versioned case
+and chunk vectors, resumable builds, source-freshness checks, and verification.
+[bge_queries.sql](bge_queries.sql) contains inspection queries for the `retrieval`
+schema in this same database. Legal-BERT and online retrieval are separate stages.
