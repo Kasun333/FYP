@@ -1,5 +1,10 @@
 NON-CONSTITUTION REFERENCES IN THE FUNDAMENTAL RIGHTS CASE DATASET
 
+Coverage follows all cases in dataset/fundamental_rights/cases_clean.jsonl and
+manifest.csv, including cases that do not yet have extracted JSONs. The analysis
+scans full case texts, not only the laws or facts fields in the extracted JSONs.
+See summary.json for the current case count and source fingerprints.
+
 Open other_laws_inventory.csv for a ranked list of recognized titles and families.
 The cases_mentioning column counts distinct cases, not repeated mentions.
 
