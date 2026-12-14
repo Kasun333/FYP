@@ -26,6 +26,13 @@ and chunk vectors, resumable builds, source-freshness checks, and verification.
 [bge_queries.sql](bge_queries.sql) contains inspection queries for the `retrieval`
 schema in this same database. Legal-BERT and online retrieval are separate stages.
 
+## Offline Legal-BERT embeddings
+
+[LEGALBERT_README.md](LEGALBERT_README.md) covers pretrained Legal-BERT fact chunks,
+case vectors and individual issue questions. Inspect active builds using
+[legalbert_queries.sql](legalbert_queries.sql). The builder supports pgvector and
+native PostgreSQL float32 arrays.
+
 ## Offline BM25 index
 
 [BM25_README.md](BM25_README.md) describes the saved lexical index over the same

@@ -1,0 +1,48 @@
+{
+  "build_id": "4bf5ab764ba3db79ce47fda60e767348a7b71d7c3c2f8c73f5ec725b9e690da1",
+  "model_version_id": "aa69b4bb2086c0c8f300eb400f09495ee1ee30ad48f274b660027cc3be8e45bd",
+  "corpus_sha256": "1411dd3e815384ab9ea101ffd5117ee5aa89192379e23095b14c67a1e20f0a35",
+  "cases": 754,
+  "chunks": 1586,
+  "issues": 1934,
+  "cases_without_issues": 1,
+  "max_chunk_input_tokens": 512,
+  "max_issue_input_tokens": 118,
+  "storage": "array",
+  "verified_at": "2026-12-14T16:16:22.020606+00:00",
+  "database": "fr_research",
+  "dimensions": 768,
+  "model_id": "nlpaueb/legal-bert-base-uncased",
+  "revision": "15b570cbf88259610b082a167dacc190124f60f6",
+  "configuration": {
+    "recipe": "ordered-facts-newline-nonoverlap-sentence-first-independent-questions-v1",
+    "chunk_pooling": "attention-masked last-layer mean excluding special tokens, L2",
+    "aggregation": "content-token-weighted mean of normalized chunks, L2",
+    "max_input_tokens": 512,
+    "device": "cpu",
+    "dtype": "float32",
+    "cpu_threads": 4,
+    "interop_threads": 1,
+    "attention": "sdpa",
+    "model_files_sha256": {
+      "config.json": "716ea70c3c3e74bfe8496cc04cba7cd52f4ca45401e74042bb1058fe0390a1b6",
+      "vocab.txt": "3aaa02f2e3a397eee0f813caa567c87cddab1045a4a6b8ac6261f0cc799efb8f",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+      "pytorch_model.bin": "6b4f1da798ff101a66ad5cb11c6daa7f99cd41e7909277e01398576e8bd789bd"
+    },
+    "encoder_sha256": "f254dfb246588caa6a7d820a519b866b0a0dfdba9954690a913635d4d3805baa",
+    "chunker_module_sha256": "5ecc784ed9d1b3e440600deb6830a8eff7f698447d04ff6cbfe79c66cb24aa19",
+    "packages": {
+      "torch": "2.15.0+cpu",
+      "transformers": "4.57.6",
+      "tokenizers": "0.22.2",
+      "numpy": "2.5.5",
+      "pgvector": "0.5.1",
+      "psycopg": "3.3.10"
+    }
+  },
+  "source_and_vector_hashes_verified": true,
+  "aggregation_verified": true,
+  "no_truncation": true
+}
