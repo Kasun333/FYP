@@ -101,7 +101,23 @@ installs the shared BGE schema if needed. It does not regenerate embeddings.
 & $python databases/fr_extracted/embed_legalbert.py verify
 ```
 
-The local PostgreSQL data directory, downloaded model, virtual environment and
-`*.dump` backups are Git-ignored. A database dump includes the vectors. Keep the
-downloaded model files or recreate them with the preparation script for future
-query encoding and verification.
+## Restore the committed backup
+
+[fr_research.dump](fr_research.dump) contains the 754 extracted judgments and all
+4,274 Legal-BERT vectors in native PostgreSQL arrays. The BGE vectors and BM25
+index are absent from this snapshot. The live database, credentials, model weights
+and virtual environment remain local.
+
+Using PostgreSQL 18 tools and an account with permission to create a database,
+run these commands from the repository root on the destination machine. Choose
+a new database name if `fr_research` already exists.
+
+```powershell
+createdb -T template0 -E UTF8 fr_research
+pg_restore --no-owner --no-privileges --single-transaction --dbname=fr_research databases/fr_extracted/fr_research.dump
+psql -d fr_research -c "SELECT * FROM retrieval.legalbert_build_health"
+```
+
+Expect 754 cases, 1,586 chunks, 1,934 issues and a ready, active build. Restoring
+these vectors requires neither pgvector nor model inference. Run the preparation
+script to obtain the matching model for query encoding or pipeline verification.
