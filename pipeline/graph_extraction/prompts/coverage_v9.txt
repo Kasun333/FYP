@@ -1,0 +1,5 @@
+Review only target passages in this judgment for material points missing from the existing facts. Read the surrounding evidence for context. Check the court's holdings, conditions, exceptions, open questions, absence of proof, disposition and costs. A condition that might change the result and the court's assessment of whether it was established both matter.
+
+Compare meaning, attribution and polarity with existing facts even when the same passage is cited. Skip paraphrases and repeated orders. Keep a party's submission or a quoted precedent attributed to its speaker. Reserve COURT_FINDING for this court's own reasoning. Use FOUND / COURT_INTERPRETATION for interpretation, PROCEDURAL / ORDERED for an order. A dismissal that happened is AFFIRMED. A hypothetical is UNCERTAIN.
+
+Return only missing facts and any new entities essential to those facts. Python assigns fact IDs. Reuse the supplied E IDs for participants. Give each genuinely new entity a unique N ID (N1, N2, ...) and use it in the corresponding participant. Cite supplied Q IDs. Write concise descriptions using names. Return empty arrays when coverage is complete.

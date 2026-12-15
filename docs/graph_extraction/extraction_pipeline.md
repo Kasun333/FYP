@@ -7,38 +7,92 @@ be traced to the cleaned judgment.
 
 ## From judgment to case graph
 
+`run_case.py` reads the one judgment selected by `CASE_PATH`. The branches in
+the diagram show how the files relate. Python processes them in sequence.
+
 ```mermaid
 flowchart TD
-    J["Case text"] --> C["Split into chunks"]
-    C --> C1["Chunk 1 with passage IDs"] --> E1["Qwen extracts and reviews coverage"]
-    C --> CN["Chunk n with passage IDs"] --> EN["Qwen extracts and reviews coverage"]
-    E1 --> M["Merge the chunk JSONs and consolidate duplicates"]
-    EN --> M
-    M --> L["Final JSON and full evidence graph"]
+    subgraph Run["Single judgment · run_case.py"]
+        J["One cleaned judgment"] --> C["Python splits text and numbers passages"]
+        C --> C1["Chunk 1"] --> E1["Qwen extraction 1"] --> F1["Chunk JSON 1"]
+        C --> C2["Chunk 2"] --> E2["Qwen extraction 2"] --> F2["Chunk JSON 2"]
+        C --> CN["Chunk n"] --> EN["Qwen extraction n"] --> FN["Chunk JSON n"]
+        F1 --> M["Python merges records and resolves duplicates"]
+        F2 --> M
+        FN --> M
+        M --> L["Final case JSON"]
+        M --> G["Full evidence graph"]
+    end
+    style Run stroke:#d42f2f,stroke-width:3px
+    G -. Later .-> V["compare_case.py scores agreement"]
+    R["Independent reference JSON"] --> V
 ```
 
-Python assigns passage IDs before the first Qwen request. After extracting a
-chunk, Qwen reviews passages that contain cues for conditional reasoning,
-exceptions, evidentiary limits or orders. It sees existing facts and can add
-missing propositions with supporting passage IDs. For example, the endorsement
-passage in SLLR-1978-V1-009 should capture both the condition that might have
-changed the result and the Court's finding that the evidence did not establish
-it. The review targets selected passages and leaves full-case evaluation to the
-separate comparison workflow.
+### How Qwen receives a chunk
 
-v3 gives the initial extraction, fallback and coverage review the same fact
-labeling instructions. A party submission retains its speaker and legal status.
-The polarity describes the proposition, so a filing, receipt or dismissal that
-occurred is affirmative. Python checks for court findings supported only by
-party-statement passages and for negative labels without negative wording in
-the fact description. An invalid whole-chunk reply goes to the existing
-record-type fallback. These targeted checks supplement the independent review.
+The default single-case runner uses **v16**. At 900 estimated tokens or more,
+Python sends the full chunk for each of three [record requests](../../pipeline/graph_extraction/prompts/extract_by_record_v1.txt).
+Qwen extracts entities, then facts, then relationships and prior citations.
+Smaller chunks start with one combined request and can fall back to these steps.
+The terminal may say “Recovering” even when the runner selected three calls
+from the start. Check the failed-attempt count in the run report.
 
-| Stage | Python module | What it does |
+After the focused coverage check, Python adds grounded provisions and instruments,
+repairs selected qualifications and attributions, then merges the chunks.
+It checks link direction and evidence, keeps uncertain candidates for review
+and verifies the compact and full schemas. The [v16 audit](audits/v16-source-audit.md)
+documents the results and remaining gaps on the sample judgment.
+
+### Earlier versions and the v8 batch
+
+The v8 batch first asks for all four record types in one response using the
+[extraction prompt](../../pipeline/graph_extraction/prompts/extract_passages_v1.txt)
+and [label rules](../../pipeline/graph_extraction/prompts/final_json_labels_v5.txt).
+It can fall back to three requests after a failure. It then checks selected
+passages for missing facts. In the [v8 audit](audits/v8-batch-source-audit.md),
+case 010 exhausted the facts output budget and case 012 reused an existing
+fact ID during coverage review.
+
+The v9 single-case trial starts with focused requests. Each Ollama call has a
+system message with one task, a user message with JSON data, and a response
+schema. Each call gets its own messages. Python supplies the earlier records
+needed for that task in the same chunk.
+
+| Request in order | Input and instructions | What Python does next |
 | --- | --- | --- |
-| Chunking | [chunking.py](../../pipeline/graph_extraction/chunking.py) | Uses the cleaned export's line breaks and page markers. Splits oversized blocks and overlaps adjacent chunks when a complete preceding block fits. |
-| Extraction | [extract.py](../../pipeline/graph_extraction/extract.py) | Sends chunks to Ollama one at a time. Saves every raw reply and checks the JSON schema, IDs and exact quotes before accepting a chunk. |
-| Merging | [merge.py](../../pipeline/graph_extraction/merge.py) | Reconciles repeated observations using shared evidence, assigns case-scoped IDs and retains possible duplicates or cross-chunk links for review. |
+| [Entities and citations](../../pipeline/graph_extraction/prompts/entities_v9.txt) | Read all numbered passages. Inspect each entry in a list of cited cases. Distinguish courts, parties, statutes and provisions. | Assign `E1`, `E2`, … and ground every source ID in the text. |
+| [Facts](../../pipeline/graph_extraction/prompts/facts_v9.txt) | Use the passages and entity list. Identify the speaker, proposition and polarity. Preserve dates, conditions and orders. | Restrict participant references to the entity list and assign `F1`, `F2`, … in order. |
+| [Coverage](../../pipeline/graph_extraction/prompts/coverage_v9.txt) | Check selected passages and their neighbors against existing facts for missing qualifications, findings or orders. | Skip this call when there are no cues. Assign the next available fact IDs to additions. Restore explicit unproved conditions from source text when needed. |
+| [Relationships](../../pipeline/graph_extraction/prompts/links_v9.txt) | Read the complete chunk and updated facts. Check both speakers and the direction of each connection. A reason can support a dismissal. Chronology alone supports at most `PRECEDES`. | Skip this call for fewer than two facts. Restrict endpoints to accepted IDs, check references and write one chunk JSON. |
+
+For example, a facts request might carry this illustrative user message.
+
+```json
+{
+  "case_id": "SLLR-DEMO-001",
+  "case_title": "Applicant v Agency",
+  "chunk_id": "chunk_0001",
+  "blocks": [{"block_id": "b00001", "page": 1, "passages": [
+    {"id": "Q1", "text": "The applicant argued that notice was required."},
+    {"id": "Q2", "text": "We find that the rule imposed no such requirement."}
+  ]}],
+  "entities": [{"entity_id": "E1", "name": "Applicant", "aliases": [], "canonical_entity_type": "PERSON"}],
+  "target_passages": ["Q1", "Q2"]
+}
+```
+
+The first proposition belongs to the applicant (`PETITIONER_ALLEGATION`, `Q1`).
+The second belongs to the court (`COURT_FINDING`, `Q2`). The relationship pass
+can connect the two facts with `CONTRADICTS`. Python replaces the Q IDs with
+verbatim passages and source coordinates. The compact export records one
+excerpt per fact, and the full graph retains all its passages.
+
+[Chunking](../../pipeline/graph_extraction/chunking.py) uses line breaks and
+page markers. [Staged extraction](../../pipeline/graph_extraction/staged.py)
+uses the shared [Ollama client](../../pipeline/graph_extraction/extract.py).
+The [Python merger](../../pipeline/graph_extraction/merge.py) reconciles records
+across overlapping chunks when their evidence and identifying fields match.
+It keeps ambiguous records for review.
 
 ### Independent validation after extraction
 
@@ -163,7 +217,7 @@ paragraph numbers are nullable.
 3. Review the generated `chunks/chunk_*.txt` files and adjacent `.meta.json`
    files in VS Code. Check that paragraphs remain readable, splitting and overlap
    retain relevant context, and page references match the cleaned text.
-4. For the full trial, start Ollama and install the schema validation dependency.
+4. For the full trial, install Ollama and the schema validation dependency.
    Check the installed model tag with `ollama list`. The configured tag is
    `qwen3.5:9b-q4_K_M`.
 
@@ -171,17 +225,26 @@ paragraph numbers are nullable.
    python -m pip install -r pipeline/graph_extraction/requirements.txt
    ```
 
-5. Use the default `STOP_AFTER = "merge"` to produce `merged/<source_stem>.json`
-   for independent validation.
+   The single-case runner checks the local Ollama server and model before
+   extraction. It starts a temporary server if the port refuses the connection
+   and stops that server on exit. The terminal reports startup time separately.
+   A chunks-only preview skips Ollama.
+
+5. Set `STOP_AFTER = "merge"` and `RUN_VERSION = "v16"` to produce
+   `merged/<source_stem>.json`. Review that judgment before changing `CASE_PATH`
+   to the next file. Each case has its own run directory.
 
 The initial settings use 1,250 estimated text tokens per chunk, up to 200 for
 overlap, a 16,384-token model context and an 8,192-token output budget. Thinking
-is disabled. Ollama receives requests on loopback. The terminal shows chunk
-progress and reported token counts. At the end it prints the wall time for
-each stage that ran and the total for that invocation. Extraction time includes
-any retries and cache checks during that run. The same durations are saved in
-`reports/pipeline_report.json`, and the raw replies contain Ollama's detailed
-timings.
+is disabled. Ollama receives requests on loopback. The terminal shows progress
+and token counts per reply. After a merge it prints the final path, verified
+record counts, possible duplicate groups and label warnings. Inspect the
+flagged records in `review/merge_review.json` and `reports/export_report.json`.
+
+`reports/pipeline_report.json` records the elapsed time per stage, total time,
+chat requests and failed attempts for this invocation. A failed request that
+triggers recovery counts as a failed attempt. Cached stages cost zero chat
+requests. Compare fresh runs of the same case when measuring speed.
 
 ## Output files
 
@@ -191,10 +254,12 @@ number is stored in `case_metadata.case_number`.
 ```text
 dataset/fundamental_rights/graph_extraction/runs/<version>/<case_id>/
   chunks/                        Readable chunks, metadata and manifest
-  raw_outputs/qwen/              Original replies and errors from each attempt
+  raw_outputs/qwen/              Original replies and errors by chunk and task
   extracted/                     Accepted chunk JSON with evidence coordinates
+    stages/                      Accepted task replies for resuming a partial chunk
   merged/
-    <source_stem>.json            Same filename as the source, with .json
+    <source_stem>.json           Final compact graph
+    full/<source_stem>.json      Complete graph with all evidence
     entity_registry.json
     id_mapping.json
   reference/
@@ -203,34 +268,37 @@ dataset/fundamental_rights/graph_extraction/runs/<version>/<case_id>/
     merge_review.json
     relationship_review.json     Relationship corrections and warnings
   reports/                       Stage status and source/model settings
+    pipeline_report.json         Latest status, timings and request counts
+    export_report.json           Schema, record counts, ID mappings and warnings
     coverage/                    Target passages and facts added per chunk
     invocations/                 Timing and status for every invocation
     reference_comparison.json    Written when compare_case.py is run separately
 ```
 
-Set `RUN_VERSION` in `run_case.py`. The baseline is archived as `v1` and the
-original passage-first run as `v2`. Select `v3` to use the strict attribution
-and polarity checks. The default `v8` run uses the v5 final format and writes it
-automatically. Keep the version to resume
-or use a new label for a fresh run or changed settings. Each version keeps its
-own JSON, raw replies, and reports outside the old top-level case folder.
-Store manual audit notes and reference comparison reports inside that version.
-For example, compare `v2` after adding its reference JSON:
+Keep `RUN_VERSION = "v16"` to resume. For a fresh v16 trial or a prompt change,
+use a label beginning with `v16-` or `v16_`, such as `v16-trial2`. Each version
+stores its own JSON, replies and reports. The original passage-first run is
+archived as `v2`. To compare it after adding its reference JSON, run
 
 ```powershell
 python .\pipeline\graph_extraction\compare_case.py .\dataset\fundamental_rights\graph_extraction\runs\v2\SLLR-1978-V1-009
 ```
 
-Rerunning with the same version and settings reuses verified chunks and accepted responses.
-Each failed attempt remains available under `raw_outputs/qwen/`. For a chunk with
-a recorded output-limit or evidence failure, the runner requests entities, facts, and then
-relationships and citations in three passes over the complete text. The model
-cites passage IDs supplied by Python and reuses the accepted entity and fact IDs.
-Each accepted pass has its own cache under `extracted/recovery/`. If an individual
-pass truncates, one retry can use the remaining window after reserving 256 tokens
-for framing and the retry instruction. A final failure stops the run before merging.
-Accepted initial extractions are also saved under `extracted/before_coverage/`
-so an interrupted coverage call can resume from the existing graph.
+### Recovery within a v9 chunk
+
+If the facts reply reaches the output limit and the chunk has multiple
+passages, Python divides the target IDs into smaller groups, aiming for up to
+400 estimated tokens per group. Each group sees the full chunk and the same
+entity list. Qwen extracts facts whose primary passage belongs to that group.
+The original chunk files and passage IDs stay together, and Python combines
+all groups before coverage and relationship extraction. A truncated group
+can retry once with the remaining context after a 256-token allowance.
+
+Rerunning reuses verified chunks and accepted stages. Each failed attempt is
+archived under `raw_outputs/qwen/`. A failure after the allowed retries stops
+the run before merging. A completed run verifies that every record in the full
+merged graph has a counterpart in the compact export. Source coverage and
+interpretation require a separate review against the judgment or reference.
 
 ## Reading the graph
 
@@ -265,10 +333,10 @@ the originating chunk. The final JSON displays the same IDs in descriptions
 and endpoint fields. The relationship review records original descriptions
 and unresolved IDs.
 
-An invalid ID in a whole-chunk response triggers the three smaller
-fallback requests immediately. Those requests constrain references to the
-IDs accepted in earlier passes. A coverage addition chooses its required
-target separately from supplementary evidence.
+In v9, the relationship prompt receives the fact list after coverage and
+qualification repairs. For SLLR-1978-V1-009, check both the hypothetical
+endorsement requirement and the court's finding that it lacked evidence of
+that requirement. The coverage report identifies any repair and its source.
 
 ### Historical v4 export
 

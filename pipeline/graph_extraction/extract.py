@@ -53,6 +53,14 @@ class OllamaUnavailableError(RuntimeError):
     """The local server or requested model is unavailable."""
 
 
+class OllamaNotReady(OllamaUnavailableError):
+    """A transient failure while checking the local server."""
+
+    def __init__(self, reason: OSError):
+        self.connection_refused = isinstance(reason, ConnectionRefusedError)
+        super().__init__(f"Cannot reach local Ollama at {API_ROOT}: {reason}. Check that Ollama is running.")
+
+
 class PassageRecoveryNeeded(RuntimeError):
     """The full-graph reply needs a retry using indexed source passages."""
 
@@ -110,9 +118,12 @@ class OllamaSettings:
     review_relationships: bool = False
     refine_relationships: bool = False
     preserve_qualifications: bool = False
+    staged_extraction: bool = False
 
     @property
     def extraction_revision(self) -> int | None:
+        if self.staged_extraction:
+            return 9
         if self.target_labels:
             if self.preserve_qualifications:
                 return 8
@@ -123,21 +134,27 @@ class OllamaSettings:
 
 
 class Ollama:
-    def __init__(self, settings: OllamaSettings, case_dir: Path):
+    def __init__(self, settings: OllamaSettings, case_dir: Path, *, probe_timeout: float = 10):
         if not 0 < settings.output_tokens < settings.context_tokens:
             raise ValueError("Ollama's output budget must be greater than zero and smaller than context.")
         if settings.retries < 0 or settings.timeout_seconds <= 0:
             raise ValueError("Ollama needs a positive timeout and nonnegative retries.")
         self.settings = settings
         self.case_dir = case_dir
+        self.requests_sent = 0
+        self.failed_attempts = 0
         self.connection = build_opener(ProxyHandler({}))
         try:
-            with self.connection.open(f"{API_ROOT}/api/tags", timeout=10) as response:
+            with self.connection.open(f"{API_ROOT}/api/tags", timeout=probe_timeout) as response:
                 installed = {entry["name"]: entry["digest"] for entry in json.load(response)["models"]}
         except OSError as exc:
-            raise OllamaUnavailableError(
-                f"Cannot reach local Ollama at {API_ROOT}. Start Ollama before extraction."
-            ) from exc
+            # urllib wraps socket errors in URLError.
+            reason = getattr(exc, "reason", exc)
+            if isinstance(reason, (ConnectionRefusedError, TimeoutError)):
+                raise OllamaNotReady(reason) from exc
+            raise OllamaUnavailableError(f"Cannot query Ollama at {API_ROOT}: {exc}") from exc
+        except (HTTPException, ValueError, KeyError, TypeError) as exc:
+            raise OllamaUnavailableError(f"Invalid model list from {API_ROOT}/api/tags: {exc}") from exc
         if settings.model not in installed:
             raise OllamaUnavailableError(
                 f"Ollama model {settings.model!r} is unavailable. Installed tags: {', '.join(sorted(installed))}"
@@ -153,7 +170,8 @@ class Ollama:
         output_budget = self.settings.output_tokens
         for attempt in range(1, self.settings.retries + 2):
             prefix = raw_dir / uuid4().hex
-            content = json.dumps(payload, ensure_ascii=False)
+            separators = (",", ":") if self.settings.staged_extraction else None
+            content = json.dumps(payload, ensure_ascii=False, separators=separators)
             if error:
                 content += f"\nCorrect the previous validation failure in your new answer: {error[:500]}"
             request_body = {
@@ -177,6 +195,7 @@ class Ollama:
             api_result = {}
             recovery_reason = None
             try:
+                self.requests_sent += 1
                 with self.connection.open(request, timeout=self.settings.timeout_seconds) as response:
                     raw = response.read()
                 raw_path = prefix.with_suffix(".json")
@@ -219,6 +238,7 @@ class Ollama:
                 recovery_reason = "fact_labels"
             except (OSError, HTTPException, ValueError, KeyError, TypeError) as exc:
                 error = str(exc)
+            self.failed_attempts += 1
             failure = {"attempt": attempt, "error": error, "output_budget": output_budget}
             if api_result.get("done_reason") == "length":
                 recovery_reason = "output_limit"
@@ -270,7 +290,7 @@ def model_blocks(case: Case, blocks: dict, overlap_ids=()) -> list[dict]:
     ]
 
 
-def read_cached(client: Ollama, path: Path, input_sha256: str) -> dict | None:
+def read_cached(client: Ollama, path: Path, input_sha256: str, *, include_response=False) -> dict | None:
     if not path.exists():
         return None
     cached = read_json(path)
@@ -286,7 +306,7 @@ def read_cached(client: Ollama, path: Path, input_sha256: str) -> dict | None:
         for source in sources
     ) or fingerprint(cached["result"]) != cached["result_sha256"]:
         raise ValueError(f"Cached extraction or its raw response was modified: {path}")
-    return cached["result"]
+    return cached if include_response else cached["result"]
 
 
 def save_cached(path: Path, input_sha256: str, response: dict) -> dict:
@@ -294,6 +314,22 @@ def save_cached(path: Path, input_sha256: str, response: dict) -> dict:
         **response, "input_sha256": input_sha256, "result_sha256": fingerprint(response["result"]),
     })
     return response["result"]
+
+
+def cached_stage(client: Ollama, key: str, prompt: str, payload: dict, schema: dict, check, *,
+                 cache_context=None, **options) -> dict:
+    directory = client.case_dir / "extracted" / "stages"
+    directory.mkdir(exist_ok=True)
+    path = directory / f"{key}.json"
+    checksum = fingerprint([prompt, payload, schema, options, cache_context])
+    cached = read_cached(client, path, checksum, include_response=True)
+    if cached is not None:
+        print(f"Reusing {key}", flush=True)
+        return cached
+    print(f"Extracting {key}", flush=True)
+    response = client.generate(key, prompt, payload, schema, check, **options)
+    save_cached(path, checksum, response)
+    return response
 
 
 def ground_passages(result: dict, quotes: dict, graph: dict, *, check_labels: bool) -> dict:
@@ -458,7 +494,9 @@ def review_coverage(client: Ollama, identity: dict, indexed: list[dict], quotes:
             ]
 
     def check(additions: dict) -> dict:
-        for record in additions["facts"]:
+        for number, record in enumerate(additions["facts"], start=len(graph["facts"]) + 1):
+            if client.settings.staged_extraction:
+                record["fact_id"] = f"F{number}"
             if client.settings.review_relationships:
                 target_id = record.pop("target_passage")
                 if target_id not in record["source"]:
@@ -477,13 +515,25 @@ def review_coverage(client: Ollama, identity: dict, indexed: list[dict], quotes:
         context_sources = {**array(context_id, minimum=1), "uniqueItems": True}
         fields = fact(context_sources, target_labels=True)["properties"]
         fields["source"] = {**array(context_id), "uniqueItems": True}
-        schema = obj(entities=array(entity(context_sources, target_labels=True)),
+        new_entity = entity(context_sources, target_labels=True)
+        if client.settings.staged_extraction:
+            del fields["fact_id"]
+            new_id = {"type": "string", "pattern": "^N[1-9][0-9]*$"}
+            new_entity["properties"]["entity_id"] = new_id
+            known_ids = [row["entity_id"] for row in graph["entities"]]
+            participant = fields["participants"]["items"]["properties"]
+            participant["entity_id"] = {"anyOf": [choice(*known_ids), new_id]} if known_ids else new_id
+        schema = obj(entities=array(new_entity),
                      facts=array(obj(**fields, target_passage=choice(*sorted(targets)))))
         prompt += (
             "\n\nFor each added fact choose one target_passage from the schema. "
             "Use its other source IDs for any additional context that supports the same proposition."
         )
-    response = client.generate(f"{chunk_id}_coverage", prompt, payload, schema, check)
+    key = f"{chunk_id}_coverage"
+    if client.settings.staged_extraction:
+        response = cached_stage(client, key, prompt, payload, schema, check, length_retry_hint=RECORD_RETRY_HINT)
+    else:
+        response = client.generate(key, prompt, payload, schema, check)
     additions = response["result"]
     graph["entities"] += additions["entities"]
     graph["facts"] += additions["facts"]
@@ -491,11 +541,34 @@ def review_coverage(client: Ollama, identity: dict, indexed: list[dict], quotes:
     return summary, [response]
 
 
-def extract_chunks(client: Ollama, case: Case, manifest: dict, all_blocks: dict) -> list[dict]:
+def start_extraction(client: Ollama, manifest: dict, details: dict) -> tuple[dict, bool]:
     try:
         import jsonschema  # noqa: F401
     except ImportError as exc:
         raise RuntimeError("Install pipeline/graph_extraction/requirements.txt before extraction.") from exc
+    run = {
+        "manifest_sha256": manifest["manifest_sha256"],
+        "model": client.settings.model,
+        "model_digest": client.model_digest,
+        "context_tokens": client.settings.context_tokens,
+        "output_tokens": client.settings.output_tokens,
+        "think": False,
+        "temperature": 0,
+        "schema_version": SCHEMA_VERSION,
+        "coverage_cues_sha256": fingerprint(COVERAGE_CUES.pattern),
+        **details,
+    }
+    if client.settings.extraction_revision is not None:
+        run["extraction_revision"] = client.settings.extraction_revision
+    run_path = client.case_dir / "reports" / "extraction_run.json"
+    resuming = run_path.exists()
+    if resuming and read_json(run_path) != run:
+        raise ValueError("Extraction settings changed. Set a new RUN_VERSION for this case.")
+    write_json(run_path, run)
+    return run, resuming
+
+
+def extract_chunks(client: Ollama, case: Case, manifest: dict, all_blocks: dict) -> list[dict]:
     check_labels = client.settings.check_fact_labels
     target = client.settings.target_labels
     schema = TARGET_PASSAGE_SCHEMA if target else PASSAGE_GRAPH_SCHEMA
@@ -505,32 +578,16 @@ def extract_chunks(client: Ollama, case: Case, manifest: dict, all_blocks: dict)
     recovery_prompt_bytes = RECOVERY_PROMPT.read_bytes()
     if client.settings.extraction_revision is not None:
         recovery_prompt_bytes = read_fact_prompt(RECOVERY_PROMPT, client.settings).encode("utf-8")
-    run = {
-        "manifest_sha256": manifest["manifest_sha256"],
-        "model": client.settings.model,
-        "model_digest": client.model_digest,
-        "context_tokens": client.settings.context_tokens,
-        "output_tokens": client.settings.output_tokens,
-        "think": False,
-        "temperature": 0,
+    run, resuming = start_extraction(client, manifest, {
         "prompt": EXTRACT_PROMPT.name,
         "prompt_sha256": digest(prompt.encode("utf-8")),
-        "schema_version": SCHEMA_VERSION,
         "schema_sha256": fingerprint(schema),
         "recovery_prompt_sha256": digest(recovery_prompt_bytes),
         "length_retry_hint_sha256": fingerprint(RECORD_RETRY_HINT),
         "coverage_prompt": COVERAGE_PROMPT.name,
         "coverage_prompt_sha256": digest(coverage_prompt.encode("utf-8")),
         "coverage_schema_sha256": fingerprint(coverage_schema),
-        "coverage_cues_sha256": fingerprint(COVERAGE_CUES.pattern),
-    }
-    if client.settings.extraction_revision is not None:
-        run["extraction_revision"] = client.settings.extraction_revision
-    run_path = client.case_dir / "reports" / "extraction_run.json"
-    resuming = run_path.exists()
-    if resuming and read_json(run_path) != run:
-        raise ValueError("Extraction settings changed. Set a new RUN_VERSION for this case.")
-    write_json(run_path, run)
+    })
     results = []
     base_dir = client.case_dir / "extracted" / "before_coverage"
     base_dir.mkdir(exist_ok=True)

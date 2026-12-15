@@ -30,35 +30,45 @@ number stays in `case_metadata.case_number`. The default sample has dataset ID
    when a complete preceding block fits. The token counts are estimates. Offsets
    are zero-based character positions in the decoded cleaned file, with exclusive
    end offsets. Printed page and paragraph numbers are nullable.
-4. For the full trial, install the schema validation dependency and start local
-   Ollama. Check the local tag with `ollama list` and set `OLLAMA.model` in
+4. For the full trial, install the schema validation dependency and ensure
+   Ollama has the model installed. Check the local tag with `ollama list`
+   and update the model in `ollama_settings()` in
    `run_case.py` if it differs from `qwen3.5:9b-q4_K_M`.
 
    ```powershell
    python -m pip install -r pipeline/graph_extraction/requirements.txt
    ```
 
-5. Use the default `STOP_AFTER = "merge"` and `RUN_VERSION = "v8"` to produce the
+   `run_case.py` reuses Ollama at `127.0.0.1:11434`. If the port refuses the
+   connection, the runner starts `ollama serve` in the background and checks
+   for the configured model. It allows 30 seconds for startup and closes its
+   own server on exit. For startup failures, check `reports/pipeline_report.json`
+   and, if the runner launched Ollama, `reports/ollama_server.log`.
+
+5. Use the default `STOP_AFTER = "merge"` and `RUN_VERSION = "v16"` to produce the
    final JSON named after the input file, such as `merged/SLLR-1978-V1-009.json`.
    The runner also writes the complete graph in `merged/full/`. Independent
    validation compares that full graph with a second model's extraction.
    The runner sends one chunk at a time to Ollama on loopback. The initial settings
    are 1,250 estimated text tokens per chunk, up to 200 for overlap, a 16,384-token
    context window and an 8,192-token output budget with thinking disabled. The
-   terminal reports token counts after each reply and prints stage timings
-   and total elapsed time at the end of the run.
+   terminal reports token counts after each reply. At the end it shows the final
+   path, record counts, possible duplicates, label warnings, requests, failed
+   attempts and elapsed times. Check the output, then change `CASE_PATH` to
+   select the next judgment.
 
 ## Case folder
 
-Set `RUN_VERSION` to choose the run folder. The sample defaults to `v8`.
-Keep the label to resume, and choose a new one for a fresh run or changed
-settings. Each label has its own output and reports.
+Keep `RUN_VERSION = "v16"` to resume. Choose a new `v16-` or `v16_` label such
+as `v16-trial2` for a fresh trial or changed settings. Each case and label has
+its own output and reports.
 
 | Path | Contents |
 | --- | --- |
 | `chunks/` | Human-readable text, block metadata and `manifest.json` |
-| `raw_outputs/qwen/<chunk_id>/` | Original Ollama response body for each attempt and separate error details |
+| `raw_outputs/qwen/<request_name>/` | Original Ollama response body for each attempt and separate error details |
 | `extracted/` | Validated chunk JSON with expanded evidence and raw-response checksums |
+| `extracted/stages/` and `extracted/recovery/` | Accepted individual requests for resuming a partial chunk |
 | `merged/` | `<source_stem>.json` is the final case graph in the shared format. |
 | `merged/full/` | The complete graph with all evidence, aliases and attribution fields. |
 | `merged/entity_registry.json` and `merged/id_mapping.json` | Trace how chunk records were merged. |
@@ -76,28 +86,32 @@ with the version directory containing `merged/` and `reference/`.
 The [reference format and scoring rules](../../docs/graph_extraction/extraction_pipeline.md#independent-validation-after-extraction)
 describe how to interpret the scores and inspect disagreements.
 
-Rerunning the same version with the same settings reuses accepted chunk files.
-Python supplies passage IDs with the first extraction request and expands the
-IDs into exact source records. A focused follow-up reviews selected passages
-for missed conditional reasoning, evidentiary limits, exceptions and orders.
-When `RUN_VERSION = "v3"`, fact-producing requests also use the attribution
-and polarity checks. v7 introduced the v5 prompts and final schema with
-v6's retry handling. The Python merge checks for reversed cause and outcome,
-and relabels links with evidence of a sequence, legal support or a contradiction.
-It preserves the original cited passages and flags uncertain claims. The final
-projection keeps all merged records. Invalid graph references go straight to
-the smaller recovery passes, which supply previously accepted IDs. Coverage
-additions choose one required target and can include extra evidence passages.
-v8 keeps that workflow. It restores an explicit judicial condition and its
-finding of absent evidence from the original passage, and maps IDs mentioned
-in relationship descriptions through the chunk's fact map to the final IDs.
-If a whole-graph reply hits its output
-limit or fails an enabled check or evidence lookup, the
-runner requests entities, facts, and then relationships
-and citations in three passes over the same complete chunk. Python assigns
-passage IDs to exact source text. Accepted passes are saved in
-`extracted/recovery/` and reused on resume. A truncated pass can retry once
-using the remaining context budget, allowing room for the retry instruction.
+## Single-case extraction with v16
+
+V16 uses v12's full-chunk requests. For chunks of at least 900 estimated tokens,
+it requests entities, facts and links with citations in three calls. Smaller
+chunks start with a combined request. Python enriches the results after coverage
+review and records unresolved links in `review/relationship_review.json`.
+See the [v16 audit](../../docs/graph_extraction/audits/v16-source-audit.md).
+
+To compare quantizations, keep the case, context and prompts fixed. Use the
+installed model tag from `ollama list` in `ollama_settings()` and a separate
+run label such as `v16-q8`. Restore the original tag before resuming a Q4 run.
+
+## Historical v9 trial
+
+Python assigns passage IDs. Qwen reads each chunk in focused steps, starting
+with entities and citations, then facts, then any targeted coverage review,
+then links between the accepted facts. Python assigns entity and fact IDs,
+restores explicit unproved qualifications and checks the references. The
+[flowchart and prompt example](../../docs/graph_extraction/extraction_pipeline.md#from-judgment-to-case-graph)
+show what each request receives.
+
+When a facts reply reaches the output limit, the runner can divide the target
+passages into smaller groups using the same chunk text and entity list. Each
+accepted step is cached. The Python merge checks link direction, maps fact
+IDs in relationship descriptions and exports every merged record in the same
+compact format as v8. Rerun with the same settings to reuse accepted work.
 If a process was forcibly terminated,
 remove its empty `.running` directory after checking the process has stopped.
 
