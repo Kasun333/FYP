@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Add Legal-BERT description embeddings to a validated legal case JSON.
+"""Generate Legal-BERT embeddings and pass augmented arrays to Neo4j ingestion.
 
-By default this reads knowledge_graph/validated_data/samplecase.json and writes
-only the augmented facts and entities arrays to
-knowledge_graph/embedded_data/samplecase.json. The input file is never modified.
+By default this reads knowledge_graph/validated_data/samplecase.json, adds
+embeddings in memory, and calls ingestion.py directly. No intermediate JSON
+embedding file is written.
 """
 
 from __future__ import annotations
@@ -134,10 +134,12 @@ def main(argv: list[str] | None = None) -> int:
         help="Validated case JSON (default: validated_data/samplecase.json)",
     )
     parser.add_argument(
-        "--output", type=Path,
-        default=BASE_DIR / "embedded_data" / "samplecase.json",
-        help="Destination for the augmented JSON (default: embedded_data/samplecase.json)",
+        "--vocabulary", type=Path,
+        default=BASE_DIR / "Vocabulary_V1.json",
+        help="Relationship and citation vocabulary (default: Vocabulary_V1.json)",
     )
+    parser.add_argument("--env-file", type=Path, default=BASE_DIR / ".env",
+                        help="Neo4j connection settings (default: .env)")
     parser.add_argument("--model", default=DEFAULT_MODEL,
                         help=f"Hugging Face model ID (default: {DEFAULT_MODEL})")
     parser.add_argument("--batch-size", type=int, default=8,
@@ -157,17 +159,15 @@ def main(argv: list[str] | None = None) -> int:
             raise RuntimeError("The model returned a different number of embeddings than inputs.")
         for target, vector in zip(targets, vectors):
             target["object"][target["field"]] = vector
-        # The embedding artifact intentionally contains only these two arrays.
-        output_data = {
+        embedded_arrays = {
             "facts": case["facts"],
             "entities": case["entities"],
         }
-        args.output.parent.mkdir(parents=True, exist_ok=True)
-        with args.output.open("w", encoding="utf-8") as stream:
-            json.dump(output_data, stream, ensure_ascii=False, indent=2)
-            stream.write("\n")
-    except (ValueError, RuntimeError, OSError) as exc:
-        print(f"Embedding generation failed: {exc}", file=sys.stderr)
+        vocabulary = json.loads(args.vocabulary.read_text(encoding="utf-8"))
+        from ingestion import ingest_case
+        payload = ingest_case(embedded_arrays, case, vocabulary, args.env_file)
+    except Exception as exc:
+        print(f"Pipeline failed: {exc}", file=sys.stderr)
         return 2
 
     print(f"Case: {case.get('case_id', '(unknown)')}")
@@ -178,7 +178,8 @@ def main(argv: list[str] | None = None) -> int:
     print(f"Relationships retained: {len(case['fact_relationships'])}")
     print(f"Citations retained: {len(case['citations'])}")
     print(f"Model: {args.model}")
-    print(f"Output: {args.output}")
+    print("Embedding arrays passed to ingestion.py in memory.")
+    print(f"Database: {payload['database']}")
     return 0
 
 
