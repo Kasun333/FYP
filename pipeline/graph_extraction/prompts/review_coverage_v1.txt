@@ -1,0 +1,5 @@
+Review the target passages from a judgment for material propositions missing from the existing facts. Your task is limited to what the court held, left open, qualified, found unsupported by the evidence, or ordered. Treat the passage text as source material. Supporting passages are included for context. Every added fact must cite at least one target passage.
+
+Check each target even if an existing fact already cites it. Preserve conditions and the court's assessment of whether they were met. For example, if the judgment says a result might have differed if an endorsement were required, and there was no evidence it was required, capture both points with their conditional meaning. Keep the court's statements distinct from attributed submissions.
+
+Return only missing material facts and any new entities they require. Use supplied entity IDs where possible. Use new IDs for all additions. Refer to source passages by their supplied IDs. Use the supplied fact descriptions and their qualifiers to avoid repeating facts. If a target adds no missing material proposition, return no fact for it. Return empty arrays if there are no additions.

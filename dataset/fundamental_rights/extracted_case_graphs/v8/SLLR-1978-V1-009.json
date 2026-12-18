@@ -1,0 +1,2021 @@
+{
+  "case_id": "SLLR-1978-V1-009",
+  "case_title": "ADIAPATHAN v. ATTORNEY – GENERAL & ANOTHER",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": null,
+    "case_number": "S.C. APPLICATION NO. 17/79"
+  },
+  "entities": [
+    {
+      "entity_id": "E1",
+      "name": "ADIAPATHAN",
+      "raw_entity_type": "PETITIONER",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner seeking relief regarding the language of a cheque."
+    },
+    {
+      "entity_id": "E2",
+      "name": "ATTORNEY-GENERAL",
+      "raw_entity_type": "RESPONDENT",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "First respondent in the application."
+    },
+    {
+      "entity_id": "E3",
+      "name": "SUPERINTENDENT OF THE EMPLOYEES' PROVIDENT FUND",
+      "raw_entity_type": "RESPONDENT",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The 2nd respondent, head of the department administering the fund."
+    },
+    {
+      "entity_id": "E4",
+      "name": "CONSTITUTION OF SRI LANKA (1978)",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The primary legal instrument governing the application."
+    },
+    {
+      "entity_id": "E5",
+      "name": "ARTICLE 126",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Constitutional provision for fundamental rights applications."
+    },
+    {
+      "entity_id": "E6",
+      "name": "ARTICLE 22 (2) (a)",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Constitutional provision regarding language rights."
+    },
+    {
+      "entity_id": "E7",
+      "name": "CHEQUE FOR Rs. 5,585.77",
+      "raw_entity_type": "DOCUMENT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The cheque issued for Provident Fund benefits."
+    },
+    {
+      "entity_id": "E8",
+      "name": "TAMIL LANGUAGE",
+      "raw_entity_type": "LANGUAGE",
+      "canonical_entity_type": "OBJECT",
+      "description": "The language requested by the petitioner for the cheque."
+    },
+    {
+      "entity_id": "E9",
+      "name": "SINHALA LANGUAGE",
+      "raw_entity_type": "LANGUAGE",
+      "canonical_entity_type": "OBJECT",
+      "description": "The language in which the cheque was originally written."
+    },
+    {
+      "entity_id": "E10",
+      "name": "JUNE 13, 15, 1979",
+      "raw_entity_type": "DATE",
+      "canonical_entity_type": "PERSON",
+      "description": "Dates of the hearing."
+    },
+    {
+      "entity_id": "E11",
+      "name": "JUNE 19, 1979",
+      "raw_entity_type": "DATE",
+      "canonical_entity_type": "PERSON",
+      "description": "Date of the final order."
+    },
+    {
+      "entity_id": "E12",
+      "name": "NOVEMBER 6, 1978",
+      "raw_entity_type": "DATE",
+      "canonical_entity_type": "PERSON",
+      "description": "Date the petitioner received the Sinhala cheque."
+    },
+    {
+      "entity_id": "E13",
+      "name": "MARCH 1979",
+      "raw_entity_type": "DATE",
+      "canonical_entity_type": "PERSON",
+      "description": "Timeframe when petitioner received a subsequent cheque."
+    },
+    {
+      "entity_id": "E14",
+      "name": "Petitioner",
+      "raw_entity_type": "PETITIONER",
+      "canonical_entity_type": "PERSON",
+      "description": "The applicant in the case (Adiopatham)"
+    },
+    {
+      "entity_id": "E15",
+      "name": "Attorney-General",
+      "raw_entity_type": "RESPONDENT",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "First Respondent in the case"
+    },
+    {
+      "entity_id": "E16",
+      "name": "2nd Respondent",
+      "raw_entity_type": "RESPONDENT",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "Superintendent of the Employees' Provident Fund of the Central Bank"
+    },
+    {
+      "entity_id": "E17",
+      "name": "Employees' Provident Fund",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The fund from which benefits were due to the petitioner"
+    },
+    {
+      "entity_id": "E18",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Constitutional provision for filing applications to the Supreme Court"
+    },
+    {
+      "entity_id": "E19",
+      "name": "Article 22(2)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Constitutional provision regarding communication in national languages"
+    },
+    {
+      "entity_id": "E20",
+      "name": "Article 22(2)(c) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Constitutional provision regarding execution of documents and translation"
+    },
+    {
+      "entity_id": "E21",
+      "name": "Sinhala",
+      "raw_entity_type": "LANGUAGE",
+      "canonical_entity_type": "OTHER",
+      "description": "Official language mentioned in the context of the cheque"
+    },
+    {
+      "entity_id": "E22",
+      "name": "Tamil",
+      "raw_entity_type": "LANGUAGE",
+      "canonical_entity_type": "OTHER",
+      "description": "National language requested by the petitioner for the cheque"
+    },
+    {
+      "entity_id": "E23",
+      "name": "Cheque",
+      "raw_entity_type": "DOCUMENT",
+      "canonical_entity_type": "OTHER",
+      "description": "Financial instrument for EPF benefits"
+    },
+    {
+      "entity_id": "E24",
+      "name": "Petitioner",
+      "raw_entity_type": "party",
+      "canonical_entity_type": "PERSON",
+      "description": "The applicant seeking a remedy under Article 126 regarding the language of a cheque."
+    },
+    {
+      "entity_id": "E25",
+      "name": "Attorney General",
+      "raw_entity_type": "authority",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The 1st respondent, representing the State."
+    },
+    {
+      "entity_id": "E26",
+      "name": "2nd Respondent",
+      "raw_entity_type": "authority",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The official who issued the cheque in question."
+    },
+    {
+      "entity_id": "E27",
+      "name": "Article 22(2)(a)",
+      "raw_entity_type": "instrument",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Constitutional provision guaranteeing communication in national languages."
+    },
+    {
+      "entity_id": "E28",
+      "name": "Section 22(1)",
+      "raw_entity_type": "instrument",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Statutory provision designating the official language of administration."
+    },
+    {
+      "entity_id": "E29",
+      "name": "Article 126",
+      "raw_entity_type": "instrument",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Constitutional remedy for denial of fundamental or language rights."
+    },
+    {
+      "entity_id": "E30",
+      "name": "Attorney General",
+      "raw_entity_type": "PARTY",
+      "canonical_entity_type": "PERSON",
+      "description": "The Attorney General, respondent in the case."
+    },
+    {
+      "entity_id": "E31",
+      "name": "Thamotheram, J.",
+      "raw_entity_type": "JUDGE",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge Thamotheram who delivered the judgment and agreed with it."
+    },
+    {
+      "entity_id": "E32",
+      "name": "Ismail, J.",
+      "raw_entity_type": "JUDGE",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge Ismail who agreed with the judgment."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "F1",
+      "fact_type": "LEGAL_ACTION",
+      "description": "ADIAPATHAN filed an application under Article 126 of the Constitution of Sri Lanka (1978).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The petitioner made this application under Article 126 of the Constitution of Sri Lanka (1978) praying for an order that the cheque in payment of a sum due to him as Employee's Provident Fund Benefits should be written in Tamil."
+      },
+      "predicate": {
+        "raw_predicate": "FILED",
+        "description": "Filed"
+      },
+      "legal_status": "FILED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "E4",
+          "raw_role": "STATUTE",
+          "role_description": "Constitution of Sri Lanka (1978)"
+        }
+      ]
+    },
+    {
+      "fact_id": "F2",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner prayed for an order that the cheque in payment of a sum due to him as Employee's Provident Fund Benefits should be written in Tamil.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The petitioner made this application under Article 126 of the Constitution of Sri Lanka (1978) praying for an order that the cheque in payment of a sum due to him as Employee's Provident Fund Benefits should be written in Tamil."
+      },
+      "predicate": {
+        "raw_predicate": "PRAYED_FOR",
+        "description": "Prayed for"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "E7",
+          "raw_role": "OBJECT",
+          "role_description": "Cheque for Rs. 5,585.77"
+        },
+        {
+          "entity_id": "E8",
+          "raw_role": "LANGUAGE",
+          "role_description": "Tamil language"
+        }
+      ]
+    },
+    {
+      "fact_id": "F3",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner relied on Article 22 (2) (a) of the Constitution.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "He relied on Article 22 (2) fa) and it was submitted on his behalf that the cheque formed part of the communication sent to him by the Superintendent of the Provident Fund (the 2nd Respondent) in his official capacity."
+      },
+      "predicate": {
+        "raw_predicate": "RELIED_ON",
+        "description": "Relied on"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "E6",
+          "raw_role": "LEGAL_PROVISION",
+          "role_description": "Article 22 (2) (a)"
+        }
+      ]
+    },
+    {
+      "fact_id": "F4",
+      "fact_type": "CONTENTION",
+      "description": "It was submitted on behalf of the petitioner that the cheque formed part of the communication sent to him by the Superintendent of the Provident Fund.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "He relied on Article 22 (2) fa) and it was submitted on his behalf that the cheque formed part of the communication sent to him by the Superintendent of the Provident Fund (the 2nd Respondent) in his official capacity."
+      },
+      "predicate": {
+        "raw_predicate": "SUBMITTED",
+        "description": "Submitted"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "E7",
+          "raw_role": "OBJECT",
+          "role_description": "Cheque for Rs. 5,585.77"
+        },
+        {
+          "entity_id": "E3",
+          "raw_role": "RESPONDENT",
+          "role_description": "Superintendent of the Provident Fund"
+        }
+      ]
+    },
+    {
+      "fact_id": "F5",
+      "fact_type": "DECISION",
+      "description": "The petitioner received a cheque for Rs. 5,585.77 written in Sinhala on or about November 6, 1978.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner was entitled to payment of a sum of Rs. 5,585.77 in respect of Employees' Provident Fund benefits due to him and on or about the 6th November, 1978, he received a cheque for that amount written in Sinhala."
+      },
+      "predicate": {
+        "raw_predicate": "RECEIVED",
+        "description": "Received"
+      },
+      "legal_status": "FILED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "E7",
+          "raw_role": "OBJECT",
+          "role_description": "Cheque for Rs. 5,585.77"
+        },
+        {
+          "entity_id": "E9",
+          "raw_role": "LANGUAGE",
+          "role_description": "Sinhala language"
+        }
+      ]
+    },
+    {
+      "fact_id": "F6",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner stated that he cannot read or understand Sinhala and returned the cheque.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner states that he cannot read or understand Sinhala and he returned the cheque and requested the 2nd respondent, who is the Superintendent of the Employees' Provident Fund of the Central Bank, to send him a cheque drawn in Tamil."
+      },
+      "predicate": {
+        "raw_predicate": "STATED",
+        "description": "Stated"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "E9",
+          "raw_role": "LANGUAGE",
+          "role_description": "Sinhala language"
+        }
+      ]
+    },
+    {
+      "fact_id": "F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner requested the 2nd respondent to send him a cheque drawn in Tamil.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner states that he cannot read or understand Sinhala and he returned the cheque and requested the 2nd respondent, who is the Superintendent of the Employees' Provident Fund of the Central Bank, to send him a cheque drawn in Tamil."
+      },
+      "predicate": {
+        "raw_predicate": "REQUESTED",
+        "description": "Requested"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "E3",
+          "raw_role": "RESPONDENT",
+          "role_description": "Superintendent of the Provident Fund"
+        },
+        {
+          "entity_id": "E8",
+          "raw_role": "LANGUAGE",
+          "role_description": "Tamil language"
+        }
+      ]
+    },
+    {
+      "fact_id": "F8",
+      "fact_type": "DECISION",
+      "description": "The petitioner sent the 2nd respondent several reminders.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Thereafter, he sent the 2nd respondent several reminders."
+      },
+      "predicate": {
+        "raw_predicate": "SENT",
+        "description": "Sent"
+      },
+      "legal_status": "FILED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "E3",
+          "raw_role": "RESPONDENT",
+          "role_description": "Superintendent of the Provident Fund"
+        }
+      ]
+    },
+    {
+      "fact_id": "F9",
+      "fact_type": "DECISION",
+      "description": "The court held that the cheque was not part of the communication made by the Superintendent of the Provident Fund to the petitioner and was nothing more than an enclosure.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The cheque was not part of the communication made by the Superintendent of the Provident Fund to the petitioner and it was nothing more than an enclosure."
+      },
+      "predicate": {
+        "raw_predicate": "HELD",
+        "description": "Held"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E7",
+          "raw_role": "OBJECT",
+          "role_description": "Cheque for Rs. 5,585.77"
+        },
+        {
+          "entity_id": "E3",
+          "raw_role": "RESPONDENT",
+          "role_description": "Superintendent of the Provident Fund"
+        },
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "F10",
+      "fact_type": "DECISION",
+      "description": "The court held that the petitioner was not entitled to relief under Article 126 because it provided a remedy only in respect of a denial of fundamental or language rights granted by the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The petitioner was accordingly not entitled to relief under Article 126 which provided a v remedy only in respect of a denial of fundamental or language rights granted by the Constitution."
+      },
+      "predicate": {
+        "raw_predicate": "HELD",
+        "description": "Held"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "E5",
+          "raw_role": "LEGAL_PROVISION",
+          "role_description": "Article 126"
+        }
+      ]
+    },
+    {
+      "fact_id": "F11",
+      "fact_type": "DECISION",
+      "description": "The court found that it is possible that in terms of the ordinary law of the land, the petitioner may be entitled to receive a cheque written in the language in which he wished it to be written.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "\"It appears to us, however, that it is possible that in terms of the ordinary law of the land, the petitioner may be entitled to receive a cheque written in the language in which he wished it to be written."
+      },
+      "predicate": {
+        "raw_predicate": "FOUND",
+        "description": "Found"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "E8",
+          "raw_role": "LANGUAGE",
+          "role_description": "Tamil language"
+        }
+      ]
+    },
+    {
+      "fact_id": "F12",
+      "fact_type": "DECISION",
+      "description": "The court found that the petitioner is entitled to receive payment and ordinarily payment should be made by way of legal tender in the absence of any legal provision or any express or implied agreement for the payment to be made by cheque.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The petitioner is entitled to receive payment and ordinarily payment should be made by way of legal tender in the absence of any legal provision or any express or implied agreement for the payment to be made by cheque."
+      },
+      "predicate": {
+        "raw_predicate": "FOUND",
+        "description": "Found"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13",
+      "fact_type": "DECISION",
+      "description": "The court found that if there is an absence of such provision or agreement applicable in this case, the petitioner will strictly be entitled to have payment made by legal-tender and payment by cheque could only be made to him by agreement.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "If there is an absence of such provision or agreement applicable in this case, the petitioner will strictly be entitled to have payment made by legal-tender and payment by cheque could only be made to him by agreement."
+      },
+      "predicate": {
+        "raw_predicate": "FOUND",
+        "description": "Found"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "F14",
+      "fact_type": "DECISION",
+      "description": "The court found that if the petitioner wished the cheque to be written in the Tamil language, then the 2nd respondent will have to send him a cheque written in that language or make payment by way of legal tender.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "If the petitioner wished the cheque to be written in the Tamil language, then the 2nd respondent will have to send him a cheque written in that language or make payment by way of legal tender."
+      },
+      "predicate": {
+        "raw_predicate": "FOUND",
+        "description": "Found"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "E3",
+          "raw_role": "RESPONDENT",
+          "role_description": "Superintendent of the Provident Fund"
+        },
+        {
+          "entity_id": "E8",
+          "raw_role": "LANGUAGE",
+          "role_description": "Tamil language"
+        }
+      ]
+    },
+    {
+      "fact_id": "F15",
+      "fact_type": "DECISION",
+      "description": "The court found that if the petitioner is entitled to a cheque written in the Tamil language by reason of the civil law of the country, it is not by reason of any provision of the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "But if such be the case the petitioner would be entitled to a cheque written in the Tamil language by reason of the civil law of the country and not by reason of any provision of the Constitution.\""
+      },
+      "predicate": {
+        "raw_predicate": "FOUND",
+        "description": "Found"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "E4",
+          "raw_role": "STATUTE",
+          "role_description": "Constitution of Sri Lanka (1978)"
+        }
+      ]
+    },
+    {
+      "fact_id": "F16",
+      "fact_type": "DECISION",
+      "description": "In or about March 1979, the petitioner received a cheque.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "In or about March 1979, he received a"
+      },
+      "predicate": {
+        "raw_predicate": "RECEIVED",
+        "description": "Received"
+      },
+      "legal_status": "FILED",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "F17",
+      "fact_type": "DECISION",
+      "description": "The court held that the petitioner is entitled to receive payment and ordinarily payment should be made by way of legal tender in the absence of any legal provision or any express or implied agreement for the payment to be made by cheque.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The petitioner is entitled to receive payment and ordinarily payment should be made by way of legal tender in the absence of any legal provision or any express or implied agreement for the payment to be made by cheque."
+      },
+      "predicate": {
+        "raw_predicate": "SUPPORTS",
+        "description": "Evidence or reasoning"
+      },
+      "legal_status": "COURT_INTERPRETATION",
+      "participants": [
+        {
+          "entity_id": "E1",
+          "raw_role": "Petitioner",
+          "role_description": "The petitioner is entitled to receive payment... in the absence of any legal provision... for the payment to be made by cheque."
+        }
+      ]
+    },
+    {
+      "fact_id": "F18",
+      "fact_type": "DECISION",
+      "description": "The petitioner was entitled to payment of Rs. 5,585.77 in respect of Employees' Provident Fund benefits.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner was entitled to payment of a sum of Rs. 5,585.77 in respect of Employees' Provident Fund benefits due to him and on or about the 6th November, 1978, he received a cheque for that amount written in Sinhala."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Entitlement leads to right to receive"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Beneficiary of EPF benefits"
+        },
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Superintendent of EPF"
+        }
+      ]
+    },
+    {
+      "fact_id": "F19",
+      "fact_type": "DECISION",
+      "description": "The petitioner received a cheque for Rs. 5,585.77 written in Sinhala on or about November 6, 1978.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner was entitled to payment of a sum of Rs. 5,585.77 in respect of Employees' Provident Fund benefits due to him and on or about the 6th November, 1978, he received a cheque for that amount written in Sinhala."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Receipt of cheque"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Recipient of cheque"
+        },
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Issuer of cheque"
+        }
+      ]
+    },
+    {
+      "fact_id": "F20",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner stated he could not read or understand Sinhala and returned the cheque.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner states that he cannot read or understand Sinhala and he returned the cheque and requested the 2nd respondent, who is the Superintendent of the Employees' Provident Fund of the Central Bank, to send him a cheque drawn in Tamil."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Inability to read leads to return of cheque"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Claimant of inability to read Sinhala"
+        }
+      ]
+    },
+    {
+      "fact_id": "F21",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner requested the 2nd Respondent to send a cheque drawn in Tamil.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner states that he cannot read or understand Sinhala and he returned the cheque and requested the 2nd respondent, who is the Superintendent of the Employees' Provident Fund of the Central Bank, to send him a cheque drawn in Tamil."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Request for Tamil cheque"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Requester of Tamil cheque"
+        },
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Recipient of request"
+        }
+      ]
+    },
+    {
+      "fact_id": "F22",
+      "fact_type": "DECISION",
+      "description": "The petitioner sent several reminders to the 2nd Respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Thereafter, he sent the 2nd respondent several reminders."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Sending of reminders"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Sender of reminders"
+        },
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Recipient of reminders"
+        }
+      ]
+    },
+    {
+      "fact_id": "F23",
+      "fact_type": "DECISION",
+      "description": "In or about March 1979, the petitioner received a communication from the 2nd Respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "communication from the 2nd respondent in which it was stated that the procedure to be adopted in regard to payments was being taken up with the appropriate authorities and that once a decision has been reached, action will be taken to make payment to the (petitioner in accordance with such decision, but in the meanwhile, h the petitioner wished to have his E.P.F. benefits paid by cheque, it could be paid by cheque,written in the official language."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Receipt of communication"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Recipient of communication"
+        },
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Sender of communication"
+        }
+      ]
+    },
+    {
+      "fact_id": "F24",
+      "fact_type": "CONTENTION",
+      "description": "The 2nd Respondent stated that payment procedure was being taken up with authorities and action would be taken once a decision was reached.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "communication from the 2nd respondent in which it was stated that the procedure to be adopted in regard to payments was being taken up with the appropriate authorities and that once a decision has been reached, action will be taken to make payment to the (petitioner in accordance with such decision, but in the meanwhile, h the petitioner wished to have his E.P.F. benefits paid by cheque, it could be paid by cheque,written in the official language."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Statement regarding payment procedure"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Sender of communication"
+        }
+      ]
+    },
+    {
+      "fact_id": "F25",
+      "fact_type": "CONTENTION",
+      "description": "The 2nd Respondent offered to pay the cheque in the official language if the petitioner wished immediate payment.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "communication from the 2nd respondent in which it was stated that the procedure to be adopted in regard to payments was being taken up with the appropriate authorities and that once a decision has been reached, action will be taken to make payment to the (petitioner in accordance with such decision, but in the meanwhile, h the petitioner wished to have his E.P.F. benefits paid by cheque, it could be paid by cheque,written in the official language."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Offer of payment in official language"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Offeror of payment"
+        },
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Offeree regarding payment language"
+        }
+      ]
+    },
+    {
+      "fact_id": "F26",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner informed the 2nd Respondent that he was not prepared to accept a cheque written in the official language.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Petitioner states that he informed the 2nd respondent that he is not prepared to accept a cheque written in the official language."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Refusal of official language cheque"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Refuser of official language cheque"
+        },
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Recipient of refusal"
+        }
+      ]
+    },
+    {
+      "fact_id": "F27",
+      "fact_type": "DECISION",
+      "description": "On or about April 20, 1979, the petitioner filed an application under Article 126 of the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "petitioner has filed this application in terms of Article 126 of the Constitution of the Democratic Socialist Republic of Sri Lanka praying for an order directing the 2nd respondent to issue to him a cheque written in Tamil for the amount due to him."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Filing of application"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Filer of application"
+        }
+      ]
+    },
+    {
+      "fact_id": "F28",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner prayed for an order directing the 2nd Respondent to issue a cheque written in Tamil.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "petitioner has filed this application in terms of Article 126 of the Constitution of the Democratic Socialist Republic of Sri Lanka praying for an order directing the 2nd respondent to issue to him a cheque written in Tamil for the amount due to him."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Prayer for specific order"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Prayerer for Tamil cheque"
+        },
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Target of order"
+        }
+      ]
+    },
+    {
+      "fact_id": "F29",
+      "fact_type": "CONTENTION",
+      "description": "The 2nd Respondent filed an affidavit setting out steps taken to obtain directions from appropriate authorities.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "2nd respondent has filed affidavit in which he sets out the steps taken by him in obtaining directions from the appropriate authorities, in respect of the demand made by the petitioner and he states that on the advice of the Attorney-General, he sen£ the petitioner a cheque written in Sinhala with a Tamil translation."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Filing of affidavit"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Filer of affidavit"
+        }
+      ]
+    },
+    {
+      "fact_id": "F30",
+      "fact_type": "CONTENTION",
+      "description": "The 2nd Respondent stated that on the advice of the Attorney-General, he sent a cheque written in Sinhala with a Tamil translation.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "2nd respondent has filed affidavit in which he sets out the steps taken by him in obtaining directions from the appropriate authorities, in respect of the demand made by the petitioner and he states that on the advice of the Attorney-General, he sen£ the petitioner a cheque written in Sinhala with a Tamil translation."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Sending of bilingual cheque"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Sender of bilingual cheque"
+        },
+        {
+          "entity_id": "E15",
+          "raw_role": "RESPONDENT",
+          "role_description": "Advisor (Attorney-General)"
+        }
+      ]
+    },
+    {
+      "fact_id": "F31",
+      "fact_type": "CONTENTION",
+      "description": "The 2nd Respondent sent the bilingual cheque after the petitioner had filed the present application.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "This has been done, however, after the petitioner had filed the present application in this Court."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Timing of sending cheque relative to filing"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Sender of cheque"
+        },
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Filer of application"
+        }
+      ]
+    },
+    {
+      "fact_id": "F32",
+      "fact_type": "DECISION",
+      "description": "There was discussion whether an envelope containing a communication within the meaning of Article 22(2)(a) should itself be written in the national language.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "There was some discussion whether an envelope containing a communication within the meaning of Article 22 (2) (a) should itself be written in the national language."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Discussion on envelope language"
+      },
+      "legal_status": "ALLEGED",
+      "participants": []
+    },
+    {
+      "fact_id": "F33",
+      "fact_type": "DECISION",
+      "description": "The petitioner did not raise the question of whether an envelope should be written in the national language.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "This question has not been raised in the petition by the petitioner and we, therefore, did not deal with it."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Failure to raise issue"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner who did not raise issue"
+        }
+      ]
+    },
+    {
+      "fact_id": "F34",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner relied on Article 22(2)(a) and (c) but stated he was not relying on Article 22(2)(c).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Though the petitioner relied in his petition on Article 22 (2) (a ) and ( c ) and set those provisions out, learned Counsel appearing for the petitioner stated that he was not relying on Article 22 (2) (c) which provides that a person is entitled \"where a document is executed by any official for the purpose of being issued to him to obtain such document or translation thereof, in either of the national languages.\" We do not think that we should express any view in respect of a provision that is not relied upon by Counsel and accordingly we leave the questions whether the drawing of a cheque amounts to the execution of a document within the meaning of 22 (2) ( c ) and, if so, whether a person is entitled to obtain a cheque itself in the national language of his choice to be decided on an appropriate occasion, when it arises."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Reliance on specific constitutional articles"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner making election of reliance"
+        }
+      ]
+    },
+    {
+      "fact_id": "F35",
+      "fact_type": "DECISION",
+      "description": "The court decided not to express any view on Article 22(2)(c) as it was not relied upon by Counsel.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Though the petitioner relied in his petition on Article 22 (2) (a ) and ( c ) and set those provisions out, learned Counsel appearing for the petitioner stated that he was not relying on Article 22 (2) (c) which provides that a person is entitled \"where a document is executed by any official for the purpose of being issued to him to obtain such document or translation thereof, in either of the national languages.\" We do not think that we should express any view in respect of a provision that is not relied upon by Counsel and accordingly we leave the questions whether the drawing of a cheque amounts to the execution of a document within the meaning of 22 (2) ( c ) and, if so, whether a person is entitled to obtain a cheque itself in the national language of his choice to be decided on an appropriate occasion, when it arises."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Court decision to leave issue undecided"
+      },
+      "legal_status": "COURT_INTERPRETATION",
+      "participants": []
+    },
+    {
+      "fact_id": "F36",
+      "fact_type": "DECISION",
+      "description": "The court left the question of whether drawing a cheque amounts to execution of a document under Article 22(2)(c) for an appropriate occasion.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Though the petitioner relied in his petition on Article 22 (2) (a ) and ( c ) and set those provisions out, learned Counsel appearing for the petitioner stated that he was not relying on Article 22 (2) (c) which provides that a person is entitled \"where a document is executed by any official for the purpose of being issued to him to obtain such document or translation thereof, in either of the national languages.\" We do not think that we should express any view in respect of a provision that is not relied upon by Counsel and accordingly we leave the questions whether the drawing of a cheque amounts to the execution of a document within the meaning of 22 (2) ( c ) and, if so, whether a person is entitled to obtain a cheque itself in the national language of his choice to be decided on an appropriate occasion, when it arises."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Deferral of legal question"
+      },
+      "legal_status": "COURT_INTERPRETATION",
+      "participants": []
+    },
+    {
+      "fact_id": "F37",
+      "fact_type": "CONTENTION",
+      "description": "Learned counsel for the petitioner submitted that the cheque formed part of the communication received from the 2nd Respondent made in his official capacity.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Article 22 (2) (a ) provides that a person shall be entitled \"to receive communication from, and to communicate and transact business with, any official in his official capacity, in either of the national languages.\" Learned counsel for the petitioner submitted that the cheque formed part of the communication received from the 2nd respondent made by him in his official capacity."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Argument linking cheque to communication"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner represented by counsel"
+        },
+        {
+          "entity_id": "E16",
+          "raw_role": "RESPONDENT",
+          "role_description": "Official making communication"
+        }
+      ]
+    },
+    {
+      "fact_id": "F38",
+      "fact_type": "CONTENTION",
+      "description": "Learned counsel for the petitioner submitted that Article 22(2)(a) entitled the petitioner to obtain a cheque written in Tamil.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "He further submitted that in any event the provision that a person shall be entitled to communication and to transact business with any official in either of the official languages entitled the petitioner to obtain a cheque written in the Tamil language"
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Argument linking Article 22(2)(a) to right to Tamil cheque"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E14",
+          "raw_role": "PETITIONER",
+          "role_description": "Beneficiary of Article 22(2)(a)"
+        }
+      ]
+    },
+    {
+      "fact_id": "F39",
+      "fact_type": "DECISION",
+      "description": "The court noted that the petitioner did not rely on Article 22(2)(c) and thus did not decide on its applicability to cheques.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Though the petitioner relied in his petition on Article 22 (2) (a ) and ( c ) and set those provisions out, learned Counsel appearing for the petitioner stated that he was not relying on Article 22 (2) (c) which provides that a person is entitled \"where a document is executed by any official for the purpose of being issued to him to obtain such document or translation thereof, in either of the national languages.\" We do not think that we should express any view in respect of a provision that is not relied upon by Counsel and accordingly we leave the questions whether the drawing of a cheque amounts to the execution of a document within the meaning of 22 (2) ( c ) and, if so, whether a person is entitled to obtain a cheque itself in the national language of his choice to be decided on an appropriate occasion, when it arises."
+      },
+      "predicate": {
+        "raw_predicate": "LEADS_TO",
+        "description": "Non-decision on Article 22(2)(c)"
+      },
+      "legal_status": "COURT_INTERPRETATION",
+      "participants": []
+    },
+    {
+      "fact_id": "F40",
+      "fact_type": "CONTENTION",
+      "description": "The 2nd Respondent communicated that if the petitioner wished immediate payment, it could be made by cheque written in the official language.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "communication from the 2nd respondent in which it was stated that the procedure to be adopted in regard to payments was being taken up with the appropriate authorities and that once a decision has been reached, action will be taken to make payment to the (petitioner in accordance with such decision, but in the meanwhile, h the petitioner wished to have his E.P.F. benefits paid by cheque, it could be paid by cheque,written in the official language."
+      },
+      "predicate": {
+        "raw_predicate": "SUPPORTS",
+        "description": "Supports"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "E16",
+          "raw_role": "2nd Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "E14",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "F41",
+      "fact_type": "CONTENTION",
+      "description": "Petitioner submitted that Article 22(2)(a) entitled him to receive a cheque written in Tamil as part of communication with an official.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Article 22 (2) (a ) provides that a person shall be entitled \"to receive communication from, and to communicate and transact business with, any official in his official capacity, in either of the national languages.\" Learned counsel for the petitioner submitted that the cheque formed part of the communication received from the 2nd respondent made by him in his official capacity."
+      },
+      "predicate": {
+        "raw_predicate": "submitted",
+        "description": "argument"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "E24",
+          "raw_role": "petitioner",
+          "role_description": "applicant"
+        },
+        {
+          "entity_id": "E26",
+          "raw_role": "2nd respondent",
+          "role_description": "official issuing cheque"
+        },
+        {
+          "entity_id": "E27",
+          "raw_role": "Article 22(2)(a)",
+          "role_description": "constitutional provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "F42",
+      "fact_type": "CONTENTION",
+      "description": "Respondent counsel argued that Section 22(1) designates the official language for administration and does not mandate Tamil for cheques drawn in Colombo.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Learned counsel for the respondent submitted that if the cheque was drawn in Colombo, it would ordinarily be drawn in the official language just as if it had been drawn in the Northern and Eastern provinces it may well have been drawn in the Tamil language."
+      },
+      "predicate": {
+        "raw_predicate": "submitted",
+        "description": "argument"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "E25",
+          "raw_role": "Attorney General",
+          "role_description": "1st respondent"
+        },
+        {
+          "entity_id": "E26",
+          "raw_role": "2nd respondent",
+          "role_description": "official issuing cheque"
+        },
+        {
+          "entity_id": "E28",
+          "raw_role": "Section 22(1)",
+          "role_description": "statutory provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "F43",
+      "fact_type": "DECISION",
+      "description": "The cheque was not part of the communication made by the 2nd respondent but merely an enclosure.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "It appears to us that the cheque is not part of the communication made by the 2nd respondent to the petitioner."
+      },
+      "predicate": {
+        "raw_predicate": "appears to us",
+        "description": "court finding"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E26",
+          "raw_role": "2nd respondent",
+          "role_description": "official issuing cheque"
+        }
+      ]
+    },
+    {
+      "fact_id": "F44",
+      "fact_type": "DECISION",
+      "description": "The phrase 'to communicate and transact business' refers to negotiations and discussions, not the physical item (cheque) received.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "It appears to us that these words refer to the negotiations, discussions, offer and acceptances which result in business."
+      },
+      "predicate": {
+        "raw_predicate": "appears to us",
+        "description": "court finding"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E27",
+          "raw_role": "Article 22(2)(a)",
+          "role_description": "constitutional provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "F45",
+      "fact_type": "DECISION",
+      "description": "Article 22(2)(a) does not entitle the petitioner to have a cheque written in a particular national language.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "We are, therefore, of the view that the provisions in Article 22(2) fa ) does not entitle the petitioner to have a cheque written in a particular national language."
+      },
+      "predicate": {
+        "raw_predicate": "are of the view",
+        "description": "court conclusion"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E24",
+          "raw_role": "petitioner",
+          "role_description": "applicant"
+        },
+        {
+          "entity_id": "E27",
+          "raw_role": "Article 22(2)(a)",
+          "role_description": "constitutional provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "F46",
+      "fact_type": "DECISION",
+      "description": "Petitioner is entitled to receive payment by legal tender unless there is an agreement for payment by cheque.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "It appears to us, however, that it is possible that in terms of the ordinary law of the land, the petitioner may be entitled to receive a cheque written in the language in which he wished it to be written."
+      },
+      "predicate": {
+        "raw_predicate": "entitled",
+        "description": "court holding"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E24",
+          "raw_role": "petitioner",
+          "role_description": "applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "F47",
+      "fact_type": "DECISION",
+      "description": "If petitioner wished a Tamil cheque, respondent must provide it or pay by legal tender; entitlement to specific language cheque arises from civil law, not Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "If the petitioner wished the cheque to be written in the Tamil Language, then the 2nd respondent will have to send him a cheque written in that language or make payment by way of legal tender."
+      },
+      "predicate": {
+        "raw_predicate": "entitled",
+        "description": "court holding"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E24",
+          "raw_role": "petitioner",
+          "role_description": "applicant"
+        },
+        {
+          "entity_id": "E26",
+          "raw_role": "2nd respondent",
+          "role_description": "official issuing cheque"
+        }
+      ]
+    },
+    {
+      "fact_id": "F48",
+      "fact_type": "DECISION",
+      "description": "Petitioner cannot apply for relief under Article 126 because the denial of right to a specific language cheque is not a denial of fundamental or language rights granted by the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "Consequently, on the denial of his right, the petitioner cannot make an application for relief under Article 126 of the Constitution which provides a remedy only in respect of a denial of fundamental or language rights granted by the Constitution."
+      },
+      "predicate": {
+        "raw_predicate": "cannot make an application",
+        "description": "court holding"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E24",
+          "raw_role": "petitioner",
+          "role_description": "applicant"
+        },
+        {
+          "entity_id": "E29",
+          "raw_role": "Article 126",
+          "role_description": "constitutional remedy"
+        }
+      ]
+    },
+    {
+      "fact_id": "F49",
+      "fact_type": "DECISION",
+      "description": "Petitioner's application fails and is dismissed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The petitioner's application, therefore, fails and is dismissed."
+      },
+      "predicate": {
+        "raw_predicate": "fails and is dismissed",
+        "description": "court order"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E24",
+          "raw_role": "petitioner",
+          "role_description": "applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "F50",
+      "fact_type": "DECISION",
+      "description": "Court does not make an order for payment of costs by the petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "In the circumstances, we do not make any order for payment of costs by him."
+      },
+      "predicate": {
+        "raw_predicate": "do not make any order",
+        "description": "court order"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E24",
+          "raw_role": "petitioner",
+          "role_description": "applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "F51",
+      "fact_type": "CONTENTION",
+      "description": "The cheque was drawn in Colombo.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Learned counsel for the respondent submitted that if the cheque was drawn in Colombo, it would ordinarily be drawn in the official language just as if it had been drawn in the Northern and Eastern provinces it may well have been drawn in the Tamil language."
+      },
+      "predicate": {
+        "raw_predicate": "NEUTRAL",
+        "description": "NEUTRAL"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "E26",
+          "raw_role": "2nd Respondent",
+          "role_description": "2nd Respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "F52",
+      "fact_type": "CONTENTION",
+      "description": "The position might have been different had it been shown that the cheque would require to be endorsed in the official language but there is no material before us which shows that that is the position.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The position might have been different had it been shown that the cheque would require to be endorsed in the official language but there is no material before us which shows that that is the position."
+      },
+      "predicate": {
+        "raw_predicate": "conditional_qualification",
+        "description": "The court identified a condition that might change the outcome and found no material establishing it."
+      },
+      "legal_status": "COURT_INTERPRETATION",
+      "participants": [
+        {
+          "entity_id": "E26",
+          "raw_role": "2nd Respondent",
+          "role_description": "2nd Respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "F53",
+      "fact_type": "DECISION",
+      "description": "The petitioner's application was dismissed by the court.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The petitioner's application, therefore, fails and is dismissed."
+      },
+      "predicate": {
+        "raw_predicate": "DECISION",
+        "description": "Court decision to dismiss an application."
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E24",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner whose application was dismissed."
+        },
+        {
+          "entity_id": "E30",
+          "raw_role": "RESPONDENT",
+          "role_description": "Attorney General as respondent."
+        }
+      ]
+    },
+    {
+      "fact_id": "F54",
+      "fact_type": "DECISION",
+      "description": "The court found that the petitioner's specific complaint in the application could not be sustained.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "It appeared to us, however, that though the particular complaint the petitioner made in his application cannot be sustained, there can be no doubt that he had some sense of grievance in regard to the manner in which communication was made to him in regard to the payment of money due to him."
+      },
+      "predicate": {
+        "raw_predicate": "DECISION",
+        "description": "Court finding on the merits of a specific complaint."
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E24",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner whose complaint was not sustained."
+        }
+      ]
+    },
+    {
+      "fact_id": "F55",
+      "fact_type": "DECISION",
+      "description": "The court found that the petitioner had a sense of grievance regarding the manner in which communication was made about payment due to him.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "It appeared to us, however, that though the particular complaint the petitioner made in his application cannot be sustained, there can be no doubt that he had some sense of grievance in regard to the manner in which communication was made to him in regard to the payment of money due to him."
+      },
+      "predicate": {
+        "raw_predicate": "DECISION",
+        "description": "Court finding on the existence of a grievance."
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E24",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner who had a sense of grievance."
+        }
+      ]
+    },
+    {
+      "fact_id": "F56",
+      "fact_type": "DECISION",
+      "description": "The court decided not to make an order for payment of costs by the petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "In the circumstances, we do not make any order for payment of costs by him."
+      },
+      "predicate": {
+        "raw_predicate": "DECISION",
+        "description": "Court decision regarding costs."
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E24",
+          "raw_role": "PETITIONER",
+          "role_description": "Petitioner against whom costs were not ordered."
+        }
+      ]
+    },
+    {
+      "fact_id": "F57",
+      "fact_type": "DECISION",
+      "description": "Judge Thamotheram agreed with the judgment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "THAMOTHERAM, J - I agree"
+      },
+      "predicate": {
+        "raw_predicate": "DECISION",
+        "description": "Judge's agreement with the main judgment."
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E31",
+          "raw_role": "JUDGE",
+          "role_description": "Judge Thamotheram who agreed."
+        }
+      ]
+    },
+    {
+      "fact_id": "F58",
+      "fact_type": "DECISION",
+      "description": "Judge Ismail agreed with the judgment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "ISMAIL, J. - I agree"
+      },
+      "predicate": {
+        "raw_predicate": "DECISION",
+        "description": "Judge's agreement with the main judgment."
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "E32",
+          "raw_role": "JUDGE",
+          "role_description": "Judge Ismail who agreed."
+        }
+      ]
+    },
+    {
+      "fact_id": "F59",
+      "fact_type": "DECISION",
+      "description": "The application was dismissed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "Application dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "DECISION",
+        "description": "Final disposition of the application."
+      },
+      "legal_status": "ORDERED",
+      "participants": []
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "F1",
+      "target_fact_id": "F2",
+      "raw_relationship": "LEADS_TO",
+      "description": "The application filed led to the prayer for an order regarding the cheque language.",
+      "evidence_text": "The petitioner made this application under Article 126 of the Constitution of Sri Lanka (1978) praying for an order that the cheque in payment of a sum due to him as Employee's Provident Fund Benefits should be written in Tamil."
+    },
+    {
+      "source_fact_id": "F3",
+      "target_fact_id": "F4",
+      "raw_relationship": "LEADS_TO",
+      "description": "Reliance on Article 22 (2) (a) led to the submission that the cheque was part of communication.",
+      "evidence_text": "He relied on Article 22 (2) fa) and it was submitted on his behalf that the cheque formed part of the communication sent to him by the Superintendent of the Provident Fund (the 2nd Respondent) in his official capacity."
+    },
+    {
+      "source_fact_id": "F5",
+      "target_fact_id": "F6",
+      "raw_relationship": "LEADS_TO",
+      "description": "Receiving the Sinhala cheque led to the petitioner stating he could not read it and returning it.",
+      "evidence_text": "The petitioner was entitled to payment of a sum of Rs. 5,585.77 in respect of Employees' Provident Fund benefits due to him and on or about the 6th November, 1978, he received a cheque for that amount written in Sinhala."
+    },
+    {
+      "source_fact_id": "F6",
+      "target_fact_id": "F7",
+      "raw_relationship": "LEADS_TO",
+      "description": "Returning the cheque led to the petitioner requesting a Tamil cheque.",
+      "evidence_text": "The petitioner states that he cannot read or understand Sinhala and he returned the cheque and requested the 2nd respondent, who is the Superintendent of the Employees' Provident Fund of the Central Bank, to send him a cheque drawn in Tamil."
+    },
+    {
+      "source_fact_id": "F7",
+      "target_fact_id": "F8",
+      "raw_relationship": "PRECEDES",
+      "description": "The event in the source fact preceded the event in the target fact.",
+      "evidence_text": "Thereafter, he sent the 2nd respondent several reminders."
+    },
+    {
+      "source_fact_id": "F9",
+      "target_fact_id": "F10",
+      "raw_relationship": "SUPPORTS",
+      "description": "The source finding provides a stated reason for the target ruling.",
+      "evidence_text": "The petitioner was accordingly not entitled to relief under Article 126 which provided a v remedy only in respect of a denial of fundamental or language rights granted by the Constitution."
+    },
+    {
+      "source_fact_id": "F11",
+      "target_fact_id": "F12",
+      "raw_relationship": "LEADS_TO",
+      "description": "The possibility of entitlement under ordinary law led to the finding about legal tender.",
+      "evidence_text": "\"It appears to us, however, that it is possible that in terms of the ordinary law of the land, the petitioner may be entitled to receive a cheque written in the language in which he wished it to be written."
+    },
+    {
+      "source_fact_id": "F12",
+      "target_fact_id": "F13",
+      "raw_relationship": "LEADS_TO",
+      "description": "The finding about legal tender led to the condition regarding agreement for cheque payment.",
+      "evidence_text": "The petitioner is entitled to receive payment and ordinarily payment should be made by way of legal tender in the absence of any legal provision or any express or implied agreement for the payment to be made by cheque."
+    },
+    {
+      "source_fact_id": "F13",
+      "target_fact_id": "F14",
+      "raw_relationship": "LEADS_TO",
+      "description": "The condition regarding agreement led to the specific obligation of the respondent.",
+      "evidence_text": "If there is an absence of such provision or agreement applicable in this case, the petitioner will strictly be entitled to have payment made by legal-tender and payment by cheque could only be made to him by agreement."
+    },
+    {
+      "source_fact_id": "F14",
+      "target_fact_id": "F15",
+      "raw_relationship": "LEADS_TO",
+      "description": "The obligation to provide a Tamil cheque led to the distinction between civil law and constitutional rights.",
+      "evidence_text": "If the petitioner wished the cheque to be written in the Tamil language, then the 2nd respondent will have to send him a cheque written in that language or make payment by way of legal tender."
+    },
+    {
+      "source_fact_id": "F15",
+      "target_fact_id": "F16",
+      "raw_relationship": "LEADS_TO",
+      "description": "The legal distinction led to the subsequent receipt of a cheque in March 1979.",
+      "evidence_text": "But if such be the case the petitioner would be entitled to a cheque written in the Tamil language by reason of the civil law of the country and not by reason of any provision of the Constitution.\""
+    },
+    {
+      "source_fact_id": "F18",
+      "target_fact_id": "F19",
+      "raw_relationship": "LEADS_TO",
+      "description": "Entitlement to benefits leads to receipt of cheque (though language issue arose)",
+      "evidence_text": "The petitioner was entitled to payment of a sum of Rs. 5,585.77 in respect of Employees' Provident Fund benefits due to him and on or about the 6th November, 1978, he received a cheque for that amount written in Sinhala."
+    },
+    {
+      "source_fact_id": "F19",
+      "target_fact_id": "F20",
+      "raw_relationship": "LEADS_TO",
+      "description": "Receipt of Sinhala cheque leads to petitioner's inability to read it and returning the cheque",
+      "evidence_text": "The petitioner was entitled to payment of a sum of Rs. 5,585.77 in respect of Employees' Provident Fund benefits due to him and on or about the 6th November, 1978, he received a cheque for that amount written in Sinhala."
+    },
+    {
+      "source_fact_id": "F20",
+      "target_fact_id": "F21",
+      "raw_relationship": "LEADS_TO",
+      "description": "Returning cheque leads to request for Tamil cheque",
+      "evidence_text": "The petitioner states that he cannot read or understand Sinhala and he returned the cheque and requested the 2nd respondent, who is the Superintendent of the Employees' Provident Fund of the Central Bank, to send him a cheque drawn in Tamil."
+    },
+    {
+      "source_fact_id": "F21",
+      "target_fact_id": "F23",
+      "raw_relationship": "LEADS_TO",
+      "description": "Request for Tamil cheque leads to communication from 2nd Respondent in March 1979",
+      "evidence_text": "The petitioner states that he cannot read or understand Sinhala and he returned the cheque and requested the 2nd respondent, who is the Superintendent of the Employees' Provident Fund of the Central Bank, to send him a cheque drawn in Tamil."
+    },
+    {
+      "source_fact_id": "F23",
+      "target_fact_id": "F25",
+      "raw_relationship": "LEADS_TO",
+      "description": "Communication leads to offer of payment in official language",
+      "evidence_text": "communication from the 2nd respondent in which it was stated that the procedure to be adopted in regard to payments was being taken up with the appropriate authorities and that once a decision has been reached, action will be taken to make payment to the (petitioner in accordance with such decision, but in the meanwhile, h the petitioner wished to have his E.P.F. benefits paid by cheque, it could be paid by cheque,written in the official language."
+    },
+    {
+      "source_fact_id": "F25",
+      "target_fact_id": "F26",
+      "raw_relationship": "LEADS_TO",
+      "description": "Offer of official language cheque leads to petitioner's refusal",
+      "evidence_text": "communication from the 2nd respondent in which it was stated that the procedure to be adopted in regard to payments was being taken up with the appropriate authorities and that once a decision has been reached, action will be taken to make payment to the (petitioner in accordance with such decision, but in the meanwhile, h the petitioner wished to have his E.P.F. benefits paid by cheque, it could be paid by cheque,written in the official language."
+    },
+    {
+      "source_fact_id": "F26",
+      "target_fact_id": "F27",
+      "raw_relationship": "LEADS_TO",
+      "description": "Refusal leads to filing of application under Article 126 on April 20, 1979",
+      "evidence_text": "Petitioner states that he informed the 2nd respondent that he is not prepared to accept a cheque written in the official language."
+    },
+    {
+      "source_fact_id": "F27",
+      "target_fact_id": "F28",
+      "raw_relationship": "LEADS_TO",
+      "description": "Filing of application leads to prayer for order directing issuance of Tamil cheque",
+      "evidence_text": "petitioner has filed this application in terms of Article 126 of the Constitution of the Democratic Socialist Republic of Sri Lanka praying for an order directing the 2nd respondent to issue to him a cheque written in Tamil for the amount due to him."
+    },
+    {
+      "source_fact_id": "F28",
+      "target_fact_id": "F29",
+      "raw_relationship": "LEADS_TO",
+      "description": "Petitioner's prayer leads to 2nd Respondent filing affidavit detailing steps taken",
+      "evidence_text": "petitioner has filed this application in terms of Article 126 of the Constitution of the Democratic Socialist Republic of Sri Lanka praying for an order directing the 2nd respondent to issue to him a cheque written in Tamil for the amount due to him."
+    },
+    {
+      "source_fact_id": "F29",
+      "target_fact_id": "F30",
+      "raw_relationship": "LEADS_TO",
+      "description": "Steps taken by 2nd Respondent leads to sending of bilingual cheque after filing",
+      "evidence_text": "2nd respondent has filed affidavit in which he sets out the steps taken by him in obtaining directions from the appropriate authorities, in respect of the demand made by the petitioner and he states that on the advice of the Attorney-General, he sen£ the petitioner a cheque written in Sinhala with a Tamil translation."
+    },
+    {
+      "source_fact_id": "F32",
+      "target_fact_id": "F33",
+      "raw_relationship": "LEADS_TO",
+      "description": "Discussion on envelope language leads to court noting petitioner did not raise the issue",
+      "evidence_text": "There was some discussion whether an envelope containing a communication within the meaning of Article 22 (2) (a) should itself be written in the national language."
+    },
+    {
+      "source_fact_id": "F34",
+      "target_fact_id": "F35",
+      "raw_relationship": "LEADS_TO",
+      "description": "Petitioner's non-reliance on Article 22(2)(c) leads to court leaving that provision undecided",
+      "evidence_text": "Though the petitioner relied in his petition on Article 22 (2) (a ) and ( c ) and set those provisions out, learned Counsel appearing for the petitioner stated that he was not relying on Article 22 (2) (c) which provides that a person is entitled \"where a document is executed by any official for the purpose of being issued to him to obtain such document or translation thereof, in either of the national languages.\" We do not think that we should express any view in respect of a provision that is not relied upon by Counsel and accordingly we leave the questions whether the drawing of a cheque amounts to the execution of a document within the meaning of 22 (2) ( c ) and, if so, whether a person is entitled to obtain a cheque itself in the national language of his choice to be decided on an appropriate occasion, when it arises."
+    },
+    {
+      "source_fact_id": "F35",
+      "target_fact_id": "F36",
+      "raw_relationship": "LEADS_TO",
+      "description": "Leaving Article 22(2)(c) undecided leads to deferral of question on cheque as document execution",
+      "evidence_text": "Though the petitioner relied in his petition on Article 22 (2) (a ) and ( c ) and set those provisions out, learned Counsel appearing for the petitioner stated that he was not relying on Article 22 (2) (c) which provides that a person is entitled \"where a document is executed by any official for the purpose of being issued to him to obtain such document or translation thereof, in either of the national languages.\" We do not think that we should express any view in respect of a provision that is not relied upon by Counsel and accordingly we leave the questions whether the drawing of a cheque amounts to the execution of a document within the meaning of 22 (2) ( c ) and, if so, whether a person is entitled to obtain a cheque itself in the national language of his choice to be decided on an appropriate occasion, when it arises."
+    },
+    {
+      "source_fact_id": "F37",
+      "target_fact_id": "F38",
+      "raw_relationship": "LEADS_TO",
+      "description": "Argument that cheque is communication leads to argument that Article 22(2)(a) entitles petitioner to Tamil cheque",
+      "evidence_text": "Article 22 (2) (a ) provides that a person shall be entitled \"to receive communication from, and to communicate and transact business with, any official in his official capacity, in either of the national languages.\" Learned counsel for the petitioner submitted that the cheque formed part of the communication received from the 2nd respondent made by him in his official capacity."
+    },
+    {
+      "source_fact_id": "F34",
+      "target_fact_id": "F39",
+      "raw_relationship": "LEADS_TO",
+      "description": "Petitioner's non-reliance on Article 22(2)(c) leads to court noting it did not decide on its applicability to cheques",
+      "evidence_text": "Though the petitioner relied in his petition on Article 22 (2) (a ) and ( c ) and set those provisions out, learned Counsel appearing for the petitioner stated that he was not relying on Article 22 (2) (c) which provides that a person is entitled \"where a document is executed by any official for the purpose of being issued to him to obtain such document or translation thereof, in either of the national languages.\" We do not think that we should express any view in respect of a provision that is not relied upon by Counsel and accordingly we leave the questions whether the drawing of a cheque amounts to the execution of a document within the meaning of 22 (2) ( c ) and, if so, whether a person is entitled to obtain a cheque itself in the national language of his choice to be decided on an appropriate occasion, when it arises."
+    },
+    {
+      "source_fact_id": "F41",
+      "target_fact_id": "F43",
+      "raw_relationship": "OPPOSED_BY",
+      "description": "Petitioner's contention that Article 22(2)(a) entitles him to a Tamil cheque is opposed by the court's finding that the cheque is not part of the communication.",
+      "evidence_text": "Article 22 (2) (a ) provides that a person shall be entitled \"to receive communication from, and to communicate and transact business with, any official in his official capacity, in either of the national languages.\" Learned counsel for the petitioner submitted that the cheque formed part of the communication received from the 2nd respondent made by him in his official capacity."
+    },
+    {
+      "source_fact_id": "F42",
+      "target_fact_id": "F45",
+      "raw_relationship": "OPPOSED_BY",
+      "description": "Respondent's argument regarding Section 22(1) supports the court's decision that Article 22(2)(a) does not entitle the petitioner to a specific language cheque.",
+      "evidence_text": "for the respondent referred us to section 22(1) which provides that the official language shall be the language of administration throughout Sri Lanka and he stressed the proviso to that provision which states that the Tamil language shall also be used as the language of administration for certain purposes in the Northern and Eastern provinces."
+    },
+    {
+      "source_fact_id": "F43",
+      "target_fact_id": "F44",
+      "raw_relationship": "SUPPORTS",
+      "description": "The finding that the cheque is an enclosure supports the interpretation that 'to communicate and transact business' refers to negotiations, not the physical item.",
+      "evidence_text": "It appears to us that the cheque is not part of the communication made by the 2nd respondent to the petitioner."
+    },
+    {
+      "source_fact_id": "F44",
+      "target_fact_id": "F45",
+      "raw_relationship": "SUPPORTS",
+      "description": "The interpretation of 'communicate and transact business' as referring to negotiations supports the conclusion that Article 22(2)(a) does not apply to the cheque itself.",
+      "evidence_text": "The latter part of the section entitled a person \"to communicate and transact business\"."
+    },
+    {
+      "source_fact_id": "F46",
+      "target_fact_id": "F47",
+      "raw_relationship": "SUPPORTS",
+      "description": "The general rule that payment should be by legal tender supports the specific conclusion that entitlement to a Tamil cheque arises from civil law, not the Constitution.",
+      "evidence_text": "The petitioner is entitled to receive payment and ordinarily payment should be made by way of legal tender in the absence of any legal provision or any express or implied agreement for payment to be made by cheque."
+    },
+    {
+      "source_fact_id": "F45",
+      "target_fact_id": "F48",
+      "raw_relationship": "CAUSES",
+      "description": "The finding that Article 22(2)(a) does not entitle the petitioner to a specific language cheque causes the conclusion that he cannot seek relief under Article 126.",
+      "evidence_text": "We are, therefore, of the view that the provisions in Article 22(2) fa ) does not entitle the petitioner to have a cheque written in a particular national language."
+    },
+    {
+      "source_fact_id": "F48",
+      "target_fact_id": "F49",
+      "raw_relationship": "SUPPORTS",
+      "description": "The source finding provides a stated reason for the target ruling.",
+      "evidence_text": "The petitioner's application, therefore, fails and is dismissed."
+    },
+    {
+      "source_fact_id": "F54",
+      "target_fact_id": "F53",
+      "raw_relationship": "SUPPORTS",
+      "description": "The dismissal of the application (F53) is based on the finding that the specific complaint could not be sustained (F54).",
+      "evidence_text": "The petitioner's application, therefore, fails and is dismissed."
+    },
+    {
+      "source_fact_id": "F55",
+      "target_fact_id": "F56",
+      "raw_relationship": "SUPPORTS",
+      "description": "The source finding provides a stated reason for the target ruling.",
+      "evidence_text": "In the circumstances, we do not make any order for payment of costs by him."
+    },
+    {
+      "source_fact_id": "F57",
+      "target_fact_id": "F53",
+      "raw_relationship": "SUPPORTS",
+      "description": "Judge Thamotheram's agreement (F57) supports the validity of the dismissal decision (F53).",
+      "evidence_text": "THAMOTHERAM, J - I agree"
+    },
+    {
+      "source_fact_id": "F58",
+      "target_fact_id": "F53",
+      "raw_relationship": "SUPPORTS",
+      "description": "Judge Ismail's agreement (F58) supports the validity of the dismissal decision (F53).",
+      "evidence_text": "ISMAIL, J. - I agree"
+    }
+  ],
+  "citations": []
+}
