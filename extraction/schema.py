@@ -20,6 +20,11 @@ class Parties(BaseModel):
 class CaseCitation(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
+    cited_case_id: str | None = Field(
+        default=None,
+        description="Canonical dataset ID assigned by the offline citation resolver; leave null during extraction.",
+    )
+
     case_name: str = Field(description="Party v. Party, OCR-corrected.")
     citation: str | None = Field(default=None, description="Year and report as written.")
     treatment: str = Field(

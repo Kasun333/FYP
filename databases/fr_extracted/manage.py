@@ -18,6 +18,7 @@ CONFIG = ROOT / "legislation/.local/postgresql.json"
 DATABASE = "fr_research"
 sys.path.insert(0, str(ROOT))
 from extraction.schema import LegalExtraction
+from extraction.citation_annotations import strip_citation_ids
 
 
 # Columns are explicit for both COPY and the independent database readback.
@@ -55,7 +56,7 @@ def project(path, manifest, rows):
     rows["judgment"].append((
         key, row["case_name"], int(row["year"]) if row["year"] else None,
         a.case_identifier, a.court, a.court_level, a.judgment_date, parse_date(a.judgment_date),
-        a.case_type, a.outcome, path.relative_to(ROOT).as_posix(), sha256(raw).hexdigest(),
+        a.case_type, a.outcome, path.relative_to(ROOT).as_posix(), sha256(strip_citation_ids(raw)).hexdigest(),
         row["pdf_path"], row["clean_text_path"], row["source_url"], row["pdf_sha256"], row["clean_text_sha256"],
     ))
     for table, values in (("judge", a.judges), ("counsel", a.counsel), ("hearing", a.hearing_dates),

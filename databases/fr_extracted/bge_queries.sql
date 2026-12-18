@@ -28,3 +28,24 @@ ORDER BY ordinal;
 SELECT case_id, embedding
 FROM retrieval.active_bge_case
 WHERE case_id = 'SLLR-1983-V1-007';
+
+
+-- Facts: BGE-M3 and Legal-BERT embeddings side by side
+SELECT
+    b.case_id,
+    b.facts_text,
+    b.embedding AS bge_facts_embedding,
+    l.embedding AS legalbert_facts_embedding
+FROM retrieval.active_bge_case b
+JOIN retrieval.active_legalbert_fact_case l USING (case_id)
+WHERE b.case_id = 'SLLR-1983-V2-010';
+
+-- Legal issues: each issue and its Legal-BERT embedding
+SELECT
+    case_id,
+    ordinal AS issue_number,
+    issue_text,
+    embedding AS legalbert_issue_embedding
+FROM retrieval.active_legalbert_issue
+WHERE case_id = 'SLLR-1989-V2-007'
+ORDER BY ordinal;

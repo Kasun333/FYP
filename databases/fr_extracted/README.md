@@ -19,6 +19,15 @@ Run from the repository root with the legislation virtual environment, Psycopg 3
 
 `import` creates the database and schema on first use. Later imports add new cases and replace changed cases atomically. The importer compares every stored row with the inputs before committing. Source deletions trigger a verification mismatch and roll back the import so a missing source file cannot silently erase a stored judgment. `verify` performs the comparison without changing the data. The portable backup is `databases/fr_extracted/fr_research.dump`.
 
+## Canonical cited-case IDs
+
+[CITATIONS_README.md](CITATIONS_README.md) describes full-catalogue Sri LR citation
+resolution, source JSON annotations, PDF-only targets and review commands.
+`extraction_sha256` excludes the derived `cited_case_id` fields; full annotated-file
+hashes are stored separately in `fr.case_identity.source_file_sha256`. Query
+`fr.resolved_case_citation` to see each original citation and its resolved ID. See
+[citation_queries.sql](citation_queries.sql) for examples.
+
 ## Offline facts embeddings
 
 [BGE_README.md](BGE_README.md) describes the local BGE-M3 pipeline, versioned case
