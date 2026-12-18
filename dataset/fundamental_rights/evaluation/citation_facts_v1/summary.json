@@ -1,0 +1,33 @@
+{
+  "candidate_policy": "static_common_index_minus_source_family",
+  "citation_exclusion_counts": {
+    "outside_sri_lr_scope": 2407,
+    "target_judgment_after_source": 1,
+    "target_not_in_common_index": 238,
+    "unresolved_citation": 83
+  },
+  "duplicate_families": 14,
+  "extracted_cases": 754,
+  "human_reviewed_queries": 0,
+  "indexed_corpus_cases": 754,
+  "label_type": "citation_silver",
+  "qrels": 1113,
+  "queries": 382,
+  "query_quality_flag_counts": {
+    "extractive_wording_overlap": 382,
+    "high_compression_review_key_facts": 147,
+    "not_human_reviewed": 382,
+    "shorter_than_80_words": 4,
+    "some_fact_units_omitted_by_safety_filters": 64
+  },
+  "source_status_counts": {
+    "included": 382,
+    "no_eligible_labels": 372
+  },
+  "splits": {
+    "dev": 76,
+    "test": 306
+  },
+  "summary_method": "facts-extractive-mmr-v1",
+  "temporal_policy": "Known future positive links excluded; candidate pool is retrospective, not date-filtered."
+}

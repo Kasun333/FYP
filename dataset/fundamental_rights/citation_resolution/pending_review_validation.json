@@ -1,0 +1,53 @@
+{
+  "review_snapshot": "dataset/fundamental_rights/citation_resolution/reviews/review_queue_sllr_pending_user_8bb5fed4a902.csv",
+  "applied_citation_links": 27,
+  "updated_json_count": 26,
+  "updated_json_files": [
+    "SLLR-1994-V2-005.json",
+    "SLLR-1995-V1-025.json",
+    "SLLR-1996-V1-003.json",
+    "SLLR-1997-V3-002.json",
+    "SLLR-1998-V1-040.json",
+    "SLLR-2000-V1-028.json",
+    "SLLR-2001-V1-025.json",
+    "SLLR-2005-V1-023.json",
+    "SLLR-2006-V3-017.json",
+    "SLLR-2006-V3-027.json",
+    "SLLR-2007-V1-007.json",
+    "SLLR-2007-V2-013.json",
+    "SLLR-2007-V2-029.json",
+    "SLLR-2008-V1-014.json",
+    "SLLR-2012-V2-P0043.json",
+    "SLLR-2013-V1-P0006.json",
+    "SLLR-2013-V1-P0367.json",
+    "SLLR-2016-X-scfr-471-2011-c6084916.json",
+    "SLLR-2017-X-sc-fr-458-2010-3ab4a6dc.json",
+    "SLLR-2019-X-sc-fr-577-2010-3a517c30.json",
+    "SLLR-2020-X-fr-369-13-76cce6dc.json",
+    "SLLR-2020-X-scfr-222-2018-34d29daa.json",
+    "SLLR-2021-X-scfr-157-2014-fb320a9e.json",
+    "SLLR-2022-X-sc-fr-116-2021-ae5b5b63.json",
+    "SLLR-2023-X-sc-fr-556-2009-fa33cac7.json",
+    "SLLR-2024-X-sc-fr-12-2010-pdf-8252c821.json"
+  ],
+  "unchanged_empty_candidate_rows": 82,
+  "deferred_conflicting_pdf_rows": 1,
+  "remaining_rows": 83,
+  "original_extraction_payloads_unchanged": 754,
+  "original_database_tables_unchanged": 29,
+  "retrieval_health": {
+    "bge_build_health": {
+      "rows": 1,
+      "all_sources_current": true
+    },
+    "legalbert_build_health": {
+      "rows": 1,
+      "all_sources_current": true
+    },
+    "bm25_build_health": {
+      "rows": 1,
+      "all_sources_current": true
+    }
+  },
+  "reviewed_sheet_preserved": true
+}

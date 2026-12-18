@@ -1,34 +1,29 @@
 {
   "cases": 754,
-  "catalogue_cases": 4805,
+  "catalogue_cases": 4806,
   "citation_occurrences": 3842,
   "local_report_citations": 1435,
-  "pdf_only_linked_targets": 94,
-  "pdfs_in_new_folder": 94,
-  "cases_with_report_identifiers": 2994,
-  "identifier_aliases": 3103,
+  "pdf_only_linked_targets": 112,
+  "pdfs_in_new_folder": 112,
+  "cases_with_report_identifiers": 2995,
+  "identifier_aliases": 3104,
   "identity_review_cases": 178,
   "resolution_counts": {
-    "matched": 1221,
-    "needs_review": 137,
+    "matched": 1352,
+    "needs_review": 9,
     "out_of_scope": 2407,
-    "unresolved": 77
+    "unresolved": 74
   },
   "reason_counts": {
-    "Reviewed missing.md and supplied v2-sri-lr-375.pdf: Nanayakkara v Henry Perera, SC Application 19/85, page 375. Source cites page 14 but discusses the same Regulation 18 detention-for-search holding.": 1,
-    "Reviewed missing.md; target PDF header is Wijesinghe v Attorney-General, SC 13/1979, report page 102. Source prints page 65, which belongs to Palihawadana. Preserve source citation and link reviewed identity.": 1,
-    "Verified supplied Nanayakkara PDF and source detention-for-search discussion. Source reverses party order and cites page 374; target starts on page 375, SC Application 19/85.": 1,
-    "Verified supplied Nanayakkara PDF and source discussion of Article 13(4) detention for an unspecified purpose. Source says volume 1; target is 1985 volume 2 page 375.": 1,
-    "Verified user-supplied Elmore Perera PDF, SC Application 134/84, 1985 volume 1 page 285. Source refers to the majority equality/discrimination judgment but prints 1986 volume 1 page 340.": 1,
-    "ambiguous_report_citation": 1,
     "cited_page_within_target_judgment": 30,
-    "name_conflict": 48,
-    "name_suggestion_requires_verification": 88,
+    "manual_review": 136,
+    "name_conflict": 4,
+    "name_suggestion_requires_verification": 5,
     "no_supported_report_citation": 4,
     "not_a_sri_lanka_law_reports_citation": 2407,
-    "report_citation_not_in_registry": 73,
+    "report_citation_not_in_registry": 70,
     "unique_citation_with_name_agreement": 1186
   },
-  "unique_linked_pairs": 1221,
+  "unique_linked_pairs": 1352,
   "identifier_collisions": {}
 }

@@ -109,14 +109,49 @@ Files under `dataset/fundamental_rights/citation_resolution/`:
 |---|---|
 | `case_identifiers.csv` | Catalogue report aliases and provenance |
 | `case_citations.csv` | All citation occurrences, scope, status and target ID |
-| `review_queue_sllr.csv` | Current uncertain/unresolved Sri LR references |
+| `review_queue_sllr_remaining.csv` | Current uncertain/unresolved Sri LR references after applied reviews |
+| `review_import_decisions.csv` | Which user selections were applied or left pending |
+| `reviews/` | Byte-preserved snapshots of user-reviewed CSVs |
 | `case_identity_review.csv` | Reported cases still lacking verified coordinates |
 | `new_pdf_manifest.csv` | Copied targets, original paths and SHA-256 hashes |
 | `resolution.json` | Complete mapping, identity registry and source fingerprints |
 | `summary.json` | Current counts |
 
-The older `review_queue.csv` is the historical FR-only review list. It is retained
-because it was open during the upgrade; use `review_queue_sllr.csv` for this run.
+The older `review_queue.csv` is the historical FR-only review list.
+`review_queue_sllr.csv` and `review_queue_sllr_pending.csv` contain the user's
+review annotations. These are retained unchanged; the resolver publishes remaining
+work to `review_queue_sllr_remaining.csv`. Archive any edited review sheet before
+regenerating that same output filename.
+
+## Apply confirmed review selections
+
+`import_citation_review.py` validates each reviewed row against the original
+citation hash and text, resolves selected catalogue filenames to IDs, and stages
+explicit confirmations in `citation_overrides.csv`. Use it only after the user
+confirms the single-candidate selections. Extra spreadsheet columns are preserved
+as review notes. No candidate is automatically chosen from a multiple-ID list.
+
+```powershell
+python databases/fr_extracted/import_citation_review.py <archived-review.csv> --confirmed-single-candidates
+# Optional: --alias verified-filename=canonical-case-id
+# Optional: --defer source-case-id:ordinal
+.\databases\fr_extracted\.venv-embeddings\Scripts\python.exe databases/fr_extracted/resolve_citations.py apply
+```
+
+The first December 18 reviewed sheet confirmed 104 single selections; its 33
+multiple-ID rows were deferred for the user to choose. The supplied `v1-sri-lr-134.pdf` is
+registered as `SLLR-1991-V1-P0134` (Re Garumunige Tilakaratne), without generating
+an extraction JSON. The supplied `50-nlr-313.pdf` is a different 1949 land-transfer
+judgment; the user requested that its proposed 1989 de Silva link remain
+unresolved. The NLR PDF is retained as supplied but is not registered as that target.
+
+The subsequent pending-sheet review confirms another 27 selections. Its 82 empty
+candidate rows are left unchanged, and the de Silva row remains unresolved as
+explicitly requested again. The supplied Hakmana PDF reuses the existing
+`SLLR-1985-V2-033` identity (catalogued with the misspelling HAJMANA). The supplied
+Channa Pieris and Suranganie Marapana PDFs reuse
+existing IDs `SLLR-1994-V1-001` and `SLLR-1997-V3-017`. No extraction is generated
+for Hakmana's PDF-only identity.
 
 ## Extraction and retrieval fingerprints
 

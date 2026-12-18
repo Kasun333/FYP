@@ -1,0 +1,31 @@
+{
+  "all_original_treatment_label_counts": {
+    "non_support_proxy": 70,
+    "support_proxy": 613,
+    "unjudged": 430
+  },
+  "ambiguous_labels": 0,
+  "candidate_policy": "Original corpus and source-family masks, including non-support and unjudged cases",
+  "excluded_queries_without_known_support": 80,
+  "human_reviewed_labels": 0,
+  "human_reviewed_queries": 0,
+  "indexed_corpus_cases": 754,
+  "limitations": [
+    "Treatment extraction is unverified.",
+    "Support for a judgment is not support for a particular litigant.",
+    "A distinguished case may still support a different proposition.",
+    "Cited-only and uncited pairs are unjudged, not negative.",
+    "Facts-only queries may omit the proposition for which a case was cited.",
+    "Queries retain copied source wording."
+  ],
+  "non_support_proxy_labels": 44,
+  "queries": 302,
+  "split_policy": "Inherited unchanged from citation_facts_v1; no reshuffle",
+  "splits": {
+    "dev": 56,
+    "test": 246
+  },
+  "supporting_positive_labels": 613,
+  "task": "retrieve authorities supporting the source judgment, using extracted treatment proxies",
+  "unjudged_cited_labels": 269
+}

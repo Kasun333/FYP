@@ -11,3 +11,17 @@ dataset/cases_clean.jsonl filter=lfs diff=lfs merge=lfs -text
 dataset/text/*.txt -text
 dataset/text_clean/*.txt -text
 dataset/fundamental_rights/text_clean/*.txt -text
+# Citation and evaluation manifests fingerprint exact bytes across platforms.
+dataset/fundamental_rights/extracted/*.json -text
+dataset/fundamental_rights/citation_resolution/** -text
+dataset/fundamental_rights/evaluation/** -text
+evaluation/fr_citations/*.py -text
+dataset/fundamental_rights/manifest.csv -text
+dataset/manifest.csv -text
+dataset/missing.md -text
+databases/fr_extracted/citation_supplemental_cases.csv -text
+databases/fr_extracted/citation_overrides.csv -text
+databases/fr_extracted/citation_schema.sql -text
+databases/fr_extracted/resolve_citations.py -text
+databases/fr_extracted/citation_catalogue.py -text
+extraction/citation_annotations.py -text

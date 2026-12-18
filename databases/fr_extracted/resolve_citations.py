@@ -333,7 +333,8 @@ def build():
                'cases_with_report_identifiers': len({i['case_id'] for i in identifiers}),
                'identifier_aliases': len(identifiers), 'identity_review_cases': len(identity_review),
                'resolution_counts': dict(sorted(Counter(r['resolution_status'] for r in results).items())),
-               'reason_counts': dict(sorted(Counter(r['reason'] for r in results).items())),
+               'reason_counts': dict(sorted(Counter('manual_review' if r['resolution_method'] == 'manual_review'
+                                                   else r['reason'] for r in results).items())),
                'unique_linked_pairs': len({(r['source_case_id'], r['cited_case_id']) for r in results if r['cited_case_id']}),
                'identifier_collisions': {k: v for k, v in index.items() if len(v) > 1}}
     return {'format_version': 2, 'source_sha256': digest(inputs), 'input_sha256': inputs,
@@ -358,7 +359,8 @@ def export(payload):
     fields = ['source_case_id', 'ordinal', 'case_name', 'citation', 'treatment', 'cited_case_id',
               'resolution_status', 'resolution_method', 'reason', 'normalized_citations', 'candidate_case_ids', 'citation_sha256']
     write_csv(OUTPUT / 'case_citations.csv', payload['citations'], fields)
-    write_csv(OUTPUT / 'review_queue_sllr.csv', [r for r in payload['citations'] if r['resolution_status'] in ('needs_review', 'unresolved')], fields)
+    # Keep the user's annotated review sheet intact; publish remaining work separately.
+    write_csv(OUTPUT / 'review_queue_sllr_remaining.csv', [r for r in payload['citations'] if r['resolution_status'] in ('needs_review', 'unresolved')], fields)
     write_csv(OUTPUT / 'case_identity_review.csv', payload['identity_review'], ['case_id', 'case_name', 'reason'])
     write_csv(OUTPUT / 'new_pdf_manifest.csv', payload['pdf_copies'], ['case_id', 'source_pdf_path', 'pdf_path', 'pdf_sha256'])
 

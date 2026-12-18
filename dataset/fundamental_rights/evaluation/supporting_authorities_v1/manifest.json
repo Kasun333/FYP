@@ -1,0 +1,35 @@
+{
+  "base_dataset": "dataset/fundamental_rights/evaluation/citation_facts_v1",
+  "builder_sha256": "fa08dc87b2665f7b0ba531181cd235e51480e75140ae3de1f81f9c92ea23ca8f",
+  "format_version": 1,
+  "inputs": {
+    "candidate_masks.jsonl": "3f694af00bbc4c2d821563afc13398cdf323366850641b57c482218d03fa7966",
+    "corpus.jsonl": "bbd0e4345f65dd5878c298db3802fc6406fcd267ea1b088eafa47f2c4650fef3",
+    "dev/queries.jsonl": "669ec6af96964e3c01d5323074608cba2c47102a349a49128db2ed9a535d4f5e",
+    "graph_policy.json": "c6d3aaa63ca680e054db73f673ebfac1a2081e9e6eb8b10f7d0deff4c05d8764",
+    "index_snapshot.json": "3897681e755c55ec60dbf53d54fcebe497a203174bae571979bcf2990ef64e4b",
+    "manifest.json": "3d6d2804aa6477fe1f8d2467fb6d8a1e87b2dc24078b31de89297cc0d3cc9b42",
+    "qrels.csv": "bc0442ea9afee9aa2b38239cff5dd746ce144a0f38aa4e7cfa78ca5b9e789414",
+    "query_metadata.jsonl": "814a172ea68a4b62a95a50d21c3b3a4a45b969cb9c50b27a9082ff8915251e04",
+    "test/queries.jsonl": "01942a7130444a1066502bff518b182da7f10294150830da0f70b51126091e3c"
+  },
+  "outputs": {
+    "all_original_treatment_labels.csv": "335c5df931e15dac2ab241587e5069d06316245752538b70c6f78f2807f229d4",
+    "candidate_masks.jsonl": "afb801b6f6f38774b51b0b8b5337128c3556ca81767e6ce8ddff4fc26ab25667",
+    "corpus.jsonl": "bbd0e4345f65dd5878c298db3802fc6406fcd267ea1b088eafa47f2c4650fef3",
+    "dev/qrels.tsv": "e8ffeedb64fa52b4d42bf5d45b85d6bda5f37d0b219900bd9b250698b4b8c362",
+    "dev/queries.jsonl": "a52ac1506749f216ccfe6dd848297e42fd6af8ee202ce8e560228a5ffa3f5ede",
+    "excluded_queries.csv": "1b621d606a59e81734f996103a79ab8b6df7a2f60689d248a86d33aff4c964ab",
+    "graph_policy.json": "c6d3aaa63ca680e054db73f673ebfac1a2081e9e6eb8b10f7d0deff4c05d8764",
+    "index_snapshot.json": "3897681e755c55ec60dbf53d54fcebe497a203174bae571979bcf2990ef64e4b",
+    "label_review_queue.csv": "eb2477aabae8c4dfb094d9af80144e00ef35b69fa80c7ee247be6b21d4093b3c",
+    "qrels.csv": "a8db39bfc665e7b78c70c4816f1e3aa678d2cfd24cf12e094771f0a58aa8c9a4",
+    "query_metadata.jsonl": "3e5bf1f0606532fd92914062224a8155189edd08f8191a4266c589a8259228a8",
+    "review_queue.csv": "79408d6a92d112c0570cf6df41c6ce12e5cc09901e9800fb5793ab9dd0c0f3d1",
+    "summary.json": "43275ce1cc073e7421b21efd9ae21e4c2907c7aef0d3fc7859720d8623c6b8b4",
+    "test/qrels.tsv": "0d1f2e94e90158e266ff9e50876d90aee71c11c539824423597d8547c3b2b618",
+    "test/queries.jsonl": "343b87f6d4520196fe2fc3b09580560a554a1534a8314f2813a4b8063ac386f4",
+    "treatment_labels.csv": "c8741a5a05c98e62b28725df47149c98ddbff172b144345b3bf08ac5342cc16a"
+  },
+  "recipe": "supporting-treatment-v1"
+}
