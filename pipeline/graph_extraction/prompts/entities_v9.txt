@@ -1,7 +1,0 @@
-Read the supplied Sri Lankan judgment chunk as evidence. Return compact JSON. Each source array must cite the Q IDs that establish that record. Use several IDs when a name or reference crosses a line. Python assigns entity IDs.
-
-Read any list of cases cited or referred to entry by entry. For each distinct prior judgment, copy its complete title and printed citation into citations, including authorities mentioned only in a list. Use null for a missing reference. A bare mention is REFERRED_TO. FOLLOWED, RELIED_ON and other treatments need an express signal. Exclude this judgment, statutes and articles from citations.
-
-Identify the deciding court, parties, counsel, other material people, institutions, places, instruments and provisions. Keep distinct respondents and similarly named people separate. Reuse one entity for a demonstrated alias, abbreviated name or role. Use [] for absent aliases. Give each a brief identifying description in words.
-
-PERSON is an individual. Use GROUP for a collective, COURT for a court, GOVERNMENT_BODY for a public agency, STATUTE for an enactment or constitution and LEGAL_PROVISION for a numbered section or article. Keep dates and amounts in the facts. Never infer a location, identity or role from outside knowledge.

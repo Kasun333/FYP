@@ -43,7 +43,7 @@ It checks link direction and evidence, keeps uncertain candidates for review
 and verifies the compact and full schemas. The [v16 audit](audits/v16-source-audit.md)
 documents the results and remaining gaps on the sample judgment.
 
-### Earlier versions and the v8 batch
+### Batch extraction with v8
 
 The v8 batch first asks for all four record types in one response using the
 [extraction prompt](../../pipeline/graph_extraction/prompts/extract_passages_v1.txt)
@@ -53,17 +53,13 @@ passages for missing facts. In the [v8 audit](audits/v8-batch-source-audit.md),
 case 010 exhausted the facts output budget and case 012 reused an existing
 fact ID during coverage review.
 
-The v9 single-case trial starts with focused requests. Each Ollama call has a
-system message with one task, a user message with JSON data, and a response
-schema. Each call gets its own messages. Python supplies the earlier records
-needed for that task in the same chunk.
+### Example v16 request
 
-| Request in order | Input and instructions | What Python does next |
-| --- | --- | --- |
-| [Entities and citations](../../pipeline/graph_extraction/prompts/entities_v9.txt) | Read all numbered passages. Inspect each entry in a list of cited cases. Distinguish courts, parties, statutes and provisions. | Assign `E1`, `E2`, … and ground every source ID in the text. |
-| [Facts](../../pipeline/graph_extraction/prompts/facts_v9.txt) | Use the passages and entity list. Identify the speaker, proposition and polarity. Preserve dates, conditions and orders. | Restrict participant references to the entity list and assign `F1`, `F2`, … in order. |
-| [Coverage](../../pipeline/graph_extraction/prompts/coverage_v9.txt) | Check selected passages and their neighbors against existing facts for missing qualifications, findings or orders. | Skip this call when there are no cues. Assign the next available fact IDs to additions. Restore explicit unproved conditions from source text when needed. |
-| [Relationships](../../pipeline/graph_extraction/prompts/links_v9.txt) | Read the complete chunk and updated facts. Check both speakers and the direction of each connection. A reason can support a dismissal. Chronology alone supports at most `PRECEDES`. | Skip this call for fewer than two facts. Restrict endpoints to accepted IDs, check references and write one chunk JSON. |
+The [record prompt](../../pipeline/graph_extraction/prompts/extract_by_record_v1.txt)
+and [label rules](../../pipeline/graph_extraction/prompts/final_json_labels_v5.txt)
+form the system message. Each record request includes the numbered passages
+and a task. The facts request includes the accepted entities. The links request
+includes the accepted facts. Python checks each reply against its schema.
 
 For example, a facts request might carry this illustrative user message.
 
@@ -77,7 +73,7 @@ For example, a facts request might carry this illustrative user message.
     {"id": "Q2", "text": "We find that the rule imposed no such requirement."}
   ]}],
   "entities": [{"entity_id": "E1", "name": "Applicant", "aliases": [], "canonical_entity_type": "PERSON"}],
-  "target_passages": ["Q1", "Q2"]
+  "task": "facts"
 }
 ```
 
@@ -88,7 +84,7 @@ verbatim passages and source coordinates. The compact export records one
 excerpt per fact, and the full graph retains all its passages.
 
 [Chunking](../../pipeline/graph_extraction/chunking.py) uses line breaks and
-page markers. [Staged extraction](../../pipeline/graph_extraction/staged.py)
+page markers. [Case processing](../../pipeline/graph_extraction/case_pipeline.py)
 uses the shared [Ollama client](../../pipeline/graph_extraction/extract.py).
 The [Python merger](../../pipeline/graph_extraction/merge.py) reconciles records
 across overlapping chunks when their evidence and identifying fields match.
@@ -284,15 +280,12 @@ archived as `v2`. To compare it after adding its reference JSON, run
 python .\pipeline\graph_extraction\compare_case.py .\dataset\fundamental_rights\graph_extraction\runs\v2\SLLR-1978-V1-009
 ```
 
-### Recovery within a v9 chunk
+### Recovery within a v16 chunk
 
-If the facts reply reaches the output limit and the chunk has multiple
-passages, Python divides the target IDs into smaller groups, aiming for up to
-400 estimated tokens per group. Each group sees the full chunk and the same
-entity list. Qwen extracts facts whose primary passage belongs to that group.
-The original chunk files and passage IDs stay together, and Python combines
-all groups before coverage and relationship extraction. A truncated group
-can retry once with the remaining context after a 256-token allowance.
+If the combined request fails with a recoverable error, Python retries the
+chunk in three steps covering entities, facts and links. Each step receives
+the full chunk. The v16 runner does not split a failed facts request into
+smaller windows. Earlier experiments are archived in Git at `fa8fbd8`.
 
 Rerunning reuses verified chunks and accepted stages. Each failed attempt is
 archived under `raw_outputs/qwen/`. A failure after the allowed retries stops
@@ -333,8 +326,8 @@ the originating chunk. The final JSON displays the same IDs in descriptions
 and endpoint fields. The relationship review records original descriptions
 and unresolved IDs.
 
-In v9, the relationship prompt receives the fact list after coverage and
-qualification repairs. For SLLR-1978-V1-009, check both the hypothetical
+In v16, Python checks the extracted relationships after merging.
+For SLLR-1978-V1-009, check both the hypothetical
 endorsement requirement and the court's finding that it lacked evidence of
 that requirement. The coverage report identifies any repair and its source.
 

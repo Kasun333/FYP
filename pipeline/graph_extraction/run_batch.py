@@ -17,8 +17,8 @@ from .common import (
     Case, FR_DIR, OUTPUT_ROOT, fingerprint, load_case, merged_graph_path, read_json, read_manifest, write_bytes,
 )
 from .export_case import EXPORT_SCHEMA
-from .extract import OllamaUnavailableError
-from .run_case import ollama_settings, run_loaded_case
+from .case_pipeline import run_loaded_case
+from .extract import OllamaSettings, OllamaUnavailableError
 from .schema import schema_issues
 from .validate import validate_references
 
@@ -27,7 +27,15 @@ CASE_LIMIT = 10
 PUBLISH_DIR = FR_DIR / "extracted_case_graphs" / VERSION
 TRACKER_NAME = "extraction_progress.csv"
 HEADERS = ("Case Name", "Extractor Note")
-SETTINGS = ollama_settings(VERSION)
+SETTINGS = OllamaSettings(
+    model="qwen3.5:9b-q4_K_M",
+    context_tokens=16384,
+    output_tokens=8192,
+    target_labels=True,
+    review_relationships=True,
+    refine_relationships=True,
+    preserve_qualifications=True,
+)
 
 
 def read_notes(path: Path) -> dict[str, str]:

@@ -32,7 +32,7 @@ number stays in `case_metadata.case_number`. The default sample has dataset ID
    end offsets. Printed page and paragraph numbers are nullable.
 4. For the full trial, install the schema validation dependency and ensure
    Ollama has the model installed. Check the local tag with `ollama list`
-   and update the model in `ollama_settings()` in
+   and update the `model` field of `OLLAMA` in
    `run_case.py` if it differs from `qwen3.5:9b-q4_K_M`.
 
    ```powershell
@@ -95,25 +95,18 @@ review and records unresolved links in `review/relationship_review.json`.
 See the [v16 audit](../../docs/graph_extraction/audits/v16-source-audit.md).
 
 To compare quantizations, keep the case, context and prompts fixed. Use the
-installed model tag from `ollama list` in `ollama_settings()` and a separate
-run label such as `v16-q8`. Restore the original tag before resuming a Q4 run.
+installed model tag from `ollama list` in `run_case.py` under `OLLAMA` and a
+separate run label such as `v16-q8`. The label selects the output directory.
+The single-case runner always uses the v16 extraction rules. Restore the
+original tag before resuming a Q4 run.
 
-## Historical v9 trial
+The shared [case pipeline](case_pipeline.py) handles coverage, merging and
+reports. Older extraction experiments are available in Git at `fa8fbd8`.
+To check v16 and the batch path offline, run the following from the repository root.
 
-Python assigns passage IDs. Qwen reads each chunk in focused steps, starting
-with entities and citations, then facts, then any targeted coverage review,
-then links between the accepted facts. Python assigns entity and fact IDs,
-restores explicit unproved qualifications and checks the references. The
-[flowchart and prompt example](../../docs/graph_extraction/extraction_pipeline.md#from-judgment-to-case-graph)
-show what each request receives.
-
-When a facts reply reaches the output limit, the runner can divide the target
-passages into smaller groups using the same chunk text and entity list. Each
-accepted step is cached. The Python merge checks link direction, maps fact
-IDs in relationship descriptions and exports every merged record in the same
-compact format as v8. Rerun with the same settings to reuse accepted work.
-If a process was forcibly terminated,
-remove its empty `.running` directory after checking the process has stopped.
+```powershell
+python -m unittest discover -s tests -p test_graph_extraction.py
+```
 
 ## Batch extraction with v8
 

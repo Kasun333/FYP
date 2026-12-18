@@ -24,9 +24,7 @@ EXTRACT_PROMPT = PROMPT_DIR / "extract_passages_v1.txt"
 LINK_PROMPT = PROMPT_DIR / "verify_links_v1.txt"
 RECOVERY_PROMPT = PROMPT_DIR / "extract_by_record_v1.txt"
 COVERAGE_PROMPT = PROMPT_DIR / "review_coverage_v1.txt"
-FACT_LABEL_PROMPT = PROMPT_DIR / "fact_labels_v3.txt"
 EXPORT_LABEL_PROMPT = PROMPT_DIR / "final_json_labels_v5.txt"
-RELATIONSHIP_PROMPT = PROMPT_DIR / "relationship_rules_v6.txt"
 API_ROOT = "http://127.0.0.1:11434"
 RECORD_RETRY_HINT = (
     "The previous reply exceeded the budget. Return only the requested record type. "
@@ -73,10 +71,6 @@ class GraphReferenceError(ValueError):
     """The graph contains a duplicate ID or an invalid reference."""
 
 
-class RepeatedFactsError(ValueError):
-    """The response is repeating a sequence of propositions."""
-
-
 class FactLabelError(ValueError):
     """Fact labels conflict with the wording of the claim or its evidence."""
 
@@ -85,10 +79,6 @@ def read_fact_prompt(path: Path, settings: OllamaSettings) -> str:
     prompt = path.read_text(encoding="utf-8")
     if settings.target_labels:
         prompt += "\n\n" + EXPORT_LABEL_PROMPT.read_text(encoding="utf-8")
-        if settings.review_relationships and not settings.refine_relationships and path != COVERAGE_PROMPT:
-            prompt += "\n\n" + RELATIONSHIP_PROMPT.read_text(encoding="utf-8")
-    elif settings.check_fact_labels:
-        prompt += "\n\n" + FACT_LABEL_PROMPT.read_text(encoding="utf-8")
     return prompt
 
 
@@ -112,6 +102,8 @@ def token_summary(response: dict) -> str:
 
 @dataclass(frozen=True)
 class OllamaSettings:
+    """Base settings for batch extraction. Single-case runs override the revision."""
+
     model: str
     context_tokens: int = 8192
     output_tokens: int = 4096
@@ -122,66 +114,10 @@ class OllamaSettings:
     review_relationships: bool = False
     refine_relationships: bool = False
     preserve_qualifications: bool = False
-    staged_extraction: bool = False
-    think: bool | None = False  # Omit the option for models without a thinking mode.
 
     @property
-    def raw_output_group(self) -> str:
-        return "nemotron" if self.model.startswith("nemotron:") else "qwen"
-
-    @property
-    def extraction_revision(self) -> int | None:
-        if self.staged_extraction:
-            return 9
-        if self.target_labels:
-            if self.preserve_qualifications:
-                return 8
-            if self.refine_relationships:
-                return 7
-            return 6 if self.review_relationships else 5
-        return 3 if self.check_fact_labels else None
-
-
-def read_fact_stream(response) -> bytes:
-    """Assemble an Ollama chat reply, closing a looping fact array before its token limit."""
-    content = ""
-    offset = None
-    decoder = json.JSONDecoder()
-    seen = set()
-    repeats = 0
-    for line in response:
-        if not line.strip():
-            continue
-        packet = json.loads(line)
-        if "error" in packet:
-            raise ValueError(packet["error"])
-        fragment = packet.get("message", {}).get("content", "")
-        content += fragment
-        if offset is None and "[" in fragment:
-            match = re.search(r'"facts"\s*:\s*\[', content)
-            if match:
-                offset = match.end()
-        if offset is not None and "}" in fragment:
-            while True:
-                boundary = re.match(r"[\s,]*", content[offset:]).end() + offset
-                try:
-                    row, offset = decoder.raw_decode(content, boundary)
-                except json.JSONDecodeError:
-                    break  # A participant or predicate closed before the enclosing fact.
-                if not isinstance(row, dict) or "description" not in row:
-                    break
-                key = (" ".join(row["description"].casefold().split()), row.get("source_type"),
-                       row.get("polarity"), tuple(sorted(p["entity_id"] for p in row.get("participants", []))))
-                if key in seen:
-                    repeats += 1
-                seen.add(key)
-                if repeats >= 2:
-                    packet.update(done=False, done_reason="repeated_facts")
-                    break
-        if packet.get("done") or repeats >= 2:
-            packet.setdefault("message", {})["content"] = content
-            return json.dumps(packet, ensure_ascii=False).encode("utf-8")
-    raise ValueError("Ollama ended the fact stream before the final packet.")
+    def extraction_revision(self) -> int:
+        return 8
 
 
 class Ollama:
@@ -214,21 +150,20 @@ class Ollama:
 
     def generate(self, key: str, prompt: str, payload: dict, schema: dict, check, *,
                  allow_passage_recovery=False, length_retry_hint: str | None = None) -> dict:
-        raw_dir = self.case_dir / "raw_outputs" / self.settings.raw_output_group / key
+        raw_dir = self.case_dir / "raw_outputs" / "qwen" / key
         raw_dir.mkdir(parents=True, exist_ok=True)
         error = ""
         retried_length = False
         output_budget = self.settings.output_tokens
         for attempt in range(1, self.settings.retries + 2):
             prefix = raw_dir / uuid4().hex
-            separators = (",", ":") if self.settings.staged_extraction else None
-            content = json.dumps(payload, ensure_ascii=False, separators=separators)
+            content = json.dumps(payload, ensure_ascii=False)
             if error:
                 content += f"\nCorrect the previous validation failure in your new answer: {error[:500]}"
             request_body = {
                 "model": self.settings.model,
-                "stream": self.settings.extraction_revision in (18, 19) and "facts" in schema.get("properties", {}),
-                **({"think": self.settings.think} if self.settings.think is not None else {}),
+                "stream": False,
+                "think": False,
                 "format": schema,
                 "messages": [{"role": "system", "content": prompt}, {"role": "user", "content": content}],
                 "options": {
@@ -248,7 +183,7 @@ class Ollama:
             try:
                 self.requests_sent += 1
                 with self.connection.open(request, timeout=self.settings.timeout_seconds) as response:
-                    raw = read_fact_stream(response) if request_body["stream"] else response.read()
+                    raw = response.read()
                 raw_path = prefix.with_suffix(".json")
                 with raw_path.open("xb") as stream:
                     stream.write(raw)
@@ -256,8 +191,6 @@ class Ollama:
                 if not isinstance(decoded, dict):
                     raise ValueError("Ollama response is not a JSON object.")
                 api_result = decoded
-                if api_result.get("done_reason") == "repeated_facts":
-                    raise RepeatedFactsError("Stopped the stream after repeated fact descriptions")
                 if not api_result.get("done") or api_result.get("done_reason") not in (None, "stop"):
                     raise ValueError(f"Ollama did not finish normally: {api_result.get('done_reason')}")
                 result = json.loads(api_result["message"]["content"], object_pairs_hook=unique_json_keys)
@@ -276,9 +209,6 @@ class Ollama:
                 with prefix.with_suffix(".http-error").open("xb") as stream:
                     stream.write(exc.read())
                 error = f"Ollama HTTP {exc.code}; see the archived response."
-            except RepeatedFactsError as exc:
-                error = str(exc)
-                recovery_reason = "repeated_facts"
             except EvidenceLocationError as exc:
                 error = str(exc)
                 recovery_reason = "evidence_location"
@@ -425,13 +355,12 @@ def passage_index(case: Case, chunk_id: str, blocks: dict) -> tuple[list[dict], 
     return indexed, quotes
 
 
-def recover_chunk(client: Ollama, identity: dict, indexed: list[dict], quotes: dict, input_sha256: str, *,
-                  fact_extractor=None, instructions="", link_instructions="") -> dict:
+def recover_chunk(client: Ollama, identity: dict, indexed: list[dict], quotes: dict, input_sha256: str) -> dict:
     chunk_id = identity["chunk_id"]
-    print(f"Extracting {chunk_id} by record type.", flush=True)
+    print(f"Recovering {chunk_id} using the full chunk for each record type.", flush=True)
     check_labels = client.settings.check_fact_labels
     target = client.settings.target_labels
-    prompt = read_fact_prompt(RECOVERY_PROMPT, client.settings) + instructions
+    prompt = read_fact_prompt(RECOVERY_PROMPT, client.settings)
     stages = {
         "entities": obj(entities=array(entity(PASSAGE_SOURCE, target_labels=target))),
         "facts": obj(facts=array(fact(PASSAGE_SOURCE, target_labels=target))),
@@ -456,10 +385,6 @@ def recover_chunk(client: Ollama, identity: dict, indexed: list[dict], quotes: d
                     participants["items"]["properties"]["entity_id"] = choice(*(e["entity_id"] for e in graph["entities"]))
                 else:
                     participants["maxItems"] = 0
-            if fact_extractor is not None:
-                replies = fact_extractor(graph, payload, schema, prompt)
-                raw_responses.extend({k: reply[k] for k in ("raw_file", "raw_sha256")} for reply in replies)
-                continue
         if stage == "links":
             fact_fields = ("fact_id", "description", "legal_status", "attribution", "polarity")
             if target:
@@ -468,11 +393,6 @@ def recover_chunk(client: Ollama, identity: dict, indexed: list[dict], quotes: d
                 {key: item[key] for key in fact_fields}
                 for item in graph["facts"]
             ]
-            prompt += link_instructions
-            if instructions or link_instructions:
-                passage_ids = {quote["start_char"]: key for key, quote in quotes.items()}
-                for fact_row, original in zip(payload["facts"], graph["facts"]):
-                    fact_row["passage_ids"] = [passage_ids[q["start_char"]] for q in original["source"]]
             if client.settings.review_relationships:
                 links = schema["properties"]["fact_relationships"]
                 if len(graph["facts"]) < 2:
@@ -503,7 +423,7 @@ def recover_chunk(client: Ollama, identity: dict, indexed: list[dict], quotes: d
 
 
 def needs_passage_recovery(client: Ollama, chunk_id: str) -> bool:
-    directory = client.case_dir / "raw_outputs" / client.settings.raw_output_group / chunk_id
+    directory = client.case_dir / "raw_outputs" / "qwen" / chunk_id
     for error_path in directory.glob("*.error.json"):
         failure = read_json(error_path)
         # Runs archived before recovery reasons were recorded only contain the message.
@@ -560,9 +480,7 @@ def review_coverage(client: Ollama, identity: dict, indexed: list[dict], quotes:
             ]
 
     def check(additions: dict) -> dict:
-        for number, record in enumerate(additions["facts"], start=len(graph["facts"]) + 1):
-            if client.settings.staged_extraction:
-                record["fact_id"] = f"F{number}"
+        for record in additions["facts"]:
             if client.settings.review_relationships:
                 target_id = record.pop("target_passage")
                 if target_id not in record["source"]:
@@ -582,13 +500,6 @@ def review_coverage(client: Ollama, identity: dict, indexed: list[dict], quotes:
         fields = fact(context_sources, target_labels=True)["properties"]
         fields["source"] = {**array(context_id), "uniqueItems": True}
         new_entity = entity(context_sources, target_labels=True)
-        if client.settings.staged_extraction:
-            del fields["fact_id"]
-            new_id = {"type": "string", "pattern": "^N[1-9][0-9]*$"}
-            new_entity["properties"]["entity_id"] = new_id
-            known_ids = [row["entity_id"] for row in graph["entities"]]
-            participant = fields["participants"]["items"]["properties"]
-            participant["entity_id"] = {"anyOf": [choice(*known_ids), new_id]} if known_ids else new_id
         schema = obj(entities=array(new_entity),
                      facts=array(obj(**fields, target_passage=choice(*sorted(targets)))))
         prompt += (
@@ -596,10 +507,7 @@ def review_coverage(client: Ollama, identity: dict, indexed: list[dict], quotes:
             "Use its other source IDs for any additional context that supports the same proposition."
         )
     key = f"{chunk_id}_coverage"
-    if client.settings.staged_extraction:
-        response = cached_stage(client, key, prompt, payload, schema, check, length_retry_hint=RECORD_RETRY_HINT)
-    else:
-        response = client.generate(key, prompt, payload, schema, check)
+    response = client.generate(key, prompt, payload, schema, check)
     additions = response["result"]
     graph["entities"] += additions["entities"]
     graph["facts"] += additions["facts"]
@@ -618,7 +526,7 @@ def start_extraction(client: Ollama, manifest: dict, details: dict) -> tuple[dic
         "model_digest": client.model_digest,
         "context_tokens": client.settings.context_tokens,
         "output_tokens": client.settings.output_tokens,
-        "think": client.settings.think,
+        "think": False,
         "temperature": 0,
         "schema_version": SCHEMA_VERSION,
         "coverage_cues_sha256": fingerprint(COVERAGE_CUES.pattern),

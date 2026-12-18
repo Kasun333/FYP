@@ -80,9 +80,9 @@ missing facts. The retry used the same schema and raised the budget to
 which explains the stop at attempt 2/3. The smaller passage groups apply to
 fact extraction. Coverage uses a separate request. The logs show repetition
 but cannot isolate which change in the prompt, schema or earlier records
-triggered it. [Coverage code](../../../pipeline/graph_extraction/extract.py)
-· [Stage order](../../../pipeline/graph_extraction/staged.py)
-· [Coverage instructions](../../../pipeline/graph_extraction/prompts/coverage_v9.txt)
+triggered it. The archived implementation is in commit `fa8fbd8` under
+`pipeline/graph_extraction/` in `extract.py`, `staged.py` and
+`prompts/coverage_v9.txt`.
 
 ## What the accepted records got right and wrong
 
