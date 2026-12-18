@@ -20,6 +20,7 @@ if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     __package__ = "pipeline.graph_extraction"
 
+from . import v17, v18, v19
 from .chunking import write_chunks
 from .common import (
     Case, OUTPUT_ROOT, case_workspace, fingerprint, load_case, merged_graph_path, read_json, read_manifest, write_json,
@@ -48,7 +49,7 @@ from .validate import validate_references
 CASE_PATH = Path("dataset/fundamental_rights/text_clean/SLLR-1978-V1-009.txt")
 STOP_AFTER = "merge"  # "chunks", "extract" or "merge"
 CASE_OUTPUT_ROOT = OUTPUT_ROOT
-RUN_VERSION = "v16"  # Reuse to resume, or use a fresh label such as v16-trial2.
+RUN_VERSION = "v19"  # Qwen Q4. Each case has its own resumable folder.
 
 CHUNK_TOKENS = 1250
 OVERLAP_TOKENS = 200
@@ -94,14 +95,40 @@ class V16Settings(OllamaSettings):
         return 16
 
 
+class V17Settings(OllamaSettings):
+    @property
+    def extraction_revision(self) -> int:
+        return 17
+
+
+class V18Settings(OllamaSettings):
+    @property
+    def extraction_revision(self) -> int:
+        return 18
+
+
+class V19Settings(OllamaSettings):
+    @property
+    def extraction_revision(self) -> int:
+        return 19
+
+
 def ollama_settings(version: str) -> OllamaSettings:
-    revision = re.split("[-_]", version, maxsplit=1)[0]
+    revision, *labels = re.split("[-_]", version)
+    if "nemotron" in labels:
+        model = "nemotron:e4b"
+    elif "q6" in labels:
+        model = "hf.co/unsloth/Qwen3.5-9B-GGUF:Q6_K"
+    else:
+        model = "qwen3.5:9b-q4_K_M"
     settings_type = {
         "v10": V10Settings, "v11": V11Settings, "v12": V12Settings, "v14": V14Settings,
-        "v15": V15Settings, "v16": V16Settings,
+        "v15": V15Settings, "v16": V16Settings, "v17": V17Settings, "v18": V18Settings,
+        "v19": V19Settings,
     }.get(revision, OllamaSettings)
     return settings_type(
-        model="qwen3.5:9b-q4_K_M", context_tokens=16384, output_tokens=8192,
+        model=model, context_tokens=16384, output_tokens=8192,
+        think=None if "nemotron" in labels else False,
         check_fact_labels=(version == "v3"),
         target_labels=(version not in {"v1", "v2", "v3", "v4"}),
         review_relationships=(version not in {"v1", "v2", "v3", "v4", "v5"}),
@@ -260,6 +287,8 @@ def coverage_payload(graph: dict, quotes: dict, targets: list[str]) -> dict:
 
 def missing_facts(client: Ollama, graph: dict, quotes: dict, target: str) -> dict:
     payload = coverage_payload(graph, quotes, [target])
+    if client.settings.extraction_revision == 19:
+        v19.add_context(payload, quotes)
     entities = {
         row["entity_id"]: {k: row[k] for k in ("name", "aliases", "description")}
         for row in graph["entities"]
@@ -287,7 +316,9 @@ def missing_facts(client: Ollama, graph: dict, quotes: dict, target: str) -> dic
 
     return coverage_request(
         client, f"{graph['chunk_id']}_missing_{target}",
-        V14_ADD if client.settings.extraction_revision in (14, 15) else ADD_PROMPT, payload, schema, ADD_TOKENS, check,
+        V14_ADD if client.settings.extraction_revision in (14, 15) else
+        ADD_PROMPT + (v19.FACTS if client.settings.extraction_revision == 19 else ""),
+        payload, schema, ADD_TOKENS, check,
     )
 
 
@@ -444,11 +475,13 @@ def focused_coverage(client: Ollama, graph: dict, quotes: dict, review: dict) ->
     """Ask for one decision per passage, and generate only the identified gaps."""
     chunk_id = graph["chunk_id"]
     revision = client.settings.extraction_revision
-    extra_targets = preserve_filing_dates(graph, quotes, review) if revision in (11, 12, 14, 15, 16) else set()
-    if revision in (12, 14, 15, 16):
+    extra_targets = preserve_filing_dates(graph, quotes, review) if revision in (11, 12, 14, 15, 16, 17, 18, 19) else set()
+    if revision in (12, 14, 15, 16, 17, 18, 19):
         extra_targets.update(restore_context(graph, quotes, review))
     if revision in (14, 15):
         extra_targets.update(key for key, q in quotes.items() if V14_CUES.search(q["evidence_text"]))
+    gaps = v19.coverage_gaps(graph, quotes) if revision == 19 else set()
+    extra_targets.update(gaps)
     targets = [key for key, quote in quotes.items() if key in extra_targets or COVERAGE_CUES.search(quote["evidence_text"])]
     cited = {q["start_char"] for row in graph["facts"] for q in row["source"]}
     review["targets"] = [
@@ -461,9 +494,14 @@ def focused_coverage(client: Ollama, graph: dict, quotes: dict, review: dict) ->
 
     def decide(group):
         key = f"{chunk_id}_coverage_{group[0]}_{group[-1]}"
+        payload = coverage_payload(graph, quotes, group)
+        gap_prompt = V14_GAP if revision in (14, 15) else GAP_PROMPT
+        if revision == 19:
+            v19.add_context(payload, quotes)
+            gap_prompt += v19.GAPS
         try:
             reply = coverage_request(
-                client, key, V14_GAP if revision in (14, 15) else GAP_PROMPT, coverage_payload(graph, quotes, group),
+                client, key, gap_prompt, payload,
                 obj(**{target: options for target in group}), GAP_TOKENS, lambda result: result,
             )
         except PassageRecoveryNeeded:
@@ -481,7 +519,7 @@ def focused_coverage(client: Ollama, graph: dict, quotes: dict, review: dict) ->
     for start in range(0, len(targets), TARGETS_PER_CHECK):
         decide(targets[start:start + TARGETS_PER_CHECK])
     review["decisions"] = decisions
-    if revision in (11, 12, 14, 15, 16):
+    if revision in (11, 12, 14, 15, 16, 17, 18, 19):
         by_id = {row["fact_id"]: row for row in graph["facts"]}
         for target, decision in decisions.items():
             if decision in by_id and quotes[target] not in by_id[decision]["source"]:
@@ -496,7 +534,7 @@ def focused_coverage(client: Ollama, graph: dict, quotes: dict, review: dict) ->
         # A nearby fact can look similar while omitting the actual condition in this passage.
         missed = (revision in (14, 15) and decision is not None and (target in extra_targets or decision != "NONE")
                   and not any(quotes[target] in row["source"] for row in graph["facts"]))
-        if decision != "MISSING" and not missed:
+        if decision != "MISSING" and not missed and target not in gaps:
             continue
         try:
             reply = missing_facts(client, graph, quotes, target)
@@ -1200,7 +1238,7 @@ def recover_context_v16(graph: dict, quotes: dict, review: dict) -> None:
         review["corrections"].append({"fact_id": identifier, "reason": "Further submission by the same counsel"})
 
 
-def enrich_v16(case: Case, graph: dict, quotes: dict, review: dict) -> None:
+def enrich_v16(case: Case, graph: dict, quotes: dict, review: dict, *, defer_coverage=False) -> None:
     recover_context_v16(graph, quotes, review)
     for row in graph["facts"]:
         if row["source_type"] != "COURT_FINDING":
@@ -1224,7 +1262,8 @@ def enrich_v16(case: Case, graph: dict, quotes: dict, review: dict) -> None:
     refine_v14_facts(graph, review)
     enrich_entities(graph, quotes, review)
     complete_citations(case, graph, quotes, review)
-    finalize_v14_coverage(graph, quotes, review)
+    if not defer_coverage:
+        finalize_v14_coverage(graph, quotes, review)
 
 
 def v16_export_view(graph: dict) -> dict:
@@ -1248,13 +1287,19 @@ def extract_focused_chunks(client: Ollama, case: Case, manifest: dict, all_block
         prompts = v15_prompts(client.settings) if revision == 15 else v14_prompts()
     if revision in (10, 11):
         prompt += "\n\n" + (V11_RULES if revision == 11 else V10_RULES)
+    instructions = ""
+    if revision == 18:
+        instructions = "\n\n" + v18.EVIDENCE + "\n" + v18.LINKS
+        prompt += instructions
+    if revision == 19:
+        prompt += v19.FACTS + v19.LINKS
     details = {
         "prompt": EXTRACT_PROMPT.name, "prompt_sha256": fingerprint(prompt),
         "schema_sha256": fingerprint(TARGET_PASSAGE_SCHEMA),
-        "recovery_prompt_sha256": fingerprint(read_fact_prompt(RECOVERY_PROMPT, client.settings)),
+        "recovery_prompt_sha256": fingerprint(read_fact_prompt(RECOVERY_PROMPT, client.settings) + instructions),
         "length_retry_hint_sha256": fingerprint(RECORD_RETRY_HINT),
         "coverage_sha256": fingerprint([GAP_PROMPT, ADD_PROMPT, GAP_TOKENS, ADD_TOKENS, TARGETS_PER_CHECK]),
-        **({"direct_record_tokens": DIRECT_RECORD_TOKENS} if revision in (12, 14, 16) else {}),
+        **({"direct_record_tokens": DIRECT_RECORD_TOKENS} if revision in (12, 14, 16, 17, 18, 19) else {}),
     }
     if revision in (14, 15):
         details.update(
@@ -1266,14 +1311,21 @@ def extract_focused_chunks(client: Ollama, case: Case, manifest: dict, all_block
         )
     if revision == 15:
         details["fact_window"] = [FACT_WINDOW_PASSAGES, FACT_WINDOW_CHARS, FACT_WINDOW_LIMIT, FACT_WINDOW_TOKENS]
-    if revision == 16:
+    if revision in (16, 17, 18, 19):
         details["enrichment_sha256"] = fingerprint([
             PROVISION_MENTION.pattern, INSTRUMENT_MENTION.pattern, NUMBERED_AUTHORITY.pattern,
             CASE_SEPARATOR.pattern, COURT_HEADING.pattern, FURTHER_SUBMISSION.pattern,
         ])
+    if revision in (17, 18, 19):
+        details["fact_recovery_sha256"] = v17.POLICY
+    if revision == 18:
+        details["evidence_review_sha256"] = v18.POLICY
+    if revision == 19:
+        details["case_policy_sha256"] = v19.POLICY
     run, _ = start_extraction(client, manifest, details)
     coverage_dir = client.case_dir / "reports" / "coverage"
     coverage_dir.mkdir(exist_ok=True)
+    resume = v17.resume_v16(client, manifest, run) if revision == 17 else None
     results = []
     chunks = manifest["chunks"]
     for index, entry in enumerate(chunks):
@@ -1303,9 +1355,14 @@ def extract_focused_chunks(client: Ollama, case: Case, manifest: dict, all_block
 
         base = None
         estimate = 0
-        if revision in (12, 14, 15, 16):
+        if revision in (12, 14, 15, 16, 17, 18, 19):
             estimate = read_json(client.case_dir / "chunks" / entry["meta_file"])["estimated_tokens"]
         direct = estimate >= DIRECT_RECORD_TOKENS
+        if revision == 19:
+            # Keep v16's first pass for ordinary chunks. Give complex passages
+            # extra instructions and avoid an expensive all-in-one retry.
+            instructions = v19.context_rules(quotes)
+            direct = direct or bool(instructions)
         if revision in (14, 15):
             review["estimated_tokens"] = estimate
             graph, sources = passage_records(client, case, identity, blocks, quotes, checksum, prompts, direct, review)
@@ -1315,20 +1372,31 @@ def extract_focused_chunks(client: Ollama, case: Case, manifest: dict, all_block
                 "raw_responses": [{k: response[k] for k in ("raw_file", "raw_sha256")} for response in sources],
             }))
             continue
+        if resume and resume["split_facts"] == chunk_id:
+            direct = True
         if direct:
             print(f"{chunk_id}: {estimate} estimated tokens. Starting the recovery stages directly.", flush=True)
         elif not needs_passage_recovery(client, chunk_id):
+            def check_combined(result):
+                if revision in (17, 18, 19):
+                    v17.check_repetition(result)
+                return ground_passages(result, quotes, result, check_labels=False)
+
             try:
                 base = cached_stage(
                     client, chunk_id, prompt, {**identity, "blocks": blocks}, TARGET_PASSAGE_SCHEMA,
-                    lambda result: ground_passages(result, quotes, result, check_labels=False),
+                    check_combined,
                     cache_context=checksum, allow_passage_recovery=True,
                 )
             except PassageRecoveryNeeded:
                 pass  # The rejected reply is archived. Reuse v8's record-type recovery.
-        if base is None:
+        if base is None and revision in (17, 18, 19):
+            base = v17.recover(client, identity, blocks, quotes, checksum, review,
+                               resume or {"split_facts": None}, instructions=instructions,
+                               link_instructions=v19.LINKS if revision == 19 else "")
+        elif base is None:
             base = recover_chunk(client, identity, blocks, quotes, checksum)
-        if revision in (12, 16):
+        if revision in (12, 16, 17, 18, 19):
             review["strategy"] = "direct" if direct else "fallback" if "raw_responses" in base else "combined"
             review["estimated_tokens"] = estimate
         graph = {"case_id": case.case_id, "chunk_id": chunk_id, **base["result"]}
@@ -1336,9 +1404,15 @@ def extract_focused_chunks(client: Ollama, case: Case, manifest: dict, all_block
         sources = base.get("raw_responses", [base])
         sources.extend(focused_coverage(client, graph, quotes, review))
         review["grounded_qualifications"] = preserve_unproved_conditions(graph, quotes)
-        if revision == 16:
-            enrich_v16(case, graph, quotes, review)
-        review_focused_records(case, graph, review, v11=revision in (11, 12, 16), v12=revision in (12, 16))
+        if revision in (16, 17, 18, 19):
+            enrich_v16(case, graph, quotes, review, defer_coverage=revision in (18, 19))
+        review_focused_records(case, graph, review, v11=revision in (11, 12, 16, 17, 18, 19), v12=revision in (12, 16, 17, 18, 19))
+        if revision == 18:
+            sources.extend(v18.review_chunk(client, graph, review))
+        if revision == 19:
+            v19.review_chunk(case, graph, quotes, review)
+        if revision in (18, 19):
+            finalize_v14_coverage(graph, quotes, review)
         write_json(coverage_dir / path.name, review)
         results.append(save_cached(path, checksum, {
             "result": graph,
@@ -1346,6 +1420,8 @@ def extract_focused_chunks(client: Ollama, case: Case, manifest: dict, all_block
                 {field: source[field] for field in ("raw_file", "raw_sha256")} for source in sources
             ],
         }))
+    if revision in (17, 18, 19) and [row["chunk_id"] for row in results] != [entry["chunk_id"] for entry in chunks]:
+        raise ValueError("Incomplete or out-of-order extraction. Merge cancelled.")
     return results
 
 
@@ -1385,7 +1461,7 @@ def entity_identity(row: dict, claimant: str) -> tuple | None:
 
 
 def consolidate_entities(graph: dict, registry: dict, *, v12: bool = False, v14: bool = False,
-                         v16: bool = False) -> dict:
+                         v16: bool = False, enhanced=False, v19_mode=False) -> dict:
     names = re.split(r"\s+v(?:s)?\.?\s+", graph["case_title"], flags=re.I)
     claimant = title_key(names[0]) if len(names) == 2 and not re.search(r"&|,|\band\b", names[0], re.I) else ""
     mentions = {entry["entity_id"]: entry["mentions"] for entry in registry["entities"]}
@@ -1427,6 +1503,10 @@ def consolidate_entities(graph: dict, registry: dict, *, v12: bool = False, v14:
                             for q in row["source"])):
                 key = "provision", "article", re.sub(r"\s+", "", provision[2]), "constitution"
                 row["canonical_entity_type"] = "LEGAL_PROVISION"
+        if enhanced:
+            key = v18.identity(row, claimant, key)
+        if v19_mode:
+            key = v19.entity_key(row, key)
         if key:
             groups[key].append(row)
     remap = {row["entity_id"]: row["entity_id"] for row in entities}
@@ -1435,14 +1515,17 @@ def consolidate_entities(graph: dict, registry: dict, *, v12: bool = False, v14:
             continue
         chunks = [m["chunk_id"] for row in group for m in mentions[row["entity_id"]]]
         numbers = set().union(*(own_ordinals(row) if v12 else respondent_numbers(row["description"]) for row in group))
-        if len(set(chunks)) != len(chunks) or len(numbers) > 1:
+        strong = enhanced and key[0] in {"claimant", "office", "domestic court", "judge", "personal name",
+                                         "exhibit", "scheme", "provision"}
+        if (not strong and len(set(chunks)) != len(chunks)) or len(numbers) > 1:
             continue  # Multiple people in one chunk or incompatible numbered parties.
         if key[0] == "respondent":
             offices = {title_key(row["name"]) for row in group if not RESPONDENT.fullmatch(row["name"])}
             if len(offices) > 1 or numbers - {key[1]}:
                 continue
         keep = max(group, key=lambda e: (
-            not RESPONDENT.fullmatch(e["name"]) and normalized(e["name"]) != "petitioner",
+            not RESPONDENT.fullmatch(e["name"]) and normalized(e["name"]) not in (
+                {"the petitioner", "petitioner"} if enhanced else {"petitioner"}),
             v12 and key[0] == "office" and e["canonical_entity_type"] == "GOVERNMENT_BODY",
             e["canonical_entity_type"] == "LEGAL_PROVISION", len(e["name"]),
         ))
@@ -1533,7 +1616,7 @@ def overlap_signature(row: dict, meaning: tuple, spans: tuple, parties: set[str]
     return (row["source_type"], row["polarity"], actors, text.replace(", ", " ").rstrip(" .")), spans
 
 
-def consolidate_facts(graph: dict, *, v12: bool = False) -> tuple[dict, list[dict]]:
+def consolidate_facts(graph: dict, *, v12: bool = False, enhanced=False, v19_mode=False) -> tuple[dict, list[dict]]:
     by_key = {}
     retained = {}
     remap = {}
@@ -1564,6 +1647,10 @@ def consolidate_facts(graph: dict, *, v12: bool = False) -> tuple[dict, list[dic
             if spans[0][1] > order[2] and DISMISSAL.fullmatch(row["source"][0]["evidence_text"]):
                 spans = (order,)
         signature = overlap_signature(row, meaning, spans, parties) if v12 else (meaning, spans)
+        if enhanced:
+            signature = v18.fact_signature(row, signature)
+        if v19_mode:
+            signature = v19.fact_key(row, signature, spans, meaning)
         existing = by_key.get(signature)
         if existing is None:
             words = set(title_key(row["description"]).split())
@@ -1935,12 +2022,16 @@ def review_v16_support(link: dict, facts: dict) -> str | None:
 
 
 def reconcile_links(graph: dict, facts: dict, remap: dict, *, v12: bool = False, v14: bool = False,
-                    v15: bool = False, v16: bool = False) -> tuple[dict, dict]:
+                    v15: bool = False, v16: bool = False, enhanced=False, v19_mode=False) -> tuple[dict, dict]:
     links, entries, positions = {}, [], {}
     parties = {e["entity_id"] for e in graph["entities"] if e["canonical_entity_type"] in PARTY_TYPES}
     proposals = list(supported_connections(facts, parties, v14=v14)) if v12 else []
     if v16:
         proposals.extend(judicial_connections(facts))
+    if v19_mode:
+        proposals.extend(v19.explicit_connections(facts))
+    if enhanced:
+        proposals = [(rule, link) for rule, link in proposals if not v18.edge_issue(link, facts)]
     preferred = defaultdict(set)
     if v14:
         for _, proposed in proposals:
@@ -1955,6 +2046,10 @@ def reconcile_links(graph: dict, facts: dict, remap: dict, *, v12: bool = False,
         reason = reason or check_link(link, facts, v14=v14)
         if (v15 or v16) and not reason:
             reason = v15_link_issue(link, facts)
+        if enhanced and not reason:
+            reason = v18.edge_issue(link, facts)
+        if v19_mode and not reason:
+            reason = v19.relationship_issue(link, facts)
         key = (link["source_fact_id"], link["target_fact_id"], link["raw_relationship"])
         alternatives = preferred.get(frozenset(key[:2]), set())
         if len(alternatives) == 1 and key not in alternatives:
@@ -1996,7 +2091,8 @@ def reconcile_links(graph: dict, facts: dict, remap: dict, *, v12: bool = False,
 
 
 def reconcile_v11(graph: dict, review: dict, case_dir: Path, blocks: dict, *,
-                  v12: bool = False, v14: bool = False, v15: bool = False, v16: bool = False) -> None:
+                  v12: bool = False, v14: bool = False, v15: bool = False, v16: bool = False,
+                  opinion_case: Case | None = None, v19_mode: bool = False) -> None:
     """Consolidate after the v8 merge, before projection. Preserve the original records for audit."""
     merged = case_dir / "merged"
     audits = case_dir / "review"
@@ -2006,10 +2102,18 @@ def reconcile_v11(graph: dict, review: dict, case_dir: Path, blocks: dict, *,
         "graph": graph, "mapping": mapping, "merge_review": review,
         "relationship_review": read_json(audits / "relationship_review.json"),
     })
-    entity_ids = consolidate_entities(graph, registry, v12=v12, v14=v14, v16=v16)
-    fact_ids, candidates = consolidate_facts(graph, v12=v12)
+    enhanced = opinion_case is not None
+    if v19_mode:
+        v19.prepare_merge(opinion_case, blocks, graph, registry, review)
+    elif enhanced:
+        v18.attach_authors(opinion_case, blocks, graph, registry, review)
+        v18.consolidate_citations(graph)
+    entity_ids = consolidate_entities(graph, registry, v12=v12, v14=v14, v16=v16, enhanced=enhanced,
+                                      v19_mode=v19_mode)
+    fact_ids, candidates = consolidate_facts(graph, v12=v12, enhanced=enhanced, v19_mode=v19_mode)
     facts = {row["fact_id"]: row for row in graph["facts"]}
-    links, link_review = reconcile_links(graph, facts, fact_ids, v12=v12, v14=v14, v15=v15, v16=v16)
+    links, link_review = reconcile_links(graph, facts, fact_ids, v12=v12, v14=v14, v15=v15, v16=v16,
+                                         enhanced=enhanced, v19_mode=v19_mode)
     if v12:
         review["relationships_restored"] = len(link_review["restored"])
         print(f"Restored {review['relationships_restored']} relationships from cited passages.", flush=True)
@@ -2037,6 +2141,8 @@ def reconcile_v11(graph: dict, review: dict, case_dir: Path, blocks: dict, *,
             candidates.append({"fact_ids": list(mapped)})
             reported.add(mapped)
     review["fact_duplicate_candidates"] = candidates
+    if v19_mode:
+        v19.remap_overlaps(review, fact_ids)
     review["cross_chunk_candidates"] = cross_chunk_candidates(facts, chunks_for_fact, blocks, links)
     for group in review["cross_chunk_candidates"]:
         group["status"] = "needs_review"
@@ -2154,9 +2260,9 @@ def run_loaded_case(
     if stop_after not in {"chunks", "extract", "merge"}:
         raise ValueError(f"Unrecognized STOP_AFTER: {stop_after}")
     if version == "v4":
-        raise ValueError("v4 is reserved for the offline export. Use v16 or a fresh run label.")
+        raise ValueError("v4 is reserved for the offline export. Use v18 or a fresh run label.")
     revision = settings.extraction_revision
-    focused = revision in (10, 11, 12, 14, 15, 16)
+    focused = revision in (10, 11, 12, 14, 15, 16, 17, 18, 19)
     with case_workspace(output_root, case.case_id, version=version) as case_dir, ExitStack() as services:
         extraction_report = case_dir / "reports" / "extraction_run.json"
         if extraction_report.exists():
@@ -2205,13 +2311,21 @@ def run_loaded_case(
                         client = Ollama(settings, case_dir)
                     if focused:
                         extractions = extract_focused_chunks(client, case, manifest, blocks)
+                        if revision == 17:
+                            resume = read_json(case_dir / "reports" / "resume_v16.json")
+                            report["v16_chunks_imported"] = len(resume["imported_chunks"])
                         reviews = [
                             read_json(case_dir / "reports" / "coverage" / f"{chunk['chunk_id']}.json")
                             for chunk in extractions
                         ]
                         report["unresolved_coverage"] = sum(len(r["unresolved"]) for r in reviews)
                         report["record_warnings"] = sum(len(r["warnings"]) for r in reviews)
-                        if revision in (12, 14, 15, 16):
+                        if revision == 18:
+                            report["held_facts"] = sum(len(r["held_facts"]) for r in reviews)
+                            report["held_links"] = sum(len(r["held_links"]) for r in reviews)
+                            print(f"Evidence review held {report['held_facts']} facts and "
+                                  f"{report['held_links']} links. See reports/coverage/", flush=True)
+                        if revision in (12, 14, 15, 16, 17, 18, 19):
                             report["chunk_strategies"] = {r["chunk_id"]: r["strategy"] for r in reviews}
                         print(
                             f"Coverage items needing review: {report['unresolved_coverage']} | "
@@ -2228,7 +2342,7 @@ def run_loaded_case(
                 with measure_stage(stage_seconds, stage):
                     merge_config = case_dir / "reports" / "merge_config.json"
                     config = {"verify_cross_chunk_links": verify_cross_chunk_links}
-                    if revision in (11, 12, 14, 15, 16):
+                    if revision in (11, 12, 14, 15, 16, 17, 18, 19):
                         config["reconciliation_revision"] = revision
                     if settings.review_relationships:
                         config["review_relationships"] = True
@@ -2252,18 +2366,23 @@ def run_loaded_case(
                         evidence_based_links=settings.refine_relationships, remap_description_ids=remap_ids,
                     )
                     if full_path is not None:
-                        if revision in (11, 12, 14, 15, 16):
-                            reconcile_v11(graph, review, case_dir, blocks, v12=revision in (12, 14, 15, 16),
-                                          v14=revision in (14, 15, 16), v15=revision == 15, v16=revision == 16)
-                            if revision in (12, 14, 15, 16):
+                        if revision in (11, 12, 14, 15, 16, 17, 18, 19):
+                            reconcile_v11(graph, review, case_dir, blocks, v12=revision in (12, 14, 15, 16, 17, 18, 19),
+                                          v14=revision in (14, 15, 16, 17, 18, 19), v15=revision == 15, v16=revision in (16, 17, 18, 19),
+                                          opinion_case=case if revision in (18, 19) else None, v19_mode=revision == 19)
+                            if revision in (12, 14, 15, 16, 17, 18, 19):
                                 report["relationships_restored"] = review["relationships_restored"]
                                 report["relationships_pending_review"] = review["relationships_pending_review"]
                             write_json(full_path, graph)
                         export_path = case_dir / "reports" / "export_report.json"
-                        if revision == 16:
+                        if revision in (16, 17, 18, 19):
                             issues = schema_issues(graph, TARGET_GROUNDED_SCHEMA) or validate_references(graph)
                             if issues:
                                 raise ValueError(f"Invalid full graph: {issues[0]}")
+                            if revision == 19:
+                                graph = v19.export_view(case, graph)
+                            elif revision == 18:
+                                graph = v18.export_view(case, graph)
                             graph = v16_export_view(graph)
                         write_final_graph(
                             graph, final_path, full_path, export_path,

@@ -125,7 +125,7 @@ def case_workspace(root: Path, case_id: str, *, version: str):
     except FileExistsError as exc:
         raise ValueError(f"Case is locked: {lock}. Remove it only if the previous run has stopped.") from exc
     try:
-        for name in ("chunks", "raw_outputs/qwen", "extracted", "merged", "reference", "review", "reports"):
+        for name in ("chunks", "raw_outputs", "extracted", "merged", "reference", "review", "reports"):
             (case_dir / name).mkdir(parents=True, exist_ok=True)
         yield case_dir
     finally:
