@@ -7,6 +7,7 @@ import re
 import shutil
 import subprocess
 from collections import defaultdict
+from collections.abc import Callable
 from contextlib import ExitStack, contextmanager
 from copy import deepcopy
 from dataclasses import replace
@@ -21,7 +22,8 @@ from .common import (
 from .export_case import write_final_graph
 from .extract import (
     API_ROOT, COVERAGE_CUES, EXTRACT_PROMPT, RECORD_RETRY_HINT, RECOVERY_PROMPT, TARGET_PASSAGE_SCHEMA,
-    EvidenceReferenceError, Ollama, OllamaNotReady, OllamaSettings, OllamaUnavailableError, PassageRecoveryNeeded, cached_stage,
+    ChatClient, EvidenceReferenceError, Ollama, OllamaNotReady, OllamaSettings, OllamaUnavailableError,
+    PassageRecoveryNeeded, cached_stage,
     extract_chunks, ground_passages, needs_passage_recovery, passage_index, read_cached, read_chunk_blocks,
     read_fact_prompt, recover_chunk, save_cached, start_extraction,
 )
@@ -91,7 +93,7 @@ def number_records(graph: dict) -> dict:
     return maps
 
 
-def coverage_request(client: Ollama, key: str, prompt: str, payload: dict, schema: dict, budget: int, check) -> dict:
+def coverage_request(client: ChatClient, key: str, prompt: str, payload: dict, schema: dict, budget: int, check) -> dict:
     """Use a small, fixed budget on this sequential call, including on resume."""
     settings = client.settings
     client.settings = replace(
@@ -126,7 +128,7 @@ def coverage_payload(graph: dict, quotes: dict, targets: list[str]) -> dict:
     }
 
 
-def missing_facts(client: Ollama, graph: dict, quotes: dict, target: str) -> dict:
+def missing_facts(client: ChatClient, graph: dict, quotes: dict, target: str) -> dict:
     payload = coverage_payload(graph, quotes, [target])
     entities = {
         row["entity_id"]: {k: row[k] for k in ("name", "aliases", "description")}
@@ -308,7 +310,7 @@ def restore_context(graph: dict, quotes: dict, review: dict) -> set[str]:
     return targets
 
 
-def focused_coverage(client: Ollama, graph: dict, quotes: dict, review: dict) -> list[dict]:
+def focused_coverage(client: ChatClient, graph: dict, quotes: dict, review: dict) -> list[dict]:
     """Ask for one decision per passage, and generate only the identified gaps."""
     chunk_id = graph["chunk_id"]
     extra_targets = preserve_filing_dates(graph, quotes, review)
@@ -864,7 +866,7 @@ def export_view(graph: dict) -> dict:
     return {**graph, "facts": facts}
 
 
-def extract_focused_chunks(client: Ollama, case: Case, manifest: dict, all_blocks: dict) -> list[dict]:
+def extract_focused_chunks(client: ChatClient, case: Case, manifest: dict, all_blocks: dict) -> list[dict]:
     prompt = read_fact_prompt(EXTRACT_PROMPT, client.settings)
     details = {
         "prompt": EXTRACT_PROMPT.name, "prompt_sha256": fingerprint(prompt),
@@ -1725,11 +1727,13 @@ def print_case_summary(final_path: Path, export: dict, review: dict) -> None:
 def run_loaded_case(
     case: Case, rows: list[dict], *, version: str, settings: OllamaSettings, output_root: Path,
     stop_after: str = "merge", verify_cross_chunk_links: bool = False, auto_start_ollama: bool = False,
-    judgment_date: str | None = None,
+    judgment_date: str | None = None, client_factory: Callable[[OllamaSettings, Path], ChatClient] | None = None,
 ) -> Path:
     started = perf_counter()
     if stop_after not in {"chunks", "extract", "merge"}:
         raise ValueError(f"Unrecognized STOP_AFTER: {stop_after}")
+    if auto_start_ollama and client_factory is not None:
+        raise ValueError("Automatic Ollama startup requires the Ollama client.")
     revision = settings.extraction_revision
     if revision not in (8, 16):
         raise ValueError(f"Unsupported extraction revision: {revision}")
@@ -1777,7 +1781,7 @@ def run_loaded_case(
                 with measure_stage(stage_seconds, stage):
                     blocks = read_chunk_blocks(case_dir, manifest)
                     if client is None:
-                        client = Ollama(settings, case_dir)
+                        client = (client_factory or Ollama)(settings, case_dir)
                     if focused:
                         extractions = extract_focused_chunks(client, case, manifest, blocks)
                         reviews = [
@@ -1857,9 +1861,12 @@ def run_loaded_case(
             total_seconds = round(perf_counter() - started, 3)
             report["total_elapsed_seconds"] = total_seconds
             if focused and client is not None:
-                report["ollama_requests"] = client.requests_sent
+                report[f"{client.provider}_requests"] = client.requests_sent
                 report["failed_attempts"] = client.failed_attempts
-                print(f"Ollama requests this run: {client.requests_sent}, failed attempts: {client.failed_attempts}")
+                print(
+                    f"{client.service_name} requests this run: {client.requests_sent}, "
+                    f"failed attempts: {client.failed_attempts}",
+                )
             write_json(report_path, report)
             write_json(history_dir / f"{invocation}.json", report)
             labels = {"chunks": "Chunking", "ollama": "Ollama startup", "extract": "Extraction", "merge": "Merging"}

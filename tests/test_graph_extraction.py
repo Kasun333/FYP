@@ -1,6 +1,7 @@
 """Offline graph extraction checks with invented text and simulated Ollama replies."""
 
 import json
+import os
 from io import BytesIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -8,6 +9,7 @@ from unittest import TestCase
 from unittest.mock import Mock, patch
 
 from pipeline.graph_extraction import case_pipeline, run_batch, run_case
+from pipeline.graph_extraction.model_api import modal_client, run_case as api_run_case
 from pipeline.graph_extraction.common import Case, digest, read_json
 from pipeline.graph_extraction.export_case import find_judgment_date, write_final_graph
 from pipeline.graph_extraction.extract import Ollama
@@ -25,8 +27,7 @@ class GraphExtractionTests(TestCase):
                          text, digest(text.encode()))
         self.calls = []
 
-    def respond(self, request, timeout):
-        body = json.loads(request.data)
+    def reply_for(self, body, schema):
         payload = json.loads(body["messages"][1]["content"])
         self.calls.append(payload.get("task", "combined"))
         self.assertFalse(body["stream"])
@@ -41,7 +42,11 @@ class GraphExtractionTests(TestCase):
             }],
             "fact_relationships": [], "citations": [],
         }
-        reply = {key: result[key] for key in body["format"]["properties"]}
+        return {key: result[key] for key in schema["properties"]}
+
+    def respond(self, request, timeout):
+        body = json.loads(request.data)
+        reply = self.reply_for(body, body["format"])
         return BytesIO(json.dumps({
             "model": body["model"], "done": True, "done_reason": "stop",
             "message": {"content": json.dumps(reply)},
@@ -74,6 +79,52 @@ class GraphExtractionTests(TestCase):
         with patch.object(case_pipeline, "DIRECT_RECORD_TOKENS", 1):
             self.run_offline("v16-trial", run_case.OLLAMA)
         self.assertEqual(self.calls, ["entities", "facts", "links"])
+
+    def test_v16_modal_cli_writes_graph_and_resumes(self):
+        env_path = self.root / ".env"
+        env_path.write_text(
+            "MODAL_BASE_URL=https://example.invalid/v1/\nMODAL_MODEL=fixture-model\n"
+            "MODAL_PROXY_TOKEN_ID=wk-fixture\nMODAL_PROXY_TOKEN_SECRET=ws-fixture\n",
+            encoding="utf-8",
+        )
+
+        def respond(request, timeout):
+            self.assertEqual(request.full_url, "https://example.invalid/v1/chat/completions")
+            self.assertEqual(request.get_header("Authorization"), "Bearer wk-fixture.ws-fixture")
+            body = json.loads(request.data)
+            self.assertEqual(body["model"], "fixture-model")
+            self.assertEqual(body["max_tokens"], run_case.OLLAMA.output_tokens)
+            response_format = body["response_format"]
+            self.assertEqual(response_format["type"], "json_schema")
+            reply = self.reply_for(body, response_format["json_schema"]["schema"])
+            return BytesIO(json.dumps({
+                "model": "fixture-model",
+                "choices": [{"finish_reason": "stop", "message": {"content": json.dumps(reply)}}],
+                "usage": {"prompt_tokens": 100, "completion_tokens": 40},
+            }).encode())
+
+        connection = Mock()
+        connection.open.side_effect = respond
+        with (
+            patch.dict(os.environ, clear=True),
+            patch.object(api_run_case, "ENV_PATH", env_path),
+            patch.object(api_run_case, "OUTPUT_ROOT", self.root),
+            patch.object(api_run_case, "read_manifest", return_value=[]),
+            patch.object(api_run_case, "load_case", return_value=self.case),
+            patch.object(modal_client, "build_opener", return_value=connection),
+            patch.object(case_pipeline, "Ollama", side_effect=AssertionError("Unexpected Ollama call")),
+        ):
+            self.assertEqual(api_run_case.main([]), 0)
+            self.assertEqual(api_run_case.main([]), 0)
+
+        connection.open.assert_called_once()
+        case_dir = self.root / "runs/model-api/SLLR-TEST"
+        report = read_json(case_dir / "reports/pipeline_report.json")
+        self.assertEqual(report["modal_requests"], 0)
+        graph = read_json(case_dir / "merged/SLLR-TEST.json")
+        self.assertEqual(graph["facts"][0]["fact_id"], "SLLR-TEST_F1")
+        raw_path, = (case_dir / "raw_outputs/modal/chunk_0001").glob("*.json")
+        self.assertIn("choices", read_json(raw_path))
 
     def test_batch_settings_remain_separate(self):
         self.assertEqual(run_batch.SETTINGS.extraction_revision, 8)

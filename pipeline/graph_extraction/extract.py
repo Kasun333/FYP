@@ -1,10 +1,11 @@
-"""Call local Ollama sequentially and preserve each raw response."""
+"""Run model requests sequentially and preserve each raw response."""
 
 from __future__ import annotations
 
 import json
 import re
 import time
+from abc import ABC, abstractmethod
 from dataclasses import dataclass
 from http.client import HTTPException
 from pathlib import Path
@@ -120,37 +121,36 @@ class OllamaSettings:
         return 8
 
 
-class Ollama:
-    def __init__(self, settings: OllamaSettings, case_dir: Path, *, probe_timeout: float = 10):
+class ChatClient(ABC):
+    provider: str
+    service_name: str
+    raw_subdir: str
+    model_digest: str
+
+    def __init__(self, settings: OllamaSettings, case_dir: Path):
         if not 0 < settings.output_tokens < settings.context_tokens:
-            raise ValueError("Ollama's output budget must be greater than zero and smaller than context.")
+            raise ValueError("The output budget must be greater than zero and smaller than context.")
         if settings.retries < 0 or settings.timeout_seconds <= 0:
-            raise ValueError("Ollama needs a positive timeout and nonnegative retries.")
+            raise ValueError("Model requests need a positive timeout and nonnegative retries.")
         self.settings = settings
         self.case_dir = case_dir
         self.requests_sent = 0
         self.failed_attempts = 0
-        self.connection = build_opener(ProxyHandler({}))
-        try:
-            with self.connection.open(f"{API_ROOT}/api/tags", timeout=probe_timeout) as response:
-                installed = {entry["name"]: entry["digest"] for entry in json.load(response)["models"]}
-        except OSError as exc:
-            # urllib wraps socket errors in URLError.
-            reason = getattr(exc, "reason", exc)
-            if isinstance(reason, (ConnectionRefusedError, TimeoutError)):
-                raise OllamaNotReady(reason) from exc
-            raise OllamaUnavailableError(f"Cannot query Ollama at {API_ROOT}: {exc}") from exc
-        except (HTTPException, ValueError, KeyError, TypeError) as exc:
-            raise OllamaUnavailableError(f"Invalid model list from {API_ROOT}/api/tags: {exc}") from exc
-        if settings.model not in installed:
-            raise OllamaUnavailableError(
-                f"Ollama model {settings.model!r} is unavailable. Installed tags: {', '.join(sorted(installed))}"
-            )
-        self.model_digest = installed[settings.model]
+
+    @abstractmethod
+    def request(self, messages: list[dict], schema: dict, output_budget: int) -> Request:
+        """Build the provider's chat request."""
+
+    @abstractmethod
+    def decode_reply(self, reply: dict) -> dict:
+        """Read completion status, message, and usage from the provider's reply."""
+
+    def raw_directory(self, key: str) -> Path:
+        return self.case_dir / "raw_outputs" / self.raw_subdir / key
 
     def generate(self, key: str, prompt: str, payload: dict, schema: dict, check, *,
                  allow_passage_recovery=False, length_retry_hint: str | None = None) -> dict:
-        raw_dir = self.case_dir / "raw_outputs" / "qwen" / key
+        raw_dir = self.raw_directory(key)
         raw_dir.mkdir(parents=True, exist_ok=True)
         error = ""
         retried_length = False
@@ -160,26 +160,12 @@ class Ollama:
             content = json.dumps(payload, ensure_ascii=False)
             if error:
                 content += f"\nCorrect the previous validation failure in your new answer: {error[:500]}"
-            request_body = {
-                "model": self.settings.model,
-                "stream": False,
-                "think": False,
-                "format": schema,
-                "messages": [{"role": "system", "content": prompt}, {"role": "user", "content": content}],
-                "options": {
-                    "temperature": 0,
-                    "num_ctx": self.settings.context_tokens,
-                    "num_predict": output_budget,
-                },
-            }
-            request = Request(
-                f"{API_ROOT}/api/chat",
-                json.dumps(request_body, ensure_ascii=False).encode("utf-8"),
-                {"Content-Type": "application/json"},
-            )
+            messages = [{"role": "system", "content": prompt}, {"role": "user", "content": content}]
+            request = self.request(messages, schema, output_budget)
             label = f"{key} attempt {attempt}/{self.settings.retries + 1}"
             api_result = {}
             recovery_reason = None
+            fatal_http_error = False
             try:
                 self.requests_sent += 1
                 with self.connection.open(request, timeout=self.settings.timeout_seconds) as response:
@@ -189,10 +175,10 @@ class Ollama:
                     stream.write(raw)
                 decoded = json.loads(raw)
                 if not isinstance(decoded, dict):
-                    raise ValueError("Ollama response is not a JSON object.")
-                api_result = decoded
+                    raise ValueError(f"{self.service_name} response is not a JSON object.")
+                api_result = self.decode_reply(decoded)
                 if not api_result.get("done") or api_result.get("done_reason") not in (None, "stop"):
-                    raise ValueError(f"Ollama did not finish normally: {api_result.get('done_reason')}")
+                    raise ValueError(f"{self.service_name} did not finish normally: {api_result.get('done_reason')}")
                 result = json.loads(api_result["message"]["content"], object_pairs_hook=unique_json_keys)
                 issues = schema_issues(result, schema)
                 if issues:
@@ -206,9 +192,14 @@ class Ollama:
                     "output_budget": output_budget,
                 }
             except HTTPError as exc:
-                with prefix.with_suffix(".http-error").open("xb") as stream:
-                    stream.write(exc.read())
-                error = f"Ollama HTTP {exc.code}; see the archived response."
+                with exc:
+                    if self.provider == "ollama":
+                        with prefix.with_suffix(".http-error").open("xb") as stream:
+                            stream.write(exc.read())
+                        error = f"Ollama HTTP {exc.code}; see the archived response."
+                    else:
+                        error = f"{self.service_name} HTTP {exc.code}"
+                        fatal_http_error = 400 <= exc.code < 500 and exc.code not in (408, 429)
             except EvidenceLocationError as exc:
                 error = str(exc)
                 recovery_reason = "evidence_location"
@@ -232,6 +223,8 @@ class Ollama:
                 failure["passage_recovery"] = recovery_reason
             write_json(prefix.with_suffix(".error.json"), failure)
             print(f"{label} failed: {error}{token_summary(api_result)}", flush=True)
+            if fatal_http_error:
+                raise RuntimeError(f"{key} failed: {error}. Check the endpoint, model and credentials in .env.")
             if allow_passage_recovery and recovery_reason:
                 raise PassageRecoveryNeeded(error)
             if length_retry_hint and api_result.get("done_reason") == "length":
@@ -249,6 +242,54 @@ class Ollama:
             if attempt <= self.settings.retries:
                 time.sleep(min(2 ** (attempt - 1), 8))
         raise RuntimeError(f"{key} failed after {self.settings.retries + 1} attempts: {error}")
+
+
+class Ollama(ChatClient):
+    provider = "ollama"
+    service_name = "Ollama"
+    raw_subdir = "qwen"
+
+    def __init__(self, settings: OllamaSettings, case_dir: Path, *, probe_timeout: float = 10):
+        super().__init__(settings, case_dir)
+        self.connection = build_opener(ProxyHandler({}))
+        try:
+            with self.connection.open(f"{API_ROOT}/api/tags", timeout=probe_timeout) as response:
+                installed = {entry["name"]: entry["digest"] for entry in json.load(response)["models"]}
+        except OSError as exc:
+            # urllib wraps socket errors in URLError.
+            reason = getattr(exc, "reason", exc)
+            if isinstance(reason, (ConnectionRefusedError, TimeoutError)):
+                raise OllamaNotReady(reason) from exc
+            raise OllamaUnavailableError(f"Cannot query Ollama at {API_ROOT}: {exc}") from exc
+        except (HTTPException, ValueError, KeyError, TypeError) as exc:
+            raise OllamaUnavailableError(f"Invalid model list from {API_ROOT}/api/tags: {exc}") from exc
+        if settings.model not in installed:
+            raise OllamaUnavailableError(
+                f"Ollama model {settings.model!r} is unavailable. Installed tags: {', '.join(sorted(installed))}"
+            )
+        self.model_digest = installed[settings.model]
+
+    def request(self, messages: list[dict], schema: dict, output_budget: int) -> Request:
+        request_body = {
+            "model": self.settings.model,
+            "stream": False,
+            "think": False,
+            "format": schema,
+            "messages": messages,
+            "options": {
+                "temperature": 0,
+                "num_ctx": self.settings.context_tokens,
+                "num_predict": output_budget,
+            },
+        }
+        return Request(
+            f"{API_ROOT}/api/chat",
+            json.dumps(request_body, ensure_ascii=False).encode("utf-8"),
+            {"Content-Type": "application/json"},
+        )
+
+    def decode_reply(self, reply: dict) -> dict:
+        return reply
 
 
 def read_chunk_blocks(case_dir: Path, manifest: dict) -> dict:
@@ -276,7 +317,7 @@ def model_blocks(case: Case, blocks: dict, overlap_ids=()) -> list[dict]:
     ]
 
 
-def read_cached(client: Ollama, path: Path, input_sha256: str, *, include_response=False) -> dict | None:
+def read_cached(client: ChatClient, path: Path, input_sha256: str, *, include_response=False) -> dict | None:
     if not path.exists():
         return None
     cached = read_json(path)
@@ -302,7 +343,7 @@ def save_cached(path: Path, input_sha256: str, response: dict) -> dict:
     return response["result"]
 
 
-def cached_stage(client: Ollama, key: str, prompt: str, payload: dict, schema: dict, check, *,
+def cached_stage(client: ChatClient, key: str, prompt: str, payload: dict, schema: dict, check, *,
                  cache_context=None, **options) -> dict:
     directory = client.case_dir / "extracted" / "stages"
     directory.mkdir(exist_ok=True)
@@ -355,7 +396,7 @@ def passage_index(case: Case, chunk_id: str, blocks: dict) -> tuple[list[dict], 
     return indexed, quotes
 
 
-def recover_chunk(client: Ollama, identity: dict, indexed: list[dict], quotes: dict, input_sha256: str) -> dict:
+def recover_chunk(client: ChatClient, identity: dict, indexed: list[dict], quotes: dict, input_sha256: str) -> dict:
     chunk_id = identity["chunk_id"]
     print(f"Recovering {chunk_id} using the full chunk for each record type.", flush=True)
     check_labels = client.settings.check_fact_labels
@@ -422,8 +463,8 @@ def recover_chunk(client: Ollama, identity: dict, indexed: list[dict], quotes: d
             "recovery_prompt_sha256": digest(prompt.encode("utf-8"))}
 
 
-def needs_passage_recovery(client: Ollama, chunk_id: str) -> bool:
-    directory = client.case_dir / "raw_outputs" / "qwen" / chunk_id
+def needs_passage_recovery(client: ChatClient, chunk_id: str) -> bool:
+    directory = client.raw_directory(chunk_id)
     for error_path in directory.glob("*.error.json"):
         failure = read_json(error_path)
         # Runs archived before recovery reasons were recorded only contain the message.
@@ -433,12 +474,12 @@ def needs_passage_recovery(client: Ollama, chunk_id: str) -> bool:
             "Duplicate evidence ID: ", "Ollama did not finish normally: length",
         )) or " references missing evidence ID " in message:
             reply = read_json(error_path.with_suffix("").with_suffix(".json"))
-            if reply.get("model") == client.settings.model:
+            if client.provider != "ollama" or reply.get("model") == client.settings.model:
                 return True
     return False
 
 
-def review_coverage(client: Ollama, identity: dict, indexed: list[dict], quotes: dict, graph: dict,
+def review_coverage(client: ChatClient, identity: dict, indexed: list[dict], quotes: dict, graph: dict,
                     prompt: str) -> tuple[dict, list[dict]]:
     passages = [p for block in indexed for p in block["passages"]]
     target_positions = [i for i, passage in enumerate(passages) if COVERAGE_CUES.search(passage["text"])]
@@ -515,7 +556,7 @@ def review_coverage(client: Ollama, identity: dict, indexed: list[dict], quotes:
     return summary, [response]
 
 
-def start_extraction(client: Ollama, manifest: dict, details: dict) -> tuple[dict, bool]:
+def start_extraction(client: ChatClient, manifest: dict, details: dict) -> tuple[dict, bool]:
     try:
         import jsonschema  # noqa: F401
     except ImportError as exc:
@@ -526,12 +567,15 @@ def start_extraction(client: Ollama, manifest: dict, details: dict) -> tuple[dic
         "model_digest": client.model_digest,
         "context_tokens": client.settings.context_tokens,
         "output_tokens": client.settings.output_tokens,
-        "think": False,
         "temperature": 0,
         "schema_version": SCHEMA_VERSION,
         "coverage_cues_sha256": fingerprint(COVERAGE_CUES.pattern),
         **details,
     }
+    if client.provider == "ollama":
+        run["think"] = False
+    else:
+        run["provider"] = client.provider
     if client.settings.extraction_revision is not None:
         run["extraction_revision"] = client.settings.extraction_revision
     run_path = client.case_dir / "reports" / "extraction_run.json"
@@ -542,7 +586,7 @@ def start_extraction(client: Ollama, manifest: dict, details: dict) -> tuple[dic
     return run, resuming
 
 
-def extract_chunks(client: Ollama, case: Case, manifest: dict, all_blocks: dict) -> list[dict]:
+def extract_chunks(client: ChatClient, case: Case, manifest: dict, all_blocks: dict) -> list[dict]:
     check_labels = client.settings.check_fact_labels
     target = client.settings.target_labels
     schema = TARGET_PASSAGE_SCHEMA if target else PASSAGE_GRAPH_SCHEMA

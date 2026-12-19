@@ -9,7 +9,7 @@ from itertools import combinations, product
 from pathlib import Path
 
 from .common import Case, fingerprint, merged_graph_path, write_json
-from .extract import LINK_PROMPT, Ollama, model_blocks, read_cached, read_fact_prompt, save_cached
+from .extract import LINK_PROMPT, ChatClient, model_blocks, read_cached, read_fact_prompt, save_cached
 from .relationship_review import review_relationships, scope_description_ids
 from .schema import LINK_SCHEMA, TARGET_LINK_SCHEMA
 from .validate import ground_quote
@@ -257,7 +257,7 @@ def cross_chunk_candidates(
 
 
 def verify_cross_chunk_links(
-    client: Ollama, case: Case, facts: dict, chunk_blocks: dict, group: dict,
+    client: ChatClient, case: Case, facts: dict, chunk_blocks: dict, group: dict,
 ) -> list[dict]:
     left, right = group["chunk_ids"]
     block_owners = {block_id: chunk for chunk in (right, left) for block_id in chunk_blocks[chunk]}
@@ -308,7 +308,7 @@ def verify_cross_chunk_links(
 
 def merge_case(
     case: Case, chunks: list[dict], chunk_blocks: dict, rows: list[dict], case_dir: Path,
-    verifier: Ollama | None = None, *, graph_path: Path | None = None, refine_links: bool = False,
+    verifier: ChatClient | None = None, *, graph_path: Path | None = None, refine_links: bool = False,
     evidence_based_links: bool = False, remap_description_ids: bool = False,
 ) -> tuple[dict, dict]:
     if [(chunk["case_id"], chunk["chunk_id"]) for chunk in chunks] != [

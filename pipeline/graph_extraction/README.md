@@ -88,6 +88,8 @@ describe how to interpret the scores and inspect disagreements.
 
 ## Single-case extraction with v16
 
+See [Graph extraction through Modal](model_api/README.md) to run this pipeline through the API.
+
 V16 uses v12's full-chunk requests. For chunks of at least 900 estimated tokens,
 it requests entities, facts and links with citations in three calls. Smaller
 chunks start with a combined request. Python enriches the results after coverage
