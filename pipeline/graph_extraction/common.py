@@ -84,18 +84,23 @@ def load_case(path: Path, rows: list[dict]) -> Case:
         raise ValueError(f"Invalid dataset case ID: {case_id}")
     raw_text = path.read_bytes()
     source_sha256 = digest(raw_text)
+    expected_hash = row.get("clean_text_sha256")
+    if expected_hash and expected_hash != source_sha256:
+        # Accept checkout line-ending conversions only when they match the manifest.
+        lf_text = raw_text.replace(b"\r\n", b"\n")
+        if expected_hash != digest(lf_text):
+            crlf_text = lf_text.replace(b"\n", b"\r\n")
+            if expected_hash != digest(crlf_text):
+                raise ValueError(f"Cleaned text and manifest hash disagree for {path}.")
+            # Restore the original bytes so existing v16 evidence offsets remain valid.
+            raw_text = crlf_text
+            source_sha256 = expected_hash
     text = raw_text.decode("utf-8-sig")
     if not text.strip():
         raise ValueError(f"Empty judgment: {path}")
     header = text.splitlines()[0]
     if header.startswith("# SLLR-") and header.split("|", 1)[0].strip() != f"# {case_id}":
         raise ValueError(f"Judgment header and manifest disagree for {path}.")
-    expected_hash = row.get("clean_text_sha256")
-    # Git may convert tracked text from LF to CRLF on a Windows checkout.
-    if expected_hash and expected_hash not in (
-        source_sha256, digest(raw_text.replace(b"\r\n", b"\n")),
-    ):
-        raise ValueError(f"Cleaned text and manifest hash disagree for {path}.")
     return Case(
         case_id=case_id,
         title=row["case_name"],

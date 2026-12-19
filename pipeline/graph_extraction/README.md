@@ -69,7 +69,7 @@ its own output and reports.
 | `raw_outputs/qwen/<request_name>/` | Original Ollama response body for each attempt and separate error details |
 | `extracted/` | Validated chunk JSON with expanded evidence and raw-response checksums |
 | `extracted/stages/` and `extracted/recovery/` | Accepted individual requests for resuming a partial chunk |
-| `merged/` | `<source_stem>.json` is the final case graph in the shared format. |
+| `merged/` | `<source_stem>.json` is the final case graph. V16 validates it against the Neo4j schema and vocabulary. |
 | `merged/full/` | The complete graph with all evidence, aliases and attribution fields. |
 | `merged/entity_registry.json` and `merged/id_mapping.json` | Trace how chunk records were merged. |
 | `reports/export_report.json` | Record counts, final ID mappings, evidence offsets and label warnings. |
@@ -93,6 +93,14 @@ it requests entities, facts and links with citations in three calls. Smaller
 chunks start with a combined request. Python enriches the results after coverage
 review and records unresolved links in `review/relationship_review.json`.
 See the [v16 audit](../../docs/graph_extraction/audits/v16-source-audit.md).
+
+When run through `run_case.py` with `STOP_AFTER = "merge"`, v16 writes
+the Neo4j-compatible JSON directly to `merged/<source_stem>.json`. It reads
+the delivery date from the judgment when case metadata has no date. If it
+cannot find a clear date, rerun with `--judgment-date YYYY-MM-DD` using the
+verified delivery date. The script prints the merged JSON path
+after validation passes. Pass that file to `embedding_pipeline.py --input`
+when you are ready to import it.
 
 To compare quantizations, keep the case, context and prompts fixed. Use the
 installed model tag from `ollama list` in `run_case.py` under `OLLAMA` and a

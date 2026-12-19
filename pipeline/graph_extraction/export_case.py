@@ -1,10 +1,11 @@
-"""Export an existing merged graph in the PDF example's format."""
+"""Write the final case graph and support historical exports."""
 
 from __future__ import annotations
 
 import argparse
 import re
 import sys
+from datetime import date
 from pathlib import Path
 from time import perf_counter
 
@@ -12,6 +13,7 @@ if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     __package__ = "pipeline.graph_extraction"
 
+from .chunking import PAGE_MARKER
 from .common import CASE_ID_FORMAT, case_workspace, digest, load_case, merged_graph_path, read_json, read_manifest, write_json
 from .fact_labels import COURT_STATEMENT, NEGATIVE_WORDING, PARTY_STATEMENT, fact_label_issues
 from .merge import normalized
@@ -132,28 +134,117 @@ def project_fact(record: dict, identifier: str, entity_ids: dict, quote: dict, l
     }
 
 
+LEGAL_STATUS_MAP = {
+    "CHALLENGED": "ARGUED",
+    "COURT_FINDING": "HELD",
+    "COURT_INTERPRETATION": "HELD",
+    "VIOLATION_FOUND": "HELD",
+    "FILED": "ESTABLISHED",
+    "RECORDED": "ESTABLISHED",
+    "UNDISPUTED": "ESTABLISHED",
+}
+
+MONTHS = {
+    name: number
+    for number, month in enumerate(
+        "january february march april may june july august september october november december".split(), 1
+    )
+    for name in (month, month[:3])
+}
+MONTH = r"(?:" + "|".join(MONTHS) + r")\.?"
+DAY = r"(\d{1,2})(?:st|nd|rd|th)?"
+DELIVERY_LABEL = re.compile(
+    r"(?:date of (?:the )?(?:judg[e]?ment|decision)|judg[e]?ment date|"
+    r"judg[e]?ment delivered on|decided on)\b[:\-\s]*(.*)",
+    re.IGNORECASE,
+)
+# Older reports may have OCR variants such as "Cur adv. vutt" or "Cur. adv. vu/t.".
+RESERVED_LABEL = re.compile(r"cur\.?\s*adv\.?\s*vu[lt/]t\.?\s*(.*)", re.IGNORECASE)
+
+
+def parse_printed_date(text: str) -> date | None:
+    text = text.strip().rstrip(".").lower()
+    iso = re.fullmatch(r"\d{4}-\d{2}-\d{2}", text)
+    numeric = re.fullmatch(r"(\d{1,2})\s*[./-]\s*(\d{1,2})\s*[./-]\s*(\d{4})", text)
+    month_first = re.fullmatch(rf"({MONTH})\s+{DAY}\s*[,\.]?\s*(\d{{4}})", text)
+    day_first = re.fullmatch(rf"{DAY}\s+({MONTH})\s*[,\.]?\s*(\d{{4}})", text)
+    try:
+        if iso:
+            return date.fromisoformat(text)
+        if numeric:
+            day, month, year = map(int, numeric.groups())
+            return date(year, month, day)
+        if month_first:
+            month, day, year = month_first.groups()
+        elif day_first:
+            day, month, year = day_first.groups()
+        else:
+            return None
+        return date(int(year), MONTHS[month.rstrip(".")], int(day))
+    except ValueError:
+        return None
+
+
+def find_judgment_date(text: str) -> str | None:
+    """Read a delivery label or the date immediately after a reserved judgment marker."""
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    lines = [line for line in lines if not PAGE_MARKER.fullmatch(line)]
+    candidates = set()
+    for index, line in enumerate(lines):
+        label = DELIVERY_LABEL.fullmatch(line) or RESERVED_LABEL.fullmatch(line)
+        if not label:
+            continue
+        following = lines[index + 1] if index + 1 < len(lines) else ""
+        candidate = parse_printed_date(label[1] or following)
+        if candidate:
+            candidates.add(candidate)
+    return next(iter(candidates)).isoformat() if len(candidates) == 1 else None
+
+
+
 def write_final_graph(graph: dict, final_path: Path, full_path: Path, report_path: Path, *,
-                      remap_description_ids: bool = False) -> None:
-    """Write all merged records in the shared format with a mapping to their full evidence."""
+                      remap_description_ids: bool = False, neo4j_source_text: str | None = None,
+                      judgment_date: str | None = None) -> None:
+    """Project all merged records and validate the final format before writing it."""
     issues = schema_issues(graph, TARGET_GROUNDED_SCHEMA) or validate_references(graph)
     if issues:
         raise ValueError(f"Invalid full graph: {issues[0]}")
 
-    entity_ids = {row["entity_id"]: f"E{i}" for i, row in enumerate(graph["entities"], 1)}
-    fact_ids = {row["fact_id"]: f"F{i}" for i, row in enumerate(graph["facts"], 1)}
+    neo4j = neo4j_source_text is not None
+    case_id = graph["case_id"]
+    prefix = f"{case_id}_" if neo4j else ""
+    entity_ids = {row["entity_id"]: f"{prefix}E{i}" for i, row in enumerate(graph["entities"], 1)}
+    fact_ids = {row["fact_id"]: f"{prefix}F{i}" for i, row in enumerate(graph["facts"], 1)}
+    metadata = {key: graph["case_metadata"].get(key) for key in ("court", "judgment_date", "case_number")}
+    if neo4j_source_text is not None:
+        metadata["judgment_date"] = judgment_date or metadata["judgment_date"] or find_judgment_date(neo4j_source_text)
+        if metadata["judgment_date"] is None:
+            raise ValueError(
+                f"No unambiguous delivery date found for {case_id}. "
+                "Rerun with --judgment-date YYYY-MM-DD using the verified judgment date."
+            )
+
+    relationships = []
+    for row in graph["fact_relationships"]:
+        raw = row["raw_relationship"]
+        relationship = {
+            "source_fact_id": fact_ids[row["source_fact_id"]],
+            "target_fact_id": fact_ids[row["target_fact_id"]],
+            "raw_relationship": raw,
+            "description": final_description_ids(row["description"], fact_ids)
+            if remap_description_ids else row["description"],
+            "evidence_text": row["source"][0]["evidence_text"],
+        }
+        if neo4j:
+            relationship["relationship_type"] = "CONTRADICTED_BY" if raw == "OPPOSED_BY" else raw
+        relationships.append(relationship)
+
     projected = {
-        "case_id": graph["case_id"], "case_title": graph["case_title"],
-        "case_metadata": {key: graph["case_metadata"].get(key) for key in ("court", "judgment_date", "case_number")},
+        "case_id": case_id, "case_title": graph["case_title"],
+        "case_metadata": metadata,
         "entities": [export_entity(row, entity_ids[row["entity_id"]]) for row in graph["entities"]],
         "facts": [],
-        "fact_relationships": [
-            {"source_fact_id": fact_ids[row["source_fact_id"]], "target_fact_id": fact_ids[row["target_fact_id"]],
-             "raw_relationship": row["raw_relationship"],
-             "description": final_description_ids(row["description"], fact_ids)
-             if remap_description_ids else row["description"],
-             "evidence_text": row["source"][0]["evidence_text"]}
-            for row in graph["fact_relationships"]
-        ],
+        "fact_relationships": relationships,
         "citations": [
             {key: row[key] for key in ("cited_case_id", "cited_case_title", "citation_treatment", "evidence_text")}
             for row in graph["citations"]
@@ -164,7 +255,8 @@ def write_final_graph(graph: dict, final_path: Path, full_path: Path, report_pat
     for row in graph["facts"]:
         identifier = fact_ids[row["fact_id"]]
         quote, _ = best_evidence(row, row["source_type"])
-        labels = row["fact_type"], row["source_type"], row["export_legal_status"]
+        status = row["export_legal_status"]
+        labels = row["fact_type"], row["source_type"], LEGAL_STATUS_MAP.get(status, status) if neo4j else status
         projected["facts"].append(project_fact(row, identifier, entity_ids, quote, labels))
         fact_evidence[identifier] = quote
         # Check the final speaker label too, even if the internal status differs.
@@ -172,7 +264,23 @@ def write_final_graph(graph: dict, final_path: Path, full_path: Path, report_pat
         for issue in fact_label_issues([checked]):
             label_warnings.append({"fact_id": identifier, "message": issue})
 
-    issues = schema_issues(projected, EXPORT_SCHEMA) or validate_references(projected)
+    warnings = {}
+    if neo4j:
+        from knowledge_graph import validator
+
+        config = validator.DEFAULT_DIR
+        validation = validator.validate_case(
+            projected,
+            validator.read_json(config / "schema_V1.json"),
+            validator.read_json(config / "samplecase.json"),
+            validator.read_json(config / "Vocabulary_V1.json"),
+        )
+        if not validation.valid:
+            raise ValueError("Neo4j validation failed for the merged JSON:\n" + "\n".join(validation.errors))
+        warnings["neo4j_validation_warnings"] = validation.warnings
+        issues = validate_references(projected)
+    else:
+        issues = schema_issues(projected, EXPORT_SCHEMA) or validate_references(projected)
     if issues:
         raise ValueError(f"Invalid final graph: {issues[0]}")
     counts = {key: len(projected[key]) for key in ("entities", "facts", "fact_relationships", "citations")}
@@ -182,7 +290,7 @@ def write_final_graph(graph: dict, final_path: Path, full_path: Path, report_pat
         "case_id": graph["case_id"], "schema_valid": True, "counts": counts,
         "full_graph_sha256": digest(full_path.read_bytes()),
         "entity_ids": entity_ids, "fact_ids": fact_ids, "fact_evidence": fact_evidence,
-        "label_warnings": label_warnings,
+        "label_warnings": label_warnings, **warnings,
     })
     write_json(final_path, projected)
 

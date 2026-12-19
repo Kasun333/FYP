@@ -1,5 +1,6 @@
 """Run one cleaned judgment with v16 Qwen Q4."""
 
+import argparse
 import sys
 from pathlib import Path
 
@@ -18,7 +19,6 @@ STOP_AFTER = "merge"  # "chunks", "extract" or "merge"
 CASE_OUTPUT_ROOT = OUTPUT_ROOT
 RUN_VERSION = "v16"  # Resume saved chunks. Use "v16-trial2" for a fresh run.
 VERIFY_CROSS_CHUNK_LINKS = False
-
 OLLAMA = V16Settings(
     model="qwen3.5:9b-q4_K_M",
     context_tokens=16384,
@@ -30,7 +30,7 @@ OLLAMA = V16Settings(
 )
 
 
-def run_case() -> None:
+def run_case(*, judgment_date: str | None = None) -> None:
     rows = read_manifest()
     case = load_case(CASE_PATH, rows)
     run_loaded_case(
@@ -41,15 +41,19 @@ def run_case() -> None:
         stop_after=STOP_AFTER,
         verify_cross_chunk_links=VERIFY_CROSS_CHUNK_LINKS,
         auto_start_ollama=True,
+        judgment_date=judgment_date,
     )
 
 
-def main() -> int:
-    if len(sys.argv) > 1:
-        print("Set CASE_PATH and STOP_AFTER inside run_case.py. This script takes no arguments.", file=sys.stderr)
-        return 2
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--judgment-date", metavar="YYYY-MM-DD",
+        help="Verified delivery date for this run if the judgment date cannot be read automatically",
+    )
+    args = parser.parse_args(argv)
     try:
-        run_case()
+        run_case(judgment_date=args.judgment_date)
     except OllamaUnavailableError as exc:
         print(f"Graph extraction stopped: {exc}", flush=True)
         return 1

@@ -1708,7 +1708,9 @@ def format_duration(seconds: float) -> str:
 
 def print_case_summary(final_path: Path, export: dict, review: dict) -> None:
     counts = export["counts"]
-    print(f"Final JSON: {final_path}", flush=True)
+    print(f"Merged JSON passed Neo4j validation: {final_path}", flush=True)
+    for warning in export["neo4j_validation_warnings"]:
+        print(f"Neo4j validation warning: {warning}", flush=True)
     print(
         f"Schema and counts verified | Entities {counts['entities']} | Facts {counts['facts']} | "
         f"Relationships {counts['fact_relationships']} | Citations {counts['citations']}", flush=True,
@@ -1723,6 +1725,7 @@ def print_case_summary(final_path: Path, export: dict, review: dict) -> None:
 def run_loaded_case(
     case: Case, rows: list[dict], *, version: str, settings: OllamaSettings, output_root: Path,
     stop_after: str = "merge", verify_cross_chunk_links: bool = False, auto_start_ollama: bool = False,
+    judgment_date: str | None = None,
 ) -> Path:
     started = perf_counter()
     if stop_after not in {"chunks", "extract", "merge"}:
@@ -1836,6 +1839,8 @@ def run_loaded_case(
                         write_final_graph(
                             graph, final_path, full_path, export_path,
                             remap_description_ids=remap_ids,
+                            neo4j_source_text=case.text if focused else None,
+                            judgment_date=judgment_date,
                         )
                         report["merged_graph"] = final_path.relative_to(case_dir).as_posix()
                         report["full_graph"] = full_path.relative_to(case_dir).as_posix()
