@@ -16,7 +16,7 @@ def migrate(conn):
         conn.execute('CREATE EXTENSION IF NOT EXISTS vector')
         # An array-only installation has the shared registry but no BGE tables.
         if not conn.execute("SELECT to_regclass('retrieval.schema_version')").fetchone()[0]:
-            base = (HERE / 'bge_schema.sql').read_text(encoding='utf-8')
+            base = (HERE / 'schemas/retrieval/bge_schema.sql').read_text(encoding='utf-8')
             bootstrap = base.replace('CREATE SCHEMA retrieval;', '').replace(
                 'CREATE TABLE retrieval.embedding_model (', 'CREATE TABLE IF NOT EXISTS retrieval.embedding_model (')
             conn.execute(bootstrap)

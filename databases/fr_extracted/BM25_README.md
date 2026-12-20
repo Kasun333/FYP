@@ -89,7 +89,7 @@ The existing BGE schema and embeddings are not modified by this pipeline.
 
 ## Inspect and back up
 
-Use [bm25_queries.sql](bm25_queries.sql) in a SQL connection to `fr_research`.
+Use [bm25_queries.sql](schemas/retrieval/bm25_queries.sql) in a SQL connection to `fr_research`.
 The PostgreSQL dump includes the registry and mappings, **not the local index
 file**. Back up `legislation/.local/bm25/` with the database, or recreate the
 index from matching source facts, BGE snapshot and pinned environment.

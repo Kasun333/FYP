@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Legal Lense · Case search</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Legal Lense home"><span class="brand-mark" aria-hidden="true">L<span>·</span></span><span>Legal Lense</span></a>
+    <span class="collection-label">SRI LANKA <span class="divider">/</span> FUNDAMENTAL RIGHTS</span>
+    <span class="connection" id="connection"><span class="status-dot"></span><span id="connection-text">Connecting…</span></span>
+  </header>
+  <main class="workspace">
+    <section class="intro">
+      <p class="eyebrow"><span class="tiny-line"></span> CASE RESEARCH WORKSPACE</p>
+      <h1>Your facts.<br><em>A place to start.</em></h1>
+      <p class="intro-copy">Explore the closest cases in your fundamental-rights collection. Search by the events, actions and circumstances that matter.</p>
+    </section>
+    <div class="search-layout">
+      <aside class="search-panel">
+        <form id="search-form">
+          <div class="panel-heading"><h2>Describe the facts</h2><span class="step-label">01 / SEARCH</span></div>
+          <label class="sr-only" for="query">Facts or legal case-search query</label>
+          <textarea id="query" name="query" maxlength="6000" rows="9" required placeholder="A person was arrested without being told the reason and detained without being brought before a magistrate…" aria-describedby="query-help"></textarea>
+          <div class="field-foot"><span id="query-help">Include the key events and alleged harm.</span><span id="character-count">0 / 6,000</span></div>
+          <div class="year-filter">
+            <label for="through-year">Through year <span>(optional)</span></label>
+            <input id="through-year" name="through_year" type="text" inputmode="numeric" pattern="[1-9][0-9]{3}" placeholder="All years" title="Enter a four-digit year, such as 2005" aria-describedby="year-help">
+            <small id="year-help">Include judgments decided in this year or earlier. Leave blank for all years.</small>
+          </div>
+          <fieldset class="mode-fieldset">
+            <legend>Search method</legend>
+            <div class="mode-options">
+              <label><input type="radio" name="mode" value="hybrid" checked><span>Combined</span></label>
+              <label><input type="radio" name="mode" value="bm25"><span>BM25</span></label>
+              <label><input type="radio" name="mode" value="bge"><span>BGE-M3</span></label>
+            </div>
+          </fieldset>
+          <p id="mode-description" class="mode-description">Blends keyword and semantic rankings to find up to 25 cases.</p>
+          <button id="search-button" class="search-button" type="submit" disabled><span>Find top 25 cases</span><span aria-hidden="true">↗</span></button>
+          <p class="keyboard-hint">Ctrl / ⌘ + Enter to search</p>
+        </form>
+        <div class="examples">
+          <p class="eyebrow">TRY A FACT PATTERN</p>
+          <button type="button" class="example" data-example="arrest"><span>Arrest &amp; detention</span><span aria-hidden="true">↗</span></button>
+          <button type="button" class="example" data-example="employment"><span>Unequal treatment at work</span><span aria-hidden="true">↗</span></button>
+          <button type="button" class="example" data-example="environment"><span>Environmental harm</span><span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="collection-note"><span class="note-icon" aria-hidden="true">▤</span><div><strong id="corpus-count">Your case collection</strong><p>Facts-based search · Local processing</p></div></div>
+      </aside>
+      <section class="results-panel" aria-label="Search results">
+        <div class="results-heading"><div><p class="eyebrow">02 / EXPLORE</p><h2 id="results-title">Search results</h2></div><button id="export-button" class="quiet-button" type="button" hidden>Download CSV ↓</button></div>
+        <div id="error" class="error-box" role="alert" hidden></div>
+        <div id="progress" class="progress-box" role="status" hidden><span class="spinner" aria-hidden="true"></span><div><strong>Searching your case collection</strong><p id="progress-detail">Comparing the facts across the indexed cases…</p></div></div>
+        <div id="empty-state" class="empty-state">
+          <div class="empty-emblem" aria-hidden="true"><span>§</span></div>
+          <h3>Start with the story.</h3>
+          <p>Describe what happened, choose a search method, and explore up to 25 ranked cases.</p>
+          <div class="empty-features"><span>Keyword matching</span><span>Semantic similarity</span><span>Original judgments</span></div>
+        </div>
+        <div id="results-meta" class="results-meta" aria-live="polite" hidden></div>
+        <p id="searched-query" class="searched-query" hidden></p>
+        <p id="score-note" class="score-note" hidden></p>
+        <div id="results-list" class="results-list"></div>
+      </section>
+    </div>
+    <footer><span>LEGAL LENSE</span><span>First-stage retrieval · BM25 + BGE-M3</span><span>25 cases. One starting point.</span></footer>
+  </main>
+</body>
+</html>

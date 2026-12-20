@@ -19,7 +19,7 @@ representation details. The report contains no vectors or case text.
 | `active_legalbert_issue` | One normalized vector per extracted issue question, keyed by case and original ordinal |
 | `legalbert_build_health` | Expected and stored coverage, activation and source freshness |
 
-Use [legalbert_queries.sql](legalbert_queries.sql) to inspect the results. Physical
+Use [legalbert_queries.sql](schemas/retrieval/legalbert_queries.sql) to inspect the results. Physical
 tables are named `legalbert_fact_case`, `legalbert_fact_chunk` and `legalbert_issue`.
 They also retain older builds, so use the active views for retrieval.
 Holdings can be joined from `fr.legal_issue` on `(case_id, ordinal)`.

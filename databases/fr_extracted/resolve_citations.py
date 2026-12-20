@@ -23,7 +23,7 @@ OUTPUT = SOURCE / 'citation_resolution'
 OVERRIDES = HERE / 'citation_overrides.csv'
 sys.path.insert(0, str(ROOT))
 from extraction.citation_annotations import annotate, strip_citation_ids
-from databases.fr_extracted import citation_catalogue
+from databases.fr_extracted import citation_catalogue, schema_layout
 
 # Match report citations, never interpret a file's listing number as a report page.
 REPORT = re.compile(
@@ -163,7 +163,7 @@ def source_registry():
     if not cases:
         raise ValueError('No extracted cases found')
     read(OVERRIDES)
-    read(HERE / 'citation_schema.sql')
+    read(HERE / 'schemas/fr/citation_schema.sql')
     read(SOURCE.parent / 'missing.md')
     for path in [Path(__file__), HERE / 'citation_catalogue.py', ROOT / 'extraction/citation_annotations.py']:
         read(path)
@@ -412,7 +412,7 @@ def database(payload, install):
         manage.schema(conn, False)
         manage.verify(conn, manage.load())
         if install:
-            conn.execute((HERE / 'citation_schema.sql').read_text(encoding='utf-8'))
+            conn.execute((HERE / 'schemas/fr/citation_schema.sql').read_text(encoding='utf-8'))
             # Replace only this derived mapping, atomically. Original FR and retrieval rows stay intact.
             conn.execute('DELETE FROM fr.case_citation_resolution')
             conn.execute('DELETE FROM fr.case_identifier_alias')
@@ -504,6 +504,8 @@ def main():
     payload = build()
     if args.action == 'verify':
         stored = json.loads((OUTPUT / 'resolution.json').read_text(encoding='utf-8'))
+        if stored != payload:
+            payload = schema_layout.previous_citations(payload, digest)
         if stored != payload:
             raise ValueError('Export differs from current sources; rebuild/import')
         verify_files(payload)

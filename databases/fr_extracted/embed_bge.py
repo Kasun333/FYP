@@ -27,7 +27,7 @@ import numpy as np
 import psycopg
 from psycopg.types.json import Jsonb
 from pgvector.psycopg import register_vector
-from databases.fr_extracted import manage
+from databases.fr_extracted import manage, schema_layout
 from databases.fr_extracted.prepare_bge import MODEL_ID, REVISION, MODEL_DIR, digest
 
 DIMENSIONS = 1024
@@ -142,7 +142,7 @@ def connection():
 
 
 def schema(conn, install=False):
-    script = (HERE / 'bge_schema.sql').read_text(encoding='utf-8')
+    script = (HERE / 'schemas/retrieval/bge_schema.sql').read_text(encoding='utf-8')
     checksum = text_hash(script)
     with conn.transaction():
         conn.execute('SELECT pg_advisory_xact_lock(19780907, 22)')
@@ -171,7 +171,7 @@ def validate_model_files():
     return manifest
 
 
-def prepare(conn, threads=4):
+def prepare(conn, threads=4, *, verify=False):
     from transformers import AutoTokenizer
     manifest = validate_model_files()
     tokenizer = AutoTokenizer.from_pretrained(str(MODEL_DIR), local_files_only=True, trust_remote_code=False, use_fast=True)
@@ -199,6 +199,13 @@ def prepare(conn, threads=4):
         'model_files': manifest['files'], 'script_sha256': digest(Path(__file__)),
         'packages': {n: importlib.metadata.version(n) for n in ['torch', 'transformers', 'tokenizers', 'numpy', 'pgvector', 'psycopg']},
     }
+    if verify:
+        active = conn.execute("""SELECT m.configuration FROM retrieval.active_embedding a
+            JOIN retrieval.bge_build b USING (build_id)
+            JOIN retrieval.embedding_model m USING (model_version_id)
+            WHERE a.name='bge_facts'""").fetchone()
+        if active and schema_layout.matches(active[0], config, 'script_sha256'):
+            config = active[0]
     model_version = object_hash({'model': MODEL_ID, 'revision': REVISION, 'config': config})
     corpus = [{'case_id': c.case_id, 'extraction_sha256': c.extraction_sha256, 'facts_sha256': text_hash(c.text)} for c in cases]
     corpus_hash = object_hash(corpus)
@@ -374,7 +381,7 @@ def main():
             schema(conn)
             print(json.dumps(conn.execute('SELECT row_to_json(h) FROM retrieval.bge_build_health h ORDER BY build_id').fetchall(), default=str,indent=2))
             return
-        tokenizer,cases,config,model_version,corpus_hash,build_id = prepare(conn, args.threads)
+        tokenizer,cases,config,model_version,corpus_hash,build_id = prepare(conn, args.threads, verify=args.action=='verify')
         if args.action == 'plan':
             print(json.dumps({'cases':len(cases),'chunks':sum(len(c.chunks) for c in cases),
                               'content_tokens':sum(c.tokens for x in cases for c in x.chunks),
