@@ -1,5 +1,8 @@
 __pycache__/
 *.pyc
+# Local graph extraction environment and Modal credentials.
+/pipeline/graph_extraction/.venv/
+/pipeline/graph_extraction/.env
 # Local BGE inference environment; model/download caches live in legislation/.local.
 /databases/fr_extracted/.venv-embeddings/
 # Local PostgreSQL cluster, downloaded binaries and credentials.
@@ -14,4 +17,6 @@ legislation/.local/
 /dataset/imports/*/cases_clean.sample.jsonl
 /dataset/imports/*/clean_report.sample.csv
 /dataset/imports/*/*.png
+# Generated single-case knowledge graph outputs.
+/dataset/fundamental_rights/graph_extraction/
 .env
