@@ -34,7 +34,7 @@ without inserting them into `fr.judgment`, so the embedding corpus remains the
 extracted FR cases. `fr.case_identifier_alias` maps report coordinates to these
 IDs. `fr.case_citation_resolution` records each link and its evidence/status.
 Read `fr.resolved_case_citation` for the original reference plus its resolved ID.
-See [citation_queries.sql](citation_queries.sql).
+See [citation_queries.sql](schemas/fr/citation_queries.sql).
 
 Existing catalogue IDs are reused. For a reviewed PDF absent from that catalogue,
 a report-page ID is assigned: the supplied Elmore Perera judgment is

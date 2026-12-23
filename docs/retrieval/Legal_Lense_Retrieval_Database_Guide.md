@@ -308,7 +308,7 @@ Technical sources checked 13 December 2026. Recommendations and example settings
 
 Primary: Legal Lense Proposal.pdf, A Data-Sovereign Legal Research Assistant for Explainable Precedent Retrieval in Sri Lanka. Main sections used: §§3.3.7–3.3.8, 3.4.1–3.4.15 and 3.5.2–3.6; PDF pp.42–63. See page 2 of this guide for precise topic references.
 
-Existing implementation: databases/fr_extracted/schema.sql, manage.py and README.md; extraction/schema.py; knowledge_graph/schema_V1.json and Vocabulary_V1.json. The example is dataset/fundamental_rights/extracted/SLLR-2019-X-sc-fr-198-2011-2701161c.json. Database counts and extension availability were obtained with read-only SQL.
+Existing implementation: databases/fr_extracted/schemas/fr/schema.sql, manage.py and README.md; extraction/schema.py; knowledge_graph/schema_V1.json and Vocabulary_V1.json. The example is dataset/fundamental_rights/extracted/SLLR-2019-X-sc-fr-198-2011-2701161c.json. Database counts and extension availability were obtained with read-only SQL.
 
 ### Official technical references
 

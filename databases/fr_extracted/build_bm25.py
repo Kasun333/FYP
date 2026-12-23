@@ -21,7 +21,7 @@ import regex
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT))
-from databases.fr_extracted import manage
+from databases.fr_extracted import manage, schema_layout
 
 INDEX_ROOT = ROOT / 'legislation/.local/bm25'
 PARAMETERS = {'k1': 1.5, 'b': 0.75, 'epsilon': 0.25}
@@ -78,7 +78,7 @@ def restore_index(payload):
     """Restore scorer from data only; never unpickle executable Python objects."""
     if payload['format_version'] != 1:
         raise ValueError('Unsupported BM25 artifact format')
-    if payload['configuration'] != configuration():
+    if not schema_layout.matches(payload['configuration'], configuration(), 'implementation_sha256'):
         raise ValueError('BM25 implementation or environment changed; rebuild the index')
     docs, frequencies = payload['documents'], payload['term_frequencies']
     ids = [d['case_id'] for d in docs]
@@ -132,7 +132,7 @@ def atomic_write(path, raw):
 
 
 def schema(conn, install=False):
-    script = (HERE / 'bm25_schema.sql').read_text(encoding='utf-8')
+    script = (HERE / 'schemas/retrieval/bm25_schema.sql').read_text(encoding='utf-8')
     checksum = sha256(script.encode()).hexdigest()
     if not conn.execute("SELECT to_regclass('retrieval.bm25_schema_version')").fetchone()[0]:
         if not install:
@@ -220,7 +220,12 @@ def run(conn, action):
         rows = conn.execute('SELECT b.build_id, b.document_count, b.token_count, b.vocabulary_size, b.artifact_path, h.source_current FROM retrieval.bm25_build b JOIN retrieval.active_bm25 a USING (build_id) JOIN retrieval.bm25_build_health h USING (build_id)').fetchall()
         return {'active': [dict(zip(('build_id', 'documents', 'tokens', 'vocabulary', 'artifact_path', 'source_current'), row)) for row in rows], 'artifact_checked': False}
     documents, bge_build, corpus = source_documents(conn)
-    config = configuration()
+    if action == 'verify':
+        # load_active already checks the implementation and every scoring parameter.
+        payload, restored = load_active(conn)
+        config = payload['configuration']
+    else:
+        config = configuration()
     build_id = digest({'configuration': config, 'corpus_sha256': corpus, 'bge_build_id': bge_build})
     expected, reference = make_index(documents, config)
     expected.update(build_id=build_id, bge_build_id=bge_build, corpus_sha256=corpus)
@@ -232,8 +237,6 @@ def run(conn, action):
         if not path.exists() or path.read_bytes() != raw:
             atomic_write(path, raw)
         payload, restored = read_index(path, artifact_hash)
-    else:
-        payload, restored = load_active(conn)
     if payload != expected:
         raise ValueError('Saved BM25 index differs from the current facts/configuration')
     probes = verify_scores(reference, restored)

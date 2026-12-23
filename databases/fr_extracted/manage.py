@@ -101,7 +101,7 @@ def ensure_database(config):
 
 
 def schema(conn, install):
-    script = (HERE / "schema.sql").read_text(encoding="utf-8")
+    script = (HERE / "schemas/fr/schema.sql").read_text(encoding="utf-8")
     digest = sha256(script.encode()).hexdigest()
     if not conn.execute("SELECT to_regnamespace('fr')").fetchone()[0] and install:
         conn.execute(script)

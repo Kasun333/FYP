@@ -19,9 +19,9 @@ from databases.fr_extracted.prepare_legalbert import MODEL_ID, REVISION
 
 
 def ddl(storage):
-    script = (HERE / 'legalbert_schema.sql').read_text(encoding='utf-8')
+    script = (HERE / 'schemas/retrieval/legalbert_schema.sql').read_text(encoding='utf-8')
     if storage == 'array':
-        prefix = (HERE / 'legalbert_array.sql').read_text(encoding='utf-8')
+        prefix = (HERE / 'schemas/retrieval/legalbert_array.sql').read_text(encoding='utf-8')
         script = prefix + '\n' + script.replace(
             'vector(768) NOT NULL CHECK (abs(vector_norm(embedding)-1) < 0.0001)',
             'real[] NOT NULL CHECK (retrieval.legalbert_unit_vector(embedding))')

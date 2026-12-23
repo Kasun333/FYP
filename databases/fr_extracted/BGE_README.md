@@ -101,7 +101,7 @@ The raw relational importer and schema remain unchanged.
 `retrieval.active_bge_case` and `retrieval.active_bge_chunk` expose the active snapshot
 only while its case coverage and extraction hashes match the current `fr.judgment`.
 `retrieval.bge_build_health` reports coverage and source freshness. Inspection queries
-are in `bge_queries.sql`.
+are in [bge_queries.sql](schemas/retrieval/bge_queries.sql).
 
 Derived snapshots retain `case_id` and source hashes without a foreign key to the
 mutable `fr.judgment` row. This is deliberate: the source importer deletes and

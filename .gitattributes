@@ -21,7 +21,9 @@ dataset/manifest.csv -text
 dataset/missing.md -text
 databases/fr_extracted/citation_supplemental_cases.csv -text
 databases/fr_extracted/citation_overrides.csv -text
-databases/fr_extracted/citation_schema.sql -text
+databases/fr_extracted/schemas/fr/citation_schema.sql -text
+databases/fr_extracted/build_bm25.py text eol=lf
+databases/fr_extracted/embed_bge.py text eol=lf
 databases/fr_extracted/resolve_citations.py -text
 databases/fr_extracted/citation_catalogue.py -text
 extraction/citation_annotations.py -text

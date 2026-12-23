@@ -1,6 +1,15 @@
 # Extracted fundamental-rights judgments
 
-Connect to `fr_research` and expand **Schemas → fr → Tables** in VS Code. [queries.sql](queries.sql) includes examples for finding a case, reading its issues and holdings, and looking up cases by a cited provision.
+SQL files are grouped by PostgreSQL schema. Each folder contains the table definitions and matching inspection queries.
+
+| Schema | Definitions | Example queries |
+|---|---|---|
+| [fr](schemas/fr/) | [Judgments](schemas/fr/schema.sql), [citations](schemas/fr/citation_schema.sql) | [Judgments](schemas/fr/queries.sql), [citations](schemas/fr/citation_queries.sql) |
+| [retrieval](schemas/retrieval/) | [BGE-M3](schemas/retrieval/bge_schema.sql), [BM25](schemas/retrieval/bm25_schema.sql), [Legal-BERT](schemas/retrieval/legalbert_schema.sql), [array support](schemas/retrieval/legalbert_array.sql) | [BGE-M3](schemas/retrieval/bge_queries.sql), [BM25](schemas/retrieval/bm25_queries.sql), [Legal-BERT](schemas/retrieval/legalbert_queries.sql) |
+
+The [fr_relevance dataset](../fr_relevance/README.md) has its own project directory.
+
+Connect to `fr_research` and expand **Schemas → fr → Tables** in VS Code. [queries.sql](schemas/fr/queries.sql) includes examples for finding a case, reading its issues and holdings, and looking up cases by a cited provision.
 
 The importer reads every JSON file in `dataset/fundamental_rights/extracted`. It joins the filename's case ID to `dataset/fundamental_rights/manifest.csv` for the case name, catalogue year, source URL, and PDF and clean-text references. PDF and clean-text paths are relative to `dataset/fundamental_rights`. The extraction path is relative to the repository root. The database stores the source JSON fingerprint and the hashes recorded in the manifest.
 
@@ -26,24 +35,24 @@ resolution, source JSON annotations, PDF-only targets and review commands.
 `extraction_sha256` excludes the derived `cited_case_id` fields; full annotated-file
 hashes are stored separately in `fr.case_identity.source_file_sha256`. Query
 `fr.resolved_case_citation` to see each original citation and its resolved ID. See
-[citation_queries.sql](citation_queries.sql) for examples.
+[citation_queries.sql](schemas/fr/citation_queries.sql) for examples.
 
 ## Offline facts embeddings
 
 [BGE_README.md](BGE_README.md) describes the local BGE-M3 pipeline, versioned case
 and chunk vectors, resumable builds, source-freshness checks, and verification.
-[bge_queries.sql](bge_queries.sql) contains inspection queries for the `retrieval`
+[bge_queries.sql](schemas/retrieval/bge_queries.sql) contains inspection queries for the `retrieval`
 schema in this same database. Legal-BERT and online retrieval are separate stages.
 
 ## Offline Legal-BERT embeddings
 
 [LEGALBERT_README.md](LEGALBERT_README.md) covers pretrained Legal-BERT fact chunks,
 case vectors and individual issue questions. Inspect active builds using
-[legalbert_queries.sql](legalbert_queries.sql). The builder supports pgvector and
+[legalbert_queries.sql](schemas/retrieval/legalbert_queries.sql). The builder supports pgvector and
 native PostgreSQL float32 arrays.
 
 ## Offline BM25 index
 
 [BM25_README.md](BM25_README.md) describes the saved lexical index over the same
 case facts, its PostgreSQL registry, verification and rebuild commands.
-[bm25_queries.sql](bm25_queries.sql) contains SQL queries for inspecting it.
+[bm25_queries.sql](schemas/retrieval/bm25_queries.sql) contains SQL queries for inspecting it.

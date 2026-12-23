@@ -1,0 +1,24 @@
+{
+  "builds": {
+    "bge": "cbef9f09218498ef2728ed61a6244d2fc9fa1ecd89a3860f96fe3b8358dc9643",
+    "bm25": "e5288defaa8222506bc73831d1e8cf550eaf43913d4bf626918dca6f0bc22f0b",
+    "corpus_sha256": "1411dd3e815384ab9ea101ffd5117ee5aa89192379e23095b14c67a1e20f0a35"
+  },
+  "top_k": 25,
+  "rrf_k": 60,
+  "corpus_size": 754,
+  "queries": 382,
+  "results": 28512,
+  "sha256": {
+    "dataset/fundamental_rights/evaluation/citation_facts_v1/review_queue.csv": "d72c79d84b1f98838ff3ed74a57a7bcba40f36da43b2e502cbdd9bbd51fa13cc",
+    "dataset/fundamental_rights/evaluation/citation_facts_v1/candidate_masks.jsonl": "3f694af00bbc4c2d821563afc13398cdf323366850641b57c482218d03fa7966",
+    "dataset/fundamental_rights/evaluation/citation_facts_v1/corpus.jsonl": "bbd0e4345f65dd5878c298db3802fc6406fcd267ea1b088eafa47f2c4650fef3",
+    "dataset/fundamental_rights/evaluation/citation_facts_v1/index_snapshot.json": "3897681e755c55ec60dbf53d54fcebe497a203174bae571979bcf2990ef64e4b",
+    "dataset/fundamental_rights/evaluation/supporting_authorities_v1/review_queue.csv": "79408d6a92d112c0570cf6df41c6ce12e5cc09901e9800fb5793ab9dd0c0f3d1",
+    "retrieval/service.py": "62a5be44579f0a8fd58e7f36a5b286d33cc6bfd32c28393810b6736179c77f94",
+    "evaluation/fr_citations/phase1.py": "d56aacc624fc56e511036194821b8a84365ed5da324d1d1c3ff58ab0386d679a",
+    "results/phase 1 reteival/citation_facts_v1/rankings.csv": "1583d2af4f029e1b31a5c7776678543e62afe28617dad7150ed0aa5250588e31",
+    "results/phase 1 reteival/citation_facts_v1/query_scope.csv": "76c2c75f5521deca2e1a0d3fa61efc8a66fde6ff76a5be0e9f987200fc47a460"
+  },
+  "original_runner_sha256": "98027abbecd96ced8552254d4d88b9ae7e5f884a09784abddf2c4ecededff890"
+}
