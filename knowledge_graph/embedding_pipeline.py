@@ -17,8 +17,6 @@ from typing import Any
 
 BASE_DIR = Path(__file__).resolve().parent
 DEFAULT_MODEL = "nlpaueb/legal-bert-base-uncased"
-# Hugging Face's Safetensors conversion of the default Legal-BERT checkpoint.
-DEFAULT_WEIGHTS_REVISION = "418b58a010be042386a2ad50f350a9881ef3c578"
 
 
 def load_case(path: Path) -> dict[str, Any]:
@@ -95,7 +93,7 @@ def create_embeddings(texts: list[str], model_name: str, batch_size: int,
                       max_length: int) -> list[list[float]]:
     try:
         import torch
-        from transformers import AutoConfig, AutoModel, AutoTokenizer
+        from transformers import AutoModel, AutoTokenizer
     except ImportError as exc:
         raise RuntimeError(
             "Embedding dependencies are missing. Install them with: "
@@ -104,15 +102,7 @@ def create_embeddings(texts: list[str], model_name: str, batch_size: int,
 
     device = select_device(torch)
     tokenizer = AutoTokenizer.from_pretrained(model_name)
-    if model_name == DEFAULT_MODEL:
-        model = AutoModel.from_pretrained(
-            model_name,
-            config=AutoConfig.from_pretrained(model_name),
-            revision=DEFAULT_WEIGHTS_REVISION,
-            use_safetensors=True,
-        )
-    else:
-        model = AutoModel.from_pretrained(model_name)
+    model = AutoModel.from_pretrained(model_name)
     model.eval()
     model.to(device)
 

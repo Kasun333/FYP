@@ -17,7 +17,6 @@ import re
 import sys
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlsplit
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -402,41 +401,20 @@ def run_ingestion(tx: Any, payload: dict[str, Any]) -> None:
         ).consume()
 
 
-def create_neo4j_driver(uri: str, username: str, password: str):
-    """Use verified TLS with the public CA bundle for standard Aura connections."""
-    try:
-        from neo4j import GraphDatabase, TrustCustomCAs
-    except ImportError as exc:
-        raise RuntimeError(
-            "Neo4j driver is missing. Install dependencies with: "
-            "python -m pip install -r requirements.txt"
-        ) from exc
-    address = urlsplit(uri)
-    if address.scheme == "neo4j+s" and (address.hostname or "").endswith(".databases.neo4j.io"):
-        try:
-            import certifi
-        except ImportError as exc:
-            raise RuntimeError(
-                "Aura connections require the public CA bundle. Install dependencies with: "
-                "python -m pip install -r requirements.txt"
-            ) from exc
-        # The driver requires the base scheme when TLS options are supplied explicitly.
-        return GraphDatabase.driver(
-            address._replace(scheme="neo4j").geturl(),
-            auth=(username, password),
-            encrypted=True,
-            trusted_certificates=TrustCustomCAs(certifi.where()),
-        )
-    return GraphDatabase.driver(uri, auth=(username, password))
-
-
 def ingest_case(embedded: dict[str, Any], source: dict[str, Any],
                 vocabulary: dict[str, Any], env_file: Path) -> dict[str, Any]:
     """Receive embedding arrays in memory and write the complete graph data."""
     load_env_file(env_file)
     uri, username, password, database = check_environment()
     payload = prepare_rows(embedded, source, vocabulary)
-    with create_neo4j_driver(uri, username, password) as driver:
+    try:
+        from neo4j import GraphDatabase
+    except ImportError as exc:
+        raise RuntimeError(
+            "Neo4j driver is missing. Install dependencies with: "
+            "python -m pip install -r requirements.txt"
+        ) from exc
+    with GraphDatabase.driver(uri, auth=(username, password)) as driver:
         driver.verify_connectivity()
         with driver.session(database=database) as session:
             # Schema changes cannot share a transaction with graph writes.
