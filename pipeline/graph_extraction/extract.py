@@ -126,6 +126,7 @@ class ChatClient(ABC):
     service_name: str
     raw_subdir: str
     model_digest: str
+    temperature: int | None = 0  # None when the provider does not accept a temperature.
 
     def __init__(self, settings: OllamaSettings, case_dir: Path):
         if not 0 < settings.output_tokens < settings.context_tokens:
@@ -144,6 +145,10 @@ class ChatClient(ABC):
     @abstractmethod
     def decode_reply(self, reply: dict) -> dict:
         """Read completion status, message, and usage from the provider's reply."""
+
+    def describe_http_error(self, error: HTTPError) -> str:
+        """Add a safe explanation to a failed request. Replies can echo credentials, so say nothing by default."""
+        return ""
 
     def raw_directory(self, key: str) -> Path:
         return self.case_dir / "raw_outputs" / self.raw_subdir / key
@@ -198,7 +203,7 @@ class ChatClient(ABC):
                             stream.write(exc.read())
                         error = f"Ollama HTTP {exc.code}; see the archived response."
                     else:
-                        error = f"{self.service_name} HTTP {exc.code}"
+                        error = f"{self.service_name} HTTP {exc.code}{self.describe_http_error(exc)}"
                         fatal_http_error = 400 <= exc.code < 500 and exc.code not in (408, 429)
             except EvidenceLocationError as exc:
                 error = str(exc)
@@ -567,7 +572,7 @@ def start_extraction(client: ChatClient, manifest: dict, details: dict) -> tuple
         "model_digest": client.model_digest,
         "context_tokens": client.settings.context_tokens,
         "output_tokens": client.settings.output_tokens,
-        "temperature": 0,
+        "temperature": client.temperature,
         "schema_version": SCHEMA_VERSION,
         "coverage_cues_sha256": fingerprint(COVERAGE_CUES.pattern),
         **details,

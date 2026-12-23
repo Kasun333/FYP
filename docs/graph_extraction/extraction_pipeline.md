@@ -97,22 +97,20 @@ model such as ChatGPT reads the same cleaned judgment and produces its own case
 JSON using the same schema and extraction instructions. Give the second model
 only the judgment and instructions so its extraction is independent of Qwen's.
 
-Save that model's JSON as `reference/case_reference.json` in the case folder.
-Use the same `case_id` and the four arrays below. A full graph in the merger's
-format works as well. The reference can choose its own entity and fact IDs.
+Check that JSON against the judgment, then save it as
+`docs/graph_extraction/references/<case_id>.json`. Every model's run uses that file.
+A `reference/case_reference.json` inside a case folder takes priority for that run.
+
+The reference uses the same format as `samplecase.json`, and can choose its own
+entity and fact IDs. The comparison reads these fields and accepts extra ones.
 Use an empty array for a category with no records.
 
-| Array | Fields used by the comparison |
-| --- | --- |
-| `entities` | `entity_id`, `name`, `aliases` (array), `canonical_entity_type` |
-| `facts` | `fact_id`, `description`, `legal_status`, `polarity`, `attribution` (text or null), `participants` (each with `entity_id` and `raw_role`), `source` (at least one object with verbatim `evidence_text`) |
-| `fact_relationships` | `source_fact_id`, `target_fact_id`, `canonical_relationship` |
-| `citations` | `cited_case_title`, `citation_reference`, `citation_treatment` (last two may be null) |
-
-Use the entity types, legal statuses, polarities and relationship types listed in
-[the schema](../../pipeline/graph_extraction/schema.py). Keep facts distinct, including
-who asserted them, and cite the judgment for each fact. The comparison accepts
-the reference without local chunk IDs, page numbers or character offsets.
+| Array | Required fields | Also compared when present |
+| --- | --- | --- |
+| `entities` | `entity_id`, `name` | `aliases`, `canonical_entity_type` |
+| `facts` | `fact_id`, `description`, `participants` (each with `entity_id`), `source` with verbatim `evidence_text` | `legal_status` |
+| `fact_relationships` | `source_fact_id`, `target_fact_id`, `raw_relationship` | `relationship_type` |
+| `citations` | `cited_case_title` | `citation_treatment` |
 
 Run the comparison when both files are ready. For the default sample case:
 
@@ -120,24 +118,16 @@ Run the comparison when both files are ready. For the default sample case:
 python .\pipeline\graph_extraction\compare_case.py
 ```
 
-For another case or a versioned run, pass the case folder containing `merged/`
-and `reference/` as the argument. The comparison reads both JSON files locally
-and writes `reports/reference_comparison.json`.
+For another run, pass its case folder as the argument. Use `--reference` for a
+trusted file saved elsewhere. The report is `reports/reference_comparison.json`.
 
-The report scores one-to-one record agreement. Entities match by name or alias
-and type. Facts match on normalized description, legal status, polarity,
-attribution and participant roles after aligning entity IDs. Relationships match
-on type and directed, aligned fact endpoints. Citations match on title, reference
-and treatment. Case and whitespace differences are normalized. Ambiguous matches
-remain uncredited. Paraphrased facts may score as different even when both are
-correct. Unmatched facts sharing an evidence quote are listed for manual review.
-
+The matching rules and their limits are in
+[Scoring against a trusted extraction](pipeline_versions.md#scoring-against-a-trusted-extraction).
 Each category reports precision (matches / local count), recall (matches /
 reference count), and F1 (twice the matches / combined count). The overall
-score uses counts pooled across categories. Undefined values are null. Difference
-lists and matched pairs use zero-based positions in the corresponding input arrays.
-Use these to inspect disagreements against the judgment. The score measures
-agreement with the supplied reference.
+score uses counts pooled across categories. Undefined values are null. Matched
+pairs and difference lists use zero-based positions in the input arrays.
+The score measures agreement with the supplied reference.
 
 ### Example document blocks
 
@@ -259,7 +249,7 @@ dataset/fundamental_rights/graph_extraction/runs/<version>/<case_id>/
     entity_registry.json
     id_mapping.json
   reference/
-    case_reference.json          Added manually after independent extraction
+    case_reference.json          Optional reference for this run only
   review/
     merge_review.json
     relationship_review.json     Relationship corrections and warnings
@@ -301,8 +291,7 @@ The normal runner writes `merged/<source_stem>.json` in the shared case JSON
 format. It preserves each merged entity, fact, relationship and citation.
 The compact schema has one evidence excerpt per fact. The corresponding
 graph in `merged/full/<source_stem>.json` keeps all evidence spans, aliases,
-attribution and polarity. The comparison script reads the full graph when
-present. The ID mapping and any wording-based label warnings are recorded in
+attribution and polarity. The comparison script reads the final JSON. The ID mapping and any wording-based label warnings are recorded in
 `reports/export_report.json`.
 
 v7 returns to the v5 extraction prompts and keeps v6's retry handling. The
