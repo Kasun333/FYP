@@ -8,6 +8,7 @@ What each Python script does, and which one to run for each job. All of them are
 | Extract one case with **one local LLM** | `run_case.py` | Qwen Q4 through Ollama | No |
 | Extract one case with **all my models**, in chunks | `run_all_models.py` | Every API with a key, then the local LLMs | `extraction_scores.csv` |
 | Extract one **full case** without chunks | `run_full_case.py` | API models only | `full_case_scores.csv` |
+| See how **chunk size** changes the result | `run_all_models.py --chunk-tokens 600 1250 2500` | Same as above | `extraction_scores.csv` |
 | Score a result against a trusted JSON | `compare_case.py` | None | No, it writes a report |
 | Extract **many cases** with the local LLM | `run_batch.py` | Qwen Q4, older v8 pipeline | Its own progress list |
 
@@ -55,6 +56,10 @@ flowchart LR
 
 - To use another local model, change `model` in `OLLAMA` and give `RUN_VERSION` a new
   name, such as `v16-nemotron`.
+- To use another chunk size, change `CHUNK_TOKENS`. The normal size is 1250. A size of 600 is
+  saved in `runs/v16-c600/`, so it never replaces the v16 results.
+- `run_all_models.py` does not read `CHUNK_TOKENS`. It uses `--chunk-tokens`. For Qwen Q4, both
+  scripts share the same saved work.
 - It does not use API keys and costs nothing.
 
 ## 2. All models in chunks: `run_all_models.py`
@@ -73,7 +78,7 @@ flowchart TD
     C --> C1["Each model: split into chunks,<br/>extract each chunk, merge"]
     C1 --> D["Local LLMs one by one<br/>Qwen, then Nemotron"]
     D --> D1["Each model: split into chunks,<br/>extract each chunk, merge"]
-    D1 --> E["extracted_cases/version/case/model.json"]
+    D1 --> E["extracted_cases/version/case/<br/>one JSON per model"]
     D1 --> F["extraction_scores.csv"]
 ```
 
@@ -81,6 +86,41 @@ flowchart TD
 - The JSON and the CSV are saved after each model, not only at the end.
 - An API without a key is skipped. Change the local models in `LOCAL_MODELS` in the script.
 - There is no local-only option. If `.env` has a key, that API runs too.
+
+### Chunk size experiment
+
+```powershell
+pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\run_all_models.py --chunk-tokens 600 1250 2500 --dry-run
+pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\run_all_models.py --chunk-tokens 600 1250 2500
+```
+
+```mermaid
+flowchart TD
+    A["Same case, same models, same prompts"] --> B["600 tokens<br/>v16-c600"]
+    A --> C["1250 tokens, the normal size<br/>v16"]
+    A --> D["2500 tokens<br/>v16-c2500"]
+    B --> E["extraction_scores.csv<br/>one group of rows per size"]
+    C --> E
+    D --> E
+```
+
+The sizes run one after another, and every model runs at every size. Each size is saved
+as its own version, such as `extracted_cases/v16-c600/`. Number of chunks per case:
+
+| Case | 600 | 1250 | 2500 |
+| --- | ---: | ---: | ---: |
+| SLLR-1978-V1-006 | 7 | 3 | 2 |
+| SLLR-1978-V1-009 | 7 | 4 | 2 |
+| SLLR-1978-V1-013 | 6 | 3 | 1 |
+| SLLR-2013-V1-P0367 | 40 | 17 | 8 |
+
+- The overlap stays at up to 200 tokens, and sizes must be above 400.
+- Normally, v16 sends a chunk under 900 tokens as one combined request. The other sizes always use
+  separate requests, so mostly the size differs. At 1250, a short last chunk can still be combined.
+- Small chunks need more requests. Large chunks are more likely to hit the local model's output limit.
+- More facts does not mean better. Small chunks can repeat or split a fact. Compare F1 with a
+  trusted JSON, or check the facts by hand.
+- Use several cases before choosing a size.
 
 ## 3. Full case with API models: `run_full_case.py`
 
@@ -94,7 +134,7 @@ flowchart TD
     A["Whole case text"] --> C["All API models at the same time<br/>one request each"]
     B["prompt_1.txt"] --> C
     C --> D["Python checks the quotes<br/>and adds page numbers"]
-    D --> E["full_cases/prompt/case/model.json"]
+    D --> E["full_cases/prompt/case/<br/>one JSON per model"]
     D --> F["full_case_scores.csv"]
 ```
 
@@ -177,6 +217,28 @@ The final JSON is checked with `knowledge_graph/validator.py`, which the scripts
 | Full-case results, one JSON per model | `dataset/fundamental_rights/graph_extraction/full_cases/` |
 | Working files, raw replies and reports | `dataset/fundamental_rights/graph_extraction/runs/` |
 | Scores | `docs/graph_extraction/extraction_scores.csv` and `full_case_scores.csv` |
+
+```text
+extracted_cases/
+  v16/                             version
+    SLLR-1978-V1-009/              case
+      qwen3.5_9b_q4.json           local model
+      nemotron_e4b.json            local model
+      claude/
+        claude-opus-5-6.json
+        claude-sonnet-5-6.json
+      gemini/
+        gemini-helium.json
+      chatgpt/
+        gpt-6.2-sol.json
+    SLLR-1978-V1-010/
+  v17/
+```
+
+`full_cases/` has the same layout, with the prompt name (`prompt_1`) in place of the
+version and no local models. A Modal model is saved directly in the case folder.
+To run two Claude models, list both in `.env`:
+`ANTHROPIC_MODEL=claude-opus-5-6,claude-sonnet-5-6`. Gemini and ChatGPT work the same way.
 
 Git ignores the three dataset folders, so back them up yourself. The result folders and
 `full_case_scores.csv` appear after the first successful run.

@@ -20,7 +20,8 @@ if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     __package__ = "pipeline.graph_extraction"
 
-from .case_pipeline import run_loaded_case
+from .case_pipeline import CHUNK_TOKENS, OVERLAP_TOKENS, run_loaded_case, sized_version
+from .chunking import plan_chunks
 from .common import OUTPUT_ROOT, Case, load_case, merged_graph_path, read_json, read_manifest, write_bytes
 from .compare_case import compare_files, find_reference
 from .model_api.api_clients import ClaudeClient, GeminiClient, OpenAIClient, PatientConnection
@@ -51,6 +52,12 @@ class Model:
     column: str
     family: str
     client_factory: Callable | None = None  # None means local Ollama.
+
+    def result_path(self, case_folder: Path) -> Path:
+        """Group Gemini, ChatGPT and Claude models by provider. Other models go directly in the case folder."""
+        providers = {provider[0] for provider in API_PROVIDERS}
+        folder = case_folder / self.family if self.family in providers else case_folder
+        return folder / f"{self.column}.json"
 
 
 def env_settings(path: Path) -> dict[str, str]:
@@ -97,7 +104,8 @@ def find_api_models(path: Path) -> tuple[list[Model], list[str]]:
 
 def run_label(model: Model, version: str) -> str:
     """Give each model its own folder. The run_case.py model keeps its folder, so its saved work is reused."""
-    if model.client_factory is None and model.name == OLLAMA.model and version == RUN_VERSION:
+    if (model.client_factory is None and model.name == OLLAMA.model
+            and re.fullmatch(rf"{re.escape(RUN_VERSION)}(-c\d+)?", version)):
         return version
     label = f"{version}-{re.sub(r'[^A-Za-z0-9]+', '-', model.column).strip('-')}"
     if len(label) > 64:
@@ -142,7 +150,7 @@ def labelled_output():
 
 
 def extract(model: Model, case: Case, rows: list[dict], version: str, stop: threading.Event,
-            judgment_date: str | None) -> Path:
+            judgment_date: str | None, chunk_tokens: int | None = None) -> Path:
     options = {"auto_start_ollama": True}
     if model.client_factory is not None:
         def connect(settings, case_dir):
@@ -154,7 +162,7 @@ def extract(model: Model, case: Case, rows: list[dict], version: str, stop: thre
     return run_loaded_case(
         case, rows, version=run_label(model, version), settings=replace(OLLAMA, model=model.name),
         output_root=OUTPUT_ROOT, stop_after="merge", verify_cross_chunk_links=VERIFY_CROSS_CHUNK_LINKS,
-        judgment_date=judgment_date, **options,
+        judgment_date=judgment_date, chunk_tokens=chunk_tokens, **options,
     )
 
 
@@ -162,7 +170,7 @@ def collect(model: Model, case: Case, version: str, case_dir: Path) -> dict:
     """Copy the final graph beside the other models' graphs and calculate its scores."""
     final_path = merged_graph_path(case_dir, case.case_id, case.metadata["source_file"])
     graph = read_json(final_path)
-    saved = OUTPUT_ROOT / "extracted_cases" / version / case.case_id / f"{model.column}.json"
+    saved = model.result_path(OUTPUT_ROOT / "extracted_cases" / version / case.case_id)
     saved.parent.mkdir(parents=True, exist_ok=True)
     write_bytes(saved, final_path.read_bytes())
     # A resumed run needs the time from its earlier invocations too.
@@ -208,7 +216,7 @@ def run_together(models: list[Model], work: Callable, record: Callable, stop: th
 
 
 def run_all(case: Case, rows: list[dict], api_models: list[Model], local_models: list[Model], *,
-            version: str, judgment_date: str | None = None) -> dict[str, str]:
+            version: str, judgment_date: str | None = None, chunk_tokens: int | None = None) -> dict[str, str]:
     """Return a one-line outcome for each model. One failure does not stop the others."""
     results: list[dict] = []
     outcomes: dict[str, str] = {}
@@ -237,11 +245,11 @@ def run_all(case: Case, rows: list[dict], api_models: list[Model], local_models:
     with labelled_output() as output:
         if api_models:
             print(f"\nRunning {len(api_models)} API model(s) at the same time", flush=True)
-            run_together(api_models, lambda model: extract(model, case, rows, version, stop, judgment_date),
+            run_together(api_models, lambda model: extract(model, case, rows, version, stop, judgment_date, chunk_tokens),
                          record, stop, output)
         for number, model in enumerate(local_models, 1):
             print(f"\nLocal model {number}/{len(local_models)}: {model.name}", flush=True)
-            record(model, partial(extract, model, case, rows, version, stop, judgment_date))
+            record(model, partial(extract, model, case, rows, version, stop, judgment_date, chunk_tokens))
     if sheet_message:
         print(f"\n{sheet_message}", flush=True)
     return outcomes
@@ -251,6 +259,8 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--case", type=Path, default=CASE_PATH, help="Cleaned judgment. Defaults to CASE_PATH in run_case.py")
     parser.add_argument("--version", default=RUN_VERSION, help="Pipeline version for the folders and the CSV")
+    parser.add_argument("--chunk-tokens", type=int, nargs="+", metavar="N",
+                        help=f"Run once per chunk size, such as 600 {CHUNK_TOKENS} 2500. The normal size is {CHUNK_TOKENS}")
     parser.add_argument("--judgment-date", metavar="YYYY-MM-DD", help="Verified delivery date for the merged graphs")
     parser.add_argument("--dry-run", action="store_true", help="List the models that would run, then stop")
     args = parser.parse_args(argv)
@@ -267,22 +277,30 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{title}: {', '.join(m.name for m in models) or 'none'}")
         for reason in skipped:
             print(f"  Skipped {reason}")
+        runs = [sized_version(args.version, size) for size in dict.fromkeys(args.chunk_tokens or [None])]
+        for version, size in runs:
+            print(f"Version {version}: {len(plan_chunks(case, size or CHUNK_TOKENS, OVERLAP_TOKENS))} chunks "
+                  f"of up to {size or CHUNK_TOKENS} tokens")
         if args.dry_run:
             return 0
         if not columns:
             raise ValueError(f"No models to run. Add an API key to {ENV_PATH} or a tag to LOCAL_MODELS.")
-        outcomes = run_all(case, rows, api_models, local_models, version=args.version, judgment_date=args.judgment_date)
+        outcomes = {}
+        for version, size in runs:
+            outcomes[version] = run_all(case, rows, api_models, local_models, version=version,
+                                        judgment_date=args.judgment_date, chunk_tokens=size)
     except (OSError, ValueError, RuntimeError) as exc:
         print(f"Extraction stopped: {exc}", file=sys.stderr)
         return 1
     except KeyboardInterrupt:
         print("Extraction interrupted. Run the same command to continue.", file=sys.stderr)
         return 130
-    print(f"\nResults for {case.case_id}")
-    for name, outcome in outcomes.items():
-        print(f"  {name}: {outcome}")
+    for version, results in outcomes.items():
+        print(f"\nResults for {case.case_id}, {version}")
+        for name, outcome in results.items():
+            print(f"  {name}: {outcome}")
     print(f"Scores: {SCORES_PATH}")
-    return int(any(outcome.startswith("FAILED") for outcome in outcomes.values()))
+    return int(any(outcome.startswith("FAILED") for results in outcomes.values() for outcome in results.values()))
 
 
 if __name__ == "__main__":

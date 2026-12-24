@@ -866,7 +866,8 @@ def export_view(graph: dict) -> dict:
     return {**graph, "facts": facts}
 
 
-def extract_focused_chunks(client: ChatClient, case: Case, manifest: dict, all_blocks: dict) -> list[dict]:
+def extract_focused_chunks(client: ChatClient, case: Case, manifest: dict, all_blocks: dict,
+                           direct_tokens: int = DIRECT_RECORD_TOKENS) -> list[dict]:
     prompt = read_fact_prompt(EXTRACT_PROMPT, client.settings)
     details = {
         "prompt": EXTRACT_PROMPT.name, "prompt_sha256": fingerprint(prompt),
@@ -874,7 +875,7 @@ def extract_focused_chunks(client: ChatClient, case: Case, manifest: dict, all_b
         "recovery_prompt_sha256": fingerprint(read_fact_prompt(RECOVERY_PROMPT, client.settings)),
         "length_retry_hint_sha256": fingerprint(RECORD_RETRY_HINT),
         "coverage_sha256": fingerprint([GAP_PROMPT, ADD_PROMPT, GAP_TOKENS, ADD_TOKENS, TARGETS_PER_CHECK]),
-        "direct_record_tokens": DIRECT_RECORD_TOKENS,
+        "direct_record_tokens": direct_tokens,
     }
     details["enrichment_sha256"] = fingerprint([
         PROVISION_MENTION.pattern, INSTRUMENT_MENTION.pattern, NUMBERED_AUTHORITY.pattern,
@@ -912,7 +913,7 @@ def extract_focused_chunks(client: ChatClient, case: Case, manifest: dict, all_b
 
         base = None
         estimate = read_json(client.case_dir / "chunks" / entry["meta_file"])["estimated_tokens"]
-        direct = estimate >= DIRECT_RECORD_TOKENS
+        direct = estimate >= direct_tokens
         if direct:
             print(f"{chunk_id}: {estimate} estimated tokens. Starting the recovery stages directly.", flush=True)
         elif not needs_passage_recovery(client, chunk_id):
@@ -1724,11 +1725,25 @@ def print_case_summary(final_path: Path, export: dict, review: dict) -> None:
     )
 
 
+def sized_version(version: str, size: int | None) -> tuple[str, int | None]:
+    """Return the run label and the chunk_tokens argument for a chunk size.
+
+    The normal size keeps the plain version name, so its saved work is reused."""
+    if size in (None, CHUNK_TOKENS):
+        return version, None
+    if size <= 2 * OVERLAP_TOKENS:
+        raise ValueError(f"Use chunk sizes above {2 * OVERLAP_TOKENS} tokens. Chunks overlap by up to {OVERLAP_TOKENS}.")
+    return f"{version}-c{size}", size
+
+
 def run_loaded_case(
     case: Case, rows: list[dict], *, version: str, settings: OllamaSettings, output_root: Path,
     stop_after: str = "merge", verify_cross_chunk_links: bool = False, auto_start_ollama: bool = False,
     judgment_date: str | None = None, client_factory: Callable[[OllamaSettings, Path], ChatClient] | None = None,
+    chunk_tokens: int | None = None,
 ) -> Path:
+    """Run one case. chunk_tokens is for experiments and sends every chunk through the same separate
+    requests, so that chunk size is the only difference between the sizes."""
     started = perf_counter()
     if stop_after not in {"chunks", "extract", "merge"}:
         raise ValueError(f"Unrecognized STOP_AFTER: {stop_after}")
@@ -1767,7 +1782,7 @@ def run_loaded_case(
         client = None
         try:
             with measure_stage(stage_seconds, stage):
-                manifest = write_chunks(case, case_dir / "chunks", CHUNK_TOKENS, OVERLAP_TOKENS)
+                manifest = write_chunks(case, case_dir / "chunks", chunk_tokens or CHUNK_TOKENS, OVERLAP_TOKENS)
             report["last_completed_stage"] = stage
             report["chunk_count"] = len(manifest["chunks"])
             print(f"{case.case_id}: {report['chunk_count']} chunks at {case_dir / 'chunks'}", flush=True)
@@ -1783,7 +1798,8 @@ def run_loaded_case(
                     if client is None:
                         client = (client_factory or Ollama)(settings, case_dir)
                     if focused:
-                        extractions = extract_focused_chunks(client, case, manifest, blocks)
+                        extractions = extract_focused_chunks(
+                            client, case, manifest, blocks, DIRECT_RECORD_TOKENS if chunk_tokens is None else 0)
                         reviews = [
                             read_json(case_dir / "reports" / "coverage" / f"{chunk['chunk_id']}.json")
                             for chunk in extractions

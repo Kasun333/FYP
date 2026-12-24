@@ -16,7 +16,7 @@ from urllib.error import HTTPError
 import anthropic
 import httpx2
 
-from pipeline.graph_extraction import compare_case, run_all_models
+from pipeline.graph_extraction import compare_case, run_all_models, run_case
 from pipeline.graph_extraction.case_pipeline import run_loaded_case
 from pipeline.graph_extraction.common import Case, digest, read_json
 from pipeline.graph_extraction.extract import COVERAGE_SCHEMA, Ollama, OllamaUnavailableError
@@ -171,9 +171,11 @@ class AllModelsTests(TestCase):
         self.assertIn("missing:latest: FAILED: model is not installed", output)
         self.assertEqual(self.local_runs, ["missing:latest", "qwen3.5:9b-q4_K_M"])
 
-        saved = sorted(p.stem for p in (self.root / "extracted_cases/v16/SLLR-TEST").glob("*.json"))
-        self.assertEqual(saved, ["claude-opus-5-6", "gemini-helium", "gpt-6.2-sol", "qwen3.5_9b_q4"])
-        graph = read_json(self.root / "extracted_cases/v16/SLLR-TEST/claude-opus-5-6.json")
+        folder = self.root / "extracted_cases/v16/SLLR-TEST"
+        saved = sorted(p.relative_to(folder).as_posix() for p in folder.rglob("*.json"))
+        self.assertEqual(saved, ["chatgpt/gpt-6.2-sol.json", "claude/claude-opus-5-6.json",
+                                 "gemini/gemini-helium.json", "qwen3.5_9b_q4.json"])
+        graph = read_json(self.root / "extracted_cases/v16/SLLR-TEST/claude/claude-opus-5-6.json")
         self.assertEqual(graph["facts"][0]["source"]["evidence_text"], EVIDENCE)
 
         rows = self.rows()
@@ -199,6 +201,39 @@ class AllModelsTests(TestCase):
         with patch.object(self, "http_reply", side_effect=AssertionError("A finished chunk was sent again")):
             self.run_main()
         self.assertEqual(first, self.sheet.read_bytes())
+
+    def test_chunk_sizes_change_only_the_size(self):
+        text = "[page 1]\n" + "\n".join([EVIDENCE] * 120) + "\nCur adv. vutt\nJuly 25, 1979."
+        self.case = Case("SLLR-TEST", "Alpha v Beta", self.case.metadata, text, digest(text.encode()))
+        code, output = self.run_main("--dry-run", "--chunk-tokens", "500", "1250")
+        self.assertEqual((code, self.bodies), (0, {}))
+        self.assertIn("Version v16-c500: 5 chunks of up to 500 tokens", output)
+        self.assertIn("Version v16: 2 chunks of up to 1250 tokens", output)
+
+        self.run_main("--chunk-tokens", "500", "1250")
+        self.assertEqual({v for v, case, _ in self.rows() if case == "SLLR-TEST"}, {"v16", "v16-c500"})
+        reports = {}
+        for version in ("v16", "v16-c500"):
+            self.assertTrue((self.root / f"extracted_cases/{version}/SLLR-TEST/gemini/gemini-helium.json").is_file())
+            folder = self.root / f"runs/{version}-gemini-helium/SLLR-TEST/reports"
+            reports[version] = read_json(folder / "pipeline_report.json")["chunk_strategies"]
+        self.assertEqual(set(reports["v16-c500"].values()), {"direct"}, "Small chunks must use the separate requests")
+        self.assertEqual(len(reports["v16-c500"]), 5)
+
+        # run_case.py uses the same folder for the same size, so either script can resume the other's work.
+        for size, version, argument in ((500, "v16-c500", 500), (1250, "v16", None)):
+            with (
+                patch.object(run_case, "CHUNK_TOKENS", size), patch.object(run_case, "read_manifest", return_value=[]),
+                patch.object(run_case, "load_case", return_value=self.case),
+                patch.object(run_case, "run_loaded_case") as run,
+            ):
+                run_case.run_case()
+            self.assertEqual((run.call_args.kwargs["version"], run.call_args.kwargs["chunk_tokens"]), (version, argument))
+            self.assertTrue((self.root / "runs" / version / "SLLR-TEST/reports/pipeline_report.json").is_file())
+
+        with patch("sys.stderr", new_callable=StringIO) as errors:
+            self.assertEqual(self.run_main("--chunk-tokens", "300")[0], 1)
+        self.assertIn("above 400 tokens", errors.getvalue())
 
     def test_one_api_failure_leaves_the_others(self):
         self.openai_error = lambda: http_error(400, "Unknown model for o-key")

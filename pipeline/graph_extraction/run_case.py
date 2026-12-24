@@ -9,7 +9,7 @@ if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     __package__ = "pipeline.graph_extraction"
 
-from .case_pipeline import V16Settings, run_loaded_case
+from .case_pipeline import V16Settings, run_loaded_case, sized_version
 from .common import OUTPUT_ROOT, load_case, read_manifest
 from .extract import OllamaUnavailableError
 
@@ -18,6 +18,7 @@ CASE_PATH = Path("dataset/fundamental_rights/text_clean/SLLR-1978-V1-009.txt")
 STOP_AFTER = "merge"  # "chunks", "extract" or "merge"
 CASE_OUTPUT_ROOT = OUTPUT_ROOT
 RUN_VERSION = "v16"  # Resume saved chunks. Use "v16-trial2" for a fresh run.
+CHUNK_TOKENS = 1250  # Largest chunk size. 1250 is normal. Another size, such as 600, is saved as "v16-c600".
 VERIFY_CROSS_CHUNK_LINKS = False
 OLLAMA = V16Settings(
     model="qwen3.5:9b-q4_K_M",
@@ -33,9 +34,11 @@ OLLAMA = V16Settings(
 def run_case(*, judgment_date: str | None = None) -> None:
     rows = read_manifest()
     case = load_case(CASE_PATH, rows)
+    version, chunk_tokens = sized_version(RUN_VERSION, CHUNK_TOKENS)
     run_loaded_case(
         case, rows,
-        version=RUN_VERSION,
+        version=version,
+        chunk_tokens=chunk_tokens,
         settings=OLLAMA,
         output_root=CASE_OUTPUT_ROOT,
         stop_after=STOP_AFTER,

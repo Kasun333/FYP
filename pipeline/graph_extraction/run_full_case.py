@@ -207,7 +207,7 @@ def extract_full_case(model: Model, case: Case, prompt_path: Path, stop: threadi
         previous = read_json(report_path) if report_path.exists() and not client.requests_sent else {}
         report["seconds"] = previous.get("seconds", round(perf_counter() - started, 1))
         write_json(report_path, report)
-        saved = OUTPUT_ROOT / "full_cases" / prompt_path.stem / case.case_id / f"{model.column}.json"
+        saved = model.result_path(OUTPUT_ROOT / "full_cases" / prompt_path.stem / case.case_id)
         saved.parent.mkdir(parents=True, exist_ok=True)
         write_json(saved, graph)
     return {"counts": {key: len(graph[name]) for key, name in COLLECTIONS.items()}, "saved": saved, "report": report}

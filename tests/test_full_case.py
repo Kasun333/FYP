@@ -80,7 +80,7 @@ class FullCaseTests(TestCase):
             def decode_reply(self, reply):
                 return reply
 
-        models = [Model(name, name, "test", FakeClient) for name in self.finish]
+        models = [Model(name, name, "claude", FakeClient) for name in self.finish]
         output = StringIO()
         with (
             patch.object(full, "OUTPUT_ROOT", self.root), patch.object(full, "PROMPT_DIR", self.root),
@@ -102,7 +102,7 @@ class FullCaseTests(TestCase):
         self.assertEqual(sorted(name for name, _ in self.requests), ["good-model", "short-model"])
         self.assertEqual(self.requests[0][1]["judgment"], TEXT)
 
-        graph = read_json(self.root / "full_cases/prompt_1/SLLR-TEST/good-model.json")
+        graph = read_json(self.root / "full_cases/prompt_1/SLLR-TEST/claude/good-model.json")
         self.assertEqual([f["fact_id"] for f in graph["facts"]], ["SLLR-TEST_F1", "SLLR-TEST_F2", "SLLR-TEST_F3"])
         self.assertEqual([f["source"]["page_number"] for f in graph["facts"]], [1, 2, None])
         self.assertEqual(graph["case_metadata"]["judgment_date"], "1979-07-25", "The printed date wins")

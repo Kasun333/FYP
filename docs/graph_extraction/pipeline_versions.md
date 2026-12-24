@@ -89,7 +89,7 @@ flowchart TD
     C1 & C2 & C3 & C4 --> D["Local model 1"]
     D --> E["Local model 2, and so on"]
     E --> F["Results"]
-    F --> G["extracted_cases/version/case/model.json"]
+    F --> G["extracted_cases/version/case/<br/>one JSON per model"]
     F --> H["extraction_scores.csv"]
 ```
 
@@ -115,6 +115,7 @@ pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\run
   Qwen Q4 keeps using `runs/v16/`.
 - The final graphs are copied to
   `dataset/fundamental_rights/graph_extraction/extracted_cases/<version>/<case_id>/`.
+  Gemini, ChatGPT and Claude each have a folder inside it. See the [folder layout](scripts_guide.md#where-the-results-are).
   Git ignores that folder.
 - After changing the pipeline, pass a new label such as `--version v20`.
 
@@ -128,7 +129,7 @@ flowchart LR
     A["Whole judgment"] --> C["Gemini, ChatGPT, Claude and Modal<br/>at the same time, one request each"]
     B["prompts/full_case/prompt_1.txt"] --> C
     C --> D["Python checks every quote,<br/>adds page numbers and validates the format"]
-    D --> E["full_cases/prompt_1/case/model.json"]
+    D --> E["full_cases/prompt_1/case/<br/>one JSON per model"]
     D --> F["full_case_scores.csv"]
 ```
 

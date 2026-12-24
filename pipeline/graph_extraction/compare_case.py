@@ -19,9 +19,10 @@ if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     __package__ = "pipeline.graph_extraction"
 
+from .case_pipeline import sized_version
 from .common import FYP_DIR, digest, load_case, merged_graph_path, read_json, read_manifest, write_json
 from .merge import normalized
-from .run_case import CASE_OUTPUT_ROOT, CASE_PATH, RUN_VERSION
+from .run_case import CASE_OUTPUT_ROOT, CASE_PATH, CHUNK_TOKENS, RUN_VERSION
 from .schema import TEXT, array, schema_issues
 from .validate import validate_references
 
@@ -288,7 +289,7 @@ def main() -> int:
         case_dir = args.case_dir
         if case_dir is None:
             case = load_case(CASE_PATH, read_manifest())
-            case_dir = CASE_OUTPUT_ROOT / "runs" / RUN_VERSION / case.case_id
+            case_dir = CASE_OUTPUT_ROOT / "runs" / sized_version(RUN_VERSION, CHUNK_TOKENS)[0] / case.case_id
         print(f"Comparison saved to {compare_files(case_dir, args.reference)}")
     except (OSError, ValueError) as exc:
         print(f"Comparison stopped: {exc}", file=sys.stderr)
