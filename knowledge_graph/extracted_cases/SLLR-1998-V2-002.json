@@ -1,0 +1,1050 @@
+{
+  "case_id": "SLLR-1998-V2-002",
+  "case_title": "GUNARATNE v. THE HOMAGAMA PRADESIYA SABHA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1998-04-03",
+    "case_number": "SC APPLICATION NO. 210/97(FR)"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1998-V2-002_E1",
+      "name": "Gunaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who wanted to set up a saw mill."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E2",
+      "name": "Homagama Pradeshiya Sabha",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent, the local authority."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E3",
+      "name": "Central Environmental Authority",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The fifth respondent, the authority on environmental approvals."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E4",
+      "name": "Technical Officer of the Pradeshiya Sabha",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who visited the site and recommended the application."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E5",
+      "name": "Minister in charge of the subject of Environment",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Minister to whom the petitioner appealed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E6",
+      "name": "Chairman of the Pradeshiya Sabha",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who told the petitioner to stop preparations."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E7",
+      "name": "Director-General of the Central Environmental Authority",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who explained why the approval was withdrawn."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E8",
+      "name": "Seventh to tenth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Persons who joined the case to object to the saw mill."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E10",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E11",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E12",
+      "name": "Gunawardena, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E13",
+      "name": "Proposed saw mill at Kandalanda",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the petitioner wanted to work."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E14",
+      "name": "National Environmental Act, No. 47 of 1980",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law on the environment, as amended by Act No. 56 of 1988."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E15",
+      "name": "Part IV A of the National Environmental Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rules on licences needed before work begins."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E16",
+      "name": "Letter of 27 January 1997",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The letter that suspended the permission."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-002_E17",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1998-V2-002_F1",
+      "fact_type": "ACTION",
+      "description": "The petitioner applied to the Pradeshiya Sabha to set up a saw mill, and its Technical Officer recommended this.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The officer recommended the petitioner's application"
+      },
+      "predicate": {
+        "raw_predicate": "SAW_MILL_APPLICATION",
+        "description": "Saw mill application"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E2",
+          "raw_role": "Body applied to",
+          "role_description": "Body applied to"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E4",
+          "raw_role": "Officer who recommended",
+          "role_description": "Officer who recommended"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E13",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F2",
+      "fact_type": "DECISION",
+      "description": "The Central Environmental Authority first refused approval without giving any reason.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "without adducing any reason, refused to approve the application"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_REFUSED_WITHOUT_REASON",
+        "description": "First refused without reason"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E3",
+          "raw_role": "Body that refused",
+          "role_description": "Body that refused"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F3",
+      "fact_type": "ACTION",
+      "description": "On the petitioner's appeal, the Minister told the Authority to consider the application on its merits.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "directed the officers of the Central Environmental Authority to consider the application on its merits"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_ORDERED_FRESH_LOOK",
+        "description": "Minister ordered fresh look"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E5",
+          "raw_role": "Person who directed",
+          "role_description": "Person who directed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E3",
+          "raw_role": "Body directed",
+          "role_description": "Body directed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Person who appealed",
+          "role_description": "Person who appealed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F4",
+      "fact_type": "DECISION",
+      "description": "The Authority then had no objection, subject to conditions on noise, working hours, regular reports and dust.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it had no objection to the siting of the proposed Saw Mill at the place proposed, subject to certain conditions being complied with"
+      },
+      "predicate": {
+        "raw_predicate": "NO_OBJECTION_WITH_CONDITIONS",
+        "description": "No objection with conditions"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E3",
+          "raw_role": "Body that agreed",
+          "role_description": "Body that agreed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E2",
+          "raw_role": "Body informed",
+          "role_description": "Body informed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E13",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F5",
+      "fact_type": "DECISION",
+      "description": "The Pradeshiya Sabha allowed the petitioner to begin preparations, with seven more conditions and with a licence needed before work begins.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "unanimously decided to grant the petitioner permission to proceed with the preparations to set up the mill"
+      },
+      "predicate": {
+        "raw_predicate": "PERMISSION_TO_PREPARE",
+        "description": "Permission to prepare"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E2",
+          "raw_role": "Body that allowed it",
+          "role_description": "Body that allowed it"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Person allowed",
+          "role_description": "Person allowed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E13",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F6",
+      "fact_type": "ACTION",
+      "description": "The petitioner cleared the site, built a boundary wall and got electricity.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "proceeded to prepare the premises by clearing the site, erecting a boundary wall and obtaining an electricity service connection"
+      },
+      "predicate": {
+        "raw_predicate": "PREPARATIONS_STARTED",
+        "description": "Preparations started"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Person who prepared",
+          "role_description": "Person who prepared"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E13",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F7",
+      "fact_type": "DECISION",
+      "description": "By a letter of 27 January 1997 the Chairman told the petitioner to stop for a time, because the Authority had decided not to recommend the industry.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The petitioner was directed to temporarily suspend preparations"
+      },
+      "predicate": {
+        "raw_predicate": "PERMISSION_SUSPENDED",
+        "description": "Permission suspended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E6",
+          "raw_role": "Sender",
+          "role_description": "Sender"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E2",
+          "raw_role": "Body that suspended",
+          "role_description": "Body that suspended"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E3",
+          "raw_role": "Body that changed its view",
+          "role_description": "Body that changed its view"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Person stopped",
+          "role_description": "Person stopped"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E16",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F8",
+      "fact_type": "EVENT",
+      "description": "The Director-General told the petitioner that the approval was withdrawn because the mill was said to be a nuisance to the public.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he had been informed that the proposed industry would be a nuisance to the public in the area"
+      },
+      "predicate": {
+        "raw_predicate": "NUISANCE_GIVEN_AS_REASON",
+        "description": "Nuisance given as reason"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E7",
+          "raw_role": "Person who explained",
+          "role_description": "Person who explained"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E3",
+          "raw_role": "Body that withdrew",
+          "role_description": "Body that withdrew"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 28 February 1997 the petitioner claimed a violation of Article 12(1) and asked the Court to quash the letter.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The petitioner then filed an application in this Court on 28th February, 1997"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E16",
+          "raw_role": "Letter challenged",
+          "role_description": "Letter challenged"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F10",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 17 March 1997 all counsel agreed that the petitioner may go on, subject to the conditions, the law and tests by the Authority.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "all counsel agreed that the petitioner may proceed to establish his Saw Mill"
+      },
+      "predicate": {
+        "raw_predicate": "SETTLEMENT_REACHED",
+        "description": "Settlement reached"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E2",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E3",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E14",
+          "raw_role": "Law that still applies",
+          "role_description": "Law that still applies"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F11",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The seventh to tenth respondents objected to the settlement and were allowed to join in August 1997; leave to proceed was given in September 1997.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The application for intervention was allowed on 29 August, 1997"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTORS_JOINED",
+        "description": "Objectors joined"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E8",
+          "raw_role": "Persons who joined",
+          "role_description": "Persons who joined"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F12",
+      "fact_type": "CONTENTION",
+      "description": "The seventh to tenth respondents argued that the mill would bring noise, health risks from saw dust, blocked roads and loss of peace, and would break the law.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the Mill would disturb the calm and peaceful environment of a residential area"
+      },
+      "predicate": {
+        "raw_predicate": "MILL_WOULD_HARM_AREA",
+        "description": "Mill would harm area"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E8",
+          "raw_role": "Persons making the argument",
+          "role_description": "Persons making the argument"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E13",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E14",
+          "raw_role": "Law relied on",
+          "role_description": "Law relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the case is at the site clearance stage, where permission to prepare is not yet a licence and its conditions must be followed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Obtaining permission at that stage does not constitute the granting of a licence"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_SITE_CLEARANCE_STAGE",
+        "description": "Only site clearance stage"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Person bound by the conditions",
+          "role_description": "Person bound by the conditions"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F14",
+      "fact_type": "DECISION",
+      "description": "No work can begin until a licence is given under Part IV A of the Act.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "no operations can commence until the petitioner has obtained a licence issued under Part IV A of the National Environmental Act"
+      },
+      "predicate": {
+        "raw_predicate": "LICENCE_NEEDED_BEFORE_WORK",
+        "description": "Licence needed before work"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Person needing the licence",
+          "role_description": "Person needing the licence"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E15",
+          "raw_role": "Rule on licences",
+          "role_description": "Rule on licences"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F15",
+      "fact_type": "DECISION",
+      "description": "The Authority and bodies acting for it should hear the neighbours and the industrialist, then decide for written reasons and tell both sides.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "would hear neighbourhood objections, inform the industrialist of the objections, hear the views of the industrialist"
+      },
+      "predicate": {
+        "raw_predicate": "BOTH_SIDES_MUST_BE_HEARD",
+        "description": "Both sides must be heard"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E3",
+          "raw_role": "Body with the duty",
+          "role_description": "Body with the duty"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E2",
+          "raw_role": "Body with the duty",
+          "role_description": "Body with the duty"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F16",
+      "fact_type": "DECISION",
+      "description": "Publicity, transparency and fairness are essential for sustainable development.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Publicity, transparency and fairness are essential if the goal of sustainable development is to be achieved"
+      },
+      "predicate": {
+        "raw_predicate": "OPENNESS_NEEDED_FOR_DEVELOPMENT",
+        "description": "Openness needed for development"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F17",
+      "fact_type": "STATE",
+      "description": "The Court held that the Pradeshiya Sabha and the Authority acted arbitrarily when they suspended the permission.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the first and fifth respondents acted in an arbitrary manner in suspending the authorization granted earlier"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPENSION_WAS_ARBITRARY",
+        "description": "Suspension was arbitrary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E2",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E3",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F18",
+      "fact_type": "STATE",
+      "description": "During the hearing the Pradeshiya Sabha and the Authority said that they were ready to let the preparations go on.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "stated that they were prepared to permit the resumption of work"
+      },
+      "predicate": {
+        "raw_predicate": "READY_TO_ALLOW_WORK_AGAIN",
+        "description": "Ready to allow work again"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E2",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E3",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F19",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Pradeshiya Sabha and the Authority violated Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "I hold that the first and fifth respondents violated Article 12 (1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E2",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E17",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F20",
+      "fact_type": "DECISION",
+      "description": "The Court quashed the suspension in the letter of 27 January 1997.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "I make order quashing the suspension of authority to proceed with the setting up of the Saw Mill"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPENSION_QUASHED",
+        "description": "Suspension quashed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E16",
+          "raw_role": "Letter quashed",
+          "role_description": "Letter quashed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Person who may go on",
+          "role_description": "Person who may go on"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E13",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-002_F21",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Authority to pay the petitioner Rs. 10,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The fifth respondent is directed to pay the petitioner a sum of Rs. 10,000 as costs"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_ORDERED",
+        "description": "Costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-002_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E3",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-002_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F1",
+      "target_fact_id": "SLLR-1998-V2-002_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_REFUSAL",
+      "description": "The Authority refused after the recommendation.",
+      "evidence_text": "The matter was then referred to the Central Environmental Authority"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F2",
+      "target_fact_id": "SLLR-1998-V2-002_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_APPEAL",
+      "description": "The petitioner appealed.",
+      "evidence_text": "The petitioner then appealed to the Minister in charge of the subject of Environment"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F3",
+      "target_fact_id": "SLLR-1998-V2-002_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "FRESH_LOOK_TO_APPROVAL",
+      "description": "The Authority changed its view.",
+      "evidence_text": "The Central Environmental Authority then wrote to the Pradeshiya Sabha"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F4",
+      "target_fact_id": "SLLR-1998-V2-002_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPROVAL_TO_PERMISSION",
+      "description": "The Pradeshiya Sabha considered the letter.",
+      "evidence_text": "The letter of the Central Environmental Authority was placed for consideration at a meeting of the Pradeshiya Sabha"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F5",
+      "target_fact_id": "SLLR-1998-V2-002_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "PERMISSION_TO_PREPARATIONS",
+      "description": "The petitioner began to prepare.",
+      "evidence_text": "The petitioner then proceeded to prepare the premises"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F6",
+      "target_fact_id": "SLLR-1998-V2-002_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PREPARATIONS_THEN_SUSPENSION",
+      "description": "The letter came during the preparations.",
+      "evidence_text": "While preparations were going on, the petitioner received a letter"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F8",
+      "target_fact_id": "SLLR-1998-V2-002_F7",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NUISANCE_REASON_FOR_SUSPENSION",
+      "description": "This was the reason given.",
+      "evidence_text": "therefore, the authorization initially given was withdrawn"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F7",
+      "target_fact_id": "SLLR-1998-V2-002_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SUSPENSION_TO_CASE",
+      "description": "The petitioner asked for the letter to be quashed.",
+      "evidence_text": "praying, inter alia, that the Court make order quashing the letter dated 27.1.97"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F9",
+      "target_fact_id": "SLLR-1998-V2-002_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FILING_THEN_SETTLEMENT",
+      "description": "A settlement was reached early.",
+      "evidence_text": "When the matter came up for support on 17 March, 1997"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F10",
+      "target_fact_id": "SLLR-1998-V2-002_F11",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SETTLEMENT_TO_OBJECTION",
+      "description": "Other persons objected to it.",
+      "evidence_text": "objected to the settlement arrived at on 17.3.97"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F11",
+      "target_fact_id": "SLLR-1998-V2-002_F12",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "JOINING_TO_OBJECTIONS",
+      "description": "They gave their reasons.",
+      "evidence_text": "The intervenient-respondents object to the establishment of the saw mill on the grounds that"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F4",
+      "target_fact_id": "SLLR-1998-V2-002_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONDITIONS_MEET_THE_FEARS",
+      "description": "The conditions deal with the objectors' fears.",
+      "evidence_text": "aimed no doubt, at eliminating the hazards and inconveniences that the intervenient-respondents fear"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F13",
+      "target_fact_id": "SLLR-1998-V2-002_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CLEARANCE_IS_NOT_LICENCE",
+      "description": "A licence is still needed.",
+      "evidence_text": "In any event, no operations can commence"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F15",
+      "target_fact_id": "SLLR-1998-V2-002_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAIR_PROCESS_NOT_FOLLOWED",
+      "description": "The proper process was not used.",
+      "evidence_text": "In the matter before us, none of these elements were present"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F16",
+      "target_fact_id": "SLLR-1998-V2-002_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OPENNESS_WAS_MISSING",
+      "description": "There was no openness or fairness.",
+      "evidence_text": "In the matter before us, none of these elements were present"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F18",
+      "target_fact_id": "SLLR-1998-V2-002_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SUSPENSION_ACCEPTED_AS_WRONG",
+      "description": "This showed that the suspension was not well considered.",
+      "evidence_text": "thereby acknowledging the fact that the suspension was an ill-considered act"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F17",
+      "target_fact_id": "SLLR-1998-V2-002_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARBITRARY_ACT_TO_VIOLATION",
+      "description": "Arbitrary action breaks Article 12(1).",
+      "evidence_text": "In the circumstances, I hold"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F19",
+      "target_fact_id": "SLLR-1998-V2-002_F20",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_QUASHING",
+      "description": "The suspension was set aside.",
+      "evidence_text": "as set out in the letter of the first respondent dated the 27th of January, 1997"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-002_F19",
+      "target_fact_id": "SLLR-1998-V2-002_F21",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COSTS",
+      "description": "The Authority pays costs.",
+      "evidence_text": "The fifth respondent is directed to pay"
+    }
+  ],
+  "citations": []
+}

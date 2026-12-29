@@ -1,0 +1,806 @@
+{
+  "case_id": "SLLR-1997-V3-026",
+  "case_title": "ABEYWICKREMA v. GUNARATNA AND THREE OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1997-11-13",
+    "case_number": "S.C. SPL 93/96."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1997-V3-026_E1",
+      "name": "Abeywickrema",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a three wheeler driver."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E2",
+      "name": "Gunaratna",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Inspector in charge of the Maradana Police Station."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E4",
+      "name": "Saman Athula Nissanka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The passenger of the petitioner, also arrested."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E5",
+      "name": "Palanivelu Jayaseelan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A hotel employee who complained about the passenger."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E6",
+      "name": "Sergeant Dharmasena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The police officer who made the arrests."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E7",
+      "name": "Berty Jayakody",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Inspector who was acting in charge that night."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E8",
+      "name": "Assistant Judicial Medical Officer, Colombo",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor (AJMO) who examined the petitioner for alcohol."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E9",
+      "name": "Maradana Police Station",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The station where the petitioner was held."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E10",
+      "name": "Colombo General Hospital",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The hospital where the petitioner was treated."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E11",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E12",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer to whom the judgment was sent."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E13",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E14",
+      "name": "Dr. Shirani A. Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E15",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E16",
+      "name": "Anandacoomaraswamy, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E17",
+      "name": "S. Rajaratnam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "State Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E18",
+      "name": "Police notes on the arrest",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "An Information Book extract (1R3) giving the reason for the arrest."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E19",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom from torture and degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E20",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The protection from unlawful arrest."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E21",
+      "name": "Section 32(1)(b) of the Code of Criminal Procedure Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on arrest without a warrant."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-026_E22",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be brought before a judge."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1997-V3-026_F1",
+      "fact_type": "ACTION",
+      "description": "On 7 July 1996 a hotel employee complained that Saman, the petitioner's passenger, had assaulted the employee.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "His complaint is against Saman and there is no mention whatsoever about the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINT_AGAINST_PASSENGER",
+        "description": "Complaint against passenger"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E5",
+          "raw_role": "Person who complained",
+          "role_description": "Person who complained"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E4",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E9",
+          "raw_role": "Police station",
+          "role_description": "Police station"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F2",
+      "fact_type": "EVENT",
+      "description": "That evening the petitioner and the passenger were taken into custody, and at 9 p.m. a doctor found that the petitioner had not taken alcohol.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "Police Sergeant Dharmasena had taken Saman and the petitioner into custody around 8.30 p.m."
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_TAKEN_INTO_CUSTODY",
+        "description": "Petitioner taken into custody"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E6",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E4",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E8",
+          "raw_role": "Doctor",
+          "role_description": "Doctor"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E9",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner described only driving the passenger to the station, being called inside and being hit by an officer in the lower abdomen.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "When the petitioner went inside, the petitioner was assaulted and thereafter produced before the AJMO"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_BY_OFFICER",
+        "description": "Assaulted by officer"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E9",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F4",
+      "fact_type": "EVENT",
+      "description": "The petitioner was kept at the station until about 11.30 a.m. the next day and released on police bail.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the petitioner was released on police bail on 08th July around 11.30 a.m."
+      },
+      "predicate": {
+        "raw_predicate": "HELD_UNTIL_NEXT_DAY",
+        "description": "Held until next day"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E1",
+          "raw_role": "Person held",
+          "role_description": "Person held"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E9",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F5",
+      "fact_type": "EVENT",
+      "description": "The petitioner was in hospital from 8 to 13 July 1996, where a bruise, tenderness and a small scratch were found.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner was admitted around 1.55 p.m. on the 08th July 1996 and was discharged on the 13th July 1996"
+      },
+      "predicate": {
+        "raw_predicate": "TREATED_IN_HOSPITAL",
+        "description": "Treated in hospital"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E10",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner claimed violations of Articles 11, 13(1) and 13(2), and later dropped the claim under Article 13(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "complains that his fundamental rights guaranteed under Articles 11, 13(1) and 13(2) were violated"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E22",
+          "raw_role": "Right claimed then dropped",
+          "role_description": "Right claimed then dropped"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that no reason was given for the arrest and that no statement was recorded.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he was not informed of the reasons as to why he was taken into custody"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASON_GIVEN",
+        "description": "No reason given"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F8",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent said that the two seemed drunk at the hotel, that the reasons were explained, and that Berty Jayakody was in charge at the time.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "arrested Saman Athula Nissanka and the petitioner who seemed to be under the influence of alcohol"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_AS_DRUNK_WITH_REASONS",
+        "description": "Arrested as drunk with reasons"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E4",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E7",
+          "raw_role": "Officer in charge",
+          "role_description": "Officer in charge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E18",
+          "raw_role": "Notes relied on",
+          "role_description": "Notes relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F9",
+      "fact_type": "CONTENTION",
+      "description": "State Counsel argued that Article 11 does not apply, as there was only tenderness.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "as there are no injuries except tenderness, Article 11 cannot be sustained"
+      },
+      "predicate": {
+        "raw_predicate": "INJURIES_TOO_SMALL",
+        "description": "Injuries too small"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E19",
+          "raw_role": "Right concerned",
+          "role_description": "Right concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F10",
+      "fact_type": "DECISION",
+      "description": "The Court held that arresting, assaulting and locking up a person who earns an honest living is degrading treatment, in violation of Article 11.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "in my view, he has been subjected to “degrading treatment\""
+      },
+      "predicate": {
+        "raw_predicate": "DEGRADING_TREATMENT",
+        "description": "Degrading treatment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E19",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F11",
+      "fact_type": "STATE",
+      "description": "The Court held that the reasons were not explained, and that the police notes do not agree with the medical report.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "1R3 is contradicted by the medical evidence"
+      },
+      "predicate": {
+        "raw_predicate": "REASONS_NOT_EXPLAINED",
+        "description": "Reasons not explained"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E18",
+          "raw_role": "Notes not accepted",
+          "role_description": "Notes not accepted"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E8",
+          "raw_role": "Doctor whose report was accepted",
+          "role_description": "Doctor whose report was accepted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F12",
+      "fact_type": "DECISION",
+      "description": "The Court held that the arrest was unlawful, because there was no complaint or suspicion against the petitioner, and no reason to detain after the doctor's report.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "there was no reason at all for detaining the petitioner. I hold that the arrest is unlawful"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_UNLAWFUL",
+        "description": "Arrest unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E20",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E21",
+          "raw_role": "Rule not followed",
+          "role_description": "Rule not followed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F13",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the petitioner Rs. 12,000 as compensation and Rs. 3,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "I direct the State to pay the petitioner a sum of Rs. 12,000/- as compensation and Rs. 3000/- as costs"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS_ORDERED",
+        "description": "Compensation and costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E11",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-026_F14",
+      "fact_type": "DECISION",
+      "description": "The Court ordered that a copy of the judgment be sent to the Inspector-General of Police.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The Registrar is directed to forward a copy of this judgment to Inspector General of Police"
+      },
+      "predicate": {
+        "raw_predicate": "JUDGMENT_SENT_TO_POLICE_HEAD",
+        "description": "Judgment sent to police head"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-026_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-026_E12",
+          "raw_role": "Person who gets the copy",
+          "role_description": "Person who gets the copy"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F1",
+      "target_fact_id": "SLLR-1997-V3-026_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "COMPLAINT_TO_CUSTODY",
+      "description": "The police went to the hotel after the complaint.",
+      "evidence_text": "Following this complaint, information was received that there was an imminent breach of the peace at Elite Hotel"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F2",
+      "target_fact_id": "SLLR-1997-V3-026_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CUSTODY_THEN_RELEASE",
+      "description": "The petitioner was held overnight.",
+      "evidence_text": "detained until further instructions were given by the Officer in Charge"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F4",
+      "target_fact_id": "SLLR-1997-V3-026_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RELEASE_THEN_HOSPITAL",
+      "description": "The petitioner went to hospital at once.",
+      "evidence_text": "Immediately after being released from police custody"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F3",
+      "target_fact_id": "SLLR-1997-V3-026_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_HOSPITAL",
+      "description": "The petitioner was in pain.",
+      "evidence_text": "as he was in pain due to the assault by the Police"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F5",
+      "target_fact_id": "SLLR-1997-V3-026_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "HOSPITAL_THEN_APPLICATION",
+      "description": "The petitioner then came to the Court.",
+      "evidence_text": "Leave to proceed was granted in respect of the alleged infringement"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F5",
+      "target_fact_id": "SLLR-1997-V3-026_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HOSPITAL_RECORD_TO_FINDING",
+      "description": "The medical record supports the claim.",
+      "evidence_text": "The medical evidence corroborates the physical suffering"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F3",
+      "target_fact_id": "SLLR-1997-V3-026_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ASSAULT_ACCEPTED",
+      "description": "The Court accepted that the petitioner was assaulted.",
+      "evidence_text": "owing to the actions of the police officers"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F9",
+      "target_fact_id": "SLLR-1997-V3-026_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SMALL_INJURY_ARGUMENT_REJECTED",
+      "description": "Degrading treatment does not need serious injury.",
+      "evidence_text": "if it grossly humiliates an individual before others"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F7",
+      "target_fact_id": "SLLR-1997-V3-026_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_REASON_ACCEPTED",
+      "description": "The Court accepted this statement.",
+      "evidence_text": "the reasons were not explained to the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F8",
+      "target_fact_id": "SLLR-1997-V3-026_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DRUNK_CLAIM_REJECTED",
+      "description": "The doctor found no alcohol.",
+      "evidence_text": "The Medico-Legal Report (1R4) shows that the petitioner had not consumed any liquor"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F1",
+      "target_fact_id": "SLLR-1997-V3-026_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COMPLAINT_NOT_ABOUT_PETITIONER",
+      "description": "Nobody had complained about the petitioner.",
+      "evidence_text": "there was no complaint made against the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F11",
+      "target_fact_id": "SLLR-1997-V3-026_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_VALID_REASON_TO_UNLAWFUL",
+      "description": "The reason in the notes was not true.",
+      "evidence_text": "there was no basis whatever for his arrest"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F10",
+      "target_fact_id": "SLLR-1997-V3-026_F13",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "DEGRADING_TREATMENT_TO_PAYMENT",
+      "description": "The payment is for the violations.",
+      "evidence_text": "On a consideration of the totality of the facts and circumstances of this case"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-026_F12",
+      "target_fact_id": "SLLR-1997-V3-026_F13",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "UNLAWFUL_ARREST_TO_PAYMENT",
+      "description": "The payment is also for the unlawful arrest.",
+      "evidence_text": "there was no basis whatever for his arrest"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1978-V1-015",
+      "cited_case_title": "Thadchanamoorthi v. Attorney-General 1980 FRD 120 at 140",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "could satisfy the requirements under Article 11"
+    }
+  ]
+}

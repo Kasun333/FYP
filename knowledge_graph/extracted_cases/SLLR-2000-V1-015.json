@@ -1,0 +1,905 @@
+{
+  "case_id": "SLLR-2000-V1-015",
+  "case_title": "LIVERPOOL NAVIGATION PVT LIMITED v. CHANDRANANDA DE SILVA SECRETARY M",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2000-01-28",
+    "case_number": "SC APPLICATION NO 312/99 (FR)"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2000-V1-015_E1",
+      "name": "Liverpool Navigation (Pvt) Limited",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The petitioner, a shipping company that wanted to send a vessel to Jaffna."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E2",
+      "name": "Chandrananda de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, Secretary to the Ministry of Defence."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E3",
+      "name": "Additional Secretary, Ministry of Defence",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who handled security clearance."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E4",
+      "name": "Third to fifth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The Navy commanders who are the Competent Authorities for the Prohibited Zone."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E5",
+      "name": "Sathasivam Vincendrarajan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chairman of the company until early 1999, who was arrested by the CID."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E6",
+      "name": "Mrs. Sumathy Vincendrarajan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Managing Directress of the company until early 1999."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E7",
+      "name": "Mrs. K. L. R. Tennakoon",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Directress who later became Chairperson of the company."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E8",
+      "name": "Nithan Trading Enterprises (S) Pte. Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The Singapore company that owned the vessel."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E9",
+      "name": "M. V. City of Liverpool",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The vessel for which clearance was asked."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E10",
+      "name": "Charter Party",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The hire contract for the vessel."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E11",
+      "name": "CID",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The police department that investigated Vincendrarajan."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E12",
+      "name": "Directorate of Internal Intelligence",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body asked for a security report."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E13",
+      "name": "LTTE",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The armed group at war with the government."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E14",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E15",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E16",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E17",
+      "name": "Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E18",
+      "name": "Emergency (Establishment of a Prohibited Zone) Regulations No. 4 of 1995",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The rules that ban vessels from the Zone without permission."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E19",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E20",
+      "name": "Article 15(7) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that rights may be limited by law for national security."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-015_E21",
+      "name": "Jaffna",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The northern destination of the vessel."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2000-V1-015_F1",
+      "fact_type": "STATE",
+      "description": "Parts of the North and East were Prohibited Zones, which no vessel could enter without permission given after security clearance.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "no person shall enter the Prohibited Zone in any boat or vessel"
+      },
+      "predicate": {
+        "raw_predicate": "PERMISSION_NEEDED_FOR_ZONE",
+        "description": "Permission needed for zone"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E18",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E2",
+          "raw_role": "Person who gives permission",
+          "role_description": "Person who gives permission"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E3",
+          "raw_role": "Person who handles clearance",
+          "role_description": "Person who handles clearance"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E4",
+          "raw_role": "Persons who recommend",
+          "role_description": "Persons who recommend"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F2",
+      "fact_type": "ACTION",
+      "description": "On 4 December 1998 the petitioner asked for clearance for its vessel to run between Colombo and Jaffna.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it made an application to the 1SI respondent on 4. 12. 98 for security clearance"
+      },
+      "predicate": {
+        "raw_predicate": "CLEARANCE_REQUESTED",
+        "description": "Clearance requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E2",
+          "raw_role": "Person asked",
+          "role_description": "Person asked"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E9",
+          "raw_role": "Vessel",
+          "role_description": "Vessel"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E21",
+          "raw_role": "Destination",
+          "role_description": "Destination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F3",
+      "fact_type": "EVENT",
+      "description": "About 22 December 1998 the CID arrested the petitioner's Chairman.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "CID had arrested Sathasivam Vincendrarajan, the Chairman of the petitioner-com pany"
+      },
+      "predicate": {
+        "raw_predicate": "CHAIRMAN_ARRESTED",
+        "description": "Chairman arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E11",
+          "raw_role": "Body that arrested",
+          "role_description": "Body that arrested"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E5",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E1",
+          "raw_role": "Company",
+          "role_description": "Company"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F4",
+      "fact_type": "ACTION",
+      "description": "On 2 January 1999 the Directorate of Internal Intelligence did not recommend the application, because of the serious inquiry against the Chairman.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "In view of the above, I do not recommend the application, please"
+      },
+      "predicate": {
+        "raw_predicate": "INTELLIGENCE_ADVISED_AGAINST",
+        "description": "Intelligence advised against"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E12",
+          "raw_role": "Body that advised",
+          "role_description": "Body that advised"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E2",
+          "raw_role": "Person advised",
+          "role_description": "Person advised"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E5",
+          "raw_role": "Person under inquiry",
+          "role_description": "Person under inquiry"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F5",
+      "fact_type": "EVENT",
+      "description": "The petitioner changed its directors three times after the application, and wrote that the persons under doubt had resigned.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "Now those of whom you had doubts have since tendered their resignations"
+      },
+      "predicate": {
+        "raw_predicate": "DIRECTORS_CHANGED",
+        "description": "Directors changed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E1",
+          "raw_role": "Company",
+          "role_description": "Company"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E5",
+          "raw_role": "Director who left",
+          "role_description": "Director who left"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E6",
+          "raw_role": "Director who left",
+          "role_description": "Director who left"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E7",
+          "raw_role": "Writer of the letter",
+          "role_description": "Writer of the letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that the failure to give clearance violated Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "by reason of the failure and/or refusal and /or delay on their part in granting security clearance"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E4",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F7",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent said that clearance would harm national security, as the petitioner hid facts and its Chairman was being investigated for links with the LTTE.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "would be prejudicial to the national security"
+      },
+      "predicate": {
+        "raw_predicate": "DANGER_TO_NATIONAL_SECURITY",
+        "description": "Danger to national security"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E1",
+          "raw_role": "Company accused",
+          "role_description": "Company accused"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E5",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E13",
+          "raw_role": "Group",
+          "role_description": "Group"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F8",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner relied on the Court's order in the Chairman's own case, S.C. Application No. 7/99, which saw no reasonable link with the LTTE.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "no reasonable inference could be drawn that the petitioner had any links with the LTTE"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_ORDER_CLEARED_CHAIRMAN",
+        "description": "Earlier order cleared chairman"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E1",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E5",
+          "raw_role": "Person cleared in that order",
+          "role_description": "Person cleared in that order"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E13",
+          "raw_role": "Group",
+          "role_description": "Group"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F9",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the changes of directors were only business decisions.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "were merely commercial decisions"
+      },
+      "predicate": {
+        "raw_predicate": "CHANGES_WERE_COMMERCIAL",
+        "description": "Changes were commercial"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E1",
+          "raw_role": "Company making the statement",
+          "role_description": "Company making the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that the respondents could be suspicious of the changes, which looked like a cover to get clearance.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "they appeared to be a mere facade to obtain security clearance"
+      },
+      "predicate": {
+        "raw_predicate": "CHANGES_WERE_SUSPICIOUS",
+        "description": "Changes were suspicious"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E1",
+          "raw_role": "Company doubted",
+          "role_description": "Company doubted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F11",
+      "fact_type": "STATE",
+      "description": "The Court held that the Chairman's case was about personal liberty, where other considerations apply, and that more material was found later.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the considerations which applied to that question are not the same as those applicable to the instant case"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_ORDER_DIFFERENT",
+        "description": "Earlier order different"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E5",
+          "raw_role": "Person in the earlier case",
+          "role_description": "Person in the earlier case"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E11",
+          "raw_role": "Body that found more material",
+          "role_description": "Body that found more material"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F12",
+      "fact_type": "DECISION",
+      "description": "Article 15(7) allows limits by law, including public security regulations, so the security concerns of the government must be considered.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the concerns of the executive regarding national security must be given due consideration"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_LIMITED_FOR_SECURITY",
+        "description": "Rights limited for security"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E20",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E18",
+          "raw_role": "Rules that limit",
+          "role_description": "Rules that limit"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner hid the real nature of the hire: the Vincendrarajans signed for the vessel's owner although they led the petitioner, so the deal seems to be a sham.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "leads to the inference that the whole transaction was a sham"
+      },
+      "predicate": {
+        "raw_predicate": "CHARTER_WAS_A_SHAM",
+        "description": "Charter was a sham"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E1",
+          "raw_role": "Company at fault",
+          "role_description": "Company at fault"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E5",
+          "raw_role": "Signatory",
+          "role_description": "Signatory"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E6",
+          "raw_role": "Signatory",
+          "role_description": "Signatory"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E8",
+          "raw_role": "Owner of the vessel",
+          "role_description": "Owner of the vessel"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E10",
+          "raw_role": "Contract",
+          "role_description": "Contract"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that national security is the main factor here, because of the serious situation in the North and East.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "it goes without saying that national security is a predominant factor"
+      },
+      "predicate": {
+        "raw_predicate": "SECURITY_IS_MAIN_FACTOR",
+        "description": "Security is main factor"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that the respondents did not act arbitrarily and did not violate Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "it cannot be said that the respondents have acted in an arbitrary', illegal, unreasonable, capricious or mala fide manner"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_NOT_VIOLATED",
+        "description": "Article 12 1 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E2",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E3",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E4",
+          "raw_role": "Persons cleared",
+          "role_description": "Persons cleared"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E1",
+          "raw_role": "Party whose claim failed",
+          "role_description": "Party whose claim failed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E19",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-015_F16",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "The application is accordingly dismissed, but without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-015_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-015_E1",
+          "raw_role": "Unsuccessful petitioner",
+          "role_description": "Unsuccessful petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F2",
+      "target_fact_id": "SLLR-2000-V1-015_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_REPORT",
+      "description": "A security report was asked for.",
+      "evidence_text": "the 2nd respondent addressed a letter on 8. 12. 98 to the Director, Internal Intelligence"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F3",
+      "target_fact_id": "SLLR-2000-V1-015_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ARREST_TO_BAD_REPORT",
+      "description": "The report names the inquiry as the reason.",
+      "evidence_text": "an inquiry is being conducted by the CID against the Chairman of the Company"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F4",
+      "target_fact_id": "SLLR-2000-V1-015_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REPORT_THEN_CHANGES",
+      "description": "The directors changed after that.",
+      "evidence_text": "As at 9. 1. 99 the names of Sathasivam Vincendrarajan and Mohamed Rizly Iliyas had also been deleted"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F5",
+      "target_fact_id": "SLLR-2000-V1-015_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CHANGES_THEN_CASE",
+      "description": "No clearance came after the changes.",
+      "evidence_text": "The petitioner-company complains of the infringement of its fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F9",
+      "target_fact_id": "SLLR-2000-V1-015_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "COMMERCIAL_REASON_REJECTED",
+      "description": "The Court doubted this reason.",
+      "evidence_text": "the respondents were entitled to view these changes with suspicion"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F8",
+      "target_fact_id": "SLLR-2000-V1-015_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EARLIER_ORDER_NOT_APPLIED",
+      "description": "The earlier order does not settle this case.",
+      "evidence_text": "the investigations into the activities of Sathasivam V incendrarajan by the CID continued even after the interim order"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F1",
+      "target_fact_id": "SLLR-2000-V1-015_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ZONE_RULES_ARE_LAW",
+      "description": "The Zone rules are such a law.",
+      "evidence_text": "have undoubtedly been made in the interests of national security"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F12",
+      "target_fact_id": "SLLR-2000-V1-015_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SECURITY_LIMIT_APPLIED",
+      "description": "The limit covers this refusal.",
+      "evidence_text": "It is against this background that the Court must consider the complaint of the petitioner-company"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F14",
+      "target_fact_id": "SLLR-2000-V1-015_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SECURITY_TO_NO_VIOLATION",
+      "description": "Security was the main point.",
+      "evidence_text": "the paramount consideration in granting security clearance"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F7",
+      "target_fact_id": "SLLR-2000-V1-015_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SECURITY_REASON_ACCEPTED",
+      "description": "The Court accepted the security reason.",
+      "evidence_text": "Viewed in that light"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F10",
+      "target_fact_id": "SLLR-2000-V1-015_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SUSPICION_TO_NO_VIOLATION",
+      "description": "The suspicion was reasonable.",
+      "evidence_text": "the respondents were entitled to view these changes with suspicion"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F13",
+      "target_fact_id": "SLLR-2000-V1-015_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SHAM_TO_NO_VIOLATION",
+      "description": "The petitioner had not been open.",
+      "evidence_text": "creates serious doubts as to the bonafides of the petitioner-company"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-015_F15",
+      "target_fact_id": "SLLR-2000-V1-015_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_VIOLATION_TO_DISMISSAL",
+      "description": "The claim failed.",
+      "evidence_text": "The application is accordingly dismissed"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": null,
+      "cited_case_title": "S.C. Application No. 7/99 (FR)",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "the considerations which applied to that question are not the same as those applicable to the instant case"
+    },
+    {
+      "cited_case_id": "SLLR-1997-V1-005",
+      "cited_case_title": "Tennakoon v. T.P.F. de Silva and Others (1997) 3 Sri LR 16",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "different considerations would apply where national security is involved"
+    },
+    {
+      "cited_case_id": "SLLR-1994-V2-006",
+      "cited_case_title": "Premachandra v. Jayawickrema and Another (1994) 2 Sri LR 90",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "there are no absolute or unfettered discretions in public law"
+    },
+    {
+      "cited_case_id": "ALLER-1984-3-935",
+      "cited_case_title": "Council of Civil Service Unions and Others v. Minister for the Civil Service (1984) 3 ALL ER 935",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the House of Lords carefully considered the question of national security"
+    }
+  ]
+}

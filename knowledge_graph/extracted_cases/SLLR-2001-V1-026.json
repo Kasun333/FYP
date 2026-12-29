@@ -1,0 +1,1107 @@
+{
+  "case_id": "SLLR-2001-V1-026",
+  "case_title": "JAYAKODY v. SRI LANKA INSURANCE AND ROBINSON HOTEL CO. LTD AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2001-07-13",
+    "case_number": "SC APPLICATION NO. 769/98"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2001-V1-026_E1",
+      "name": "Jayakody",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, Cost Controller of the hotel company."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E2",
+      "name": "Sri Lanka Insurance and Robinson Hotel Co. Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, the company that owns the hotel."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E3",
+      "name": "Robinson Club Bentota Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The second respondent, the company that runs the hotel."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E4",
+      "name": "Robinson Hotels GMBH & Co. KG",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "A German corporation that manages the hotel."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E5",
+      "name": "Sri Lanka Insurance Corporation Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The State-owned company that took the place of the Insurance Corporation of Sri Lanka."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E6",
+      "name": "Insurance Corporation of Sri Lanka",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The public corporation that signed the joint venture agreement."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E7",
+      "name": "Eleventh respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Accountant of the second respondent."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E8",
+      "name": "Twelfth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The General Manager of the second respondent."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E9",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The owner of the insurance corporation."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E10",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E11",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E12",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E13",
+      "name": "Gunasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed, and who also sat in the Samson case."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E14",
+      "name": "Manohara de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E15",
+      "name": "E.D. Wickremanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first to third, fifth, seventh and ninth to twelfth respondents."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E16",
+      "name": "K. Sripavan, Deputy Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the fourth, sixth, eighth and thirteenth respondents."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E17",
+      "name": "Joint Venture Agreement dated 19 March 1980",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The agreement to create the hotel and its two companies."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E18",
+      "name": "Management Agreement",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The unsigned agreement that gives Robinson the management of the hotel."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E19",
+      "name": "Letter of suspension dated 6 November 1998",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The letter that suspended the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E20",
+      "name": "Hotel at Bentota",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The holiday club hotel run by the second respondent."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E21",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E22",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power of the Supreme Court in fundamental rights cases."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E23",
+      "name": "Article 55(5) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule limiting court review of decisions on public officers."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E24",
+      "name": "Emirates",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The airline that managed the company in the Samson case."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-026_E25",
+      "name": "Sri Lankan Airlines Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The airline company in the Samson case, earlier called Air Lanka Ltd."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2001-V1-026_F1",
+      "fact_type": "EVENT",
+      "description": "In 1980 the Insurance Corporation and Robinson agreed to create two companies, one to own a hotel and one to run it.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "entered into a Joint Venture Agreement dated"
+      },
+      "predicate": {
+        "raw_predicate": "HOTEL_COMPANIES_CREATED",
+        "description": "Hotel companies created"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E6",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E4",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E17",
+          "raw_role": "Agreement",
+          "role_description": "Agreement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E2",
+          "raw_role": "Company created",
+          "role_description": "Company created"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E3",
+          "raw_role": "Company created",
+          "role_description": "Company created"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E20",
+          "raw_role": "Hotel",
+          "role_description": "Hotel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F2",
+      "fact_type": "STATE",
+      "description": "The Insurance Corporation was to hold 80% of the shares and name most of the directors of both companies.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "ICSL was to have 80% of the issued share capital"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_HELD_MOST_SHARES",
+        "description": "State held most shares"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E6",
+          "raw_role": "Main shareholder",
+          "role_description": "Main shareholder"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E2",
+          "raw_role": "Company",
+          "role_description": "Company"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E3",
+          "raw_role": "Company",
+          "role_description": "Company"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F3",
+      "fact_type": "STATE",
+      "description": "The State holds all the shares of the Insurance Corporation's successor and appoints its directors.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "all the shares of SLIC are held by the Secretary to the Treasury, for and on behalf of the State"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_OWNS_INSURANCE_COMPANY",
+        "description": "State owns insurance company"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E9",
+          "raw_role": "Owner",
+          "role_description": "Owner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E5",
+          "raw_role": "Company owned",
+          "role_description": "Company owned"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E6",
+          "raw_role": "Earlier corporation",
+          "role_description": "Earlier corporation"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F4",
+      "fact_type": "STATE",
+      "description": "The Management Agreement gave Robinson the hotel management, with hiring and dismissal; it was never signed, but the Court assumed that the parties followed it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the 2nd Respondent and Robinson acted on the basis set out in that Agreement"
+      },
+      "predicate": {
+        "raw_predicate": "MANAGEMENT_GIVEN_TO_ROBINSON",
+        "description": "Management given to robinson"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E18",
+          "raw_role": "Agreement",
+          "role_description": "Agreement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E4",
+          "raw_role": "Manager",
+          "role_description": "Manager"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E3",
+          "raw_role": "Company",
+          "role_description": "Company"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E20",
+          "raw_role": "Hotel",
+          "role_description": "Hotel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F5",
+      "fact_type": "EVENT",
+      "description": "A letter of 6 November 1998, signed by the Chief Accountant and the General Manager, suspended the petitioner for an alleged fraud.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "informing him of his suspension from service on account of an alleged fraud"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_SUSPENDED",
+        "description": "Petitioner suspended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E1",
+          "raw_role": "Employee suspended",
+          "role_description": "Employee suspended"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E7",
+          "raw_role": "Signer",
+          "role_description": "Signer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E8",
+          "raw_role": "Signer",
+          "role_description": "Signer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E19",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E3",
+          "raw_role": "Company named on the letter",
+          "role_description": "Company named on the letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that the suspension violated Article 12(1), and leave to proceed was given.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "his suspension from service was in violation of his fundamental right under Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E7",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E8",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E14",
+          "raw_role": "Counsel",
+          "role_description": "Counsel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F7",
+      "fact_type": "CONTENTION",
+      "description": "The respondents objected that Robinson, a private company, employed and suspended the petitioner, so it was not executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "this decision cannot be termed as ‘executive or administrative action ’"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_EXECUTIVE_ACTION",
+        "description": "Not executive action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E4",
+          "raw_role": "Private company",
+          "role_description": "Private company"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F8",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner was always an employee of the second respondent, not of Robinson.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the Petitioner was throughout an employee of the 2 nd Respondent, and not of Robinson"
+      },
+      "predicate": {
+        "raw_predicate": "EMPLOYED_BY_SECOND_RESPONDENT",
+        "description": "Employed by second respondent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E4",
+          "raw_role": "Not the employer",
+          "role_description": "Not the employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F9",
+      "fact_type": "DECISION",
+      "description": "The Court held that its officers signed the letter, so the suspension is in law the act of the second respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "The suspension was in law the act of the 2nd Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPENSION_BY_SECOND_RESPONDENT",
+        "description": "Suspension by second respondent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E3",
+          "raw_role": "Body responsible",
+          "role_description": "Body responsible"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E7",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E8",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E19",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F10",
+      "fact_type": "DECISION",
+      "description": "A company is a State agency if the State finally owns and controls it, however long the chain of companies is.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "if ultimately it is the State which has effective ownership and control, all those entities - every link in that chain - are State agencies"
+      },
+      "predicate": {
+        "raw_predicate": "CHAIN_OF_STATE_CONTROL",
+        "description": "Chain of state control"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E9",
+          "raw_role": "Final owner",
+          "role_description": "Final owner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F11",
+      "fact_type": "DECISION",
+      "description": "The Court held that the second respondent is a State agency, even if its work is only commercial.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "I hold that the 2nd Respondent is a State agency"
+      },
+      "predicate": {
+        "raw_predicate": "SECOND_RESPONDENT_IS_STATE_AGENCY",
+        "description": "Second respondent is state agency"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E3",
+          "raw_role": "State agency",
+          "role_description": "State agency"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E9",
+          "raw_role": "Owner",
+          "role_description": "Owner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F12",
+      "fact_type": "DECISION",
+      "description": "Article 55(5) shows that appointment, transfer, dismissal and discipline of public officers are executive or administrative action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "Article 55(5) confirms that the Constitution so intended"
+      },
+      "predicate": {
+        "raw_predicate": "CONSTITUTION_COVERS_STAFF_DECISIONS",
+        "description": "Constitution covers staff decisions"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E23",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E22",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F13",
+      "fact_type": "DECISION",
+      "description": "The Court held that such decisions on employees of State agencies are also executive or administrative action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "disciplinary control of employees of the State and State agencies constitute “executive or administrative action” within the meaning of Article 126"
+      },
+      "predicate": {
+        "raw_predicate": "STAFF_DECISIONS_OF_STATE_AGENCIES",
+        "description": "Staff decisions of state agencies"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E9",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E22",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F14",
+      "fact_type": "DECISION",
+      "description": "The Court held that Robinson managed the hotel only as the agent of the second respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "Robinson was no more than the 2nd Respondent's agent"
+      },
+      "predicate": {
+        "raw_predicate": "ROBINSON_IS_ONLY_AGENT",
+        "description": "Robinson is only agent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E4",
+          "raw_role": "Agent",
+          "role_description": "Agent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E3",
+          "raw_role": "Principal",
+          "role_description": "Principal"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E18",
+          "raw_role": "Agreement",
+          "role_description": "Agreement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that, even if Robinson had suspended the petitioner, it would be the act of the second respondent, as the State cannot escape duties by using agents.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "such suspension would be the act of the 2 nd Respondent, and therefore “executive or administrative” action"
+      },
+      "predicate": {
+        "raw_predicate": "AGENTS_ACT_IS_STATE_ACT",
+        "description": "Agents act is state act"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E4",
+          "raw_role": "Agent",
+          "role_description": "Agent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E3",
+          "raw_role": "Principal",
+          "role_description": "Principal"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E9",
+          "raw_role": "Body that is liable for agents",
+          "role_description": "Body that is liable for agents"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F16",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Samson case is different, as the Court there did not consider if Emirates was only an agent of the airline.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "the Court did not have the occasion to consider whether Emirates was merely the agent of the Company"
+      },
+      "predicate": {
+        "raw_predicate": "AIRLINE_CASE_IS_DIFFERENT",
+        "description": "Airline case is different"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E13",
+          "raw_role": "Judge who sat in both cases",
+          "role_description": "Judge who sat in both cases"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E24",
+          "raw_role": "Manager in that case",
+          "role_description": "Manager in that case"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E25",
+          "raw_role": "Company in that case",
+          "role_description": "Company in that case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F17",
+      "fact_type": "DECISION",
+      "description": "The Court rejected the preliminary objection, with costs of Rs. 5,000 to be paid by the second respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "I therefore overrule the preliminary objection, with costs in a sum of Rs 5,000"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTION_REJECTED",
+        "description": "Objection rejected"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E3",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-026_F18",
+      "fact_type": "DECISION",
+      "description": "The case will continue with a hearing on the main question.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "The matter will be resumed, for hearing on the merits"
+      },
+      "predicate": {
+        "raw_predicate": "HEARING_TO_CONTINUE",
+        "description": "Hearing to continue"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-026_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-026_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F1",
+      "target_fact_id": "SLLR-2001-V1-026_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "COMPANY_THEN_SUSPENSION",
+      "description": "The petitioner later joined the company that was created.",
+      "evidence_text": "in January 1996 he joined the 2nd Respondent Company"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F5",
+      "target_fact_id": "SLLR-2001-V1-026_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SUSPENSION_TO_CASE",
+      "description": "The petitioner challenged the suspension.",
+      "evidence_text": "The Petitioner alleges that his suspension from service"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F6",
+      "target_fact_id": "SLLR-2001-V1-026_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LEAVE_THEN_OBJECTION",
+      "description": "The objection was raised at the start of the hearing.",
+      "evidence_text": "At the commencement of the hearing a preliminary objection was taken"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F7",
+      "target_fact_id": "SLLR-2001-V1-026_F8",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EMPLOYER_CLAIM_REJECTED",
+      "description": "Nothing shows that Robinson was the employer.",
+      "evidence_text": "there is not a scrap of evidence which suggests that the Petitioner was in fact engaged as a Robinson employee"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F8",
+      "target_fact_id": "SLLR-2001-V1-026_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EMPLOYER_TO_RESPONSIBILITY",
+      "description": "The employer's officers made the decision.",
+      "evidence_text": "They signed the letter of suspension as Chief Accountant and General Manager of the 2nd Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F2",
+      "target_fact_id": "SLLR-2001-V1-026_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SHARES_TO_STATE_AGENCY",
+      "description": "The State has most of the shares and of the Board.",
+      "evidence_text": "was owned, as to 80%, by the State through the ICSL and its successor SLIC"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F3",
+      "target_fact_id": "SLLR-2001-V1-026_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATE_OWNERSHIP_TO_STATE_AGENCY",
+      "description": "The State controls the main shareholder.",
+      "evidence_text": "it was likewise controlled by the State"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F10",
+      "target_fact_id": "SLLR-2001-V1-026_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CHAIN_RULE_APPLIED",
+      "description": "The second respondent is one link in the chain.",
+      "evidence_text": "The chain of ownership and control may extend indefinitely"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F12",
+      "target_fact_id": "SLLR-2001-V1-026_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PUBLIC_OFFICERS_TO_AGENCY_STAFF",
+      "description": "The same must be true for State agencies.",
+      "evidence_text": "that would be to cheat such employees of their fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F4",
+      "target_fact_id": "SLLR-2001-V1-026_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AGREEMENT_TO_AGENT",
+      "description": "The agreement gave power to act for the company.",
+      "evidence_text": "was to confer authority on Robinson to manage the Hotel, on behalf of the 2nd Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F14",
+      "target_fact_id": "SLLR-2001-V1-026_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AGENT_RULE_APPLIED",
+      "description": "An agent's act is the act of the principal.",
+      "evidence_text": "the principles of the Law of Agency (cited above) would apply"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F7",
+      "target_fact_id": "SLLR-2001-V1-026_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PRIVATE_COMPANY_ARGUMENT_REJECTED",
+      "description": "Indirect action has the same effect.",
+      "evidence_text": "could not be evaded by resorting to indirect action"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F7",
+      "target_fact_id": "SLLR-2001-V1-026_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "AIRLINE_CASE_NOT_ACCEPTED",
+      "description": "The respondents relied on that case.",
+      "evidence_text": "that decision is in any event distinguishable"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F9",
+      "target_fact_id": "SLLR-2001-V1-026_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "COMPANY_ACT_TO_ORDER",
+      "description": "This is one reason for the order.",
+      "evidence_text": "their act was in law the act of the 2nd Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F11",
+      "target_fact_id": "SLLR-2001-V1-026_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "STATE_AGENCY_TO_ORDER",
+      "description": "This is one reason for the order.",
+      "evidence_text": "I hold that the 2nd Respondent is a State agency; that the exercise"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F13",
+      "target_fact_id": "SLLR-2001-V1-026_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "STAFF_RULE_TO_ORDER",
+      "description": "This is one reason for the order.",
+      "evidence_text": "the power of appointment, transfer, dismissal and disciplinary control of its employees involved"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F15",
+      "target_fact_id": "SLLR-2001-V1-026_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "AGENT_ACT_TO_ORDER",
+      "description": "This is one reason for the order.",
+      "evidence_text": "even on the assumption that suspension was by Robinson"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F16",
+      "target_fact_id": "SLLR-2001-V1-026_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DIFFERENT_CASE_TO_ORDER",
+      "description": "The Samson case does not stop this order.",
+      "evidence_text": "that aspect of the matter had not been brought to their attention"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-026_F17",
+      "target_fact_id": "SLLR-2001-V1-026_F18",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OBJECTION_OVER_THEN_HEARING",
+      "description": "The case goes on without the objection.",
+      "evidence_text": "on a date next term to be fixed by the Registrar"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-2001-V1-008",
+      "cited_case_title": "Samson v. Sri Lankan Airlines Ltd. SC 791/98 and SC 798/98 SCM 11.01.2001",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "that decision is in any event distinguishable"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Hewamallikage v. People's Bank S.C. 291/93 SCM 14.10.1994",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "making an appointment is an act which is intrinsically administrative in nature"
+    },
+    {
+      "cited_case_id": "NLR-77-73",
+      "cited_case_title": "Carson Cumberbatch & Co. v. Nandasena (1973) 77 NLR 73",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the contractual relationship of employer and employee was only between the 2 nd Respondent and the Petitioner"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-015",
+      "cited_case_title": "Rajaratne v. Air Lanka (1987) 2 SRI LR 128",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "to be a State agency or instrumentality. It was not suggested that that decision was wrong"
+    }
+  ]
+}

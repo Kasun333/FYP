@@ -1,0 +1,1074 @@
+{
+  "case_id": "SLLR-1998-V2-008",
+  "case_title": "ABEYNAYAKE v. LT. GEN. ROHAN DALUWATTE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1998-02-12",
+    "case_number": "SC APPLICATION NO. 412/97"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1998-V2-008_E1",
+      "name": "Abeynayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a retired Army officer called back to active service."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E2",
+      "name": "Rohan Daluwatte",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, the Commander of the Army."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E3",
+      "name": "Sri Lanka Army",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The army in which the petitioner served."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E4",
+      "name": "Dr. D. P. Atukorale",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Senior Consultant Cardiologist, General Hospital, Colombo."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E5",
+      "name": "Cardiologist of the Apollo Hospital",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A heart doctor in Madras who advised on the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E6",
+      "name": "Director, Army Medical Services",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who sent the petitioner to the heart doctor and agreed with the advice."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E8",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E9",
+      "name": "Anandacoomaraswamy, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E10",
+      "name": "Gunawardana, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E11",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Mohan Peiris, who appeared with three other advocates."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E12",
+      "name": "Sri Lanka Army Regular Reserve",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The reserve force to which the petitioner belonged."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E13",
+      "name": "Section 36(c) of Army Order No. 55",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule with three levels of fitness: FE (any duty, anywhere), LD (light duties) and SD (sedentary duties, anywhere in Sri Lanka)."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E14",
+      "name": "Section 74 of Army Order No. 55",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on a medical board before an officer is discharged for illness."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E15",
+      "name": "Regulation 13 of the Reserve Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that an officer called to active service must be physically fit."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E16",
+      "name": "Regulation 15 of the Reserve Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on removing an officer from the General Reserve."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E17",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E18",
+      "name": "Colombo",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The only place with the heart care the petitioner needed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E19",
+      "name": "Vavuniya",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place of the last transfer order."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-008_E20",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1998-V2-008_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner joined the Army in 1960, retired in 1981 and was called back to active service in 1985; the work was accepted as satisfactory.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The respondents accept that his work was quite satisfactory"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ARMY_SERVICE",
+        "description": "Petitioner army service"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E12",
+          "raw_role": "Force",
+          "role_description": "Force"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner fell ill with heart disease in 1990 and had heart surgery in Madras in 1994.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "in March, 1994, he underwent heart surgery at the Apollo Hospital in Madras"
+      },
+      "predicate": {
+        "raw_predicate": "HEART_DISEASE",
+        "description": "Heart disease"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E4",
+          "raw_role": "Doctor",
+          "role_description": "Doctor"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F3",
+      "fact_type": "STATE",
+      "description": "The petitioner's fitness level was cut to SD because of illness, then raised to FE again in February 1994, and was never formally changed after that.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Despite deterioration in his condition he was again categorized as FE in February, 1994"
+      },
+      "predicate": {
+        "raw_predicate": "LAST_CATEGORY_FE",
+        "description": "Last category fe"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Officer assessed",
+          "role_description": "Officer assessed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E13",
+          "raw_role": "Fitness levels",
+          "role_description": "Fitness levels"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F4",
+      "fact_type": "ACTION",
+      "description": "The heart doctors advised that the petitioner should serve only in Colombo, because emergency care was available only there.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he should not be transferred to any station outside Colombo where adequate cardiac care is not available"
+      },
+      "predicate": {
+        "raw_predicate": "DOCTORS_ADVISED_COLOMBO_ONLY",
+        "description": "Doctors advised colombo only"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E5",
+          "raw_role": "Doctor who advised",
+          "role_description": "Doctor who advised"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E4",
+          "raw_role": "Doctor who advised",
+          "role_description": "Doctor who advised"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E18",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F5",
+      "fact_type": "ACTION",
+      "description": "Transfers to Ampara in 1994 and to Welikanda in 1996 were cancelled because of this medical advice.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "A subsequent transfer to Welikanda in December, 1996, was similarly cancelled"
+      },
+      "predicate": {
+        "raw_predicate": "TWO_TRANSFERS_CANCELLED",
+        "description": "Two transfers cancelled"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E6",
+          "raw_role": "Officer who recommended this",
+          "role_description": "Officer who recommended this"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E3",
+          "raw_role": "Army",
+          "role_description": "Army"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F6",
+      "fact_type": "DECISION",
+      "description": "In April 1997 the petitioner was ordered to Vavuniya.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The next day the petitioner received a third transfer order posting him to Vavuniya"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFER_TO_VAVUNIYA",
+        "description": "Transfer to vavuniya"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Officer transferred",
+          "role_description": "Officer transferred"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E19",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F7",
+      "fact_type": "ACTION",
+      "description": "On 2 May 1997 the petitioner asked the Commander to cancel the transfer, because service away from Colombo would risk life.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "it would be a risk to his life if he had to serve away from Colombo"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_FOR_CANCELLATION",
+        "description": "Asked for cancellation"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Officer who asked",
+          "role_description": "Officer who asked"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E2",
+          "raw_role": "Person asked",
+          "role_description": "Person asked"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E18",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F8",
+      "fact_type": "DECISION",
+      "description": "On 7 May 1997 the Commander released the petitioner from active service from 31 May 1997 and placed the petitioner on the Reserve.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "be released from active service with effect from 31 May, 1997 and placed on the Regular (General) Reserve"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASED_FROM_ACTIVE_SERVICE",
+        "description": "Released from active service"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E2",
+          "raw_role": "Person who decided",
+          "role_description": "Person who decided"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Officer released",
+          "role_description": "Officer released"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E12",
+          "raw_role": "Force",
+          "role_description": "Force"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner claimed that ending the active service violated Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner alleges that his fundamental right under Article 12 (1) has been infringed by the 1st respondent"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F10",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that a medical board under section 74 was needed first, that the petitioner was still in level FE, and that the decision was arbitrary.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the findings of a medical board, set up under and in terms of section 74 of the Army Order No. 55, should have been obtained"
+      },
+      "predicate": {
+        "raw_predicate": "MEDICAL_BOARD_NEEDED",
+        "description": "Medical board needed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E14",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F11",
+      "fact_type": "CONTENTION",
+      "description": "The Commander argued that the petitioner said that service outside Colombo was not possible, and so was not fit for active service.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "was satisfied that he was not physically fit for the duties of an Army officer on active service"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_FIT_FOR_ACTIVE_SERVICE",
+        "description": "Not fit for active service"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E2",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Officer concerned",
+          "role_description": "Officer concerned"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E15",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E16",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F12",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner named twelve officers who were said to be in the same position but were kept in Colombo.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "had been continued in service in Colombo"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_KEPT_IN_COLOMBO",
+        "description": "Others kept in colombo"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E18",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F13",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that investigations into Army officers had angered several senior officers.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "incurred the displeasure of several senior army officers as a result of"
+      },
+      "predicate": {
+        "raw_predicate": "SENIOR_OFFICERS_DISPLEASED",
+        "description": "Senior officers displeased"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F14",
+      "fact_type": "STATE",
+      "description": "The Court ignored the claim about senior officers, as it was vague and made late.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "could not reasonably have been expected to answer such vague allegations, which I therefore disregard"
+      },
+      "predicate": {
+        "raw_predicate": "VAGUE_CLAIM_IGNORED",
+        "description": "Vague claim ignored"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Person who made the claim",
+          "role_description": "Person who made the claim"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E2",
+          "raw_role": "Person who could not answer",
+          "role_description": "Person who could not answer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F15",
+      "fact_type": "STATE",
+      "description": "The Court held that unequal treatment compared with the twelve officers was not proved.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the material available does not support that plea of unequal treatment"
+      },
+      "predicate": {
+        "raw_predicate": "UNEQUAL_TREATMENT_NOT_PROVED",
+        "description": "Unequal treatment not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Person whose claim failed",
+          "role_description": "Person whose claim failed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F16",
+      "fact_type": "STATE",
+      "description": "The Court held that an officer who can serve only in one part of Sri Lanka does not reach even level SD, so the petitioner was below the fitness needed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the petitioner did not have the level of fitness required by section 36 (c) and that this was never disputed"
+      },
+      "predicate": {
+        "raw_predicate": "BELOW_LOWEST_FITNESS_LEVEL",
+        "description": "Below lowest fitness level"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E13",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E18",
+          "raw_role": "Only possible place",
+          "role_description": "Only possible place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F17",
+      "fact_type": "DECISION",
+      "description": "The Court held that not calling a medical board was at most a small fault, as the condition was not disputed and a board could not have decided otherwise.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "not convening a medical board was at most an irregularity"
+      },
+      "predicate": {
+        "raw_predicate": "NO_BOARD_WAS_ONLY_IRREGULAR",
+        "description": "No board was only irregular"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E14",
+          "raw_role": "Rule not followed",
+          "role_description": "Rule not followed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F18",
+      "fact_type": "DECISION",
+      "description": "Regulation 13 also gives the Commander a power to check fitness later and to release an officer who is no longer fit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "conferring an implied power on the Commander to determine an officer's fitness at any time after the initial call to active service"
+      },
+      "predicate": {
+        "raw_predicate": "COMMANDER_HAS_IMPLIED_POWER",
+        "description": "Commander has implied power"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E2",
+          "raw_role": "Person with the power",
+          "role_description": "Person with the power"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E15",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F19",
+      "fact_type": "DECISION",
+      "description": "The Court held that the decision to release the petitioner did not violate Article 12.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "failed to establish that the decision to remove him from active service was contrary to Article 12"
+      },
+      "predicate": {
+        "raw_predicate": "DECISION_ITSELF_VALID",
+        "description": "Decision itself valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Person whose claim failed",
+          "role_description": "Person whose claim failed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E2",
+          "raw_role": "Person whose decision stands",
+          "role_description": "Person whose decision stands"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F20",
+      "fact_type": "DECISION",
+      "description": "Reasonable notice of termination is a protection implied in Article 12(1), and must be read into Regulation 13 unless there is a strong reason or a clear rule against it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "Reasonable notice of termination is one of the legal protections implied in Article 12 (1)"
+      },
+      "predicate": {
+        "raw_predicate": "REASONABLE_NOTICE_REQUIRED",
+        "description": "Reasonable notice required"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E17",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E15",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F21",
+      "fact_type": "DECISION",
+      "description": "The Court held that the sudden release was arbitrary and unreasonable after such long and good service, and that at least three months' notice was due.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "his summary release from active service was arbitrary and unreasonable"
+      },
+      "predicate": {
+        "raw_predicate": "SUDDEN_RELEASE_ARBITRARY",
+        "description": "Sudden release arbitrary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E2",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-008_F22",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay three months' salary and Rs. 3,000 as costs, and dismissed the other claims.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "order the State to pay the petitioner three months' salary"
+      },
+      "predicate": {
+        "raw_predicate": "THREE_MONTHS_SALARY",
+        "description": "Three months salary"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-008_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E20",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-008_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F2",
+      "target_fact_id": "SLLR-1998-V2-008_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ILLNESS_TO_ADVICE",
+      "description": "The illness needed special care.",
+      "evidence_text": "he is a high risk candidate who may need emergency treatment"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F4",
+      "target_fact_id": "SLLR-1998-V2-008_F5",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "ADVICE_TO_CANCELLED_TRANSFERS",
+      "description": "The transfers were cancelled on this advice.",
+      "evidence_text": "The Director, AMS, recommended accordingly"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F5",
+      "target_fact_id": "SLLR-1998-V2-008_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CANCELLED_THEN_NEW_TRANSFER",
+      "description": "A third transfer came later.",
+      "evidence_text": "the petitioner received a third transfer order"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F6",
+      "target_fact_id": "SLLR-1998-V2-008_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TRANSFER_TO_REQUEST",
+      "description": "The petitioner asked for it to be cancelled.",
+      "evidence_text": "he therefore asked that the transfer be cancelled"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F7",
+      "target_fact_id": "SLLR-1998-V2-008_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_RELEASE",
+      "description": "The Commander answered with the release.",
+      "evidence_text": "The 1st respondent's reply of 7.5.97 is the decision now impugned"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F8",
+      "target_fact_id": "SLLR-1998-V2-008_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "RELEASE_TO_CASE",
+      "description": "The petitioner challenged the release.",
+      "evidence_text": "the termination of [his] services in the active service of the Sri Lanka Army Regular Reserve"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F13",
+      "target_fact_id": "SLLR-1998-V2-008_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DISPLEASURE_CLAIM_IGNORED",
+      "description": "No officer was named.",
+      "evidence_text": "he failed to identify the officers, to specify their misconduct, and to explain how such displeasure was manifested"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F12",
+      "target_fact_id": "SLLR-1998-V2-008_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "COMPARISON_REJECTED",
+      "description": "The officers were not in the same position.",
+      "evidence_text": "been recommended or confined to Colombo due to medical reasons"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F4",
+      "target_fact_id": "SLLR-1998-V2-008_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CERTIFICATES_SHOW_FITNESS_LEVEL",
+      "description": "The doctors' certificates show this.",
+      "evidence_text": "The irresistible conclusion from Dr. Atukorale's certificates is that the petitioner could only serve in one part of Sri Lanka"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F11",
+      "target_fact_id": "SLLR-1998-V2-008_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNFIT_ARGUMENT_ACCEPTED",
+      "description": "The Court agreed that the petitioner was not fit enough.",
+      "evidence_text": "the petitioner was fit to serve only in Colombo, and not in any other part of Sri Lanka"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F10",
+      "target_fact_id": "SLLR-1998-V2-008_F17",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "BOARD_ARGUMENT_REJECTED",
+      "description": "A board would have changed nothing.",
+      "evidence_text": "the medical board could not have formed any different opinion as to his standard of fitness"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F16",
+      "target_fact_id": "SLLR-1998-V2-008_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CLEAR_CONDITION_NO_BOARD",
+      "description": "There was no dispute on the condition.",
+      "evidence_text": "Where there was no dispute as to his condition"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F16",
+      "target_fact_id": "SLLR-1998-V2-008_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNFIT_TO_VALID_DECISION",
+      "description": "The release was for lack of fitness.",
+      "evidence_text": "to remove him from active service on that ground"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F18",
+      "target_fact_id": "SLLR-1998-V2-008_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POWER_TO_VALID_DECISION",
+      "description": "The Commander had the power.",
+      "evidence_text": "the 1st respondent had the power under Reserve Regulation 13"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F17",
+      "target_fact_id": "SLLR-1998-V2-008_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SMALL_FAULT_DOES_NOT_CHANGE_DECISION",
+      "description": "The missing board did not make the decision bad.",
+      "evidence_text": "not convening a medical board was at most an irregularity"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F20",
+      "target_fact_id": "SLLR-1998-V2-008_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOTICE_RULE_APPLIED",
+      "description": "Proper notice was not given.",
+      "evidence_text": "at least three months' notice should have been given"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F1",
+      "target_fact_id": "SLLR-1998-V2-008_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GOOD_SERVICE_TO_NOTICE",
+      "description": "The long service was considered.",
+      "evidence_text": "Having regard to the length and quality of the petitioner's service"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F21",
+      "target_fact_id": "SLLR-1998-V2-008_F22",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_NOTICE_TO_PAYMENT",
+      "description": "The salary stands in for the notice.",
+      "evidence_text": "therefore order the State to pay"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-008_F19",
+      "target_fact_id": "SLLR-1998-V2-008_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VALID_DECISION_TO_OTHER_CLAIMS_DISMISSED",
+      "description": "The other claims failed.",
+      "evidence_text": "dismiss his other claims"
+    }
+  ],
+  "citations": []
+}

@@ -1,0 +1,679 @@
+{
+  "case_id": "SLLR-1998-V3-053",
+  "case_title": "ALMEIDA v. CEYLON FISHERIES CORPORATION AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1998-06-08",
+    "case_number": "S.C. APPLICATION NO. 310/97 (FR)"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1998-V3-053_E1",
+      "name": "Almeida",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, Marketing Manager of the Corporation."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E2",
+      "name": "Ceylon Fisheries Corporation",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent, the petitioner's employer."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E3",
+      "name": "Board of Directors of the Corporation",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The board that decides on extensions of service."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who sent the letter of refusal of February 1997."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E5",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who sent the notices about retirement."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E6",
+      "name": "Other employees named by the petitioner",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Persons said to have been given extensions, among them Titus, Weeraratne, Nandasiri Gunaratne and Podi Appuhamy."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E7",
+      "name": "Magistrate's Court of Anuradhapura",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court with a pending forgery case against the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E9",
+      "name": "Gunasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E10",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E11",
+      "name": "Anandacoomaraswamy, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E12",
+      "name": "Upul Jayasuriya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E13",
+      "name": "Shavindra Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Senior State Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E14",
+      "name": "Board decision of 2 September 1996",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The decision that only employees with a good record who cannot be spared get extensions (4R1)."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E15",
+      "name": "Internal circular No. 97-01",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The circular setting optional retirement at 55 and compulsory retirement at 60 (P9)."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E16",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-053_E17",
+      "name": "Article 12(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule against discrimination."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1998-V3-053_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner worked for the Corporation from 1965, became Marketing Manager in 1986 and was promoted to a special grade in January 1996.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "had been promoted to a special grade executive post with effect from 1.1.1996"
+      },
+      "predicate": {
+        "raw_predicate": "LONG_SERVICE",
+        "description": "Long service"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-053_F2",
+      "fact_type": "ACTION",
+      "description": "On 2 June 1996 the petitioner asked for an extension of one year from 1 January 1997, the day of reaching the age of 55.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "requested that he be granted an extension of service for one year from 1.1.97"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_REQUEST",
+        "description": "First request"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E1",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-053_F3",
+      "fact_type": "DECISION",
+      "description": "In November 1996 the petitioner was told that the request was refused under a policy decision of the Board.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "was rejected consequent upon a policy decision taken by the Board of Directors"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_REFUSAL",
+        "description": "First refusal"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E3",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E5",
+          "raw_role": "Sender of the letter",
+          "role_description": "Sender of the letter"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-053_F4",
+      "fact_type": "ACTION",
+      "description": "A circular of 15 January 1997 changed the policy: retirement is optional at 55 and compulsory at 60.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "60 years for compulsory retirement"
+      },
+      "predicate": {
+        "raw_predicate": "POLICY_CHANGED",
+        "description": "Policy changed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E3",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E15",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-053_F5",
+      "fact_type": "DECISION",
+      "description": "The petitioner asked again on 16 January 1997 and was refused by a letter of 24 February 1997.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "his request for an extension of service was rejected by the 2nd respondent by letter dated 24.2.97"
+      },
+      "predicate": {
+        "raw_predicate": "SECOND_REFUSAL",
+        "description": "Second refusal"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E4",
+          "raw_role": "Sender of the letter",
+          "role_description": "Sender of the letter"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E3",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E15",
+          "raw_role": "Circular relied on",
+          "role_description": "Circular relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-053_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner claimed that the refusal violated Articles 12(1) and 12(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "complains of the violation of his fundamental rights guaranteed under Articles 12 (1) and 12 (2) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-053_F7",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that after over 30 good years, a cleared inquiry and a promotion in spite of the court case, the petitioner could expect an extension.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "had a reasonable expectation of securing an extension of service after reaching the age of 55"
+      },
+      "predicate": {
+        "raw_predicate": "GOOD_RECORD_GIVES_EXPECTATION",
+        "description": "Good record gives expectation"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E7",
+          "raw_role": "Court with the case",
+          "role_description": "Court with the case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-053_F8",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner named other employees who were said to have been given extensions.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner has referred to several persons whose services have been extended"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_GOT_EXTENSIONS",
+        "description": "Others got extensions"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E6",
+          "raw_role": "Employees compared",
+          "role_description": "Employees compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-053_F9",
+      "fact_type": "CONTENTION",
+      "description": "Senior State Counsel argued that the Board refused because a forgery case was pending and the petitioner's service was not indispensable.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "a criminal prosecution relating to forgery was pending in the Magistrate's Court and that his services were not indispensable"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSED_FOR_GOOD_REASONS",
+        "description": "Refused for good reasons"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E3",
+          "raw_role": "Body defended",
+          "role_description": "Body defended"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E7",
+          "raw_role": "Court with the case",
+          "role_description": "Court with the case"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E14",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-053_F10",
+      "fact_type": "CONTENTION",
+      "description": "The respondents said that two of the named employees got extensions before the Board decision, two got none, and the others were indispensable.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "had been granted extensions of service prior to the Board decision '4R1'"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_WERE_DIFFERENT",
+        "description": "Others were different"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E6",
+          "raw_role": "Employees compared",
+          "role_description": "Employees compared"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E14",
+          "raw_role": "Board decision",
+          "role_description": "Board decision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-053_F11",
+      "fact_type": "DECISION",
+      "description": "After the optional age of retirement the Board may give or refuse an extension, following the principles in its decision of September 1996.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "there is a discretion vested in the Board of the 1st respondent Corporation to grant or to refuse an extension of service"
+      },
+      "predicate": {
+        "raw_predicate": "BOARD_HAS_DISCRETION",
+        "description": "Board has discretion"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E3",
+          "raw_role": "Body with the discretion",
+          "role_description": "Body with the discretion"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E14",
+          "raw_role": "Principles to follow",
+          "role_description": "Principles to follow"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-053_F12",
+      "fact_type": "DECISION",
+      "description": "The Court held that the refusal was not arbitrary, as the Board considered the pending case and found that the petitioner's service was not indispensable.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The said decision, in my view, cannot be said to be arbitrary or capricious"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSAL_NOT_ARBITRARY",
+        "description": "Refusal not arbitrary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E3",
+          "raw_role": "Body whose decision stands",
+          "role_description": "Body whose decision stands"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-053_F13",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner's application is dismissed without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-053_E1",
+          "raw_role": "Unsuccessful petitioner",
+          "role_description": "Unsuccessful petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1998-V3-053_F1",
+      "target_fact_id": "SLLR-1998-V3-053_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SERVICE_THEN_REQUEST",
+      "description": "The request came near the age of 55.",
+      "evidence_text": "Since the petitioner would have reached 55 years of age on 1.1.97"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-053_F2",
+      "target_fact_id": "SLLR-1998-V3-053_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_REFUSAL",
+      "description": "The first request was refused.",
+      "evidence_text": "by 'P7' dated 14.11.96"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-053_F3",
+      "target_fact_id": "SLLR-1998-V3-053_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REFUSAL_THEN_NEW_POLICY",
+      "description": "The policy changed later.",
+      "evidence_text": "was amended to fall in line with a Secretarial Division Circular"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-053_F4",
+      "target_fact_id": "SLLR-1998-V3-053_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NEW_POLICY_TO_SECOND_REQUEST",
+      "description": "The new circular allowed a second request.",
+      "evidence_text": "could make an application for an extension of service for the consideration by the Board"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-053_F5",
+      "target_fact_id": "SLLR-1998-V3-053_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SECOND_REFUSAL_TO_CASE",
+      "description": "The petitioner went to the Court.",
+      "evidence_text": "the Corporation's refusal to grant him an extension of service for one year"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-053_F8",
+      "target_fact_id": "SLLR-1998-V3-053_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "COMPARISON_DENIED",
+      "description": "The respondents denied this comparison.",
+      "evidence_text": "had not been granted extensions as averred by the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-053_F11",
+      "target_fact_id": "SLLR-1998-V3-053_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCRETION_PROPERLY_USED",
+      "description": "The Board stayed within its principles.",
+      "evidence_text": "The discretion is to be exercised within the framework of the principles laid down in the Board decision marked '4R1'"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-053_F9",
+      "target_fact_id": "SLLR-1998-V3-053_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASONS_ACCEPTED",
+      "description": "The Court accepted these reasons.",
+      "evidence_text": "the Board having had regard to the fact that there was a criminal prosecution pending against the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-053_F7",
+      "target_fact_id": "SLLR-1998-V3-053_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EXPECTATION_ARGUMENT_REJECTED",
+      "description": "The Court did not find the refusal arbitrary.",
+      "evidence_text": "cannot be said to be arbitrary or capricious"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-053_F12",
+      "target_fact_id": "SLLR-1998-V3-053_F13",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "FAIR_REFUSAL_TO_DISMISSAL",
+      "description": "The claim failed.",
+      "evidence_text": "Accordingly, the petitioner's application is dismissed"
+    }
+  ],
+  "citations": []
+}

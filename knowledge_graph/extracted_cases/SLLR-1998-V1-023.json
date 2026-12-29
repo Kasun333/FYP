@@ -1,0 +1,549 @@
+{
+  "case_id": "SLLR-1998-V1-023",
+  "case_title": "CYRIL FERNANDO v. RATNASIRI WICKRAMANAYAKE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1997-12-17",
+    "case_number": "S.C. (F.R.) APPLICATION NO. 324/96"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1998-V1-023_E1",
+      "name": "Cyril Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a retired deputy director of a State corporation."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-023_E2",
+      "name": "Ratnasiri Wickramanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-023_E3",
+      "name": "Third respondent corporation",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The petitioner's employer, a statutory body."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-023_E4",
+      "name": "First to fourth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The persons and bodies that refused the transfer of the vehicle."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-023_E5",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-023_E6",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-023_E7",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-023_E8",
+      "name": "Gunawardana, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-023_E9",
+      "name": "Official vehicle of the petitioner",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The vehicle that the petitioner wanted to own."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-023_E10",
+      "name": "Public Administration Circular No. 24/93",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "A circular on vehicles for officers; part three is on the transfer of government vehicles at retirement."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-023_E11",
+      "name": "Establishments Code",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The code that defines a public officer."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-023_E12",
+      "name": "State Agricultural Corporations Act, No. 11 of 1972",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law under which the corporation was set up."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-023_E13",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1998-V1-023_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner worked for a statutory corporation for 19 and a half years and retired in August 1995 as a deputy director.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner was employed by the 3rd respondent corporation, which is a statutory body"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_WORKED_FOR_CORPORATION",
+        "description": "Petitioner worked for corporation"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-023_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E12",
+          "raw_role": "Law that set up the employer",
+          "role_description": "Law that set up the employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-023_F2",
+      "fact_type": "DECISION",
+      "description": "The respondents refused to give the petitioner ownership of the official vehicle at retirement.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "by their refusal, on the eve of his retirement, to transfer the ownership of the vehicle assigned to him for his official use"
+      },
+      "predicate": {
+        "raw_predicate": "VEHICLE_TRANSFER_REFUSED",
+        "description": "Vehicle transfer refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-023_E4",
+          "raw_role": "Persons who refused",
+          "role_description": "Persons who refused"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E1",
+          "raw_role": "Person refused",
+          "role_description": "Person refused"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E9",
+          "raw_role": "Vehicle",
+          "role_description": "Vehicle"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-023_F3",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that this refusal violated Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner complains that his fundamental right guaranteed under Article 12 (1) was violated"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-023_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E4",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E13",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-023_F4",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that \"senior public officer\" in part three has the meaning given in Annexure I, which includes senior officers of corporations.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "was a \"senior public officer\" within the meaning of part three of the Circular"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_IS_SENIOR_PUBLIC_OFFICER",
+        "description": "Petitioner is senior public officer"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-023_E1",
+          "raw_role": "Person making the argument",
+          "role_description": "Person making the argument"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E10",
+          "raw_role": "Circular interpreted",
+          "role_description": "Circular interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-023_F5",
+      "fact_type": "CONTENTION",
+      "description": "The respondents did not agree with this reading of the circular.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The respondents do not agree with that interpretation"
+      },
+      "predicate": {
+        "raw_predicate": "MEANING_DISPUTED",
+        "description": "Meaning disputed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-023_E4",
+          "raw_role": "Persons making the argument",
+          "role_description": "Persons making the argument"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E10",
+          "raw_role": "Circular interpreted",
+          "role_description": "Circular interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-023_F6",
+      "fact_type": "DECISION",
+      "description": "Part three covers only government vehicles, not those of corporations, boards or local authorities.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "not applicable to the transfer of ownership of vehicles belonging to corporations, statutory boards, local authorities, etc."
+      },
+      "predicate": {
+        "raw_predicate": "PART_THREE_ONLY_GOVERNMENT_VEHICLES",
+        "description": "Part three only government vehicles"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-023_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E10",
+          "raw_role": "Circular interpreted",
+          "role_description": "Circular interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-023_F7",
+      "fact_type": "DECISION",
+      "description": "The categories for part one do not explain part three, because part three describes its own officers and names no annexure.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "I find no justification to refer to categories of officers eligible under part one"
+      },
+      "predicate": {
+        "raw_predicate": "ANNEXURE_NOT_USED_FOR_PART_THREE",
+        "description": "Annexure not used for part three"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-023_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E10",
+          "raw_role": "Circular interpreted",
+          "role_description": "Circular interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-023_F8",
+      "fact_type": "DECISION",
+      "description": "A public officer is a person who holds paid office under the Republic, not an employee of a corporation, as the Establishments Code and the Sinhala text show.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "denotes a government servant or an officer who holds paid office under the Republic as opposed to a corporation employee"
+      },
+      "predicate": {
+        "raw_predicate": "PUBLIC_OFFICER_IS_GOVERNMENT_SERVANT",
+        "description": "Public officer is government servant"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-023_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E11",
+          "raw_role": "Definition relied on",
+          "role_description": "Definition relied on"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E10",
+          "raw_role": "Circular interpreted",
+          "role_description": "Circular interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-023_F9",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner was not eligible to get the corporation's vehicle.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner was ineligible, on the eve of his retirement, to have obtained the transfer of ownership of the vehicle"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_NOT_ELIGIBLE",
+        "description": "Petitioner not eligible"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-023_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E1",
+          "raw_role": "Person not eligible",
+          "role_description": "Person not eligible"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E3",
+          "raw_role": "Owner of the vehicle",
+          "role_description": "Owner of the vehicle"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E9",
+          "raw_role": "Vehicle",
+          "role_description": "Vehicle"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-023_F10",
+      "fact_type": "DECISION",
+      "description": "The Court found no violation and dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "I find no violation of his fundamental right by 1st to 4th respondents. The application is dismissed without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-023_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E7",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E1",
+          "raw_role": "Person who lost",
+          "role_description": "Person who lost"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E4",
+          "raw_role": "Respondents cleared",
+          "role_description": "Respondents cleared"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-023_E13",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1998-V1-023_F1",
+      "target_fact_id": "SLLR-1998-V1-023_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SERVICE_THEN_REFUSAL",
+      "description": "The refusal came at retirement.",
+      "evidence_text": "up to his retirement in August 1995"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-023_F2",
+      "target_fact_id": "SLLR-1998-V1-023_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_APPLICATION",
+      "description": "The petitioner challenged the refusal.",
+      "evidence_text": "The bone of contention between him on the one hand and the respondents on the other"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-023_F5",
+      "target_fact_id": "SLLR-1998-V1-023_F4",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "TWO_READINGS_OF_CIRCULAR",
+      "description": "The two sides read the circular differently.",
+      "evidence_text": "that has warranted a closer examination of the Circular by us"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-023_F4",
+      "target_fact_id": "SLLR-1998-V1-023_F7",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ANNEXURE_ARGUMENT_REJECTED",
+      "description": "The annexure belongs to another part.",
+      "evidence_text": "the specifications under that subtitle in part III do not refer to any category of persons"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-023_F4",
+      "target_fact_id": "SLLR-1998-V1-023_F8",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CORPORATION_OFFICER_REJECTED",
+      "description": "A corporation employee is not a public officer.",
+      "evidence_text": "must necessarily be a government servant and not, for instance, a corporation employee"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-023_F6",
+      "target_fact_id": "SLLR-1998-V1-023_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VEHICLE_NOT_COVERED",
+      "description": "The vehicle belongs to a corporation.",
+      "evidence_text": "belonging to the 3rd respondent Corporation"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-023_F7",
+      "target_fact_id": "SLLR-1998-V1-023_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CATEGORY_NOT_HELPFUL",
+      "description": "The petitioner cannot use that category.",
+      "evidence_text": "For the above reasons"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-023_F8",
+      "target_fact_id": "SLLR-1998-V1-023_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PETITIONER_NOT_PUBLIC_OFFICER",
+      "description": "The petitioner was not a public officer.",
+      "evidence_text": "The Sinhala version of the Circular puts the matter beyond any doubt"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-023_F9",
+      "target_fact_id": "SLLR-1998-V1-023_F10",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NOT_ELIGIBLE_TO_DISMISSAL",
+      "description": "Without a right to the vehicle there is no violation.",
+      "evidence_text": "I find no violation of his fundamental right"
+    }
+  ],
+  "citations": []
+}

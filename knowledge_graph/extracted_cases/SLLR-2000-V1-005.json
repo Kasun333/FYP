@@ -1,0 +1,925 @@
+{
+  "case_id": "SLLR-2000-V1-005",
+  "case_title": "UNION APPARELS PVT LTD. v. DIRECTOR GENERAL OF CUSTOMS AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1999-12-07",
+    "case_number": "SC APPEAL NO. 490/99"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2000-V1-005_E1",
+      "name": "Union Apparels (Pvt) Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The petitioner, a company under the Board of Investment."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E2",
+      "name": "Director-General of Customs",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E3",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The respondent who asked for the case to be dismissed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E4",
+      "name": "Board of Investment of Sri Lanka",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that handled customs clearance for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E5",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E6",
+      "name": "Shirani Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the main judgment."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E7",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed and added observations."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E8",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E9",
+      "name": "Romesh de Silva, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E10",
+      "name": "H. L. de Silva, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the second respondent."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E11",
+      "name": "Written submissions of the petitioner",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The written arguments filed on 19 August 1999."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E12",
+      "name": "Rule 34 of the Supreme Court Rules 1990",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on dismissing a case that is not carried on with due diligence."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E13",
+      "name": "Rule 45(7) of the Supreme Court Rules 1990",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that written submissions be filed one week before the hearing."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E14",
+      "name": "Rule 45(8) of the Supreme Court Rules 1990",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that applies Part II of the Rules to fundamental rights cases, with needed changes."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E15",
+      "name": "Rule 30 of the Supreme Court Rules 1990",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on written submissions in appeals."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E16",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-005_E17",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power over fundamental rights cases."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2000-V1-005_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that its customs clearance through the Board of Investment was stopped arbitrarily and without notice, and that it learned of this from a newspaper of 28 May 1999.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "this facility was withdrawn without prior notice"
+      },
+      "predicate": {
+        "raw_predicate": "CUSTOMS_FACILITY_WITHDRAWN",
+        "description": "Customs facility withdrawn"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E1",
+          "raw_role": "Company affected",
+          "role_description": "Company affected"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E4",
+          "raw_role": "Body that gave the facility",
+          "role_description": "Body that gave the facility"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F2",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 3 June 1999 the petitioner filed the application under Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the petition was filed on 03.06.1999"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F3",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 8 June 1999 leave to proceed was given, an interim order was continued and the hearing was fixed for 20 August 1999.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "leave to proceed was granted and the interim order was extended until the final hearing"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_AND_HEARING_DATE",
+        "description": "Leave and hearing date"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F4",
+      "fact_type": "EVENT",
+      "description": "The petitioner filed its written submissions only on 19 August 1999, one day before the hearing.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "The written submissions were filed by the petitioner on 19.08.1999"
+      },
+      "predicate": {
+        "raw_predicate": "SUBMISSIONS_FILED_LATE",
+        "description": "Submissions filed late"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E1",
+          "raw_role": "Party that filed",
+          "role_description": "Party that filed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E11",
+          "raw_role": "Submissions",
+          "role_description": "Submissions"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E13",
+          "raw_role": "Rule not followed",
+          "role_description": "Rule not followed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F5",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the second respondent argued that the case must be dismissed under Rule 34, as the filing time is a strict duty that lets the other side prepare.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the application of the petitioner must stand dismissed in terms of rule 34"
+      },
+      "predicate": {
+        "raw_predicate": "CASE_MUST_BE_DISMISSED",
+        "description": "Case must be dismissed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E3",
+          "raw_role": "Party represented",
+          "role_description": "Party represented"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E12",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E11",
+          "raw_role": "Submissions",
+          "role_description": "Submissions"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F6",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the second respondent argued that Rule 45(8) makes the whole of Part II, with Rule 34, apply to fundamental rights cases.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "Part II of the Rules would be applicable to applications made under Article 126 of the Constitution too"
+      },
+      "predicate": {
+        "raw_predicate": "PART_II_RULES_APPLY",
+        "description": "Part ii rules apply"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E14",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E12",
+          "raw_role": "Rule said to apply",
+          "role_description": "Rule said to apply"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E17",
+          "raw_role": "Kind of case",
+          "role_description": "Kind of case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F7",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that Rule 30, not Rule 34, deals with written submissions, so at most the party loses the right to be heard.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "at most that party would not be entitled to be heard"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_RULE_30_MATTERS",
+        "description": "Only rule 30 matters"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E1",
+          "raw_role": "Party represented",
+          "role_description": "Party represented"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E15",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E12",
+          "raw_role": "Rule said not to apply",
+          "role_description": "Rule said not to apply"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that Rule 34 speaks of leave to appeal, not leave to proceed, and so does not cover fundamental rights cases.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "Rule 34 has no application to fundamental rights applications"
+      },
+      "predicate": {
+        "raw_predicate": "RULE_34_NOT_FOR_RIGHTS_CASES",
+        "description": "Rule 34 not for rights cases"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E12",
+          "raw_role": "Rule discussed",
+          "role_description": "Rule discussed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E17",
+          "raw_role": "Kind of case",
+          "role_description": "Kind of case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F9",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that the petitioner was diligent, and that the Court has a free discretion under Rule 34.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "in any event the petitioner has not failed to show due diligence in terms of Rule 34"
+      },
+      "predicate": {
+        "raw_predicate": "NO_LACK_OF_DILIGENCE",
+        "description": "No lack of diligence"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E1",
+          "raw_role": "Party represented",
+          "role_description": "Party represented"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E12",
+          "raw_role": "Rule discussed",
+          "role_description": "Rule discussed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F10",
+      "fact_type": "DECISION",
+      "description": "Rule 45(8) applies the general rules of Part II to fundamental rights cases; to limit it to rules that name Article 126 would make it meaningless.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "The purpose of Rule 45(8) is to provide for the application"
+      },
+      "predicate": {
+        "raw_predicate": "PART_II_COVERS_RIGHTS_CASES",
+        "description": "Part ii covers rights cases"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E14",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E17",
+          "raw_role": "Kind of case",
+          "role_description": "Kind of case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F11",
+      "fact_type": "DECISION",
+      "description": "Rule 30 on appeals has a penalty for not filing written submissions, but Rule 45(7) on fundamental rights cases has none.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "there is no such provision made under Rule 45(7) with regard to the failure to file written submissions in applications under Article 126"
+      },
+      "predicate": {
+        "raw_predicate": "NO_PENALTY_IN_RULE_45_7",
+        "description": "No penalty in rule 45 7"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E13",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E15",
+          "raw_role": "Rule compared",
+          "role_description": "Rule compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F12",
+      "fact_type": "DECISION",
+      "description": "The Court agreed that the Rules must be followed, but that a breach does not lead to automatic dismissal; the Court decides after looking at the fault, the excuse and the purpose of the rule.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the law does not require or permit an automatic dismissal of the application or appeal of the party in default"
+      },
+      "predicate": {
+        "raw_predicate": "NO_AUTOMATIC_DISMISSAL",
+        "description": "No automatic dismissal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the second respondent knew the petitioner's position well before the hearing, from the papers and the counter affidavit of 30 July 1999, and that the judges had the submissions.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "there was sufficient material provided by the petitioner for the 2nd respondent to know the position of the petitioner well before the date of hearing"
+      },
+      "predicate": {
+        "raw_predicate": "PURPOSE_OF_RULE_MET",
+        "description": "Purpose of rule met"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E3",
+          "raw_role": "Party informed",
+          "role_description": "Party informed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E1",
+          "raw_role": "Party that filed",
+          "role_description": "Party that filed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E11",
+          "raw_role": "Submissions",
+          "role_description": "Submissions"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F14",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner had not failed to show due diligence.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "failed to show due diligence in taking all necessary steps for the purpose of prosecuting the appeal or application"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_WAS_DILIGENT",
+        "description": "Petitioner was diligent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E1",
+          "raw_role": "Party found diligent",
+          "role_description": "Party found diligent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E12",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F15",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Amerasinghe, J. held that rejection depends on whether the words of the rule give a discretion, and on the purpose of the rule and the facts.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the question whether an application should be rejected for the failure to comply with a rule of the Court depends on whether"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_COURT_MUST_LOOK_AT_RULE",
+        "description": "Separate court must look at rule"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F16",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Amerasinghe, J. held that the late filing alone does not prove a lack of diligence, as the petitioner had been attentive.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The journal entries show that the petitioner had not been negligent and had been assiduous and attentive"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_LATE_FILING_NOT_NEGLIGENCE",
+        "description": "Separate late filing not negligence"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E1",
+          "raw_role": "Party found diligent",
+          "role_description": "Party found diligent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E12",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E11",
+          "raw_role": "Submissions",
+          "role_description": "Submissions"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-005_F17",
+      "fact_type": "DECISION",
+      "description": "The Court overruled the preliminary objection and set the application down for hearing, without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "the preliminary objection must be overruled and the application set down for hearing"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTION_OVERRULED",
+        "description": "Objection overruled"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-005_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E7",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-005_E3",
+          "raw_role": "Party whose objection failed",
+          "role_description": "Party whose objection failed"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F1",
+      "target_fact_id": "SLLR-2000-V1-005_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "WITHDRAWAL_TO_CASE",
+      "description": "The petitioner went to the Court.",
+      "evidence_text": "its fundamental rights under Article 12(1) were violated by the respondents"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F2",
+      "target_fact_id": "SLLR-2000-V1-005_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FILING_THEN_LEAVE",
+      "description": "Leave came five days later.",
+      "evidence_text": "When the matter was supported on 08.06.1999"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F3",
+      "target_fact_id": "SLLR-2000-V1-005_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LEAVE_THEN_SUBMISSIONS",
+      "description": "The submissions came just before the hearing.",
+      "evidence_text": "It was fixed for argument on 20.08.1999"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F4",
+      "target_fact_id": "SLLR-2000-V1-005_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "LATE_FILING_TO_OBJECTION",
+      "description": "The late filing was the reason for the objection.",
+      "evidence_text": "though filed on 19.08.1999, were not filed in terms of the Rules"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F6",
+      "target_fact_id": "SLLR-2000-V1-005_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PART_II_ARGUMENT_ACCEPTED",
+      "description": "The Court agreed with this argument.",
+      "evidence_text": "it would render the whole of Rule 45(8) meaningless"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F8",
+      "target_fact_id": "SLLR-2000-V1-005_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LEAVE_TO_APPEAL_ARGUMENT_REJECTED",
+      "description": "The Court applied the general rules.",
+      "evidence_text": "to applications made under Article 126 of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F5",
+      "target_fact_id": "SLLR-2000-V1-005_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "STRICT_DISMISSAL_REJECTED",
+      "description": "A breach does not end the case by itself.",
+      "evidence_text": "is a matter falling within the discretion of the Court"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F11",
+      "target_fact_id": "SLLR-2000-V1-005_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_PENALTY_TO_NO_DISMISSAL",
+      "description": "The rule itself has no penalty.",
+      "evidence_text": "Rule 30 provides a penalty for non-tendering of written submissions"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F12",
+      "target_fact_id": "SLLR-2000-V1-005_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCRETION_RULE_APPLIED",
+      "description": "The Court looked at all the facts.",
+      "evidence_text": "Taking into consideration all the circumstances of this case"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F13",
+      "target_fact_id": "SLLR-2000-V1-005_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PURPOSE_MET_TO_DILIGENCE",
+      "description": "Nobody was harmed by the late filing.",
+      "evidence_text": "If this is the purpose of having the written submissions well before the hearing commences"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F9",
+      "target_fact_id": "SLLR-2000-V1-005_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DILIGENCE_ARGUMENT_ACCEPTED",
+      "description": "The Court agreed.",
+      "evidence_text": "it cannot be said th at the petitioner had"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F15",
+      "target_fact_id": "SLLR-2000-V1-005_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_TEST_APPLIED",
+      "description": "The test is applied to Rule 34.",
+      "evidence_text": "Having regard to the purpose of that rule"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F14",
+      "target_fact_id": "SLLR-2000-V1-005_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "DILIGENCE_TO_HEARING",
+      "description": "The case goes on.",
+      "evidence_text": "For the reasons aforesaid, I am of the view"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-005_F16",
+      "target_fact_id": "SLLR-2000-V1-005_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "SEPARATE_VIEW_TO_HEARING",
+      "description": "The separate view leads to the same order.",
+      "evidence_text": "The objection of the second respondent must be overruled and the application shall be heard"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1989-V2-028",
+      "cited_case_title": "Mendis v. Abeysinghe (1989) 2 Sri LR 263 at 270",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "where H. A. G. de Silva, J., had stated that"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Houseman v. Waterhouse 191 App Div 850, 182 N.Y.S. 249, 251",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "with the necessary changes in points of detail, meaning that matters or things are generally the same"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Coomasaru v. Leechman and Company SC Appl. No. 27/73 SC Minutes 26 May 1976",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "where an appellant had failed to comply with the Rule without excuse, the appeal should be dismissed"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Samarawickrama v. Attorney-General (1983) 1 Sriskantha's Law Reports 47",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "and the appeals were dismissed for failure to comply with Rule 35 of the Rules of 1978"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Mylvaganam v. Reckitt and Colman SC Appeal No. 154/87 SC Minutes 8 July 1987",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "and the appeals were dismissed for failure to comply with Rule 35 of the Rules of 1978"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Jayasinghe v. Jayasinghe SC Appeal No. 53/87 SC Minutes 26 May 1988",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "upheld the preliminary objections taken by the respondent and dismissed the appeal"
+    },
+    {
+      "cited_case_id": "SLLR-1990-V2-044",
+      "cited_case_title": "All Ceylon Match Workers' Union v. Jauffer Hassan and Others (1990) 2 Sri LR 420",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "a preliminary objection was taken that the petitioner had not filed any written submissions"
+    },
+    {
+      "cited_case_id": "SLLR-1995-V2-064",
+      "cited_case_title": "Jayasuriya v. Sri Lanka State Plantations Corporation (1995) 2 Sri LR 379",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "delay to file written submissions in compliance with Rule 35 was inexcusable and he could not be heard"
+    },
+    {
+      "cited_case_id": "SLLR-1990-V2-042",
+      "cited_case_title": "Kiriwanthe and Another v. Navaratne and Another (1990) 2 Sri LR 393 at 404",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "is a watershed in judicial thinking in regard to the question of noncompliance with the Rules of the Supreme Court"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Priyani Soysa v. Arseculeratne (1999) 2 Sri LR 179",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "I am in complete agreement with this view"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Piyadasa and Others v. Land Reform Commission SC (AP) No. 30/97 SC Minutes 08 July 1998",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "there are other instances where this Court has overruled such preliminary objections"
+    }
+  ]
+}

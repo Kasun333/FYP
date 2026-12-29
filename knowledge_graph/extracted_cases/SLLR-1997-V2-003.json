@@ -1,0 +1,626 @@
+{
+  "case_id": "SLLR-1997-V2-003",
+  "case_title": "RATNAYAKE v. ATTORNEY GENERAL",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1997-05-08",
+    "case_number": "S.C. (FR) APPLICATION NO. 236/96."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1997-V2-003_E1",
+      "name": "Ratnayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Grade I principal."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E2",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The respondent named in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E3",
+      "name": "Secretary, Provincial Ministry of Education, Western Province",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent, who asked the petitioner to leave the quarters."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E4",
+      "name": "Chitra Tillekeratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A principal who returned to the same school after the course."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E5",
+      "name": "S. W. Mohottala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Deputy Director of Education who reported on the school."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E6",
+      "name": "Members of the staff of the school",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Teachers who complained about the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E8",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E9",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E10",
+      "name": "Gunawardena, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E11",
+      "name": "Kalubowila Maha Vidyalaya",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The school from which the petitioner was moved."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E12",
+      "name": "Dharmarama Vidyalaya, Ratmalana",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The school to which the petitioner was sent."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E13",
+      "name": "Report of 4 January 1995",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "A report (3R1) on problems in running the school."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E14",
+      "name": "Memorandum of 19 December 1994",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "A complaint (3R25) by the staff."
+    },
+    {
+      "entity_id": "SLLR-1997-V2-003_E15",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1997-V2-003_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner became principal of Kalubowila Maha Vidyalaya in February 1994 and had one year of study leave from January 1995.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "She was granted study leave for a period of one year from 31.1.95"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ON_STUDY_LEAVE",
+        "description": "Petitioner on study leave"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V2-003_E1",
+          "raw_role": "Principal",
+          "role_description": "Principal"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E11",
+          "raw_role": "School",
+          "role_description": "School"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V2-003_F2",
+      "fact_type": "ACTION",
+      "description": "After the course the petitioner was transferred to Dharmarama Vidyalaya.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the transfer is from Kalubowila to Dharmarama Vidyalaya, Ratmalana"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_TRANSFERRED",
+        "description": "Petitioner transferred"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V2-003_E1",
+          "raw_role": "Principal transferred",
+          "role_description": "Principal transferred"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E11",
+          "raw_role": "Old school",
+          "role_description": "Old school"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E12",
+          "raw_role": "New school",
+          "role_description": "New school"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V2-003_F3",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained about requests to leave the official quarters and about the transfer; the first question was later settled.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "In her petition she complained of two matters"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V2-003_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E15",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V2-003_F4",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that all other principals on the course returned to their schools, and named one of them.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "all other principals who participated in the said course on study leave were restored back to the same schools"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_WENT_BACK",
+        "description": "Others went back"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V2-003_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E4",
+          "raw_role": "Principal named",
+          "role_description": "Principal named"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V2-003_F5",
+      "fact_type": "CONTENTION",
+      "description": "The Secretary denied that all principals returned and said that it depends on how well the principal ran the school.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "denies that “all principals who participated in the diploma course were brought back to their former schools\""
+      },
+      "predicate": {
+        "raw_predicate": "NOT_ALL_WENT_BACK",
+        "description": "Not all went back"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V2-003_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V2-003_F6",
+      "fact_type": "CONTENTION",
+      "description": "The respondents said that the transfer was decided before the study leave, because of problems in running the school.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "was taken even before she was granted study leave"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFER_DECIDED_BEFORE_LEAVE",
+        "description": "Transfer decided before leave"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V2-003_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E1",
+          "raw_role": "Principal concerned",
+          "role_description": "Principal concerned"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E13",
+          "raw_role": "Report relied on",
+          "role_description": "Report relied on"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E14",
+          "raw_role": "Memorandum relied on",
+          "role_description": "Memorandum relied on"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E5",
+          "raw_role": "Person who wrote the report",
+          "role_description": "Person who wrote the report"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E6",
+          "raw_role": "Persons who complained",
+          "role_description": "Persons who complained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V2-003_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the report was made up for this case.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "3R1 is a fabrication for the purposes of this case"
+      },
+      "predicate": {
+        "raw_predicate": "REPORT_IS_FALSE",
+        "description": "Report is false"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V2-003_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E13",
+          "raw_role": "Report concerned",
+          "role_description": "Report concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V2-003_F8",
+      "fact_type": "DECISION",
+      "description": "The petitioner must prove a violation of Article 12(1), which means showing worse treatment than others in the same position.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the burden is squarely on the petitioner to establish the alleged violation of Article 12 (1)"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_MUST_PROVE_UNEQUAL_TREATMENT",
+        "description": "Petitioner must prove unequal treatment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V2-003_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E15",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E1",
+          "raw_role": "Person who must prove",
+          "role_description": "Person who must prove"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V2-003_F9",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner gave too little material, naming only one principal and no other details.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner has failed to place before us sufficient material to establish this all-important fact"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_ENOUGH_MATERIAL",
+        "description": "Not enough material"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V2-003_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E1",
+          "raw_role": "Person who failed to prove",
+          "role_description": "Person who failed to prove"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E4",
+          "raw_role": "Only principal named",
+          "role_description": "Only principal named"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V2-003_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that the respondents' account has some support, as the staff complaint was not said to be false.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "It is not suggested that 3R25 is also a fabrication for the purposes of this case"
+      },
+      "predicate": {
+        "raw_predicate": "STAFF_COMPLAINT_SUPPORTS_RESPONDENTS",
+        "description": "Staff complaint supports respondents"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V2-003_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E14",
+          "raw_role": "Memorandum",
+          "role_description": "Memorandum"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E6",
+          "raw_role": "Persons who complained",
+          "role_description": "Persons who complained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V2-003_F11",
+      "fact_type": "DECISION",
+      "description": "A transfer that is only wrongful does not break Article 12(1); there must be unequal or discriminatory treatment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The petitioner must establish unequal or discriminatory treatment in respect of the transfer complained of"
+      },
+      "predicate": {
+        "raw_predicate": "WRONGFUL_TRANSFER_NOT_ENOUGH",
+        "description": "Wrongful transfer not enough"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V2-003_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E15",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V2-003_F12",
+      "fact_type": "DECISION",
+      "description": "The Court held that a violation of Article 12(1) was not proved and dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The application fails and is dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V2-003_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E1",
+          "raw_role": "Person who lost",
+          "role_description": "Person who lost"
+        },
+        {
+          "entity_id": "SLLR-1997-V2-003_E15",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1997-V2-003_F1",
+      "target_fact_id": "SLLR-1997-V2-003_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LEAVE_THEN_TRANSFER",
+      "description": "The transfer came at the end of the course.",
+      "evidence_text": "upon the completion of her course of study"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V2-003_F2",
+      "target_fact_id": "SLLR-1997-V2-003_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TRANSFER_TO_APPLICATION",
+      "description": "The petitioner challenged the transfer.",
+      "evidence_text": "whether her transfer out of the Kalubowila Maha Vidyalaya is violative of Article 12(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V2-003_F5",
+      "target_fact_id": "SLLR-1997-V2-003_F4",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "TWO_ACCOUNTS_OF_OTHERS",
+      "description": "The two sides differ on what happened to others.",
+      "evidence_text": "On the other hand, the 3rd respondent in his affidavit denies"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V2-003_F8",
+      "target_fact_id": "SLLR-1997-V2-003_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BURDEN_RULE_APPLIED",
+      "description": "The petitioner had to give the details.",
+      "evidence_text": "nor any other relevant details in support of her claim"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V2-003_F4",
+      "target_fact_id": "SLLR-1997-V2-003_F9",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "COMPARISON_NOT_PROVED",
+      "description": "One example is not enough.",
+      "evidence_text": "She was content to refer to the name of only one principal"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V2-003_F6",
+      "target_fact_id": "SLLR-1997-V2-003_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EARLIER_DECISION_SUPPORTED",
+      "description": "The papers are from before the leave.",
+      "evidence_text": "This is to some extent supported by 3R1 and 3R25"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V2-003_F9",
+      "target_fact_id": "SLLR-1997-V2-003_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_PROOF_TO_DISMISSAL",
+      "description": "Unequal treatment was not shown.",
+      "evidence_text": "This she has failed to do"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V2-003_F11",
+      "target_fact_id": "SLLR-1997-V2-003_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WRONGFUL_ONLY_TO_DISMISSAL",
+      "description": "At best the transfer was wrongful.",
+      "evidence_text": "is that the transfer was wrongful"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V2-003_F10",
+      "target_fact_id": "SLLR-1997-V2-003_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OTHER_REASON_TO_DISMISSAL",
+      "description": "There was another possible reason for the transfer.",
+      "evidence_text": "I accordingly hold that the alleged violation of Article 12(1) has not been established"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1994-V2-005",
+      "cited_case_title": "Jayasinghe v. The Attorney-General and Others [1994] 2 Sri L.R. 74, 88",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "He must also show that he has been denied equal protection"
+    }
+  ]
+}

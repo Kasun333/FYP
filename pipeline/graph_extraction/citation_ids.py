@@ -3,6 +3,7 @@
   Sri Lankan reports in our catalogue   (1978-79-80) 1 Sri L.R. 128  ->  SLLR-1978-V1-014
   Our own cases by court case number    S.C. 57/80                   ->  SLLR-1978-V1-014
   Other reports                         A.I.R. 1952 (SC) 235         ->  AIR-1952-SC-235
+  European Human Rights Reports         (1979) 2 E.H.R.R. 245        ->  EHRR-1979-2-245
 
 Citations that were checked by hand are in docs/graph_extraction/confirmed_citations.csv and are used first.
 A row with the source ANY applies to every judgment, for a case that is cited from several law reports.
@@ -58,6 +59,8 @@ PAGE = r"[\s,.:]*(?:(?:at|pp?|page)\b[\s.]*)?(?P<page>\d{1,4})(?!\w)"
 AIR = r"\bA[.\s]*[I1l\\|/][.\s]*R\b\.?"  # Scans print AIR as A\R or A1R.
 LED = r"L(?:aw(?:yers)?)?\.?\s?Ed?\b\.?"
 VOL = r"(?:Vol\b[.:\s]*)?"
+# One volume can cover two years, as in (1979-80) 2 E.H.R.R. 214. Commission decisions (C.D.) have their own pages.
+EHRR = rf"[\[(]?(?P<year>19\d\d|20\d\d)(?:\s*-\s*\d\d)?[\])]?[\s,]*{VOLUME}\s*E\.?\s?H\.?\s?R\.?\s?R\b\.?"
 
 
 def dated(name: str) -> str:
@@ -74,6 +77,8 @@ REPORTS = [(series, re.compile(pattern, re.IGNORECASE)) for series, pattern in (
     ("US", rf"\b{VOLUME}\s*U\.?\s?S\b\.?{PAGE}(?!\s*{LED})"),
     ("LED2D", rf"\b{VOLUME}\s*{LED}\s*2n?d\b\.?{PAGE}"),
     ("LED", rf"\b{VOLUME}\s*(?:U\.?\s?S\b\.?\s*)?{LED}{PAGE}"),
+    ("EHRRCD", rf"{EHRR}[\s,]*C\.?\s?D\b\.?{PAGE}"),
+    ("EHRR", rf"{EHRR}{PAGE}"),
     ("ALLER", dated(r"(?:All\s?E\.?\s?R|A\.?\s?E\.?\s?R)\b\.?")),
     ("WLR", dated(r"W\.?\s?L\.?\s?R\b\.?")),
     ("AC", dated(r"A\.?\s?C\b\.?")),

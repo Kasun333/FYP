@@ -1,0 +1,1485 @@
+{
+  "case_id": "SLLR-2001-V1-017",
+  "case_title": "GUNAWARDENA v. CEYLON PETROLEUM CORPORATION AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2001-04-03",
+    "case_number": "SC (FR) APPLICATION NO. 28/97"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2001-V1-017_E1",
+      "name": "Gunawardena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a child of the dead dealer, who asked for the dealership."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E2",
+      "name": "Hiniduma Liyanage Ariyasinghe Gunawardena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner's father, the dealer from 1980 until death in 1996."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E3",
+      "name": "Ceylon Petroleum Corporation",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, the public corporation that owns the station."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E4",
+      "name": "Second to eighth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The Chairman and other members of the Board of Directors of the Corporation."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E5",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Board member who promised to recommend a new look at the decision."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E6",
+      "name": "Ninth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Marketing Manager of the Corporation."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E7",
+      "name": "Tenth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Area Manager of the Corporation."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E8",
+      "name": "Eleventh respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person appointed as the new dealer."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E9",
+      "name": "Anuruddha Ratwatte",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Minister of Power and Energy and Deputy Minister of Defence."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E10",
+      "name": "Heirs of the dead dealer",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The widow and five children of the petitioner's father."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E11",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E12",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E13",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E14",
+      "name": "Edussuriya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E15",
+      "name": "Tilak Marapone, PC",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E16",
+      "name": "R.K.W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first to tenth respondents."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E17",
+      "name": "A.K. Premadasa, PC",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the eleventh respondent."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E18",
+      "name": "Lanka Service Station, No. 169, Maya Avenue, Colombo 6",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The petrol station in dispute."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E19",
+      "name": "Marketing Manual of the Corporation",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Corporation's rules on choosing and changing dealers."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E20",
+      "name": "Clause 8.2.1 of the Marketing Manual",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that applications from at least three suitable candidates are needed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E21",
+      "name": "Clause 9.2.5 of the Marketing Manual",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on sympathetic consideration for the family of a dead dealer."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E22",
+      "name": "Dealership Agreement (P1)",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The agreement between the father and the Corporation."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E23",
+      "name": "Board Paper dated 3.7.96 (9R12)",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The paper that recommended the petitioner as dealer."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E24",
+      "name": "Petroleum Corporation Act",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law on dealing in petroleum products."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E25",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-017_E26",
+      "name": "Letter dated 29 May 1996 (P4)",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The petitioner's request for the dealership."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2001-V1-017_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner's father was the Corporation's dealer at the station from 3 March 1980.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was appointed and was functioning as the Dealer for the Corporation at the Lanka Service Station"
+      },
+      "predicate": {
+        "raw_predicate": "FATHER_WAS_DEALER",
+        "description": "Father was dealer"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E2",
+          "raw_role": "Dealer",
+          "role_description": "Dealer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E3",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E18",
+          "raw_role": "Station",
+          "role_description": "Station"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E22",
+          "raw_role": "Agreement",
+          "role_description": "Agreement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E24",
+          "raw_role": "Law on the authority",
+          "role_description": "Law on the authority"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F2",
+      "fact_type": "EVENT",
+      "description": "The father died on 8 May 1996, leaving a widow and five children.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "died on 8.5.1996 leaving as his sole heirs, his widow and 5 children including the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "FATHER_DIED",
+        "description": "Father died"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E2",
+          "raw_role": "Person who died",
+          "role_description": "Person who died"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E10",
+          "raw_role": "Heirs",
+          "role_description": "Heirs"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Heir",
+          "role_description": "Heir"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F3",
+      "fact_type": "ACTION",
+      "description": "The other heirs supported the petitioner, who asked the Chairman for the dealership on 29 May 1996.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "making a formal application for the Dealership of the Corporation at the aforesaid premises"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_FOR_DEALERSHIP",
+        "description": "Applied for dealership"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E10",
+          "raw_role": "Supporters",
+          "role_description": "Supporters"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E4",
+          "raw_role": "Group of the person addressed",
+          "role_description": "Group of the person addressed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E26",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E18",
+          "raw_role": "Station",
+          "role_description": "Station"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F4",
+      "fact_type": "ACTION",
+      "description": "On 3 July 1996 the Marketing Manager recommended to the Board that the petitioner be the dealer.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "recommending to the Board of Directors of the 1st Respondent Corporation the appointment of the Petitioner as the Dealer"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_RECOMMENDED",
+        "description": "Petitioner recommended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E6",
+          "raw_role": "Person who recommended",
+          "role_description": "Person who recommended"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Person recommended",
+          "role_description": "Person recommended"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E23",
+          "raw_role": "Paper",
+          "role_description": "Paper"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F5",
+      "fact_type": "ACTION",
+      "description": "A letter of 16 October 1996, put up at the station the next day, cancelled the dealership; the Corporation then stopped the fuel supply.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "it has been decided to cancel the Dealership in terms of Section 12(b) of the Agreement"
+      },
+      "predicate": {
+        "raw_predicate": "DEALERSHIP_CANCELLED",
+        "description": "Dealership cancelled"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E6",
+          "raw_role": "Signer",
+          "role_description": "Signer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E7",
+          "raw_role": "Person who put up the letter",
+          "role_description": "Person who put up the letter"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E3",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E18",
+          "raw_role": "Station",
+          "role_description": "Station"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E22",
+          "raw_role": "Agreement",
+          "role_description": "Agreement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "An earlier application (713/96) was refused because a dealership is not inherited, but the petitioner could file again if no family member was appointed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "had reserved the right to the Petitioner to file a fresh application"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_APPLICATION_REFUSED",
+        "description": "Earlier application refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F7",
+      "fact_type": "ACTION",
+      "description": "The third respondent promised to recommend that the Board look at its decision again.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "an assurance that he would make such recommendation to the Board"
+      },
+      "predicate": {
+        "raw_predicate": "PROMISE_OF_NEW_LOOK",
+        "description": "Promise of new look"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E5",
+          "raw_role": "Person who promised",
+          "role_description": "Person who promised"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Person who waited",
+          "role_description": "Person who waited"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F8",
+      "fact_type": "ACTION",
+      "description": "The Corporation broke open the station and gave it to the eleventh respondent from 14 January 1997.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "has broken open the doors of the said Service Station"
+      },
+      "predicate": {
+        "raw_predicate": "STATION_TAKEN_OVER",
+        "description": "Station taken over"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E3",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E8",
+          "raw_role": "Person who received the station",
+          "role_description": "Person who received the station"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E18",
+          "raw_role": "Station",
+          "role_description": "Station"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner asked the Court to declare a violation of Article 12(1), quash the new appointment and order the petitioner's own appointment.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "has sought a declaration from this Court that his fundamental rights guaranteed and protected by Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E4",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E6",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E7",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E8",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E25",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E17",
+          "raw_role": "Counsel for the eleventh respondent",
+          "role_description": "Counsel for the eleventh respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F10",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the dealership was cancelled to give it to the eleventh respondent, the wife of a secretary to the Minister.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "to enable the Corporation to appoint the 11th Respondent as the Dealer"
+      },
+      "predicate": {
+        "raw_predicate": "RIVAL_WAS_FAVOURED",
+        "description": "Rival was favoured"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E3",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E8",
+          "raw_role": "Person favoured",
+          "role_description": "Person favoured"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E9",
+          "raw_role": "Minister",
+          "role_description": "Minister"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F11",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that three candidates were not considered and that the family did not get sympathetic consideration.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "has failed to comply with Clause 8:2 of the Marketing Manual"
+      },
+      "predicate": {
+        "raw_predicate": "MANUAL_NOT_FOLLOWED",
+        "description": "Manual not followed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E7",
+          "raw_role": "Person who failed",
+          "role_description": "Person who failed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E20",
+          "raw_role": "Rule broken",
+          "role_description": "Rule broken"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E21",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F12",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that refusing the petitioner and choosing the eleventh respondent was in bad faith, unreasonable and discriminatory.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the Petitioner has been subjected to hostile discrimination"
+      },
+      "predicate": {
+        "raw_predicate": "DECISION_WAS_UNFAIR",
+        "description": "Decision was unfair"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E3",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E25",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F13",
+      "fact_type": "CONTENTION",
+      "description": "The Marketing Manager said that fuel stocks were too low and that the public complained.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "resulting in numerous complaints from members of the public"
+      },
+      "predicate": {
+        "raw_predicate": "STATION_BADLY_RUN",
+        "description": "Station badly run"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E6",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E18",
+          "raw_role": "Station",
+          "role_description": "Station"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F14",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that the letter only showed a wish and did not prove that the petitioner could run the station.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "P4 was therefore not a properly constituted application"
+      },
+      "predicate": {
+        "raw_predicate": "LETTER_NOT_AN_APPLICATION",
+        "description": "Letter not an application"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E6",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E26",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F15",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that the Board had ended the Marketing Manual before that time.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "the Marketing Manual had been invalidated by the Board of Directors"
+      },
+      "predicate": {
+        "raw_predicate": "MANUAL_WAS_CANCELLED",
+        "description": "Manual was cancelled"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E6",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E19",
+          "raw_role": "Manual",
+          "role_description": "Manual"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F16",
+      "fact_type": "CONTENTION",
+      "description": "The Marketing Manager denied knowing that the eleventh respondent's husband was the Minister's secretary.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "he was not aware that the husband of the 1 1111 Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_AWARE_OF_MINISTER_LINK",
+        "description": "Not aware of minister link"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E6",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E8",
+          "raw_role": "Wife of the secretary",
+          "role_description": "Wife of the secretary"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E9",
+          "raw_role": "Minister",
+          "role_description": "Minister"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F17",
+      "fact_type": "STATE",
+      "description": "The eleventh respondent's own affidavit says that the husband was the Minister's secretary.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "her husband was the Secretary to the Hon. Anuruddha Ratwatte"
+      },
+      "predicate": {
+        "raw_predicate": "HUSBAND_WAS_MINISTERS_SECRETARY",
+        "description": "Husband was ministers secretary"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E8",
+          "raw_role": "Person who said this",
+          "role_description": "Person who said this"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E9",
+          "raw_role": "Minister",
+          "role_description": "Minister"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F18",
+      "fact_type": "DECISION",
+      "description": "The Court found no proof of the complaints; no warning was given and no explanation was asked, against natural justice.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the allegations made against the Petitioner have been made without sufficient evidence"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINTS_NOT_PROVED",
+        "description": "Complaints not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Person accused without proof",
+          "role_description": "Person accused without proof"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E2",
+          "raw_role": "Person never warned",
+          "role_description": "Person never warned"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E3",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F19",
+      "fact_type": "STATE",
+      "description": "The Court found that the complaints came only when the eleventh respondent was being considered, and that the Corporation was clearing the way.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "making every endeavour to pave the way for the 1 1th Respondent to obtain the Dealership"
+      },
+      "predicate": {
+        "raw_predicate": "EVIDENCE_COLLECTED_FOR_RIVAL",
+        "description": "Evidence collected for rival"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E3",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E8",
+          "raw_role": "Person helped",
+          "role_description": "Person helped"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F20",
+      "fact_type": "DECISION",
+      "description": "The Court held that the letter was an application, since the Marketing Manager had acted on it and recommended the petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "I am unable to accept the statement of the 9th Respondent who at this late stage takes up the position that P4 was not an application"
+      },
+      "predicate": {
+        "raw_predicate": "LETTER_WAS_AN_APPLICATION",
+        "description": "Letter was an application"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E6",
+          "raw_role": "Person not believed",
+          "role_description": "Person not believed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E26",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E23",
+          "raw_role": "Paper that shows this",
+          "role_description": "Paper that shows this"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F21",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Board never ended the Manual, and that it was still followed in December 1996.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "there is no justification to hold that the Marketing Manual had in fact been abrogated"
+      },
+      "predicate": {
+        "raw_predicate": "MANUAL_STILL_IN_FORCE",
+        "description": "Manual still in force"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E19",
+          "raw_role": "Manual",
+          "role_description": "Manual"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F22",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Corporation did not follow the Manual's rules on choosing dealers or on the dead dealer's family.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "had not taken any step in terms of the procedure laid down by the Marketing Manual"
+      },
+      "predicate": {
+        "raw_predicate": "MANUAL_RULES_IGNORED",
+        "description": "Manual rules ignored"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E3",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E20",
+          "raw_role": "Rule broken",
+          "role_description": "Rule broken"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E21",
+          "raw_role": "Rule broken",
+          "role_description": "Rule broken"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E8",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F23",
+      "fact_type": "DECISION",
+      "description": "The Court held that not appointing the petitioner after a fair look was in bad faith, arbitrary and unreasonable.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "constitutes action which is mala fide , grossly arbitrary, capricious and unreasonable"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSAL_WAS_ARBITRARY",
+        "description": "Refusal was arbitrary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E3",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Person refused",
+          "role_description": "Person refused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F24",
+      "fact_type": "DECISION",
+      "description": "The petitioner had a legitimate expectation of the dealership on meeting the conditions in the Manual.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "the Petitioner had a legitimate expectation that he would be appointed Dealer"
+      },
+      "predicate": {
+        "raw_predicate": "LEGITIMATE_EXPECTATION",
+        "description": "Legitimate expectation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Person with the expectation",
+          "role_description": "Person with the expectation"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E19",
+          "raw_role": "Source of the expectation",
+          "role_description": "Source of the expectation"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F25",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that this is a private business contract, outside the fundamental rights power of the Court.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "strictly within the realm of private commercial contract"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_A_PRIVATE_CONTRACT",
+        "description": "Only a private contract"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F26",
+      "fact_type": "DECISION",
+      "description": "Public authorities must follow Article 12 also in contracts, and Article 12 covers their guidelines and schemes.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "public authorities must conform to constitutional requirements"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_COVERS_PUBLIC_CONTRACTS",
+        "description": "Article 12 covers public contracts"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E25",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F27",
+      "fact_type": "DECISION",
+      "description": "The Court held that the first to eighth respondents violated Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "have been infringed by the 1st to the 8th Respondents"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E4",
+          "raw_role": "Violators",
+          "role_description": "Violators"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E25",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-017_F28",
+      "fact_type": "DECISION",
+      "description": "The Corporation must pay the petitioner Rs. 250,000 for the violation and Rs. 25,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "I make order that a sum of Rs 250,000/- be paid by the 1st Respondent Corporation"
+      },
+      "predicate": {
+        "raw_predicate": "PAYMENT_ORDERED",
+        "description": "Payment ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E3",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-017_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F1",
+      "target_fact_id": "SLLR-2001-V1-017_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DEALERSHIP_THEN_DEATH",
+      "description": "The father was the dealer until death.",
+      "evidence_text": "who was the father of the Petitioner died on 8.5.1996"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F2",
+      "target_fact_id": "SLLR-2001-V1-017_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DEATH_TO_APPLICATION",
+      "description": "The heirs then chose the petitioner.",
+      "evidence_text": "the heirs of his estate decided to have the Petitioner appointed as the Dealer"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F3",
+      "target_fact_id": "SLLR-2001-V1-017_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPLICATION_TO_RECOMMENDATION",
+      "description": "The recommendation was based on the letter.",
+      "evidence_text": "he had acted upon the document P4"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F4",
+      "target_fact_id": "SLLR-2001-V1-017_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RECOMMENDATION_THEN_CANCELLATION",
+      "description": "The cancellation came three months later.",
+      "evidence_text": "On the 17th of October. 1996 the 10th Respondent who arrived at the aforesaid Service Station"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F6",
+      "target_fact_id": "SLLR-2001-V1-017_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REFUSAL_THEN_PROMISE",
+      "description": "The petitioner then met the third respondent.",
+      "evidence_text": "Thereafter, the Petitioner had met the 3 rd Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F7",
+      "target_fact_id": "SLLR-2001-V1-017_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PROMISE_THEN_TAKEOVER",
+      "description": "The station was taken in spite of the promise.",
+      "evidence_text": "acting upon such assurance the Petitioner had awaited his appointment"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F8",
+      "target_fact_id": "SLLR-2001-V1-017_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TAKEOVER_TO_CASE",
+      "description": "The petitioner then came to the Court.",
+      "evidence_text": "It is in these circumstances, that the Petitioner sought a declaration"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F13",
+      "target_fact_id": "SLLR-2001-V1-017_F18",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "COMPLAINTS_REJECTED",
+      "description": "No complaint from the public was produced.",
+      "evidence_text": "the Respondents have failed to produce any complaint from the public"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F4",
+      "target_fact_id": "SLLR-2001-V1-017_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RECOMMENDATION_AGAINST_COMPLAINTS",
+      "description": "The Marketing Manager had recommended the petitioner.",
+      "evidence_text": "it is significant that the 9th Respondent has admitted that he had prepared a Board Paper"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F10",
+      "target_fact_id": "SLLR-2001-V1-017_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAVOUR_ACCEPTED",
+      "description": "The facts agree with the petitioner.",
+      "evidence_text": "The aforesaid facts in my view support the proposition of the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F14",
+      "target_fact_id": "SLLR-2001-V1-017_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LETTER_ARGUMENT_REJECTED",
+      "description": "The recommendation shows that it was an application.",
+      "evidence_text": "why the 9 th Respondent prepared the Board Paper (9R12) recommending the Petitioner’s application"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F16",
+      "target_fact_id": "SLLR-2001-V1-017_F17",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "HUSBANDS_POST_CONFIRMED",
+      "description": "The new dealer's affidavit gives the husband's post.",
+      "evidence_text": "we have the specific averment in the affidavit furnished by the 11th Respondent herself"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F15",
+      "target_fact_id": "SLLR-2001-V1-017_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MANUAL_ARGUMENT_REJECTED",
+      "description": "The Board had only noted the paper.",
+      "evidence_text": "the Board had only taken note of the contents of the Board Paper (9R18)"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F11",
+      "target_fact_id": "SLLR-2001-V1-017_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MANUAL_BREACH_ACCEPTED",
+      "description": "The respondents showed nothing to the contrary.",
+      "evidence_text": "There is no material whatsoever furnished by the Respondent to show that they have complied"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F21",
+      "target_fact_id": "SLLR-2001-V1-017_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MANUAL_APPLIES",
+      "description": "The rules were in force and had to be followed.",
+      "evidence_text": "acting in conformity with the Guidelines set in the Marketing Manual"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F12",
+      "target_fact_id": "SLLR-2001-V1-017_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNFAIRNESS_ACCEPTED",
+      "description": "The Court agreed with the petitioner's view.",
+      "evidence_text": "such failure has been influenced by collateral considerations"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F18",
+      "target_fact_id": "SLLR-2001-V1-017_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_PROOF_TO_ARBITRARY_REFUSAL",
+      "description": "There was no proved reason to refuse.",
+      "evidence_text": "the Petitioner has efficiently performed his duties and obligations as a Dealer"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F22",
+      "target_fact_id": "SLLR-2001-V1-017_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "IGNORED_RULES_TO_ARBITRARY_REFUSAL",
+      "description": "A fair look under the Manual was needed.",
+      "evidence_text": "in a fair manner in terms of the rules set out in the Marketing Manual"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F25",
+      "target_fact_id": "SLLR-2001-V1-017_F26",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CONTRACT_ARGUMENT_REJECTED",
+      "description": "An earlier judgment already decided this.",
+      "evidence_text": "This matter has now been finally resolved by this Court"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F23",
+      "target_fact_id": "SLLR-2001-V1-017_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARBITRARY_REFUSAL_TO_VIOLATION",
+      "description": "A decision for wrong reasons cannot stand.",
+      "evidence_text": "if it can be shown that a decision was based on irrelevant considerations"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F24",
+      "target_fact_id": "SLLR-2001-V1-017_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXPECTATION_TO_VIOLATION",
+      "description": "The expectation was not respected.",
+      "evidence_text": "upon satisfying prescribed conditions set out in the Marketing Manual"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F26",
+      "target_fact_id": "SLLR-2001-V1-017_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARTICLE_12_APPLIES",
+      "description": "The Corporation is bound by Article 12.",
+      "evidence_text": "the aggrieved party cannot be confined to his remedy under the law of contract"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-017_F27",
+      "target_fact_id": "SLLR-2001-V1-017_F28",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The payment is for the violation.",
+      "evidence_text": "as a solatium for the infringement by the Corporation of the Petitioner’s fundamental rights"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AC-1983-2-629",
+      "cited_case_title": "Att. Gen. for Hong Kong v. Ng Yuen Shiu (1983) 2 AC 629",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "a legitimate expectation which has been created may sometimes be no more them that a particular procedure"
+    },
+    {
+      "cited_case_id": "KB-1948-1-223",
+      "cited_case_title": "Associated Provincial Picture Houses Ltd. v. Wednesbury Corporation (1948) 1 KB 223",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "it will be struck down on the Wednesbury Criteria"
+    },
+    {
+      "cited_case_id": "SLLR-1998-V1-027",
+      "cited_case_title": "Wickrematunga v. Ratwatte and others (1998) 1 Sri LR 201",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "This matter has now been finally resolved by this Court"
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "case_id": "SLLR-2001-V1-008",
+  "case_title": "LEO SAMSON v. SRI LANKAN AIRLINES LTD AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2001-01-11",
+    "case_number": "SC (FR) APPLICATION NO. 791/98 AND"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2001-V1-008_E1",
+      "name": "Leo Samson",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named as petitioner in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E2",
+      "name": "Petitioner in SC (FR) Application No. 791/98",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An employee whose services were ended."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E3",
+      "name": "Petitioner in SC (FR) Application No. 797/98",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An employee who was posted as Manager, Kuwait."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E4",
+      "name": "Sri Lankan Airlines Limited",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, called Air Lanka Limited until 1999."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E5",
+      "name": "Chief Executive Officer of Sri Lankan Airlines Limited",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who signed the letter ending the services."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E6",
+      "name": "Emirates",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The airline from Dubai that manages the company as \"the Investor\"."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E7",
+      "name": "Government",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The Government of Sri Lanka, the main shareholder."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E8",
+      "name": "Board of Directors of Sri Lankan Airlines Limited",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Seven directors, four named by the Government and three by Emirates."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the applications."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E10",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E11",
+      "name": "S. N. Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E12",
+      "name": "P. R. P. Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E13",
+      "name": "Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E14",
+      "name": "Gunasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E15",
+      "name": "Romesh de Silva, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the airline."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E16",
+      "name": "Shareholders Agreement of 30 March 1998",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The agreement that gives the management to Emirates."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E17",
+      "name": "Memorandum and Articles of Association",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The company's rules, as amended."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E18",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-008_E19",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power, which covers only executive or administrative action."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2001-V1-008_F1",
+      "fact_type": "STATE",
+      "description": "Air Lanka was formed in 1979 and belonged only to the Government.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "was owned solely by the Government"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_AIRLINE_AT_FIRST",
+        "description": "State airline at first"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-008_E4",
+          "raw_role": "Company",
+          "role_description": "Company"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E7",
+          "raw_role": "Owner",
+          "role_description": "Owner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-008_F2",
+      "fact_type": "ACTION",
+      "description": "In March 1998 the Government agreed to sell 40% of the shares to Emirates, which now holds 26%.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "40% of its shares were to be sold to Emirates"
+      },
+      "predicate": {
+        "raw_predicate": "SHARES_SOLD_TO_EMIRATES",
+        "description": "Shares sold to emirates"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-008_E7",
+          "raw_role": "Seller",
+          "role_description": "Seller"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E6",
+          "raw_role": "Buyer",
+          "role_description": "Buyer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E4",
+          "raw_role": "Company",
+          "role_description": "Company"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-008_F3",
+      "fact_type": "STATE",
+      "description": "The Shareholders Agreement gives Emirates the management and control of the business for ten years, although it holds fewer shares.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "such power, control and authority is vested in the Investor notwithstanding its status as minority shareholder in the Company"
+      },
+      "predicate": {
+        "raw_predicate": "MANAGEMENT_GIVEN_TO_EMIRATES",
+        "description": "Management given to emirates"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-008_E16",
+          "raw_role": "Agreement",
+          "role_description": "Agreement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E6",
+          "raw_role": "Manager",
+          "role_description": "Manager"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E7",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E4",
+          "raw_role": "Company",
+          "role_description": "Company"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-008_F4",
+      "fact_type": "STATE",
+      "description": "The Government names four of the seven directors, but a decision needs at least two directors from each side.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "of whom at least two must be Nominee Directors appointed by the Investor and at least two appointed by the Government"
+      },
+      "predicate": {
+        "raw_predicate": "BOARD_NEEDS_BOTH_SIDES",
+        "description": "Board needs both sides"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-008_E8",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E7",
+          "raw_role": "Body that names four",
+          "role_description": "Body that names four"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E6",
+          "raw_role": "Company that names three",
+          "role_description": "Company that names three"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E17",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-008_F5",
+      "fact_type": "DECISION",
+      "description": "By a letter of 17 November 1998 the airline ended the services of the petitioner in No. 791/98.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "terminating his services"
+      },
+      "predicate": {
+        "raw_predicate": "SERVICES_ENDED",
+        "description": "Services ended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-008_E5",
+          "raw_role": "Person who signed",
+          "role_description": "Person who signed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E2",
+          "raw_role": "Employee removed",
+          "role_description": "Employee removed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E4",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-008_F6",
+      "fact_type": "DECISION",
+      "description": "By a directive of 23 November 1998 the petitioner in No. 797/98 was posted as Manager, Kuwait.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "his posting as Manager. Kuwait, referred to in the directive dated 23. 11. 98"
+      },
+      "predicate": {
+        "raw_predicate": "POSTED_TO_KUWAIT",
+        "description": "Posted to kuwait"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-008_E3",
+          "raw_role": "Employee posted",
+          "role_description": "Employee posted"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E4",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-008_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The two employees asked the Court to declare these acts void as violations of Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "These two Applications were taken up together"
+      },
+      "predicate": {
+        "raw_predicate": "TWO_APPLICATIONS_FILED",
+        "description": "Two applications filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-008_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E2",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E3",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E18",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-008_F8",
+      "fact_type": "CONTENTION",
+      "description": "The airline objected that the acts of its management are not executive or administrative action, so the Court has no jurisdiction.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "do not constitute ‘executive or administrative action’"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_EXECUTIVE_ACTION",
+        "description": "Not executive action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-008_E4",
+          "raw_role": "Party making the objection",
+          "role_description": "Party making the objection"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E19",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-008_F9",
+      "fact_type": "DECISION",
+      "description": "Executive action covers acts of the Government and of its agents or instruments; the test is whether there is deep and pervasive State control.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the trend of our decisions has been to construe it as being equivalent to actions of the government or of an organ or instrument of the government"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_AGENCY_TEST",
+        "description": "State agency test"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E19",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-008_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that the Government does not control the Board, and that Emirates holds the management power.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the Government has no control over the Board as the decisions of the Board have to be taken by both"
+      },
+      "predicate": {
+        "raw_predicate": "GOVERNMENT_HAS_NO_CONTROL_OF_BOARD",
+        "description": "Government has no control of board"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E7",
+          "raw_role": "Body without control",
+          "role_description": "Body without control"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E8",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E6",
+          "raw_role": "Company with control",
+          "role_description": "Company with control"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-008_F11",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Government has lost its deep control of the company, so its acts are no longer executive or administrative action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the Government has lost the “deep and pervasive\" control exercised by it over the Company earlier"
+      },
+      "predicate": {
+        "raw_predicate": "AIRLINE_NO_LONGER_STATE_AGENT",
+        "description": "Airline no longer state agent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E4",
+          "raw_role": "Company",
+          "role_description": "Company"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E7",
+          "raw_role": "Government",
+          "role_description": "Government"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E19",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-008_F12",
+      "fact_type": "DECISION",
+      "description": "The Court accepted the objection, held that it has no jurisdiction and dismissed both applications without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "this Court has no jurisdiction to entertain the Applications of the petitioners"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_DISMISSED",
+        "description": "Applications dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E2",
+          "raw_role": "Unsuccessful petitioner",
+          "role_description": "Unsuccessful petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E3",
+          "raw_role": "Unsuccessful petitioner",
+          "role_description": "Unsuccessful petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-008_E4",
+          "raw_role": "Successful respondent",
+          "role_description": "Successful respondent"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2001-V1-008_F1",
+      "target_fact_id": "SLLR-2001-V1-008_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "STATE_OWNED_THEN_SALE",
+      "description": "The position changed in 1998.",
+      "evidence_text": "since 30. 03. 98 there has been a change in this position"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-008_F2",
+      "target_fact_id": "SLLR-2001-V1-008_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SALE_TO_MANAGEMENT",
+      "description": "A second agreement was made on the same day.",
+      "evidence_text": "Agreement on 30. 03. 98 with Air Lanka Limited and the purchaser Emirates (Investor)"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-008_F5",
+      "target_fact_id": "SLLR-2001-V1-008_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TERMINATION_TO_CASE",
+      "description": "One employee went to the Court.",
+      "evidence_text": "has sought a declaration that the letter dated 17. 11.98"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-008_F6",
+      "target_fact_id": "SLLR-2001-V1-008_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "POSTING_TO_CASE",
+      "description": "The other employee went to the Court.",
+      "evidence_text": "has sought, inter alia, a declaration that his promotion to Grade"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-008_F3",
+      "target_fact_id": "SLLR-2001-V1-008_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AGREEMENT_SHOWS_NO_CONTROL",
+      "description": "The agreement gives the power to Emirates.",
+      "evidence_text": "the management, power, control and authority over the business of the Company is vested in the Investor"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-008_F4",
+      "target_fact_id": "SLLR-2001-V1-008_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VOTING_RULE_SHOWS_NO_CONTROL",
+      "description": "The Government cannot decide alone.",
+      "evidence_text": "both voting in favour of such decision"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-008_F9",
+      "target_fact_id": "SLLR-2001-V1-008_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTROL_TEST_APPLIED",
+      "description": "The test is not met any more.",
+      "evidence_text": "Applying the test of government agency or instrumentality"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-008_F10",
+      "target_fact_id": "SLLR-2001-V1-008_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LOST_CONTROL_TO_NOT_STATE_AGENT",
+      "description": "Without control there is no State agent.",
+      "evidence_text": "The action taken by Sri Lankan Airlines cannot now be designated 'executive or administrative action’"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-008_F8",
+      "target_fact_id": "SLLR-2001-V1-008_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OBJECTION_ACCEPTED",
+      "description": "The Court agreed with the airline.",
+      "evidence_text": "I therefore uphold the preliminary objection"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-008_F11",
+      "target_fact_id": "SLLR-2001-V1-008_F12",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NOT_STATE_AGENT_TO_DISMISSAL",
+      "description": "The Court has no power over such acts.",
+      "evidence_text": "Both Applications are accordingly dismissed without costs"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "Perera v. University Grants Commission FRD VOL(1) 103; (1978-80) 1 Sri LR 128",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "executive or administrative action of the State or its agencies or instrumentalities"
+    },
+    {
+      "cited_case_id": "SLLR-1982-V1-001",
+      "cited_case_title": "Wijetunga v. Insurance Corporation of Sri Lanka (1982) 1 Sri LR 1",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "action by the organs of the government alone constitutes the executive or administrative action"
+    },
+    {
+      "cited_case_id": "AIR-1967-SC-1857",
+      "cited_case_title": "Rajasthan State Electricity Board, Jaipur v. Mohan Lal AIR (1967) SC 1857",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "if it has been invested with statutory power to issue binding directions to the parties"
+    },
+    {
+      "cited_case_id": "AIR-1975-SC-1331",
+      "cited_case_title": "Sukhdev Singh v. Bhagatram AIR (1975) SC 1331",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "It can only act through the instrumentality or agency of natural or juridical persons"
+    },
+    {
+      "cited_case_id": "AIR-1979-SC-1628",
+      "cited_case_title": "R.D. Shetty v. International Airport Authority AIR (1979) SC 1682",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "prefer to adopt the test of Governmental instrumentality or agency as one more test"
+    },
+    {
+      "cited_case_id": "AIR-1981-SC-487",
+      "cited_case_title": "Ajay Hasia v. Khalid Mujib AIR 1981 SC 487",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "whether there is a deep and pervasive government control of the corporation"
+    },
+    {
+      "cited_case_id": "AIR-1981-SC-212",
+      "cited_case_title": "Som Prakash v. Union of India AIR 1981 SC 212",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the preponderant considerations for pronouncing an entity as State agency or instrumentality"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-015",
+      "cited_case_title": "Rajaratne v. Air Lanka Limited (1987) 2 Sri LR 128 at 146",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "show that Air Lanka is no ordinaiy company"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V1-001",
+      "cited_case_title": "Wijeratne v. The People's Bank (1984) 1 Sri LR 1",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "The existence of deep and pervasive State control may afford an indication that a corporation is a State agency"
+    }
+  ]
+}

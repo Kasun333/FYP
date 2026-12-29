@@ -114,12 +114,12 @@ def find_notes(reply: dict) -> list[str]:
             + [f"{e['entity_id']} ({e['name']}) is in no fact" for e in reply["entities"] if e["entity_id"] not in used])
 
 
-def save_case(case_id: str) -> bool:
+def save_case(case_id: str, judgment_date: str | None = None) -> bool:
     status, message = "failed", ""
     try:
         case = find_case(case_id)
         reply = full.check_ids(read_answer(ANSWER_DIR / f"{case_id}.txt"))
-        graph, report = full.build_graph(case, reply, None)
+        graph, report = full.build_graph(case, reply, judgment_date)
         if graph["case_metadata"]["judgment_date"] != reply["case_metadata"]["judgment_date"]:
             raise ValueError(f"The judgment text gives the date {graph['case_metadata']['judgment_date']}, "
                              f"the answer gives {reply['case_metadata']['judgment_date']}")
@@ -154,7 +154,11 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("cases", nargs="*", help="Case IDs that have an answer file")
     parser.add_argument("--next", type=int, metavar="N", help="List the next N cases that are not done")
+    parser.add_argument("--judgment-date", metavar="YYYY-MM-DD",
+                        help="Checked date for one case, when its file also has pages of another case")
     args = parser.parse_args()
+    if args.judgment_date and len(args.cases) != 1:
+        parser.error("--judgment-date needs exactly one case")
     if args.next:
         progress = read_progress(PROGRESS_PATH)
         paths = sorted(CASE_DIR.glob("*.txt"))
@@ -162,7 +166,7 @@ def main() -> int:
         print(f"Done {len(paths) - len(left)} of {len(paths)}. Next:")
         for path in left[:args.next]:
             print(f"  {path.stem} (about {path.stat().st_size // 4:,} tokens)")
-    return int(not all([save_case(case_id) for case_id in args.cases]))
+    return int(not all([save_case(case_id, args.judgment_date) for case_id in args.cases]))
 
 
 if __name__ == "__main__":

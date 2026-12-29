@@ -180,6 +180,8 @@ pipeline/graph_extraction/.venv/Scripts/python.exe pipeline/graph_extraction/sav
 pipeline/graph_extraction/.venv/Scripts/python.exe pipeline/graph_extraction/save_extraction.py SLLR-1978-V1-014
 ```
 
+If a file also has pages of another case, the script can read the wrong date. Give the checked date for that one case with `--judgment-date YYYY-MM-DD`.
+
 `--next 5` lists the next cases that are not done. The results use the model name
 `claude-opus-5-6-claude-code`, so they are not mixed up with API results.
 `success` means that the quotes, labels and structure passed the checks. It does

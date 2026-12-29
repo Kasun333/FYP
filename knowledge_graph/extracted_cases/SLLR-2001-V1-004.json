@@ -1,0 +1,724 @@
+{
+  "case_id": "SLLR-2001-V1-004",
+  "case_title": "DANNY v. SIRINIMAL SILVA INSPECTOR OF POLICE POLICE STATION CHILAW AND",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2000-12-12",
+    "case_number": "SC APPLICATION NO. 488/98"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2001-V1-004_E1",
+      "name": "Danny",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a guest arrested at a guest house."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E2",
+      "name": "Leela Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A widow and companion of the petitioner, arrested too."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E3",
+      "name": "Sirinimal Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, an Inspector of Police, Chilaw."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E4",
+      "name": "Second to sixth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The other police officers of the raid."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E5",
+      "name": "Senior Superintendent of Police, Chilaw",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer said to have ordered the visit."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E6",
+      "name": "Sirisevana Guest House, Dankotuwa",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place of the arrest."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E7",
+      "name": "Magistrate, Marawila",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The judge who sent the petitioner to remand."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E8",
+      "name": "LTTE",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The armed group whose members were said to be at the guest house."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E10",
+      "name": "Shirani A. Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E11",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E12",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E13",
+      "name": "Section 2 of the Brothels Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that makes keeping or managing a brothel an offence."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E14",
+      "name": "Section 32(1)(b) of the Code of Criminal Procedure Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on arrest on a reasonable complaint, information or suspicion."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E15",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on lawful arrest."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E16",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on detention and on being brought before a judge."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E17",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "One of the parties ordered to pay."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-004_E18",
+      "name": "Inspector General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The head of the police, who receives a copy of the judgment."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2001-V1-004_F1",
+      "fact_type": "EVENT",
+      "description": "On the night of 22 July 1998 six police officers came to the guest house and arrested the petitioner, the companion and nine others.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "They arrested both of them and took them by a van"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_AT_GUEST_HOUSE",
+        "description": "Arrested at guest house"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-004_E3",
+          "raw_role": "Officer who arrested",
+          "role_description": "Officer who arrested"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E4",
+          "raw_role": "Officers who arrested",
+          "role_description": "Officers who arrested"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E2",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E6",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-004_F2",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 23 July 1998 the petitioner was brought before the Magistrate on charges under the Brothels Ordinance and remanded until 29 July, when the petitioner was discharged.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "An application made for bail was refused and the petitioner was remanded until"
+      },
+      "predicate": {
+        "raw_predicate": "CHARGED_AND_REMANDED",
+        "description": "Charged and remanded"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-004_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E13",
+          "raw_role": "Law on the charges",
+          "role_description": "Law on the charges"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-004_F3",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained to the Court, which gave leave on Articles 13(1) and 13(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "This Court granted leave to proceed in respect of the alleged infringement of Articles 13(1) and 13(2)"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_GRANTED",
+        "description": "Leave granted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-004_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E4",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E15",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-004_F4",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent said that the police came on information about LTTE suspects, and arrested all the guests because they could not prove who they were.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "to investigate the information that several LTTE suspects were residing at the Siri Sevena Guest House"
+      },
+      "predicate": {
+        "raw_predicate": "LOOKING_FOR_LTTE",
+        "description": "Looking for ltte"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-004_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E5",
+          "raw_role": "Officer who gave the order",
+          "role_description": "Officer who gave the order"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E8",
+          "raw_role": "Group",
+          "role_description": "Group"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E6",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-004_F5",
+      "fact_type": "DECISION",
+      "description": "The Brothels Ordinance does not punish sexual intercourse; a person must keep, manage or help to manage a brothel.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "In terms of the Brothels Ordinance, having sexual intercourse is not an offence"
+      },
+      "predicate": {
+        "raw_predicate": "ORDINANCE_PUNISHES_ONLY_BROTHEL_RUNNING",
+        "description": "Ordinance punishes only brothel running"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-004_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E13",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-004_F6",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner was only a guest staying overnight and committed no offence.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "had wanted to stay overnight with his companion whereby he committed no criminal offence"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_COMMITTED_NO_OFFENCE",
+        "description": "Petitioner committed no offence"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-004_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E1",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E2",
+          "raw_role": "Companion",
+          "role_description": "Companion"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E6",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-004_F7",
+      "fact_type": "STATE",
+      "description": "The Court held that there was no complaint or suspicion against the petitioner, and noted that only guests were arrested although the police spoke of LTTE suspects.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "there was no complaint against the petitioner and there is no reason at all to suspect that the petitioner has committed any offence"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASON_FOR_ARREST",
+        "description": "No reason for arrest"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-004_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E1",
+          "raw_role": "Person arrested without reason",
+          "role_description": "Person arrested without reason"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E14",
+          "raw_role": "Rule not followed",
+          "role_description": "Rule not followed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-004_F8",
+      "fact_type": "DECISION",
+      "description": "The Court held that the arrest was unlawful and that the first to sixth respondents violated Article 13(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "declare that the petitioner’s fundamental rights guaranteed by Article 13(1) of the Constitution has been violated by 1st to the 6 th respondents"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_1_VIOLATED",
+        "description": "Article 13 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-004_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E4",
+          "raw_role": "Violators",
+          "role_description": "Violators"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E15",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-004_F9",
+      "fact_type": "DECISION",
+      "description": "The Court held that Article 13(2) was not violated, as the petitioner was brought before the Magistrate the same day.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "there was no violation of Article 13(2) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_2_NOT_VIOLATED",
+        "description": "Article 13 2 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-004_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E1",
+          "raw_role": "Person whose claim failed",
+          "role_description": "Person whose claim failed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E16",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E7",
+          "raw_role": "Judge who saw the petitioner",
+          "role_description": "Judge who saw the petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-004_F10",
+      "fact_type": "DECISION",
+      "description": "Remand is a judicial act; a Magistrate must think about it and not order it only because the police ask.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "Remanding a person is a judicial act and as such a Magistrate should bring his judicial mind to bear on that matter"
+      },
+      "predicate": {
+        "raw_predicate": "REMAND_IS_A_JUDICIAL_ACT",
+        "description": "Remand is a judicial act"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-004_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E7",
+          "raw_role": "Judge criticised",
+          "role_description": "Judge criticised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-004_F11",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay Rs. 25,000 and the first to sixth respondents Rs. 5,000 each personally, in all Rs. 55,000.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "I direct the 1st to 6th respondents to pay"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS",
+        "description": "Compensation and costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-004_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E17",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E3",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E4",
+          "raw_role": "Persons ordered to pay",
+          "role_description": "Persons ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-004_F12",
+      "fact_type": "DECISION",
+      "description": "The Court ordered that a copy of the judgment be sent to the Inspector General of Police.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "is directed to send a copy of this judgment to the Inspector General of Police"
+      },
+      "predicate": {
+        "raw_predicate": "COPY_TO_POLICE_CHIEF",
+        "description": "Copy to police chief"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-004_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-004_E18",
+          "raw_role": "Person to receive the copy",
+          "role_description": "Person to receive the copy"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2001-V1-004_F1",
+      "target_fact_id": "SLLR-2001-V1-004_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ARREST_TO_REMAND",
+      "description": "The petitioner was brought to the Magistrate the next day.",
+      "evidence_text": "The petitioner was produced before the Magistrate of Marawila along with the other suspects"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-004_F2",
+      "target_fact_id": "SLLR-2001-V1-004_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMAND_THEN_CASE",
+      "description": "The petitioner complained of the arrest and detention.",
+      "evidence_text": "The petitioner alleges that his arrest and detention were violative"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-004_F4",
+      "target_fact_id": "SLLR-2001-V1-004_F7",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LTTE_REASON_REJECTED",
+      "description": "Only guests were arrested.",
+      "evidence_text": "no one other than the ‘occupants’ of the six rooms was taken into custody"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-004_F5",
+      "target_fact_id": "SLLR-2001-V1-004_F6",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BROTHEL_RULE_APPLIED",
+      "description": "The petitioner managed nothing.",
+      "evidence_text": "there is no such evidence against the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-004_F6",
+      "target_fact_id": "SLLR-2001-V1-004_F7",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_OFFENCE_TO_NO_REASON",
+      "description": "No offence means no reason to arrest.",
+      "evidence_text": "There is not even an iota of evidence suggesting that"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-004_F7",
+      "target_fact_id": "SLLR-2001-V1-004_F8",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_REASON_TO_VIOLATION",
+      "description": "The law on arrest was not followed.",
+      "evidence_text": "it should be carried out according to the established procedure laid down by law"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-004_F2",
+      "target_fact_id": "SLLR-2001-V1-004_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SAME_DAY_MAGISTRATE_TO_NO_VIOLATION",
+      "description": "The Magistrate saw the petitioner within hours.",
+      "evidence_text": "was produced before the Magistrate, Marawila around 12 noon of the same day"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-004_F2",
+      "target_fact_id": "SLLR-2001-V1-004_F10",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REMAND_TO_CRITICISM",
+      "description": "The Court worried about this remand.",
+      "evidence_text": "the Magistrate has almost mechanically made an order of remand"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-004_F8",
+      "target_fact_id": "SLLR-2001-V1-004_F11",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "The payment is for the unlawful arrest.",
+      "evidence_text": "I accordingly hold that the petitioner is entitled to a sum of"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "NLR-22-206",
+      "cited_case_title": "Coore v. James Appu (1920) 22 NLR 206",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "what the Ordinance does specially penalize is the making a living out of the corruption and degradation of others"
+    },
+    {
+      "cited_case_id": "NLR-52-47",
+      "cited_case_title": "Abeykoon v. Kulatunga (1950) 52 NLR 47",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "cannot be regarded as indicating that she assisted in the management of the brothel"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Mahanama Tillakaratne v. Bandula Wickramasinghe (1999) 1 Sri L.R. 372 at 382",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "to satisfy the sardonic pleasure of an opinionated investigator or a prosecutor"
+    }
+  ]
+}

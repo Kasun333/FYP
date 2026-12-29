@@ -1,0 +1,539 @@
+{
+  "case_id": "SLLR-2000-V3-016",
+  "case_title": "LILANTHI DE SILVA v. ATTORNEY GENERAL AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2000-09-25",
+    "case_number": "SC (FR) NO. 428/2000"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2000-V3-016_E1",
+      "name": "Lilanthi de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a person who uses electricity."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-016_E2",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-016_E3",
+      "name": "Ceylon Electricity Board",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The second respondent, which supplies electricity."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-016_E4",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-016_E5",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-016_E6",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-016_E7",
+      "name": "Weerasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-016_E8",
+      "name": "Palitha Fernando, D.S.G.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-016_E9",
+      "name": "Regulation 6 of the Emergency (Restriction on Use of Consumption of Electricity) Regulations No. 1/2000",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that every person must use 20% less electricity or pay 25% more."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-016_E10",
+      "name": "Public Security Ordinance",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law that gives the power to make emergency regulations."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-016_E11",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-016_E12",
+      "name": "Electricity consumers",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "All persons who use electricity."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2000-V3-016_F1",
+      "fact_type": "STATE",
+      "description": "In January 2000 it was known that the reservoirs were low and that a power crisis might come by the end of May.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "a power crisis was anticipated by the 2nd Respondent, the Ceylon Electricity Board, by the end of May"
+      },
+      "predicate": {
+        "raw_predicate": "POWER_CRISIS_EXPECTED",
+        "description": "Power crisis expected"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-016_E3",
+          "raw_role": "Body that expected it",
+          "role_description": "Body that expected it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-016_F2",
+      "fact_type": "ACTION",
+      "description": "Regulation 6 of 31 May 2000 told every person to use 20% less electricity than the average of March to May 2000, or pay a surcharge of 25% of the bill.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "shall reduce his monthly electricity consumption by twenty percentum of his average monthly consumption"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATION_6_MADE",
+        "description": "Regulation 6 made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-016_E9",
+          "raw_role": "Rule",
+          "role_description": "Rule"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E12",
+          "raw_role": "Persons bound",
+          "role_description": "Persons bound"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E10",
+          "raw_role": "Law used",
+          "role_description": "Law used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-016_F3",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that Regulation 6 goes beyond the Ordinance and violates Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "was ultra vires of the Public Security Ordinance and infringed her fundamental right under Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-016_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E9",
+          "raw_role": "Rule challenged",
+          "role_description": "Rule challenged"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E10",
+          "raw_role": "Law",
+          "role_description": "Law"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E11",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-016_F4",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the respondents argued only that the regulation had the lawful aim of saving electricity.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "it was enacted to achieve the lawful and desirable objective of conserving electricity"
+      },
+      "predicate": {
+        "raw_predicate": "AIM_WAS_TO_SAVE_ELECTRICITY",
+        "description": "Aim was to save electricity"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-016_E8",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E9",
+          "raw_role": "Rule defended",
+          "role_description": "Rule defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-016_F5",
+      "fact_type": "STATE",
+      "description": "The Court accepted that a forced reduction or a surcharge on excessive use was a lawful kind of measure in this crisis.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "a mandatory reduction in electricity consumption and /or a surcharge on excessive consumption were legitimate measures"
+      },
+      "predicate": {
+        "raw_predicate": "REDUCTION_ITSELF_LEGITIMATE",
+        "description": "Reduction itself legitimate"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-016_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-016_F6",
+      "fact_type": "STATE",
+      "description": "The Court held that the same 20% cut was harder on persons who had already saved electricity than on those who had not.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "would have imposed a greater burden on public-spirited and conservation-minded consumers than on others"
+      },
+      "predicate": {
+        "raw_predicate": "HEAVIER_ON_CAREFUL_USERS",
+        "description": "Heavier on careful users"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-016_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E12",
+          "raw_role": "Persons affected unequally",
+          "role_description": "Persons affected unequally"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E9",
+          "raw_role": "Rule",
+          "role_description": "Rule"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-016_F7",
+      "fact_type": "STATE",
+      "description": "The Court held that the rule was unfair to persons who use little electricity for essential needs, while richer persons only had to cut luxuries.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the former would have to curtail use for essentials, while the latter would only have to cutdown on “luxuries”"
+      },
+      "predicate": {
+        "raw_predicate": "UNFAIR_TO_ESSENTIAL_USERS",
+        "description": "Unfair to essential users"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-016_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E12",
+          "raw_role": "Persons affected unequally",
+          "role_description": "Persons affected unequally"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E9",
+          "raw_role": "Rule",
+          "role_description": "Rule"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-016_F8",
+      "fact_type": "DECISION",
+      "description": "The Court held that the surcharge, charged on the whole bill, treated a person who tried to save and one who did not in the same way.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Regulation 6(b) thus treated unequals equally"
+      },
+      "predicate": {
+        "raw_predicate": "UNEQUALS_TREATED_EQUALLY",
+        "description": "Unequals treated equally"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-016_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E9",
+          "raw_role": "Rule",
+          "role_description": "Rule"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E12",
+          "raw_role": "Persons treated the same",
+          "role_description": "Persons treated the same"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-016_F9",
+      "fact_type": "DECISION",
+      "description": "The Court held that Regulation 6 goes beyond the power given by the Ordinance and violates Article 12(1), however good its aim.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "We therefore hold that Regulation 6 is ultra vires and in violation of the Petitioner’s fundamental right under Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATION_6_VIOLATES_ARTICLE_12_1",
+        "description": "Regulation 6 violates article 12 1"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-016_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E6",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E7",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E9",
+          "raw_role": "Rule held invalid",
+          "role_description": "Rule held invalid"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E10",
+          "raw_role": "Law exceeded",
+          "role_description": "Law exceeded"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E11",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-016_F10",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Ceylon Electricity Board to pay the petitioner Rs. 3,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "as costs payable by the 2nd Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_ORDERED",
+        "description": "Costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-016_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E3",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-016_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2000-V3-016_F1",
+      "target_fact_id": "SLLR-2000-V3-016_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CRISIS_TO_REGULATION",
+      "description": "The rule was a measure for the crisis.",
+      "evidence_text": "for the maintenance of supplies and sendees essential to the life of the community"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-016_F2",
+      "target_fact_id": "SLLR-2000-V3-016_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REGULATION_TO_CASE",
+      "description": "The petitioner challenged the rule.",
+      "evidence_text": "In this application the Petitioner complains that Regulation 6"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-016_F1",
+      "target_fact_id": "SLLR-2000-V3-016_F5",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CRISIS_TO_LEGITIMATE_MEASURE",
+      "description": "The crisis allowed such measures.",
+      "evidence_text": "In th at context"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-016_F4",
+      "target_fact_id": "SLLR-2000-V3-016_F9",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "GOOD_AIM_NOT_ENOUGH",
+      "description": "The means were wrong.",
+      "evidence_text": "However legitimate and proper the objective, the means selected were in violation of Article 12(1)"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-016_F6",
+      "target_fact_id": "SLLR-2000-V3-016_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNEQUAL_BURDEN_TO_VIOLATION",
+      "description": "The rule ignored real differences.",
+      "evidence_text": "as at June all consumers could not be treated as being similarly circumstanced"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-016_F7",
+      "target_fact_id": "SLLR-2000-V3-016_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ESSENTIAL_NEEDS_TO_VIOLATION",
+      "description": "The rule ignored special needs.",
+      "evidence_text": "was unfair and arbitrary"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-016_F8",
+      "target_fact_id": "SLLR-2000-V3-016_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SAME_SURCHARGE_TO_VIOLATION",
+      "description": "Different persons were treated the same.",
+      "evidence_text": "were not a reasonable exercise of the power conferred by the Public Security Ordinance"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-016_F9",
+      "target_fact_id": "SLLR-2000-V3-016_F10",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COSTS",
+      "description": "The petitioner gets costs.",
+      "evidence_text": "we award her a sum of"
+    }
+  ],
+  "citations": []
+}

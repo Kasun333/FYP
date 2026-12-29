@@ -1,0 +1,659 @@
+{
+  "case_id": "SLLR-2000-V1-007",
+  "case_title": "WIMALADASA v. SOMADASA POLICE CONSTABLE BRIBERY COMMISSIONERS DEPARTMENT",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1999-12-06",
+    "case_number": "SC APPLICATION 577/97 (FR)"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2000-V1-007_E1",
+      "name": "Wimaladasa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a retired clerk who was a witness in a bribery case."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E2",
+      "name": "Somadasa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, a Police Constable of the Bribery Commissioner's Department."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E3",
+      "name": "Commission to Investigate Allegations of Bribery and Corruption",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that gave the warrant to the first respondent."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E4",
+      "name": "High Court of Colombo",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that issued and cancelled the warrant."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E5",
+      "name": "Magistrate Attanagalle",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The judge who sent the petitioner to remand."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E6",
+      "name": "D. L. Sunil",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A person who had stood surety for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E7",
+      "name": "Teldeniya police station",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The police station where the petitioner was kept overnight."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E9",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E10",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E11",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E12",
+      "name": "P. K. Prince Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E13",
+      "name": "Warrant of 12 May 1997",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The open warrant to arrest the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E14",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on lawful arrest."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-007_E15",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on detention and on being brought before a judge."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2000-V1-007_F1",
+      "fact_type": "EVENT",
+      "description": "On 12 May 1997 the petitioner could not come to the High Court as a witness, because the petitioner was in the remand jail for another case.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "in the absence of a Court order, they could not make arrangements to take him to Court on 12.5.97"
+      },
+      "predicate": {
+        "raw_predicate": "ABSENT_AS_WITNESS",
+        "description": "Absent as witness"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-007_E1",
+          "raw_role": "Witness",
+          "role_description": "Witness"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-007_F2",
+      "fact_type": "DECISION",
+      "description": "The High Court issued a warrant for the petitioner's arrest, which was sent to the Commission on 23 May 1997.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "a warrant was issued against him by"
+      },
+      "predicate": {
+        "raw_predicate": "WARRANT_ISSUED",
+        "description": "Warrant issued"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-007_E4",
+          "raw_role": "Court that issued it",
+          "role_description": "Court that issued it"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E1",
+          "raw_role": "Person named",
+          "role_description": "Person named"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E13",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E3",
+          "raw_role": "Body that got it",
+          "role_description": "Body that got it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-007_F3",
+      "fact_type": "DECISION",
+      "description": "After a motion filed on 4 June 1997 the High Court cancelled the warrant.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "cancelling the warrant"
+      },
+      "predicate": {
+        "raw_predicate": "WARRANT_CANCELLED",
+        "description": "Warrant cancelled"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-007_E4",
+          "raw_role": "Court that cancelled it",
+          "role_description": "Court that cancelled it"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E1",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E13",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-007_F4",
+      "fact_type": "EVENT",
+      "description": "On 14 June 1997 the first respondent arrested the petitioner, who said that the warrant was cancelled.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Inspite of what he told the officers they arrested him"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_ON_OLD_WARRANT",
+        "description": "Arrested on old warrant"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-007_E2",
+          "raw_role": "Officer who arrested",
+          "role_description": "Officer who arrested"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E13",
+          "raw_role": "Warrant used",
+          "role_description": "Warrant used"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E7",
+          "raw_role": "Place of detention",
+          "role_description": "Place of detention"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-007_F5",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 15 June 1997 the Magistrate sent the petitioner to remand until the next day, when the petitioner was taken to the High Court.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The Magistrate Attanagalle remanded the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "REMANDED_UNTIL_HIGH_COURT",
+        "description": "Remanded until high court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-007_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E4",
+          "raw_role": "Next court",
+          "role_description": "Next court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-007_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that the arrest and detention violated Articles 13(1) and 13(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "violated his fundamental rights guaranteed under Articles 13(1) and 13(2)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E14",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E15",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-007_F7",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent said that the petitioner's given address was false, that the petitioner was found only through the surety and had no proof of cancellation, and so seemed to be avoiding arrest.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he genuinely believed that the petitioner was attempting to avoid arrest and abscond"
+      },
+      "predicate": {
+        "raw_predicate": "BELIEVED_PETITIONER_WAS_HIDING",
+        "description": "Believed petitioner was hiding"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-007_E2",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E1",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E6",
+          "raw_role": "Surety",
+          "role_description": "Surety"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E3",
+          "raw_role": "Body that gave the warrant",
+          "role_description": "Body that gave the warrant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-007_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner relied on Podiappuhamy's case, in which an arrest on a wrong police entry about a warrant was held to violate Article 13(1).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "Learned counsel for the petitioner drew our attention to the case of"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_CASE_APPLIES",
+        "description": "Earlier case applies"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-007_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E14",
+          "raw_role": "Right discussed",
+          "role_description": "Right discussed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-007_F9",
+      "fact_type": "DECISION",
+      "description": "The Court held that the facts of Podiappuhamy's case are different, as no warrant was ever issued there.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "I fail to see an anology between the facts of the present case and that of Podiappuhamy"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_CASE_DIFFERENT",
+        "description": "Earlier case different"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-007_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-007_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that nobody told the Commission of the cancellation, that the petitioner had no proof, and that the first respondent honestly believed that the warrant was in force.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "He bona fide believed that the warrant handedover to him was in force and no malice is attributed to him"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_IN_GOOD_FAITH",
+        "description": "Arrested in good faith"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-007_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E2",
+          "raw_role": "Officer who acted in good faith",
+          "role_description": "Officer who acted in good faith"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E3",
+          "raw_role": "Body not informed",
+          "role_description": "Body not informed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E4",
+          "raw_role": "Court that did not inform",
+          "role_description": "Court that did not inform"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E13",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-007_F11",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner's fundamental rights were not violated.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "I am unable to say in the above circumstances that there is a violation"
+      },
+      "predicate": {
+        "raw_predicate": "NO_VIOLATION",
+        "description": "No violation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-007_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E1",
+          "raw_role": "Person whose claim failed",
+          "role_description": "Person whose claim failed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E2",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E14",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E15",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-007_F12",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the petition without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "For the above reasons the petition is dismissed but without costs"
+      },
+      "predicate": {
+        "raw_predicate": "PETITION_DISMISSED",
+        "description": "Petition dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-007_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-007_E1",
+          "raw_role": "Unsuccessful petitioner",
+          "role_description": "Unsuccessful petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2000-V1-007_F1",
+      "target_fact_id": "SLLR-2000-V1-007_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ABSENCE_TO_WARRANT",
+      "description": "The warrant was issued for the absence.",
+      "evidence_text": "as he was absent from Court"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-007_F2",
+      "target_fact_id": "SLLR-2000-V1-007_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "WARRANT_THEN_CANCELLATION",
+      "description": "The petitioner asked for it to be cancelled.",
+      "evidence_text": "sought to get the warrant against him cancelled"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-007_F3",
+      "target_fact_id": "SLLR-2000-V1-007_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CANCELLATION_THEN_ARREST",
+      "description": "The arrest came after the cancellation.",
+      "evidence_text": "the warrant issued against him was already cancelled"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-007_F4",
+      "target_fact_id": "SLLR-2000-V1-007_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ARREST_TO_REMAND",
+      "description": "The petitioner was taken to a judge.",
+      "evidence_text": "he was produced before the Magistrate Attanagalle about 2 pm. on the same day"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-007_F5",
+      "target_fact_id": "SLLR-2000-V1-007_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMAND_THEN_CASE",
+      "description": "The petitioner complained of this arrest.",
+      "evidence_text": "The petitioner complains that the 1st respondent and the other unknown person"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-007_F8",
+      "target_fact_id": "SLLR-2000-V1-007_F9",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EARLIER_CASE_NOT_APPLIED",
+      "description": "The Court did not accept the comparison.",
+      "evidence_text": "In the present case the fact that the warrant was recalled was not informed by the High Court to the Commission"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-007_F7",
+      "target_fact_id": "SLLR-2000-V1-007_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BELIEF_ACCEPTED",
+      "description": "The Court accepted the officer's belief.",
+      "evidence_text": "The 1st respondent had no reason to believe that the warrant was recalled"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-007_F9",
+      "target_fact_id": "SLLR-2000-V1-007_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_BINDING_EARLIER_CASE",
+      "description": "The earlier case does not help the petitioner.",
+      "evidence_text": "I am unable to say in the above circumstances"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-007_F10",
+      "target_fact_id": "SLLR-2000-V1-007_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GOOD_FAITH_TO_NO_VIOLATION",
+      "description": "The officer acted honestly on a warrant.",
+      "evidence_text": "I am unable to say in the above circumstances"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-007_F11",
+      "target_fact_id": "SLLR-2000-V1-007_F12",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_VIOLATION_TO_DISMISSAL",
+      "description": "The claim failed.",
+      "evidence_text": "For the above reasons the petition is dismissed"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Moramudalige Podiappuhamy v. Diananda Liyanage and others SC Application 446/93 SC minutes of 31 May 1994",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "I fail to see an anology between the facts of the present case and that of Podiappuhamy"
+    }
+  ]
+}

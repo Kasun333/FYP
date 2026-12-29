@@ -1,0 +1,906 @@
+{
+  "case_id": "SLLR-2001-V1-021",
+  "case_title": "DR. MARIO GOMEZ v. UNIVERISITY OF COLOMBO AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2001-05-25",
+    "case_number": "SC FR APPLICATION NO. 833/99"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2001-V1-021_E1",
+      "name": "Dr. Mario Gomez",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Probationary Lecturer in Law."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E2",
+      "name": "University of Colombo",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, the petitioner's employer."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E3",
+      "name": "Professor Savitri Goonasekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, Vice Chancellor of the University of Colombo."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E4",
+      "name": "Council of the University of Colombo",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The body that appointed the petitioner and ended the employment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E5",
+      "name": "Probationary Study Leave Committee",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The University committee that considered the request for exemption."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E6",
+      "name": "Acting Registrar of the University",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who told the petitioner that the test could be taken again."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E8",
+      "name": "Edussuriya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E9",
+      "name": "S.N. Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E10",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E11",
+      "name": "Romesh de Silva, PC",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E12",
+      "name": "H.L. de Silva, PC",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first and second respondents."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E13",
+      "name": "Clause 8 of the letter of appointment dated 3 April 1990",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The condition to pass a language test or be exempted."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E14",
+      "name": "Proficiency test in Sinhala",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The language test the petitioner had to pass."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E15",
+      "name": "Articles 12, 13 and 14 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rights the petitioner relied on."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-021_E16",
+      "name": "Rule 44(1)(a) of the Supreme Court Rules 1990",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on naming the constitutional provisions relied on."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2001-V1-021_F1",
+      "fact_type": "DECISION",
+      "description": "The Council appointed the petitioner as Probationary Lecturer in Law by a letter of 3 April 1990.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "appointed by the Council of the University to the post of Probationary Lecturer In Law"
+      },
+      "predicate": {
+        "raw_predicate": "APPOINTED_LECTURER",
+        "description": "Appointed lecturer"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E4",
+          "raw_role": "Body that appointed",
+          "role_description": "Body that appointed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F2",
+      "fact_type": "STATE",
+      "description": "Clause 8 required a pass in the Sinhala or Tamil test within one year, or exemption by teaching in one of these languages; otherwise the employment would end.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "would result in the termination of the appointment without compensation"
+      },
+      "predicate": {
+        "raw_predicate": "LANGUAGE_CONDITION",
+        "description": "Language condition"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E13",
+          "raw_role": "Condition",
+          "role_description": "Condition"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person bound",
+          "role_description": "Person bound"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E14",
+          "raw_role": "Test",
+          "role_description": "Test"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F3",
+      "fact_type": "ACTION",
+      "description": "In July 1997 the Vice Chancellor asked the petitioner to give a date for the test.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "a date on which the Petitioner was prepared to sit the proficiency test"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_TO_FIX_TEST_DATE",
+        "description": "Asked to fix test date"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person asked",
+          "role_description": "Person asked"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E14",
+          "raw_role": "Test",
+          "role_description": "Test"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E13",
+          "raw_role": "Condition",
+          "role_description": "Condition"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F4",
+      "fact_type": "EVENT",
+      "description": "The test was postponed more than once at the petitioner's request, up to 31 January 1998.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "time had been granted till 31st January 1998"
+      },
+      "predicate": {
+        "raw_predicate": "TEST_POSTPONED",
+        "description": "Test postponed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person who asked for time",
+          "role_description": "Person who asked for time"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E14",
+          "raw_role": "Test",
+          "role_description": "Test"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E2",
+          "raw_role": "University",
+          "role_description": "University"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F5",
+      "fact_type": "ACTION",
+      "description": "In June 1998 the petitioner asked for exemption because of an earlier pass in Sinhala; the committee would consider it only if the petitioner taught in Sinhala.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "would be considered only if the Petitioner agreed to take lectures in Sinhala"
+      },
+      "predicate": {
+        "raw_predicate": "EXEMPTION_REQUESTED",
+        "description": "Exemption requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E5",
+          "raw_role": "Committee",
+          "role_description": "Committee"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E14",
+          "raw_role": "Test",
+          "role_description": "Test"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F6",
+      "fact_type": "EVENT",
+      "description": "By 4 August 1998 the petitioner had taken the test without success, and was then allowed to take it again.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "had sat the proficiency test without success"
+      },
+      "predicate": {
+        "raw_predicate": "TEST_NOT_PASSED",
+        "description": "Test not passed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person tested",
+          "role_description": "Person tested"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E14",
+          "raw_role": "Test",
+          "role_description": "Test"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E6",
+          "raw_role": "Officer who replied",
+          "role_description": "Officer who replied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F7",
+      "fact_type": "ACTION",
+      "description": "From September 1998 to April 1999 the petitioner wrote again and again for more time.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "asking for further time over and over again, to re-sit the proficiency test"
+      },
+      "predicate": {
+        "raw_predicate": "MORE_TIME_REQUESTED",
+        "description": "More time requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E14",
+          "raw_role": "Test",
+          "role_description": "Test"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F8",
+      "fact_type": "STATE",
+      "description": "The Court found that the petitioner was avoiding both the test and teaching in Sinhala.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was engaged in an exercise of both avoiding to sit the Sinhala proficiency test as well as avoiding to deliver lectures in Sinhala"
+      },
+      "predicate": {
+        "raw_predicate": "AVOIDED_TEST_AND_TEACHING",
+        "description": "Avoided test and teaching"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person who avoided the test",
+          "role_description": "Person who avoided the test"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E14",
+          "raw_role": "Test",
+          "role_description": "Test"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F9",
+      "fact_type": "DECISION",
+      "description": "On 5 August 1999 the Council decided to end the petitioner's employment from 1 September 1999 under Clause 8.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "to terminate the Petitioner’s services with effect from 1st September 1999"
+      },
+      "predicate": {
+        "raw_predicate": "EMPLOYMENT_ENDED",
+        "description": "Employment ended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E4",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person dismissed",
+          "role_description": "Person dismissed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E13",
+          "raw_role": "Condition used",
+          "role_description": "Condition used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F10",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 23 September 1999 the petitioner asked the Court to cancel the decision and give compensation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "his fundamental rights as guaranteed by Articles 12, 13 and 14 have been violated"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E15",
+          "raw_role": "Rights claimed",
+          "role_description": "Rights claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F11",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the condition was not needed as the work was done in English, and that it had to be accepted to get the post.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "at the time 1 signed the contract of employment I could not have rejected a particular clause"
+      },
+      "predicate": {
+        "raw_predicate": "CONDITION_NOT_NEEDED",
+        "description": "Condition not needed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E13",
+          "raw_role": "Condition",
+          "role_description": "Condition"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F12",
+      "fact_type": "CONTENTION",
+      "description": "Counsel objected that the members of the Council were not made respondents.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the Petitioner had failed to name the members of the 1st Respondent Council as Respondents"
+      },
+      "predicate": {
+        "raw_predicate": "COUNCIL_MEMBERS_NOT_NAMED",
+        "description": "Council members not named"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E4",
+          "raw_role": "Group not named",
+          "role_description": "Group not named"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F13",
+      "fact_type": "CONTENTION",
+      "description": "Counsel objected that the petitioner did not name the exact constitutional provisions, against Rule 44(1)(a).",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the Petitioner had failed to comply with Rule 44 (1) (a)"
+      },
+      "predicate": {
+        "raw_predicate": "PROVISIONS_NOT_NAMED",
+        "description": "Provisions not named"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E16",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F14",
+      "fact_type": "CONTENTION",
+      "description": "Counsel objected that the application was out of time.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the application of the Petitioner to this Court for relief is time barred"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_TOO_LATE",
+        "description": "Application too late"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F15",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the dismissal was also a violation, and that the petitioner came within one month of it.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the termination of the Petitioner’s services was also such a violation"
+      },
+      "predicate": {
+        "raw_predicate": "DISMISSAL_IS_ITS_OWN_VIOLATION",
+        "description": "Dismissal is its own violation"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E13",
+          "raw_role": "Condition",
+          "role_description": "Condition"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F16",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner knew in April 1990 what Clause 8 meant, but did not challenge it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the Petitioner was fully well aware in April 1990 of the implications of Clause 8"
+      },
+      "predicate": {
+        "raw_predicate": "KNEW_CONDITION_IN_1990",
+        "description": "Knew condition in 1990"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person who knew",
+          "role_description": "Person who knew"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E13",
+          "raw_role": "Condition",
+          "role_description": "Condition"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F17",
+      "fact_type": "DECISION",
+      "description": "The Court held that the dismissal only followed from Clause 8, so only the terms of employment could be a violation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "it cannot be said that the termination of the Petitioner’s services by itself was an infringement"
+      },
+      "predicate": {
+        "raw_predicate": "DISMISSAL_ONLY_A_RESULT",
+        "description": "Dismissal only a result"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E13",
+          "raw_role": "Condition",
+          "role_description": "Condition"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Person dismissed",
+          "role_description": "Person dismissed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F18",
+      "fact_type": "DECISION",
+      "description": "The Court held that the application is out of time, so the other two objections need no answer.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "I therefore hold that this application is time barred"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_TIME_BARRED",
+        "description": "Application time barred"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-021_F19",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application with costs of Rs. 5,000.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "this application is dismissed with costs fixed at Rs. 5,000/-"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-021_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-021_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F1",
+      "target_fact_id": "SLLR-2001-V1-021_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPOINTMENT_THEN_REMINDER",
+      "description": "The reminder came seven years later.",
+      "evidence_text": "with reference to the said Clause 8 In document ‘C’"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F3",
+      "target_fact_id": "SLLR-2001-V1-021_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REMINDER_TO_POSTPONED_TEST",
+      "description": "A date was fixed and then moved.",
+      "evidence_text": "On 2nd October 1997 by D13 the Petitioner had asked for more time"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F4",
+      "target_fact_id": "SLLR-2001-V1-021_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EXTRA_TIME_THEN_EXEMPTION_REQUEST",
+      "description": "Several months passed before this request.",
+      "evidence_text": "Then after a lapse of several months on 7th June 1998"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F5",
+      "target_fact_id": "SLLR-2001-V1-021_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EXEMPTION_REQUEST_THEN_TEST",
+      "description": "The petitioner then chose the test.",
+      "evidence_text": "the Petitioner had decided not to deliver lectures in Sinhala but to re-sit the proficiency test"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F6",
+      "target_fact_id": "SLLR-2001-V1-021_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FAILED_TEST_THEN_MORE_TIME",
+      "description": "The search for a new date started again.",
+      "evidence_text": "the process of fixing a date for the proficiency test had started again"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F7",
+      "target_fact_id": "SLLR-2001-V1-021_F8",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LETTERS_SHOW_AVOIDING",
+      "description": "The letters show the petitioner's aim.",
+      "evidence_text": "all this correspondence from 1997 to April 1999 shows"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F2",
+      "target_fact_id": "SLLR-2001-V1-021_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CONDITION_TO_DISMISSAL",
+      "description": "The condition was not met.",
+      "evidence_text": "as the Petitioner had failed to obtain proficiency in Sinhala, as required by Clause 8"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F9",
+      "target_fact_id": "SLLR-2001-V1-021_F10",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DISMISSAL_TO_CASE",
+      "description": "The petitioner challenged the dismissal.",
+      "evidence_text": "to have the decision terminating his services set aside"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F11",
+      "target_fact_id": "SLLR-2001-V1-021_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OWN_STATEMENT_SHOWS_KNOWLEDGE",
+      "description": "The petitioner's own words prove the knowledge.",
+      "evidence_text": "this confirms that the Petitioner was fully well aware"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F15",
+      "target_fact_id": "SLLR-2001-V1-021_F17",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SEPARATE_VIOLATION_REJECTED",
+      "description": "The Court would first have to find Clause 8 bad.",
+      "evidence_text": "This contention is not tenable"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F2",
+      "target_fact_id": "SLLR-2001-V1-021_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISMISSAL_FOLLOWS_CONDITION",
+      "description": "The clause itself says what follows.",
+      "evidence_text": "was a direct consequence of the Petitioner’s failure to comply with Clause 8"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F16",
+      "target_fact_id": "SLLR-2001-V1-021_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "KNOWLEDGE_TO_TIME_BAR",
+      "description": "The petitioner did not come to the Court then.",
+      "evidence_text": "did not come before this Court seeking a declaration that the said Clause 8 was an infringement"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F17",
+      "target_fact_id": "SLLR-2001-V1-021_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RESULT_ONLY_TO_TIME_BAR",
+      "description": "Time does not run from the dismissal.",
+      "evidence_text": "It is his terms of employment that were violative of his fundamental rights, if at all"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F14",
+      "target_fact_id": "SLLR-2001-V1-021_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TIME_OBJECTION_ACCEPTED",
+      "description": "The Court dealt with this objection first.",
+      "evidence_text": "I propose to deal with the third (3rd) preliminary objection first"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F12",
+      "target_fact_id": "SLLR-2001-V1-021_F18",
+      "relationship_type": "OTHER",
+      "raw_relationship": "FIRST_OBJECTION_NOT_DECIDED",
+      "description": "The Court left this objection open.",
+      "evidence_text": "it is not necessary for this Court to deal with the other two preliminary objections"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F13",
+      "target_fact_id": "SLLR-2001-V1-021_F18",
+      "relationship_type": "OTHER",
+      "raw_relationship": "SECOND_OBJECTION_NOT_DECIDED",
+      "description": "The Court left this objection open.",
+      "evidence_text": "it is not necessary for this Court to deal with the other two preliminary objections"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-021_F18",
+      "target_fact_id": "SLLR-2001-V1-021_F19",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "TIME_BAR_TO_DISMISSAL",
+      "description": "The case ended for this reason.",
+      "evidence_text": "For the abovementioned reasons"
+    }
+  ],
+  "citations": []
+}

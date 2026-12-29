@@ -1,0 +1,1018 @@
+{
+  "case_id": "SLLR-1997-V1-053",
+  "case_title": "ABDUL CADER AYOOB v. THE INSPECTOR OF POLICE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1997-04-02",
+    "case_number": "S.C. APPLICATION NO. 486/96"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1997-V1-053_E1",
+      "name": "Abdul Cader Ayoob",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Reserve Police Sub-Inspector."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E2",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, on whose order the services were ended."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E3",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An Assistant Superintendent of Police who reported the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E4",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Officer-in-charge of the Maradana Police."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E5",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourth respondent, who did not appear or help the Court."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E6",
+      "name": "Commandant of the Police Reserve",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer in command of the Police Reserve, who appoints its officers."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E7",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E9",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E10",
+      "name": "Anandacoomaraswamy, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E11",
+      "name": "Dr. Gunawardena, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E12",
+      "name": "Sanjeewa Jayawardena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E13",
+      "name": "Police Reserve",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The reserve force set up to help the police."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E14",
+      "name": "Police message of 12 May 1996",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The message (P18) that the petitioner's services were invalidated."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E15",
+      "name": "Section 26B of the Police Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on mobilizing and demobilizing reserve officers."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E16",
+      "name": "Section 14(f) of the Interpretation Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule used to decide who can end the appointment."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E17",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality and the equal protection of the law."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-053_E18",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom from cruel treatment."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1997-V1-053_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner joined the Police Reserve as a Sub-Inspector in November 1989 and served at Pettah and Maradana.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The petitioner joined the Sri Lanka Police as a Reserve Police Sub- Inspector on 18.11.89"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_JOINED_RESERVE",
+        "description": "Petitioner joined reserve"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E13",
+          "raw_role": "Force",
+          "role_description": "Force"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F2",
+      "fact_type": "EVENT",
+      "description": "On 7 December 1995 vehicles passed a road-block unchecked; the petitioner explained that only one Constable had come, but the second respondent reported the petitioner.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "none of the vehicles which had passed through the check-point had been checked"
+      },
+      "predicate": {
+        "raw_predicate": "VEHICLES_NOT_CHECKED",
+        "description": "Vehicles not checked"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Officer on duty",
+          "role_description": "Officer on duty"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E3",
+          "raw_role": "Officer who reported it",
+          "role_description": "Officer who reported it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the second respondent abused and assaulted the petitioner in public that night; the second respondent denied it.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "in the presence of members of the public, he was abused and assaulted by the 2nd respondent"
+      },
+      "predicate": {
+        "raw_predicate": "ABUSED_AND_ASSAULTED",
+        "description": "Abused and assaulted"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F4",
+      "fact_type": "ACTION",
+      "description": "The petitioner was suspended on 26 December 1995 and, after an appeal, taken back in March 1996 at the Foreshore Police.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he was informed that he had been reinstated with immediate effect and posted to the Foreshore Police"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPENDED_THEN_REINSTATED",
+        "description": "Suspended then reinstated"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E4",
+          "raw_role": "Officer who gave the news",
+          "role_description": "Officer who gave the news"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F5",
+      "fact_type": "ACTION",
+      "description": "On 12 May 1996 the petitioner was told by a police message that the services were invalidated on the order of the Inspector-General, without charge, inquiry or reasons.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "upon an order of the Inspector-General of Police the services of the petitioner had been invalidated"
+      },
+      "predicate": {
+        "raw_predicate": "SERVICES_INVALIDATED",
+        "description": "Services invalidated"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E2",
+          "raw_role": "Person who gave the order",
+          "role_description": "Person who gave the order"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Officer removed",
+          "role_description": "Officer removed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E14",
+          "raw_role": "Message",
+          "role_description": "Message"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 12 June 1996 the petitioner claimed violations of Articles 11 and 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "He was granted leave to proceed on 9.7.96 in respect of alleged violations of Articles 11 and 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E18",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F7",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "Only the second respondent filed objections; the Inspector-General and the Attorney-General did not appear, although the Court asked for help.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "only the 2nd respondent filed objections"
+      },
+      "predicate": {
+        "raw_predicate": "RESPONDENTS_DID_NOT_APPEAR",
+        "description": "Respondents did not appear"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E2",
+          "raw_role": "Person absent",
+          "role_description": "Person absent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E4",
+          "raw_role": "Person absent",
+          "role_description": "Person absent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E5",
+          "raw_role": "Person absent",
+          "role_description": "Person absent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E3",
+          "raw_role": "Person who answered",
+          "role_description": "Person who answered"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F8",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "After an objection that it was out of time, the petitioner dropped the claim under Article 11 and the claim against the second respondent.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he was not pursuing his claim under Article 11"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULT_CLAIM_DROPPED",
+        "description": "Assault claim dropped"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E3",
+          "raw_role": "Person who objected",
+          "role_description": "Person who objected"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E18",
+          "raw_role": "Claim dropped",
+          "role_description": "Claim dropped"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F9",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that only the Commandant, who made the appointment, could end the services.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "it was only the Commandant who could terminate his services"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_COMMANDANT_CAN_REMOVE",
+        "description": "Only commandant can remove"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E6",
+          "raw_role": "Officer with the power",
+          "role_description": "Officer with the power"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E16",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E15",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F10",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the order was arbitrary, capricious and unreasonable, whatever it is called.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "it was in violation of Article 12(1) because it was arbitrary, capricious and unreasonable"
+      },
+      "predicate": {
+        "raw_predicate": "REMOVAL_ARBITRARY",
+        "description": "Removal arbitrary"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E14",
+          "raw_role": "Order concerned",
+          "role_description": "Order concerned"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E17",
+          "raw_role": "Right relied on",
+          "role_description": "Right relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F11",
+      "fact_type": "STATE",
+      "description": "The Court held that it is too late to question the suspension, so no back pay is due for that time.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "it is now too late to consider whether his suspension was unlawful or improper"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPENSION_NOT_REVIEWED",
+        "description": "Suspension not reviewed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F12",
+      "fact_type": "DECISION",
+      "description": "Such a direction must be in writing or recorded at once; here it was not produced, so it is not known what was ordered.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "they must be in writing, or, at least, an almost contemporaneous written record must be made"
+      },
+      "predicate": {
+        "raw_predicate": "DIRECTION_MUST_BE_WRITTEN",
+        "description": "Direction must be written"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E2",
+          "raw_role": "Person who gave the direction",
+          "role_description": "Person who gave the direction"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E15",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F13",
+      "fact_type": "DECISION",
+      "description": "The protection of the law in Article 12(1) covers all law and requires clear decisions on matters that are vital to a person.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "one aspect of that protection is precision and unambiguity in matter of vital concern to the individual"
+      },
+      "predicate": {
+        "raw_predicate": "CLEAR_DECISIONS_REQUIRED",
+        "description": "Clear decisions required"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E17",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that only the Commandant could lawfully remove the petitioner and did not do so, so the dismissal was against the law.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "it was only the Commandant who could lawfully have demobilized or dismissed the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "COMMANDANT_DID_NOT_ACT",
+        "description": "Commandant did not act"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E6",
+          "raw_role": "Officer with the power",
+          "role_description": "Officer with the power"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Officer removed",
+          "role_description": "Officer removed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E16",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F15",
+      "fact_type": "DECISION",
+      "description": "Public powers to appoint and dismiss are not absolute and need reasons; decisions must be open, fair and show who made them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the process of making a decision should not be shrouded in secrecy"
+      },
+      "predicate": {
+        "raw_predicate": "POWERS_NEED_REASONS",
+        "description": "Powers need reasons"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E2",
+          "raw_role": "Holder of the power",
+          "role_description": "Holder of the power"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E15",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F16",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner was removed for no reason; a second punishment for the same lapse, without charge or inquiry, would also break natural justice.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the petitioner has been separated from the police reserve for no reason at all"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASON_FOR_REMOVAL",
+        "description": "No reason for removal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Officer removed",
+          "role_description": "Officer removed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E2",
+          "raw_role": "Person who gave no reason",
+          "role_description": "Person who gave no reason"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F17",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the Inspector-General violated Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the petitioner’s fundamental right under Article 12(1) has been infringed by the 1st respondent"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E2",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E17",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F18",
+      "fact_type": "DECISION",
+      "description": "The Court ordered that the petitioner be taken back at once with full back pay from 12 May 1996, and that the Inspector-General report on this by 30 April 1997.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "I direct his immediate reinstatement"
+      },
+      "predicate": {
+        "raw_predicate": "REINSTATEMENT_ORDERED",
+        "description": "Reinstatement ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Officer to be taken back",
+          "role_description": "Officer to be taken back"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E2",
+          "raw_role": "Person who must report",
+          "role_description": "Person who must report"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-053_F19",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay Rs. 75,000 as compensation and costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "compensation and costs in a sum of Rs."
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-053_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E7",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-053_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F2",
+      "target_fact_id": "SLLR-1997-V1-053_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REPORT_TO_SUSPENSION",
+      "description": "The suspension followed the report on the road-block.",
+      "evidence_text": "thereafter reported the petitioner’s lapses of duty"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F2",
+      "target_fact_id": "SLLR-1997-V1-053_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REPRIMAND_WITH_ALLEGED_ASSAULT",
+      "description": "The claim is about the same night.",
+      "evidence_text": "reprimanded the petitioner, whose explanation was that he lacked the staff to do checks"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F4",
+      "target_fact_id": "SLLR-1997-V1-053_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REINSTATED_THEN_REMOVED",
+      "description": "The removal came two months after the return.",
+      "evidence_text": "Having served for two months"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F5",
+      "target_fact_id": "SLLR-1997-V1-053_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REMOVAL_TO_APPLICATION",
+      "description": "The petitioner came to the Court within a month.",
+      "evidence_text": "The petition having been filed within one month of termination"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F6",
+      "target_fact_id": "SLLR-1997-V1-053_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_CLAIM_DROPPED",
+      "description": "The objection was about the date of the assault.",
+      "evidence_text": "A preliminary objection was taken by learned Counsel for the 2nd respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F9",
+      "target_fact_id": "SLLR-1997-V1-053_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COMMANDANT_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted this argument.",
+      "evidence_text": "The dismissal of the petitioner was therefore contrary to law"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F13",
+      "target_fact_id": "SLLR-1997-V1-053_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CLARITY_NEEDS_WRITING",
+      "description": "A person must know what was decided.",
+      "evidence_text": "he was even left in doubt as to his status"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F15",
+      "target_fact_id": "SLLR-1997-V1-053_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASONS_RULE_APPLIED",
+      "description": "The Inspector-General had to explain the removal.",
+      "evidence_text": "the burden was on the 1st respondent to have furnished material to explain and justify"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F7",
+      "target_fact_id": "SLLR-1997-V1-053_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_DENIAL_TO_VIOLATION",
+      "description": "The Inspector-General did not deny the claims.",
+      "evidence_text": "the 1st respondent has not denied those"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F10",
+      "target_fact_id": "SLLR-1997-V1-053_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARBITRARY_ARGUMENT_ACCEPTED",
+      "description": "The Court agreed that the removal was arbitrary.",
+      "evidence_text": "independently establish the petitioner’s case of arbitrary, capricious, and unreasonable dismissal"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F12",
+      "target_fact_id": "SLLR-1997-V1-053_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_WRITING_TO_VIOLATION",
+      "description": "There was no proof of what was ordered.",
+      "evidence_text": "there was thus no acceptable evidence as to what the Inspector-General of Police actually directed"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F14",
+      "target_fact_id": "SLLR-1997-V1-053_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNLAWFUL_REMOVAL_TO_VIOLATION",
+      "description": "The wrong officer ended the services.",
+      "evidence_text": "There is nothing to suggest that the Commandant did so"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F16",
+      "target_fact_id": "SLLR-1997-V1-053_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_REASON_TO_VIOLATION",
+      "description": "There was no reason for the removal.",
+      "evidence_text": "There has been a flagrant violation of his fundamental right to equality"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F17",
+      "target_fact_id": "SLLR-1997-V1-053_F18",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_REINSTATEMENT",
+      "description": "The petitioner must be put back in service.",
+      "evidence_text": "with full backwages from 12.5.96"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F17",
+      "target_fact_id": "SLLR-1997-V1-053_F19",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The payment is for the violation.",
+      "evidence_text": "payable by the State"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-053_F11",
+      "target_fact_id": "SLLR-1997-V1-053_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BACK_PAY_ONLY_FROM_MAY",
+      "description": "Back pay does not cover the suspension.",
+      "evidence_text": "neither can he claim back wages for that period"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "NLR-66-321",
+      "cited_case_title": "Mallows v. Commissioner of Income Tax (1962) 66 N.L.R. 321, 323",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "translated into words in a document so as to serve as evidence"
+    },
+    {
+      "cited_case_id": "SLLR-1994-V2-006",
+      "cited_case_title": "Premachandra v. Jayawickrema (1994) 2 Sri L.R. 90, 105",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "There are no absolute or unfettered discretions in public law"
+    },
+    {
+      "cited_case_id": "SLLR-1994-V1-010",
+      "cited_case_title": "Bandara v. Premachandra (1994) 1 Sri L.R. 301, 312",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "of appointment and dismissal, and reasons are necessary"
+    },
+    {
+      "cited_case_id": "SLLR-1997-V1-005",
+      "cited_case_title": "Tennakoon v. de Silva SC (1997) 1 Sri LR 16",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "of appointment and dismissal, and reasons are necessary"
+    },
+    {
+      "cited_case_id": "SLLR-2001-V1-011",
+      "cited_case_title": "Jayawardene v. Wijeyetilleke S.C. 186/95 S.C. Minutes of 27.7.95",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Respect for the Rule of Law requires the observance of minimum standards of openness, fairness, and accountability"
+    }
+  ]
+}

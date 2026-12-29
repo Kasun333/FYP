@@ -1,0 +1,1433 @@
+{
+  "case_id": "SLLR-1998-V2-028",
+  "case_title": "JAYAWICKREMA v. PROF. W. D. LAKSHMAN VICE CHANCELLOR UNIVERSITY OF COLOMO",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1998-09-25",
+    "case_number": "SC APPLICATION NO. 648/96"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1998-V2-028_E1",
+      "name": "Y. de S. Jayawickrema",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a doctor who wanted certification as a Consultant Anaesthetist."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E2",
+      "name": "W. D. Lakshman",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Vice Chancellor of the University of Colombo, named first among the respondents."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E3",
+      "name": "Postgraduate Institute of Medicine",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The institute (PGIM) that trains and certifies specialist doctors."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E4",
+      "name": "Board of Management of the Postgraduate Institute of Medicine",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The board that decides on certification and approves training centres."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E5",
+      "name": "Board of Study in Anaesthesiology",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The board that recommended more local training."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E6",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The respondent whose affidavit produced the letters to Dr. Davis."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E7",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chairperson of the Board of Study in Anaesthesiology."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E8",
+      "name": "Former Director of the Postgraduate Institute of Medicine",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who arranged the foreign training and wrote to Dr. Davis."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E9",
+      "name": "Dr. N. J. Davis",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor in charge of the petitioner's training in Australia."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E10",
+      "name": "Dr. Cuerden",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A visiting Consultant at the Australian hospital."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E11",
+      "name": "Sir Charles Gairdner Hospital, Western Australia",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The hospital of the foreign training."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E12",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E13",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E14",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E15",
+      "name": "Gunasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E16",
+      "name": "K. Sripavan, D.S.G.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E17",
+      "name": "Postgraduate Institute of Medicine Ordinance, No. 1 of 1980",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law that sets up the institute and its boards."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E18",
+      "name": "Regulation 5.3",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that certification needs one year of local work and at least one year of training abroad in an approved centre."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E19",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E20",
+      "name": "Five Consultant Anaesthetists",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Doctors who gave good reports on the petitioner's work in 1992 and 1993."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-028_E21",
+      "name": "Board certification as a Consultant Anaesthetist",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The certificate that the petitioner asked for."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1998-V2-028_F1",
+      "fact_type": "STATE",
+      "description": "It was admitted that the petitioner had completed the MD degree and the local training.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "It is admitted that she successfully completed the period of local training required by regulation 5.3 (a)"
+      },
+      "predicate": {
+        "raw_predicate": "LOCAL_TRAINING_COMPLETED",
+        "description": "Local training completed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Trainee",
+          "role_description": "Trainee"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E18",
+          "raw_role": "Rule met",
+          "role_description": "Rule met"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F2",
+      "fact_type": "ACTION",
+      "description": "In October 1994 the former Director passed on the hospital's offer, with a warning that a refusal would delay certification, and the petitioner accepted.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "you will have to. undergo the consequences of your Board certification being delayed"
+      },
+      "predicate": {
+        "raw_predicate": "POST_OFFERED_AND_ACCEPTED",
+        "description": "Post offered and accepted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E8",
+          "raw_role": "Person who passed on the offer",
+          "role_description": "Person who passed on the offer"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Trainee",
+          "role_description": "Trainee"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E11",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F3",
+      "fact_type": "EVENT",
+      "description": "From February to December 1995 the petitioner trained under Dr. Davis at the hospital in Western Australia.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner was sent to the Sir Charles Gairdner Hospital, Western Australia (the Hospital), for training under Dr. N. J. Davis"
+      },
+      "predicate": {
+        "raw_predicate": "TRAINED_IN_AUSTRALIA",
+        "description": "Trained in australia"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Trainee",
+          "role_description": "Trainee"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E9",
+          "raw_role": "Trainer",
+          "role_description": "Trainer"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E11",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body that sent the trainee",
+          "role_description": "Body that sent the trainee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F4",
+      "fact_type": "ACTION",
+      "description": "In April and August 1995 Dr. Davis wrote to the institute about poor communication and a need for close supervision, but also about experience and willingness.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "It is felt that she needs quite close supervision yet is clearly an experienced Anaesthetist"
+      },
+      "predicate": {
+        "raw_predicate": "EARLY_CONCERNS_REPORTED",
+        "description": "Early concerns reported"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E9",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E8",
+          "raw_role": "Receiver",
+          "role_description": "Receiver"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Trainee",
+          "role_description": "Trainee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F5",
+      "fact_type": "ACTION",
+      "description": "In December 1995 Dr. Davis gave the petitioner a certificate with no complaint in it.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "She has been conscientious and diligent with her work"
+      },
+      "predicate": {
+        "raw_predicate": "GOOD_CERTIFICATE_FROM_DAVIS",
+        "description": "Good certificate from davis"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E9",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Trainee",
+          "role_description": "Trainee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F6",
+      "fact_type": "ACTION",
+      "description": "In December 1995 Dr. Cuerden certified that the petitioner was an experienced and skilled Anaesthetist.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "I have found her to be an experienced and skilled Anaesthetist who is happy and able to work on her own"
+      },
+      "predicate": {
+        "raw_predicate": "GOOD_CERTIFICATE_FROM_CUERDEN",
+        "description": "Good certificate from cuerden"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E10",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Trainee",
+          "role_description": "Trainee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F7",
+      "fact_type": "ACTION",
+      "description": "On 21 December 1995 Dr. Davis told the institute that the petitioner was not at the level of a consultant for Australia; the petitioner was not told of this.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "there is still a lack of confidence in her ability to practice"
+      },
+      "predicate": {
+        "raw_predicate": "SECRET_BAD_REPORT",
+        "description": "Secret bad report"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E9",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E8",
+          "raw_role": "Receiver",
+          "role_description": "Receiver"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Trainee not told",
+          "role_description": "Trainee not told"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 3 January 1996 the petitioner applied for certification with the certificates.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "On 3.1.96 the petitioner applied for Board certification"
+      },
+      "predicate": {
+        "raw_predicate": "CERTIFICATION_REQUESTED",
+        "description": "Certification requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body applied to",
+          "role_description": "Body applied to"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E21",
+          "raw_role": "Certificate asked for",
+          "role_description": "Certificate asked for"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F9",
+      "fact_type": "ACTION",
+      "description": "On 19 March 1996 Dr. Davis wrote that the training was sufficient for work as a Consultant Anaesthetist in Sri Lanka.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "I believe that her training has been sufficient for her to work as a Consultant Anaesthetist in Sri Lanka and I think she is capable of doing so"
+      },
+      "predicate": {
+        "raw_predicate": "DAVIS_SAID_TRAINING_WAS_ENOUGH",
+        "description": "Davis said training was enough"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E9",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E8",
+          "raw_role": "Receiver",
+          "role_description": "Receiver"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Trainee",
+          "role_description": "Trainee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F10",
+      "fact_type": "ACTION",
+      "description": "In June 1996, when asked to explain, Dr. Davis for the first time wrote that the petitioner was rough with patients and had poor sterile techniques.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "She was rough with patients, had poor sterile techniques"
+      },
+      "predicate": {
+        "raw_predicate": "SERIOUS_CLAIMS_ADDED",
+        "description": "Serious claims added"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E9",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E7",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E8",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Trainee",
+          "role_description": "Trainee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F11",
+      "fact_type": "DECISION",
+      "description": "On 29 August 1996 the institute told the petitioner that the training was extended by one year in Sri Lanka, without giving reasons or showing the reports.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "your Post MD training be extended by one year in Sri Lanka"
+      },
+      "predicate": {
+        "raw_predicate": "CERTIFICATION_REFUSED",
+        "description": "Certification refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E4",
+          "raw_role": "Board that approved",
+          "role_description": "Board that approved"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E5",
+          "raw_role": "Board that recommended",
+          "role_description": "Board that recommended"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F12",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner claimed a violation of Article 12(1) and asked for the decision to be quashed, five million rupees and certification.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "She asks for an order quashing that decision, for compensation in a sum of five million rupees"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F13",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the delay in arranging the foreign training was in bad faith.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Although the petitioner alleged bad faith"
+      },
+      "predicate": {
+        "raw_predicate": "BAD_FAITH_IN_DELAY",
+        "description": "Bad faith in delay"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body accused",
+          "role_description": "Body accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F14",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that foreign training is costly and hard to arrange, and that the institute had replaced it with local training before.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the PGIM had required an additional period of local training in lieu"
+      },
+      "predicate": {
+        "raw_predicate": "LOCAL_TRAINING_USED_BEFORE",
+        "description": "Local training used before"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body defended",
+          "role_description": "Body defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F15",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the decision to send the petitioner made the hospital an approved centre, and that the petitioner had agreed to go there.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "the decision to send the petitioner to that hospital made it an approved centre"
+      },
+      "predicate": {
+        "raw_predicate": "SENDING_MAKES_CENTRE_APPROVED",
+        "description": "Sending makes centre approved"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E11",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Person said to have agreed",
+          "role_description": "Person said to have agreed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F16",
+      "fact_type": "STATE",
+      "description": "The Court rejected the claim of bad faith, as reasonable efforts had been made.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "There is no other evidence of bad faith or ill-will, and I reject that allegation"
+      },
+      "predicate": {
+        "raw_predicate": "NO_BAD_FAITH",
+        "description": "No bad faith"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body cleared",
+          "role_description": "Body cleared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F17",
+      "fact_type": "STATE",
+      "description": "The Court held that the bad reports of Dr. Davis were full of contradictions, so that it was unreasonable to act on them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "so riddled with contradictions and inconsistencies that it was unreasonable and perverse to act on them"
+      },
+      "predicate": {
+        "raw_predicate": "REPORTS_CONTRADICT_EACH_OTHER",
+        "description": "Reports contradict each other"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E9",
+          "raw_role": "Writer of the reports",
+          "role_description": "Writer of the reports"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body that acted on them",
+          "role_description": "Body that acted on them"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F18",
+      "fact_type": "STATE",
+      "description": "The Court held that the institute should have asked whether these reports showed professional misconduct by Dr. Davis.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "the PGIM ought to have considered whether those evaluations were tainted by professional misconduct"
+      },
+      "predicate": {
+        "raw_predicate": "POSSIBLE_MISCONDUCT_NOT_CONSIDERED",
+        "description": "Possible misconduct not considered"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E9",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F19",
+      "fact_type": "STATE",
+      "description": "The Court held that the institute had not considered good reports from five Consultant Anaesthetists.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "They indicate that the petitioner was competent and conscientious"
+      },
+      "predicate": {
+        "raw_predicate": "LOCAL_REPORTS_IGNORED",
+        "description": "Local reports ignored"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E20",
+          "raw_role": "Writers of the reports",
+          "role_description": "Writers of the reports"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E6",
+          "raw_role": "Person who wrongly said they were not submitted",
+          "role_description": "Person who wrongly said they were not submitted"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Trainee",
+          "role_description": "Trainee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F20",
+      "fact_type": "STATE",
+      "description": "The Court held that the institute did not let the petitioner answer the claims, against the rule that a person must be heard.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the PGIM deprived her of the protection of the audi alteram partem rule"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_HEARD",
+        "description": "Not heard"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Person not heard",
+          "role_description": "Person not heard"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F21",
+      "fact_type": "DECISION",
+      "description": "The Court held that the refusal was badly flawed and must be quashed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "The decision refusing to grant the petitioner Board certification must therefore be quashed"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSAL_MUST_BE_QUASHED",
+        "description": "Refusal must be quashed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body whose decision is quashed",
+          "role_description": "Body whose decision is quashed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F22",
+      "fact_type": "DECISION",
+      "description": "The Court refused to declare that certification must be given, as professional competence is for the institute to decide.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "I therefore refuse her prayer for a declaration that the PGIM should grant her Board certification"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_DOES_NOT_CERTIFY",
+        "description": "Court does not certify"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body that decides",
+          "role_description": "Body that decides"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E21",
+          "raw_role": "Certificate not ordered",
+          "role_description": "Certificate not ordered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F23",
+      "fact_type": "DECISION",
+      "description": "An authority is bound by its own rules until it changes them, so regulation 5.3 does not let local training replace foreign training.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "the regulations, as they now stand, do not permit the substitution of local training"
+      },
+      "predicate": {
+        "raw_predicate": "LOCAL_TRAINING_CANNOT_REPLACE_FOREIGN",
+        "description": "Local training cannot replace foreign"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body bound",
+          "role_description": "Body bound"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E18",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F24",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Board of Management never approved the hospital or looked at its suitability, and that the petitioner cannot be blamed for that.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "the PGIM has failed to send the petitioner for training to an approved centre"
+      },
+      "predicate": {
+        "raw_predicate": "HOSPITAL_WAS_NOT_APPROVED",
+        "description": "Hospital was not approved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E4",
+          "raw_role": "Board with the power",
+          "role_description": "Board with the power"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E5",
+          "raw_role": "Board that only noted the letters",
+          "role_description": "Board that only noted the letters"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E11",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E18",
+          "raw_role": "Rule not met",
+          "role_description": "Rule not met"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F25",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the institute and its two boards violated Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "infringed her fundamental right under Article 12 (1)"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E4",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E5",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E19",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F26",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the institute to send the petitioner abroad for training at its own cost, starting by February 1999.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "to send the petitioner for foreign training, in terms of regulation 5.3 (b), commencing not later than February, 1999"
+      },
+      "predicate": {
+        "raw_predicate": "NEW_FOREIGN_TRAINING",
+        "description": "New foreign training"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body ordered",
+          "role_description": "Body ordered"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Trainee",
+          "role_description": "Trainee"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E18",
+          "raw_role": "Rule to be followed",
+          "role_description": "Rule to be followed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F27",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the institute to pay Rs. 400,000 as compensation and Rs. 15,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "400,000 as compensation and a sum of Rs. 15,000 as costs"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS",
+        "description": "Compensation and costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-028_F28",
+      "fact_type": "STATE",
+      "description": "The Ordinance of 1980 sets up the institute under the University of Colombo and lets its Boards of Study draft training rules and recommend candidates.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The PGIM was established by section 2 of that Ordinance"
+      },
+      "predicate": {
+        "raw_predicate": "INSTITUTE_LEGAL_BASIS",
+        "description": "Institute legal basis"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-028_E17",
+          "raw_role": "Law",
+          "role_description": "Law"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E3",
+          "raw_role": "Body set up",
+          "role_description": "Body set up"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E5",
+          "raw_role": "Board set up",
+          "role_description": "Board set up"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-028_E4",
+          "raw_role": "Board that receives the recommendations",
+          "role_description": "Board that receives the recommendations"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F1",
+      "target_fact_id": "SLLR-1998-V2-028_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LOCAL_THEN_FOREIGN",
+      "description": "The foreign training was the next step.",
+      "evidence_text": "There had been some delay on the part of the PGIM in sending the petitioner for foreign training"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F2",
+      "target_fact_id": "SLLR-1998-V2-028_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OFFER_TO_TRAINING",
+      "description": "The petitioner went to the hospital.",
+      "evidence_text": "On 24.10.94 she accepted"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F3",
+      "target_fact_id": "SLLR-1998-V2-028_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "TRAINING_THEN_CERTIFICATE",
+      "description": "The certificate came at the end.",
+      "evidence_text": "In December, 1995, she received the following certificate from Dr. Davis"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F5",
+      "target_fact_id": "SLLR-1998-V2-028_F7",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "GOOD_AND_BAD_REPORT",
+      "description": "The two reports of the same month do not agree.",
+      "evidence_text": "at the same time but behind her back, he gave the PGIM a different version"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F6",
+      "target_fact_id": "SLLR-1998-V2-028_F10",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "CUERDEN_AGAINST_DAVIS",
+      "description": "The certificate of Dr. Cuerden is the opposite of the later claims.",
+      "evidence_text": "they were completely contrary to Dr. Cuerden's certificate"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F9",
+      "target_fact_id": "SLLR-1998-V2-028_F10",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "MARCH_AGAINST_JUNE",
+      "description": "The two letters do not agree.",
+      "evidence_text": "how could Dr. Davis have concluded in March, 1996, that she was fit to work as a Consultant in Sri Lanka"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F5",
+      "target_fact_id": "SLLR-1998-V2-028_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CERTIFICATES_TO_APPLICATION",
+      "description": "The petitioner used the certificates.",
+      "evidence_text": "as well as the two certificates which she had received in December, 1995, from the Australian Consultants"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F7",
+      "target_fact_id": "SLLR-1998-V2-028_F11",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "BAD_REPORT_TO_REFUSAL",
+      "description": "The refusal rested on the bad reports.",
+      "evidence_text": "it was based entirely on Dr. Davis' adverse evaluations"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F10",
+      "target_fact_id": "SLLR-1998-V2-028_F11",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "LATE_CLAIMS_TO_REFUSAL",
+      "description": "The refusal rested on the bad reports.",
+      "evidence_text": "it was based entirely on Dr. Davis' adverse evaluations"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F11",
+      "target_fact_id": "SLLR-1998-V2-028_F12",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_CASE",
+      "description": "The petitioner went to the Court.",
+      "evidence_text": "had refused her \"Board certification” as a Consultant Anaesthetist"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F13",
+      "target_fact_id": "SLLR-1998-V2-028_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "BAD_FAITH_REJECTED",
+      "description": "The letters show real efforts.",
+      "evidence_text": "PGIM officials did make reasonable efforts to send her abroad"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F5",
+      "target_fact_id": "SLLR-1998-V2-028_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GOOD_CERTIFICATE_SHOWS_CONTRADICTION",
+      "description": "The good certificate does not fit the bad reports.",
+      "evidence_text": "the glaring contradiction between the two certificates he had given in December"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F9",
+      "target_fact_id": "SLLR-1998-V2-028_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MARCH_LETTER_SHOWS_CONTRADICTION",
+      "description": "The March letter took back the bad report.",
+      "evidence_text": "In effect, he thereby retracted his adverse evaluation"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F4",
+      "target_fact_id": "SLLR-1998-V2-028_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EARLY_LETTERS_SHOW_CONTRADICTION",
+      "description": "The later claims do not fit the early letters.",
+      "evidence_text": "cannot easily be squared with his previous observations"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F17",
+      "target_fact_id": "SLLR-1998-V2-028_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTRADICTIONS_TO_MISCONDUCT_QUESTION",
+      "description": "Such different stories raise this question.",
+      "evidence_text": "so wildly inconsistent as to betray a total lack of concern for the truth"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F17",
+      "target_fact_id": "SLLR-1998-V2-028_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BAD_BASIS_TO_QUASHING",
+      "description": "The decision had no good basis.",
+      "evidence_text": "was fatally flawed"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F20",
+      "target_fact_id": "SLLR-1998-V2-028_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_HEARING_TO_QUASHING",
+      "description": "The process was unfair.",
+      "evidence_text": "As for the decision-making process, in a matter of vital importance to the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F19",
+      "target_fact_id": "SLLR-1998-V2-028_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "IGNORED_REPORTS_TO_QUASHING",
+      "description": "Relevant reports were left out.",
+      "evidence_text": "Obviously, the PGIM had failed to consider them"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F21",
+      "target_fact_id": "SLLR-1998-V2-028_F22",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "QUASHING_IS_NOT_CERTIFICATION",
+      "description": "Quashing does not prove the training was good.",
+      "evidence_text": "But that does not imply that the petitioner did complete her foreign training satisfactorily"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F14",
+      "target_fact_id": "SLLR-1998-V2-028_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PAST_PRACTICE_REJECTED",
+      "description": "Past practice cannot change the rule.",
+      "evidence_text": "Any past practice by the PGIM of substituting local training for foreign cannot result in amending regulation"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F15",
+      "target_fact_id": "SLLR-1998-V2-028_F24",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "APPROVAL_ARGUMENT_REJECTED",
+      "description": "Approval needs a real decision.",
+      "evidence_text": "No question of acquiescence by her arises"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F2",
+      "target_fact_id": "SLLR-1998-V2-028_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OFFER_CAME_BEFORE_APPROVAL",
+      "description": "The place was accepted before any board looked at it.",
+      "evidence_text": "the former Director had pre-empted"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F21",
+      "target_fact_id": "SLLR-1998-V2-028_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FLAWED_REFUSAL_TO_VIOLATION",
+      "description": "The unfair refusal is one ground of the violation.",
+      "evidence_text": "The petitioner has been unjustly denied Board certification"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F23",
+      "target_fact_id": "SLLR-1998-V2-028_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WRONG_TRAINING_TO_VIOLATION",
+      "description": "The extra local year was against the rules.",
+      "evidence_text": "disregarding its own regulations is not a method by which that authority can amend them"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F24",
+      "target_fact_id": "SLLR-1998-V2-028_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_APPROVAL_TO_VIOLATION",
+      "description": "The training place was against the rules.",
+      "evidence_text": "the present dispute would not have arisen if proper arrangements had been made"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F24",
+      "target_fact_id": "SLLR-1998-V2-028_F26",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_APPROVAL_TO_NEW_TRAINING",
+      "description": "A fresh look at the old application would be of no use.",
+      "evidence_text": "it would be futile to direct the PGIM to consider the petitioner's application for Board certification afresh"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F25",
+      "target_fact_id": "SLLR-1998-V2-028_F26",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_NEW_TRAINING",
+      "description": "The order corrects the violation.",
+      "evidence_text": "I grant the petitioner a declaration"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-028_F25",
+      "target_fact_id": "SLLR-1998-V2-028_F27",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "The payment is for the long delay.",
+      "evidence_text": "Considerable delay has been caused to the petitioner in her efforts to obtain Board certification"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "QB-1894-1-750",
+      "cited_case_title": "Allinson v. General Council of Medical Education (1894) 1 QB 750, 760-761",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "the PGIM ought to have considered whether those evaluations were tainted by professional misconduct"
+    }
+  ]
+}

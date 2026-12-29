@@ -1,0 +1,622 @@
+{
+  "case_id": "SLLR-1998-V3-032",
+  "case_title": "PREMATILAKE V WITHANACHCHI SECRETARY JUDICIAL SERVICE COMMISSION AND OT",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1998-10-16",
+    "case_number": "S. C. (FR) APPLICATION NO. 515/97"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1998-V3-032_E1",
+      "name": "Prematilake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a retired District Judge, Super Grade."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E2",
+      "name": "Withanachchi",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, Secretary to the Judicial Service Commission."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E3",
+      "name": "Director-General of Establishments",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who chose the retirement date."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E4",
+      "name": "Director of Pensions",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourth respondent, who pays the pension."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E5",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who gave advice on the retirement date."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E6",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E7",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E8",
+      "name": "Gunawardana, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E9",
+      "name": "Gunasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E10",
+      "name": "T. Marapana, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E11",
+      "name": "K. Sripavan, D.S.G.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E12",
+      "name": "Section 17 of the Minutes on Pensions",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on the age of retirement."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E13",
+      "name": "Public Administration Circular No. 2/97",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The circular with higher salaries from 1 January 1997."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E14",
+      "name": "Public Administration Circular No. 16/95",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The circular with the old salaries."
+    },
+    {
+      "entity_id": "SLLR-1998-V3-032_E15",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1998-V3-032_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner said that the birth date was 1 January 1937, and that the petitioner completed the 60th year and worked on 1 January 1997.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "her last working day was the self-same 1.1.97, since she, in fact, worked on that day"
+      },
+      "predicate": {
+        "raw_predicate": "WORKED_ON_60TH_BIRTHDAY",
+        "description": "Worked on 60th birthday"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-032_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-032_F2",
+      "fact_type": "DECISION",
+      "description": "The Director-General of Establishments decided that the petitioner retired on 31 December 1996, as that was the last day on which work was required.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "has maintained that her date of retirement is 31.12.96 and not 1.1.97"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_RETIREMENT_DATE_CHOSEN",
+        "description": "Earlier retirement date chosen"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-032_E3",
+          "raw_role": "Person who decided",
+          "role_description": "Person who decided"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E2",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E1",
+          "raw_role": "Retired officer",
+          "role_description": "Retired officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-032_F3",
+      "fact_type": "ACTION",
+      "description": "The Director of Pensions was told to pay the pension on the old salary, without the increase that began on 1 January 1997.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "thus depriving her of the benefits of the new increased salary scales which came into force on 1.1.97"
+      },
+      "predicate": {
+        "raw_predicate": "OLD_SALARY_USED_FOR_PENSION",
+        "description": "Old salary used for pension"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-032_E2",
+          "raw_role": "Person who gave the direction",
+          "role_description": "Person who gave the direction"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E4",
+          "raw_role": "Person directed",
+          "role_description": "Person directed"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E1",
+          "raw_role": "Person who lost",
+          "role_description": "Person who lost"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E13",
+          "raw_role": "New salaries",
+          "role_description": "New salaries"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E14",
+          "raw_role": "Old salaries",
+          "role_description": "Old salaries"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-032_F4",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained to the Court that this reduced the commuted pension by Rs. 166,800 and the monthly pension by Rs. 6,255.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "reduced her commuted pension by Rs. 166,800/-"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-032_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-032_F5",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the practice of not working on the last day does not change the real retirement date of 1 January 1997.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "this must not be held to interfere with the computation of the pension"
+      },
+      "predicate": {
+        "raw_predicate": "PRACTICE_DOES_NOT_CHANGE_DATE",
+        "description": "Practice does not change date"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-032_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-032_F6",
+      "fact_type": "STATE",
+      "description": "The Attorney-General advised that the petitioner completed 60 years at the end of 1 January 1997, and that this is the date for the pension.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner completed the age of 60 years on 1.1.97, at the end of that day"
+      },
+      "predicate": {
+        "raw_predicate": "ATTORNEY_GENERAL_ADVICE",
+        "description": "Attorney general advice"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-032_E5",
+          "raw_role": "Adviser",
+          "role_description": "Adviser"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E1",
+          "raw_role": "Retired officer",
+          "role_description": "Retired officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-032_F7",
+      "fact_type": "STATE",
+      "description": "Counsel for the respondents agreed with the Attorney-General's advice.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "agrees with, and supports the opinion given by the Attorney-General in P1"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_COUNSEL_AGREED_WITH_ADVICE",
+        "description": "State counsel agreed with advice"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-032_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E5",
+          "raw_role": "Adviser",
+          "role_description": "Adviser"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-032_F8",
+      "fact_type": "CONTENTION",
+      "description": "The Director-General argued that by long practice the last day on which an officer should have worked is the retirement date.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "in accordance with the consistent practice adopted right throughout"
+      },
+      "predicate": {
+        "raw_predicate": "LONG_PRACTICE_FOLLOWED",
+        "description": "Long practice followed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-032_E3",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E1",
+          "raw_role": "Retired officer",
+          "role_description": "Retired officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-032_F9",
+      "fact_type": "DECISION",
+      "description": "Under section 17 of the Minutes on Pensions the retirement date is the day on which the officer reaches 60 years, not the last working day; the time of birth does not matter.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "what is required is not the last working day, but the day on which, (according to section 17 of the Minutes on Pensions), the petitioner attained the compulsory age of retirement"
+      },
+      "predicate": {
+        "raw_predicate": "AGE_DECIDES_RETIREMENT_DATE",
+        "description": "Age decides retirement date"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-032_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E12",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E1",
+          "raw_role": "Retired officer",
+          "role_description": "Retired officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-032_F10",
+      "fact_type": "DECISION",
+      "description": "A practice cannot override the Minutes on Pensions, so the view of the Director-General was rejected.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "No such practice can override the Provisions of the Minutes on Pensions"
+      },
+      "predicate": {
+        "raw_predicate": "PRACTICE_CANNOT_OVERRIDE_RULES",
+        "description": "Practice cannot override rules"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-032_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E3",
+          "raw_role": "Person whose view was rejected",
+          "role_description": "Person whose view was rejected"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E12",
+          "raw_role": "Rule that prevails",
+          "role_description": "Rule that prevails"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-032_F11",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the petitioner's right under Article 12(1) was violated.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "that the petitioner's fundamental right guaranteed by Article 12"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-032_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E15",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V3-032_F12",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Director of Pensions to pay the pension and commuted pension on the new salary scale of 1 January 1997, without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "We therefore direct the 4th respondent who is the Director of Pensions to pay the petitioner's pension and commuted pension according to the revised salary scale"
+      },
+      "predicate": {
+        "raw_predicate": "PENSION_ON_NEW_SALARY",
+        "description": "Pension on new salary"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V3-032_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E4",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1998-V3-032_E13",
+          "raw_role": "Salary scale to be used",
+          "role_description": "Salary scale to be used"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1998-V3-032_F2",
+      "target_fact_id": "SLLR-1998-V3-032_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DATE_TO_LOW_PENSION",
+      "description": "The earlier date meant the old salary.",
+      "evidence_text": "on the basis that her last working day was 31.12.96"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-032_F3",
+      "target_fact_id": "SLLR-1998-V3-032_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "LOW_PENSION_TO_CASE",
+      "description": "The petitioner complained of the loss.",
+      "evidence_text": "Her complaint is that her pension, as calculated on the old salary scales"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-032_F8",
+      "target_fact_id": "SLLR-1998-V3-032_F2",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRACTICE_REASON_FOR_DATE",
+      "description": "The practice was the reason for the date.",
+      "evidence_text": "I decided that the petitioner's last working day should be 31st December, 1996"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-032_F5",
+      "target_fact_id": "SLLR-1998-V3-032_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DATE_ARGUMENT_ACCEPTED",
+      "description": "The Court agreed with counsel.",
+      "evidence_text": "which in this case 1.1.97"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-032_F6",
+      "target_fact_id": "SLLR-1998-V3-032_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ADVICE_ACCEPTED",
+      "description": "The Court agreed with the advice.",
+      "evidence_text": "it seems clear that the Attorney- General's advice is correct in law"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-032_F7",
+      "target_fact_id": "SLLR-1998-V3-032_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COUNSEL_DID_NOT_DISPUTE",
+      "description": "Even the respondents' counsel supported the advice.",
+      "evidence_text": "Mr. Sripavan agrees with, and supports the opinion"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-032_F8",
+      "target_fact_id": "SLLR-1998-V3-032_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PRACTICE_REJECTED",
+      "description": "The Court did not accept the practice.",
+      "evidence_text": "This to us, is not acceptable"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-032_F9",
+      "target_fact_id": "SLLR-1998-V3-032_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RIGHT_DATE_TO_VIOLATION",
+      "description": "The wrong date caused the violation.",
+      "evidence_text": "We therefore declare"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-032_F10",
+      "target_fact_id": "SLLR-1998-V3-032_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REJECTED_PRACTICE_TO_VIOLATION",
+      "description": "The Director-General's view cannot stand.",
+      "evidence_text": "is untenable and must therefore be rejected"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V3-032_F11",
+      "target_fact_id": "SLLR-1998-V3-032_F12",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_NEW_PENSION",
+      "description": "The order corrects the pension.",
+      "evidence_text": "the petitioner is therefore entitled to have her pension computed according to the revised salary scale"
+    }
+  ],
+  "citations": []
+}

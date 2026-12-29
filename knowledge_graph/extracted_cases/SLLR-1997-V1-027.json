@@ -1,0 +1,797 @@
+{
+  "case_id": "SLLR-1997-V1-027",
+  "case_title": "MANAGE v. KOTAKADENIYA",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1996-12-20",
+    "case_number": "S.C. 439/95"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1997-V1-027_E1",
+      "name": "Manage",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Class I Post Master and editor of a trade union journal."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E2",
+      "name": "Kotakadeniya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, the Post Master-General who retired the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E3",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who fined the petitioner and opposed the extension of service."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E4",
+      "name": "Secretary to the Ministry",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who withdrew the third charge and who alone could order the retirement."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E5",
+      "name": "Chief Post Master, Nugegoda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who supported the petitioner's account and extension."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E6",
+      "name": "Divisional Superintendent of Post, Colombo",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Another officer who recommended the extension."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E7",
+      "name": "Two Porters",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Persons whose statements the first respondent relied on."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E8",
+      "name": "K. G. Albert, D. Wanni Arachchi and P. Kodisinghe",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Post Masters who were taken back and given extensions after retirement."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E10",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E11",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E12",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E13",
+      "name": "Deputy Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "K. Siripavan, who appeared for some of the respondents."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E14",
+      "name": "Nugegoda Post Office",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The petitioner's workplace."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E15",
+      "name": "Retirement letter of 5 July 1995",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The letter (P12) that retired the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E16",
+      "name": "Section 12 of the Pensions Minute",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule used for the retirement."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E17",
+      "name": "Public Administration Circular 218",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The circular on who may order such a retirement."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-027_E18",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1997-V1-027_F1",
+      "fact_type": "EVENT",
+      "description": "In January 1995 the trade union journal edited by the petitioner criticised the first respondent.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "after a journal of his trade union, of which he was the editor, had been critical of the 1st respondent"
+      },
+      "predicate": {
+        "raw_predicate": "JOURNAL_CRITICISED_RESPONDENT",
+        "description": "Journal criticised respondent"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Editor",
+          "role_description": "Editor"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E2",
+          "raw_role": "Person criticised",
+          "role_description": "Person criticised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F2",
+      "fact_type": "ACTION",
+      "description": "In 1995 the petitioner was fined Rs. 10 on a charge of 1991 and Rs. 4 for a false estimate, without reasons for rejecting the explanations; one appeal is pending.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "imposed a fine of Rs. 10/- on the petitioner under Chapter 48 of the Establishments Code"
+      },
+      "predicate": {
+        "raw_predicate": "TWO_SMALL_FINES",
+        "description": "Two small fines"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E2",
+          "raw_role": "Person who fined",
+          "role_description": "Person who fined"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E3",
+          "raw_role": "Person who fined",
+          "role_description": "Person who fined"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Person fined",
+          "role_description": "Person fined"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner was charged with keeping 74 air mail letters in the safe without telling the Chief Post Master, but the Secretary withdrew the charge.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the charges were withdrawn by the Secretary to the Ministry at a hearing by the Committee on Public Petitions"
+      },
+      "predicate": {
+        "raw_predicate": "AIR_MAIL_CHARGE_WITHDRAWN",
+        "description": "Air mail charge withdrawn"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Person charged",
+          "role_description": "Person charged"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E4",
+          "raw_role": "Person who withdrew it",
+          "role_description": "Person who withdrew it"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E14",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F4",
+      "fact_type": "DECISION",
+      "description": "The petitioner's request to stay in service after the age of 55 was refused.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "His application for an extension of service upon reaching the age of 55 years was refused"
+      },
+      "predicate": {
+        "raw_predicate": "EXTENSION_REFUSED",
+        "description": "Extension refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Officer refused",
+          "role_description": "Officer refused"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E3",
+          "raw_role": "Person who opposed it",
+          "role_description": "Person who opposed it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F5",
+      "fact_type": "ACTION",
+      "description": "The first respondent retired the petitioner by letter of 5 July 1995 under section 12 of the Pensions Minute.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "by letter dated 5.7.95 (P12) retired the petitioner from service"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_RETIRED",
+        "description": "Petitioner retired"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E2",
+          "raw_role": "Person who ordered it",
+          "role_description": "Person who ordered it"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Officer retired",
+          "role_description": "Officer retired"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E15",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E16",
+          "raw_role": "Rule used",
+          "role_description": "Rule used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained of a violation of Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner was granted leave to proceed for the alleged infringement of his Fundamental Rights guaranteed by Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E18",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the letters were put in the safe to prevent theft, as was usual, and three postal officers confirmed the practice.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "kept them in the safe to prevent them being stolen"
+      },
+      "predicate": {
+        "raw_predicate": "LETTERS_KEPT_FOR_SAFETY",
+        "description": "Letters kept for safety"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E5",
+          "raw_role": "Person who confirmed it",
+          "role_description": "Person who confirmed it"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E7",
+          "raw_role": "Persons with a different account",
+          "role_description": "Persons with a different account"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F8",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent's view was that an extension was undesirable because of several offences.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it was undesirable to extend the services of the petitioner in view of the several offences he had committed"
+      },
+      "predicate": {
+        "raw_predicate": "OFFENCES_JUSTIFY_REFUSAL",
+        "description": "Offences justify refusal"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E3",
+          "raw_role": "Person making the argument",
+          "role_description": "Person making the argument"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Officer concerned",
+          "role_description": "Officer concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F9",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General said that the charge was withdrawn under a settlement by which the petitioner had to retire; the petitioner denied this.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the charge was withdrawn by the Secretary to the Ministry as a part of settlement"
+      },
+      "predicate": {
+        "raw_predicate": "WITHDRAWAL_WAS_SETTLEMENT",
+        "description": "Withdrawal was settlement"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E13",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E4",
+          "raw_role": "Person who withdrew the charge",
+          "role_description": "Person who withdrew the charge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Person who denied it",
+          "role_description": "Person who denied it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that the refusal had no adequate grounds, as no reasons were given for two findings and the third charge was withdrawn.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the refusal to extend the services of the petitioner was not based on adequate grounds"
+      },
+      "predicate": {
+        "raw_predicate": "NO_GOOD_GROUND_FOR_REFUSAL",
+        "description": "No good ground for refusal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E3",
+          "raw_role": "Person whose opinion was used",
+          "role_description": "Person whose opinion was used"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Officer refused",
+          "role_description": "Officer refused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F11",
+      "fact_type": "STATE",
+      "description": "The Court held that three other Post Masters in the same position were taken back and given extensions, and that two senior officers had recommended the petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "others who were similarly circumstanced had been treated differently"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_TREATED_DIFFERENTLY",
+        "description": "Others treated differently"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E8",
+          "raw_role": "Officers treated better",
+          "role_description": "Officers treated better"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Officer treated worse",
+          "role_description": "Officer treated worse"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E5",
+          "raw_role": "Officer who recommended",
+          "role_description": "Officer who recommended"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E6",
+          "raw_role": "Officer who recommended",
+          "role_description": "Officer who recommended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F12",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner suffered unequal and discriminatory treatment, in violation of Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner has been the victim of unequal treatment and discriminatory conduct"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E18",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F13",
+      "fact_type": "DECISION",
+      "description": "The Court held that only the Secretary to the Ministry can make such a retirement order, and only after formal disciplinary proceedings.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the order of retirement is bad in law as such an order can be made only by the Secretary to the Ministry"
+      },
+      "predicate": {
+        "raw_predicate": "RETIREMENT_BAD_IN_LAW",
+        "description": "Retirement bad in law"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E2",
+          "raw_role": "Person without the power",
+          "role_description": "Person without the power"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E4",
+          "raw_role": "Person with the power",
+          "role_description": "Person with the power"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E17",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E16",
+          "raw_role": "Rule used",
+          "role_description": "Rule used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F14",
+      "fact_type": "DECISION",
+      "description": "The Court cancelled the retirement order.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "I therefore quash the order of retirement made by the 1st respondent"
+      },
+      "predicate": {
+        "raw_predicate": "RETIREMENT_QUASHED",
+        "description": "Retirement quashed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E15",
+          "raw_role": "Order cancelled",
+          "role_description": "Order cancelled"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E2",
+          "raw_role": "Person who made it",
+          "role_description": "Person who made it"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-027_F15",
+      "fact_type": "DECISION",
+      "description": "The Court ordered that the petitioner be paid Rs. 25,000 as compensation and Rs. 5,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The petitioner shall be paid a sum of Rs. 25,000/- as compensation and Rs. 5,000/- as costs"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS_ORDERED",
+        "description": "Compensation and costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-027_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1997-V1-027_F1",
+      "target_fact_id": "SLLR-1997-V1-027_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CRITICISM_THEN_FINES",
+      "description": "The old charge was taken up soon after the criticism.",
+      "evidence_text": "It is significant that with regard to the 1st charge which had been made in 1991"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-027_F2",
+      "target_fact_id": "SLLR-1997-V1-027_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "FINES_TO_REFUSAL",
+      "description": "The fines were used as reasons.",
+      "evidence_text": "For these reasons, it was considered undesirable to allow the petitioner an extension of service"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-027_F5",
+      "target_fact_id": "SLLR-1997-V1-027_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "RETIREMENT_TO_APPLICATION",
+      "description": "The petitioner then came to the Court.",
+      "evidence_text": "retired from service by letter P12"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-027_F8",
+      "target_fact_id": "SLLR-1997-V1-027_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OFFENCES_REASON_REJECTED",
+      "description": "The Court rejected these reasons.",
+      "evidence_text": "no reasons were given for the findings in respect of the first two offences"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-027_F3",
+      "target_fact_id": "SLLR-1997-V1-027_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WITHDRAWN_CHARGE_NOT_COUNTED",
+      "description": "A withdrawn charge cannot be used.",
+      "evidence_text": "it was withdrawn and therefore cannot be taken into account"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-027_F9",
+      "target_fact_id": "SLLR-1997-V1-027_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SETTLEMENT_CLAIM_NOT_PROVED",
+      "description": "The Secretary gave no affidavit.",
+      "evidence_text": "There is no affidavit from the Secretary"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-027_F10",
+      "target_fact_id": "SLLR-1997-V1-027_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_GROUND_TO_VIOLATION",
+      "description": "The refusal was unfair.",
+      "evidence_text": "For the reasons set out above"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-027_F11",
+      "target_fact_id": "SLLR-1997-V1-027_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COMPARISON_TO_VIOLATION",
+      "description": "Others got better treatment.",
+      "evidence_text": "who had been re-instated and given extensions of service after they had been retired"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-027_F13",
+      "target_fact_id": "SLLR-1997-V1-027_F14",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "BAD_ORDER_TO_CANCELLATION",
+      "description": "An order without legal power has no effect.",
+      "evidence_text": "as being no force or avail in the law"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-027_F12",
+      "target_fact_id": "SLLR-1997-V1-027_F15",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The payment is for the violation.",
+      "evidence_text": "this entitles him to declaration"
+    }
+  ],
+  "citations": []
+}

@@ -1,0 +1,744 @@
+{
+  "case_id": "SLLR-1998-V1-024",
+  "case_title": "PRIYANGANI NAVARATNE AND OTHERS v. CHANDRASENA",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1997-12-16",
+    "case_number": "S.C. APPLICATIONS 172-179/97"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1998-V1-024_E1",
+      "name": "Priyangani Navaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the petitioners in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E2",
+      "name": "Eight petitioners",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Senior teacher trainees, three females and five males, found guilty of ragging."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E3",
+      "name": "Chandrasena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The respondent named in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E4",
+      "name": "President of the Nilwala Educational College",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, who informed the petitioners of the punishments."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E5",
+      "name": "Secretary to the Ministry of Higher Education",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who changed the Disciplinary Code."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E6",
+      "name": "New trainees",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The younger students who were ragged."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E7",
+      "name": "Nilwala Educational College",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The college that trains teachers."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E8",
+      "name": "Akuressa Government Hospital",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The hospital that treated some of the new trainees."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the applications."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E10",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E11",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E12",
+      "name": "Gunasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E13",
+      "name": "Chula Bandara",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E14",
+      "name": "S. Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "State Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E15",
+      "name": "Disciplinary Code of the College",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The rules changed by a circular of 7 October 1996 to cover ragging."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E16",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-024_E17",
+      "name": "Article 126(4) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power to give just and equitable relief."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1998-V1-024_F1",
+      "fact_type": "EVENT",
+      "description": "On 9 October 1995 the senior trainees made the new trainees march, exercise and roll on the ground, and some had to go to hospital.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "This group of male students were made to roll over and back several times by the senior students"
+      },
+      "predicate": {
+        "raw_predicate": "NEW_TRAINEES_RAGGED",
+        "description": "New trainees ragged"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E2",
+          "raw_role": "Senior trainees",
+          "role_description": "Senior trainees"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E6",
+          "raw_role": "Victims",
+          "role_description": "Victims"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E7",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E8",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F2",
+      "fact_type": "DECISION",
+      "description": "In December 1995 the petitioners were found guilty of ragging and their internships were suspended, one month for the females and two for the males.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "they had been found guilty of ragging, and that their internships were suspended"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_PUNISHMENT",
+        "description": "First punishment"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E4",
+          "raw_role": "Person who informed them",
+          "role_description": "Person who informed them"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E2",
+          "raw_role": "Persons punished",
+          "role_description": "Persons punished"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E7",
+          "raw_role": "College",
+          "role_description": "College"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F3",
+      "fact_type": "ACTION",
+      "description": "In October 1996 the Secretary changed the Disciplinary Code to mention ragging and to get powers over it.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "amended the Disciplinary Code of the College, to make specific mention of ragging"
+      },
+      "predicate": {
+        "raw_predicate": "CODE_CHANGED",
+        "description": "Code changed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E5",
+          "raw_role": "Person who changed it",
+          "role_description": "Person who changed it"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E15",
+          "raw_role": "Code",
+          "role_description": "Code"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F4",
+      "fact_type": "DECISION",
+      "description": "In January 1997, after another inquiry, the males were expelled and the internship of the females was extended by one year.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "by letters dated 8.1.97 the male petitioners were informed that they had been expelled from the College"
+      },
+      "predicate": {
+        "raw_predicate": "SECOND_PUNISHMENT",
+        "description": "Second punishment"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E2",
+          "raw_role": "Persons punished",
+          "role_description": "Persons punished"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E7",
+          "raw_role": "College",
+          "role_description": "College"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 12 February 1997 the petitioners claimed that the second punishment violated Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The petitioners filed these applications on 12.2.97 alleging the violation of their fundamental rights under Article 12 (1)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_FILED",
+        "description": "Applications filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E1",
+          "raw_role": "First-named petitioner",
+          "role_description": "First-named petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E2",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F6",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners argued that they were punished twice for one offence, without a hearing and under a rule made later.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the punishment imposed in January 1997 was a second punishment for the same offence"
+      },
+      "predicate": {
+        "raw_predicate": "PUNISHED_TWICE_WITHOUT_HEARING",
+        "description": "Punished twice without hearing"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E2",
+          "raw_role": "Persons making the argument",
+          "role_description": "Persons making the argument"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E15",
+          "raw_role": "Rule made later",
+          "role_description": "Rule made later"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F7",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that expulsion is too harsh, as the petitioners were young and did not realise how serious it was.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "expulsion was a punishment wholly disproportionate to their offence"
+      },
+      "predicate": {
+        "raw_predicate": "EXPULSION_TOO_HARSH",
+        "description": "Expulsion too harsh"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E2",
+          "raw_role": "Persons defended",
+          "role_description": "Persons defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F8",
+      "fact_type": "CONTENTION",
+      "description": "State Counsel accepted that the second punishment violated Article 12(1), but argued that no other relief should be given, as such persons are not fit to teach.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "in the exercise of our equitable discretion under Article 126 (4) we should not grant any other relief to the petitioners"
+      },
+      "predicate": {
+        "raw_predicate": "VIOLATION_ACCEPTED_BUT_NO_RELIEF",
+        "description": "Violation accepted but no relief"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E2",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E17",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F9",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the petitioners' rights under Article 12(1) were violated by the second punishment and the way it was decided.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "We agree that the petitioners' fundamental rights under Article 12 (1) have been infringed and grant them a declaration to that effect"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E2",
+          "raw_role": "Victims of this violation",
+          "role_description": "Victims of this violation"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E16",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioners' own statements show severe, cruel, inhuman and degrading treatment of the new trainees.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "it was cruel, inhuman and degrading to ill-treat or torment persons to the point of pain and exhaustion requiring hospitalization"
+      },
+      "predicate": {
+        "raw_predicate": "SEVERE_RAGGING_ADMITTED",
+        "description": "Severe ragging admitted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E2",
+          "raw_role": "Persons at fault",
+          "role_description": "Persons at fault"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E6",
+          "raw_role": "Victims",
+          "role_description": "Victims"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F11",
+      "fact_type": "DECISION",
+      "description": "Ragging may be tolerated, if at all, only as clean fun, and never if it causes pain or distress.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "it is totally unacceptable if it causes pain or suffering, or physical, mental or emotional distress, to the victims"
+      },
+      "predicate": {
+        "raw_predicate": "RAGGING_THAT_HURTS_IS_UNACCEPTABLE",
+        "description": "Ragging that hurts is unacceptable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F12",
+      "fact_type": "DECISION",
+      "description": "The public interest needs strong punishment for proven ragging, because victims are afraid to complain and those in authority fear to act.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the public interest demands deterrent, rather than lenient, punishment for admitted or proven misconduct"
+      },
+      "predicate": {
+        "raw_predicate": "STRONG_PUNISHMENT_NEEDED",
+        "description": "Strong punishment needed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the first punishments were far too light, so restoring them would accept the wrong done to the new trainees.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the punishments first imposed were wholly inadequate for what the petitioners did"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_PUNISHMENT_TOO_LIGHT",
+        "description": "First punishment too light"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E2",
+          "raw_role": "Persons punished",
+          "role_description": "Persons punished"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E6",
+          "raw_role": "Victims",
+          "role_description": "Victims"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-024_F14",
+      "fact_type": "DECISION",
+      "description": "The Court gave the petitioners a declaration and no other relief.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "apart from a bare declaration, no relief should be granted to the petitioners"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_A_DECLARATION",
+        "description": "Only a declaration"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-024_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E2",
+          "raw_role": "Persons without other relief",
+          "role_description": "Persons without other relief"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-024_E17",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F1",
+      "target_fact_id": "SLLR-1998-V1-024_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "RAGGING_TO_PUNISHMENT",
+      "description": "The college punished the seniors.",
+      "evidence_text": "the Disciplinary Committee of the College had found her/him guilty of ragging the newcomers"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F2",
+      "target_fact_id": "SLLR-1998-V1-024_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PUNISHMENT_THEN_NEW_RULE",
+      "description": "The rule was changed later.",
+      "evidence_text": "By a Circular dated 7.10.96"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F3",
+      "target_fact_id": "SLLR-1998-V1-024_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "NEW_RULE_THEN_SECOND_PUNISHMENT",
+      "description": "The second punishment followed the change.",
+      "evidence_text": "In the meantime, there seems to have been a further inquiry"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F4",
+      "target_fact_id": "SLLR-1998-V1-024_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SECOND_PUNISHMENT_TO_APPLICATIONS",
+      "description": "The petitioners challenged it.",
+      "evidence_text": "their case was confined to the second punishment"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F6",
+      "target_fact_id": "SLLR-1998-V1-024_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DOUBLE_PUNISHMENT_ACCEPTED",
+      "description": "The Court accepted this argument.",
+      "evidence_text": "by reason of the imposition of the second punishment, and the antecedent procedure"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F8",
+      "target_fact_id": "SLLR-1998-V1-024_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATE_ACCEPTED_VIOLATION",
+      "description": "The State did not dispute the violation.",
+      "evidence_text": "he did not object to the grant of a declaration"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F11",
+      "target_fact_id": "SLLR-1998-V1-024_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RAGGING_RULE_APPLIED",
+      "description": "This was not fun.",
+      "evidence_text": "No normal person could possibly have considered what happened in this case to be fun"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F1",
+      "target_fact_id": "SLLR-1998-V1-024_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ADMITTED_ACTS_ARE_SEVERE",
+      "description": "The petitioners described the events themselves.",
+      "evidence_text": "what they say they did on 9.10.95 constituted severe ragging"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F7",
+      "target_fact_id": "SLLR-1998-V1-024_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "YOUTH_ARGUMENT_REJECTED",
+      "description": "The victims were younger still.",
+      "evidence_text": "But their victims were even younger"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F8",
+      "target_fact_id": "SLLR-1998-V1-024_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_RELIEF_ARGUMENT_ACCEPTED",
+      "description": "The Court agreed with the State.",
+      "evidence_text": "Learned State Counsel submitted, with much justification"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F10",
+      "target_fact_id": "SLLR-1998-V1-024_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OWN_MISCONDUCT_TO_NO_RELIEF",
+      "description": "The petitioners' own acts count against them.",
+      "evidence_text": "it is wholly inequitable to grant them any relief"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F12",
+      "target_fact_id": "SLLR-1998-V1-024_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STRONG_PUNISHMENT_RULE_APPLIED",
+      "description": "The first punishment did not deter.",
+      "evidence_text": "In these circumstances"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F13",
+      "target_fact_id": "SLLR-1998-V1-024_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIGHT_PUNISHMENT_NOT_RESTORED",
+      "description": "The Court would not bring it back.",
+      "evidence_text": "To restore those punishments would be to condone the violation of the rights of the newcomers"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-024_F9",
+      "target_fact_id": "SLLR-1998-V1-024_F14",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_DECLARATION",
+      "description": "The violation gives only a declaration.",
+      "evidence_text": "I therefore consider that"
+    }
+  ],
+  "citations": []
+}

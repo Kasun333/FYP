@@ -1,0 +1,966 @@
+{
+  "case_id": "SLLR-2000-V1-020",
+  "case_title": "KODITUWAKKUGE NIHAL v. POLICE SERGENT KOTALAWALA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1994-10-06",
+    "case_number": "SC APPLICATION NO. 126/94"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2000-V1-020_E1",
+      "name": "Kodituwakkuge Nihal",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a pillion rider without a helmet."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E2",
+      "name": "Kotalawala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, a Police Sergeant."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E3",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A police officer on traffic duty with the first respondent."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E4",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer in charge of the Boralesgamuwa police guard room."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E5",
+      "name": "Fourth and fifth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Police officers of the guard room."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E6",
+      "name": "Sixth, seventh, eighth and tenth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Police officers against whom the case was not pressed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E7",
+      "name": "Ranjith",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The rider of the motorcycle."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E8",
+      "name": "Boralesgamuwa police guard room",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The place where the petitioner was kept."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E9",
+      "name": "Officer in Charge, Maharagama police station",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who reported to the Magistrate."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E10",
+      "name": "Magistrate, Gangodawila",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The judge who made the remand order."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E11",
+      "name": "Kalubowila hospital",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The hospital that treated the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E12",
+      "name": "Judicial Medical Officer, Colombo",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor who examined the petitioner for the Court."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E13",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E14",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E15",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E16",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E17",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom from torture and cruel, inhuman or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E18",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on detention and on being brought before a judge."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E19",
+      "name": "Section 37 of the Code of Criminal Procedure Act No. 15 of 1979",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "A rule on how long an arrested person may be held."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E20",
+      "name": "Section 158 of the Motor Traffic Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that makes riding without a helmet an offence."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-020_E21",
+      "name": "Chairman of the Judicial Service Commission",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person to be told of the remand order."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2000-V1-020_F1",
+      "fact_type": "EVENT",
+      "description": "On 4 March 1994 the first respondent stopped the petitioner, who had ridden without a helmet and refused to give a name or identity card.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "refused to give his name or the identity card"
+      },
+      "predicate": {
+        "raw_predicate": "STOPPED_WITHOUT_HELMET",
+        "description": "Stopped without helmet"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E2",
+          "raw_role": "Officer who stopped",
+          "role_description": "Officer who stopped"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Person stopped",
+          "role_description": "Person stopped"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E7",
+          "raw_role": "Rider",
+          "role_description": "Rider"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E20",
+          "raw_role": "Offence",
+          "role_description": "Offence"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the first and second respondents twisted the petitioner's wrists on the way to the guard room and that other officers struck the petitioner.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "caught him by his wrists and continued to twist them causing severe pain to the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_ON_THE_WAY",
+        "description": "Assaulted on the way"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the third respondent gave many blows to the right ear and that others used a rubber hose and wooden slats.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "closed the petitioner’s left ear and rained a series of blows on his right ear"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_IN_GUARD_ROOM",
+        "description": "Assaulted in guard room"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E4",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E5",
+          "raw_role": "Persons accused",
+          "role_description": "Persons accused"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E8",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F4",
+      "fact_type": "EVENT",
+      "description": "The petitioner was in hospital until 11 March 1994 with a broken arm bone and holes in both eardrums.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "an undisplaced fracture of the lower end of the ulnar and perforations of both eardrums"
+      },
+      "predicate": {
+        "raw_predicate": "TREATED_IN_HOSPITAL",
+        "description": "Treated in hospital"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E11",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F5",
+      "fact_type": "STATE",
+      "description": "On 31 March 1994 the Judicial Medical Officer still found bruises, fractures and a displaced shoulder joint.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "contusion over medical aspect of the right collarbone"
+      },
+      "predicate": {
+        "raw_predicate": "INJURIES_STILL_SEEN_LATER",
+        "description": "Injuries still seen later"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E12",
+          "raw_role": "Doctor",
+          "role_description": "Doctor"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "Leave to proceed was given on Article 11 against the ten police officers.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner was granted leave to proceed for the alleged violation of Article 11"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_GRANTED",
+        "description": "Leave granted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E5",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E6",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F7",
+      "fact_type": "CONTENTION",
+      "description": "The police said that the petitioner struck the second respondent, that a baton was used to stop a struggle, and that nothing happened in the guard room.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "There was no assault on the petitioner thereafter and nothing happened inside the guard room or the barrack room"
+      },
+      "predicate": {
+        "raw_predicate": "FORCE_NEEDED_FOR_ARREST",
+        "description": "Force needed for arrest"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E2",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E3",
+          "raw_role": "Officer said to be struck",
+          "role_description": "Officer said to be struck"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F8",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner had broken the traffic law and may have struck the second respondent, and that the whole event began with the petitioner's own foolish act.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the entire episode was brought about by petitioner's own folly"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ALSO_TO_BLAME",
+        "description": "Petitioner also to blame"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Person to blame",
+          "role_description": "Person to blame"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E3",
+          "raw_role": "Officer possibly struck",
+          "role_description": "Officer possibly struck"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E20",
+          "raw_role": "Rule broken",
+          "role_description": "Rule broken"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F9",
+      "fact_type": "STATE",
+      "description": "The Court held that the ear injuries came from the blows of the third respondent in the guard room.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "in consequence of 3rd respondent raining blows on his right ear as narrated by petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "EAR_INJURY_FROM_THIRD_RESPONDENT",
+        "description": "Ear injury from third respondent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E4",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E8",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that the other injuries seem to come from violent assaults and not from reasonable force.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "in consequence of violent assaults inflicted as deposed by him rather than as a result of using reasonable force"
+      },
+      "predicate": {
+        "raw_predicate": "OTHER_INJURIES_FROM_ASSAULT",
+        "description": "Other injuries from assault"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E12",
+          "raw_role": "Doctor relied on",
+          "role_description": "Doctor relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F11",
+      "fact_type": "DECISION",
+      "description": "The Court held that the first to fifth respondents violated Article 11.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "have violated the petitioner’s fundamental right protected under Article 11"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_VIOLATED",
+        "description": "Article 11 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E2",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E4",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E5",
+          "raw_role": "Violators",
+          "role_description": "Violators"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E17",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F12",
+      "fact_type": "DECISION",
+      "description": "The Court made no order against the sixth, seventh, eighth and tenth respondents, as counsel did not press the case against them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "was not pressed by learned counsel for petitioner and I make no order against them"
+      },
+      "predicate": {
+        "raw_predicate": "NO_ORDER_AGAINST_OTHERS",
+        "description": "No order against others"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E6",
+          "raw_role": "Persons without an order",
+          "role_description": "Persons without an order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F13",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the first to fifth respondents to pay Rs. 2,000 each as compensation and Rs. 500 each as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "Petitioner will be thus entitled to a sum of Rs. 10,000/= as compensation and Rs. 2500/= as costs"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS",
+        "description": "Compensation and costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E2",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E3",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E4",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E5",
+          "raw_role": "Persons ordered to pay",
+          "role_description": "Persons ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F14",
+      "fact_type": "DECISION",
+      "description": "On Sunday 6 March 1994, on a police report, the Magistrate ordered the petitioner to be moved to prison custody until 16 March, and wrote that the petitioner was present.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "1 order that the suspect be immediately toJcen to the custody of prison officers"
+      },
+      "predicate": {
+        "raw_predicate": "REMANDED_WHILE_IN_HOSPITAL",
+        "description": "Remanded while in hospital"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E9",
+          "raw_role": "Officer who reported",
+          "role_description": "Officer who reported"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E11",
+          "raw_role": "Place where the petitioner was",
+          "role_description": "Place where the petitioner was"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F15",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner was in fact not before the Magistrate when the order was made.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the petitioner was not present before him physically"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_WAS_NOT_PRESENT",
+        "description": "Petitioner was not present"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E10",
+          "raw_role": "Judge who made the order",
+          "role_description": "Judge who made the order"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E1",
+          "raw_role": "Person absent",
+          "role_description": "Person absent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F16",
+      "fact_type": "DECISION",
+      "description": "The Court found no law that lets a Magistrate make such a remand order, which harms personal liberty.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "We are unable to find any provision of law granting sanction for a Magistrate to make such a remand order"
+      },
+      "predicate": {
+        "raw_predicate": "REMAND_ORDER_HAS_NO_LEGAL_BASIS",
+        "description": "Remand order has no legal basis"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E10",
+          "raw_role": "Judge who made the order",
+          "role_description": "Judge who made the order"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E18",
+          "raw_role": "Rule considered",
+          "role_description": "Rule considered"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E19",
+          "raw_role": "Rule considered",
+          "role_description": "Rule considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-020_F17",
+      "fact_type": "DECISION",
+      "description": "The Court ordered that the remand order be brought to the notice of the Chairman of the Judicial Service Commission.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "to bring it to the notice of the Chairman of the Judicial Service Commission"
+      },
+      "predicate": {
+        "raw_predicate": "REPORT_TO_JUDICIAL_SERVICE_COMMISSION",
+        "description": "Report to judicial service commission"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-020_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E21",
+          "raw_role": "Person to be told",
+          "role_description": "Person to be told"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-020_E10",
+          "raw_role": "Judge concerned",
+          "role_description": "Judge concerned"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F1",
+      "target_fact_id": "SLLR-2000-V1-020_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "STOP_THEN_ASSAULT",
+      "description": "The assault is said to have followed.",
+      "evidence_text": "They held the petitioner by his belt at the waist and endeavoured to frog-march him to the police guard room"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F2",
+      "target_fact_id": "SLLR-2000-V1-020_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "WAY_THEN_GUARD_ROOM",
+      "description": "The assault is said to have gone on inside.",
+      "evidence_text": "Petitioner was taken to the barrack room and assaulted"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F3",
+      "target_fact_id": "SLLR-2000-V1-020_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_HOSPITAL",
+      "description": "The petitioner needed treatment.",
+      "evidence_text": "He was readmitted to the hospital on the following day"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F7",
+      "target_fact_id": "SLLR-2000-V1-020_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REASONABLE_FORCE_REJECTED",
+      "description": "The Court did not accept this account.",
+      "evidence_text": "as stated by the police officer respondents"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F4",
+      "target_fact_id": "SLLR-2000-V1-020_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EARDRUMS_TO_THIRD_RESPONDENT",
+      "description": "The struggle does not explain these injuries.",
+      "evidence_text": "it is difficult to relate the perforation of petitioner's eardrums to the acts allegedly done"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F3",
+      "target_fact_id": "SLLR-2000-V1-020_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BLOWS_CLAIM_ACCEPTED",
+      "description": "The Court accepted this account.",
+      "evidence_text": "as narrated by petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F5",
+      "target_fact_id": "SLLR-2000-V1-020_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LASTING_INJURIES_SHOW_FORCE",
+      "description": "The injuries were still seen after weeks.",
+      "evidence_text": "they were still present when the petitioner was examined by the JMO twenty seven days after he was sub jected to assault"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F9",
+      "target_fact_id": "SLLR-2000-V1-020_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EAR_INJURY_TO_VIOLATION",
+      "description": "The blows break Article 11.",
+      "evidence_text": "I hold that the"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F10",
+      "target_fact_id": "SLLR-2000-V1-020_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VIOLENCE_TO_VIOLATION",
+      "description": "The assaults break Article 11.",
+      "evidence_text": "I hold that the"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F11",
+      "target_fact_id": "SLLR-2000-V1-020_F13",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "The payment is for the violation.",
+      "evidence_text": "respondents to pay a sum"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F8",
+      "target_fact_id": "SLLR-2000-V1-020_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OWN_FAULT_CONSIDERED",
+      "description": "The Court kept the petitioner's own fault in mind.",
+      "evidence_text": "However I am mindful of the fact"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F14",
+      "target_fact_id": "SLLR-2000-V1-020_F15",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ORDER_TO_CHECK_OF_RECORD",
+      "description": "The Court read the record of the order.",
+      "evidence_text": "we called for this record"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F15",
+      "target_fact_id": "SLLR-2000-V1-020_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ABSENCE_TO_NO_LEGAL_BASIS",
+      "description": "A person must be brought before the judge.",
+      "evidence_text": "capable of so insidiously eroding the liberty of the subject"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-020_F16",
+      "target_fact_id": "SLLR-2000-V1-020_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "ILLEGAL_ORDER_TO_REPORT",
+      "description": "The matter was serious.",
+      "evidence_text": "The seriousness of this matter compels us"
+    }
+  ],
+  "citations": []
+}

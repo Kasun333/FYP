@@ -1,0 +1,1973 @@
+{
+  "case_id": "SLLR-1998-V1-027",
+  "case_title": "WICKREMATUNGA v. ANURUDDHA RATWATTE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1997-12-17",
+    "case_number": "S.C. APPLICATION NO. F.R. 228/96"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1998-V1-027_E1",
+      "name": "C. Wickramatunga",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a petrol dealer since 1988."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E2",
+      "name": "Anuruddha Ratwatte",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, the Minister of Irrigation, Power and Energy."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E3",
+      "name": "Ceylon Petroleum Corporation",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The second respondent, a statutory corporation that sells petroleum."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E4",
+      "name": "R.M.S. Ratnayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent, the new dealer."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E5",
+      "name": "Saliya Unamboowe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Manager (Marketing) of the Corporation."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E6",
+      "name": "Anil Obeysekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chairman and Managing Director of the Corporation."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E7",
+      "name": "Board of Directors of the Corporation",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The board that ended the agreement."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E8",
+      "name": "United National Party",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The party that the petitioner supports."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E9",
+      "name": "People's Alliance",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The party in power, which the Manager (Marketing) supported."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E10",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E11",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E12",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E13",
+      "name": "Gunasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E14",
+      "name": "Counsel for the second and third respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Faisz Musthapha, P.C. and A. A. de Silva."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E15",
+      "name": "Lanka Filling Station, Narahenpita",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The filling station run by the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E16",
+      "name": "Agreement of 16 March 1988",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The contract that made the petitioner a dealer."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E17",
+      "name": "Clause 12B of the Agreement",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The clause that lets the Board end the agreement without notice or reasons."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E18",
+      "name": "Board Paper",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The paper of the Manager (Marketing) advising the termination."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E19",
+      "name": "Retail outlet inspection reports",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Six reports of 1990 to 1993 on the filling station (2R5)."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E20",
+      "name": "Ceylon Petroleum Corporation Act, No. 28 of 1961",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law that sets up the Corporation and its monopoly."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E21",
+      "name": "Article 12(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule against discrimination, including on political opinion."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E22",
+      "name": "Article 14(1)(g) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom to engage in a lawful business."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E23",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-027_E24",
+      "name": "Articles 17 and 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rules limiting these applications to executive or administrative action."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1998-V1-027_F1",
+      "fact_type": "STATE",
+      "description": "Since 1988 the petitioner had been a dealer of the Corporation at the Narahenpita filling station and paid by cheque.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "since 1988 the petitioner had been paying by cheque for the items purchased from the Corporation"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_WAS_DEALER",
+        "description": "Petitioner was dealer"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Dealer",
+          "role_description": "Dealer"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Supplier",
+          "role_description": "Supplier"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E16",
+          "raw_role": "Contract",
+          "role_description": "Contract"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F2",
+      "fact_type": "ACTION",
+      "description": "On 11 July 1995 the Corporation suddenly stopped the petitioner's right to pay by cheque, without a reason.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the credit facilities, hitherto enjoyed by him would no longer be available"
+      },
+      "predicate": {
+        "raw_predicate": "CHEQUE_FACILITY_STOPPED",
+        "description": "Cheque facility stopped"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Body that stopped it",
+          "role_description": "Body that stopped it"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Dealer affected",
+          "role_description": "Dealer affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F3",
+      "fact_type": "ACTION",
+      "description": "In August 1995, five months before the Board's decision, the Corporation advertised for new dealers.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "calling for prospective dealers"
+      },
+      "predicate": {
+        "raw_predicate": "NEW_DEALERS_CALLED",
+        "description": "New dealers called"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E5",
+          "raw_role": "Person who arranged it",
+          "role_description": "Person who arranged it"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E4",
+          "raw_role": "Person chosen later",
+          "role_description": "Person chosen later"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F4",
+      "fact_type": "DECISION",
+      "description": "On the paper of the Manager (Marketing), the Board decided to end the petitioner's agreement and appoint the third respondent.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the Board of Directors of the (Corporation) took cognizance of the recommendation made"
+      },
+      "predicate": {
+        "raw_predicate": "BOARD_ENDED_AGREEMENT",
+        "description": "Board ended agreement"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E7",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E5",
+          "raw_role": "Person who advised it",
+          "role_description": "Person who advised it"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E18",
+          "raw_role": "Paper",
+          "role_description": "Paper"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Dealer removed",
+          "role_description": "Dealer removed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E4",
+          "raw_role": "New dealer",
+          "role_description": "New dealer"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E17",
+          "raw_role": "Clause used",
+          "role_description": "Clause used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F5",
+      "fact_type": "EVENT",
+      "description": "On 12 January 1996 officials took over the filling station and gave the petitioner a letter ending the agreement; the petitioner left peacefully.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The petitioner was then given a letter by the Area Manager of the Corporation stating that his appointment as a Dealer had been terminated"
+      },
+      "predicate": {
+        "raw_predicate": "STATION_TAKEN_OVER",
+        "description": "Station taken over"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Body that took over",
+          "role_description": "Body that took over"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Dealer removed",
+          "role_description": "Dealer removed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 9 February 1996 the petitioner claimed violations of rights, and leave was given on Articles 12(2) and 14(1)(g).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "On the 9th of February, 1996, the petitioner filed a petition in the Supreme Court"
+      },
+      "predicate": {
+        "raw_predicate": "PETITION_FILED",
+        "description": "Petition filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E22",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the agreement was ended for political revenge, because of support for the United National Party and family ties with a former President, and that the Minister caused it.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "are solely motivated by politics as an act of revenge against the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "POLITICAL_REVENGE",
+        "description": "Political revenge"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Body accused",
+          "role_description": "Body accused"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E8",
+          "raw_role": "Petitioner's party",
+          "role_description": "Petitioner's party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F8",
+      "fact_type": "CONTENTION",
+      "description": "The Corporation said that seven cheques were returned unpaid between 1989 and 1994, which harmed it.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the petitioner had issued several cheques to the (Corporation) . . . which had been returned dishonoured"
+      },
+      "predicate": {
+        "raw_predicate": "DISHONOURED_CHEQUES",
+        "description": "Dishonoured cheques"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E5",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F9",
+      "fact_type": "CONTENTION",
+      "description": "The Corporation said that the petitioner had delivered too little fuel, was suspected of malpractices and ignored instructions.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "Such lapses could be described as under-delivering, suspected malpractices and failure to heed instructions"
+      },
+      "predicate": {
+        "raw_predicate": "LAPSES_AND_MALPRACTICES",
+        "description": "Lapses and malpractices"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E5",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E18",
+          "raw_role": "Paper",
+          "role_description": "Paper"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E19",
+          "raw_role": "Reports relied on",
+          "role_description": "Reports relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F10",
+      "fact_type": "CONTENTION",
+      "description": "The Corporation argued that clause 12B lets the Board end the agreement without notice or reasons.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "terminate the agreement without notice and without assigning any reason whatsoever"
+      },
+      "predicate": {
+        "raw_predicate": "NO_NOTICE_OR_REASON_NEEDED",
+        "description": "No notice or reason needed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E17",
+          "raw_role": "Clause relied on",
+          "role_description": "Clause relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F11",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that ending a commercial contract is private law and not executive action, and that Article 12 covers a running contract only if a statute gives the rights.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "the termination of the agreement was not 'executive or administrative action' within the meaning of Articles 17 and 126"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_EXECUTIVE_ACTION",
+        "description": "Not executive action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E14",
+          "raw_role": "Advocates",
+          "role_description": "Advocates"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Party defended",
+          "role_description": "Party defended"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E24",
+          "raw_role": "Rules relied on",
+          "role_description": "Rules relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F12",
+      "fact_type": "CONTENTION",
+      "description": "The Minister admitted appointing the Chairman and Directors, but denied interfering in the daily work of the Corporation.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "he \"does not interfere with the day-to-day administration of the . . . Corporation\""
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_DID_NOT_INTERFERE",
+        "description": "Minister did not interfere"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E2",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E6",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E7",
+          "raw_role": "Persons appointed",
+          "role_description": "Persons appointed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the unpaid cheques were quickly paid in cash and too old to be the reason, and that at the end it was the Corporation that owed money.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "if there was a debtor at the relevant date it was not the petitioner, but the Corporation"
+      },
+      "predicate": {
+        "raw_predicate": "CHEQUES_NOT_THE_REASON",
+        "description": "Cheques not the reason"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Dealer cleared",
+          "role_description": "Dealer cleared"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Debtor",
+          "role_description": "Debtor"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that stopping the cheque facility without any reason points to an arbitrary act.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the failure to do so in the circumstances of this case, which I have referred to, point to arbitrariness"
+      },
+      "predicate": {
+        "raw_predicate": "FACILITY_STOPPED_ARBITRARILY",
+        "description": "Facility stopped arbitrarily"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Dealer affected",
+          "role_description": "Dealer affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F15",
+      "fact_type": "STATE",
+      "description": "The Court rejected the claims of malpractice as false, as the reports show only small mechanical faults and none after 1993.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "I have no hesitation in rejecting as false his averments and allegations"
+      },
+      "predicate": {
+        "raw_predicate": "MALPRACTICES_FALSE",
+        "description": "Malpractices false"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E5",
+          "raw_role": "Person not believed",
+          "role_description": "Person not believed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E19",
+          "raw_role": "Reports considered",
+          "role_description": "Reports considered"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Dealer cleared",
+          "role_description": "Dealer cleared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F16",
+      "fact_type": "DECISION",
+      "description": "A public body must act reasonably and in good faith in the public interest, even under a contract that lets it end the contract without reasons.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "must act in good faith and act reasonably"
+      },
+      "predicate": {
+        "raw_predicate": "NO_UNFETTERED_DISCRETION",
+        "description": "No unfettered discretion"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Body bound",
+          "role_description": "Body bound"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E17",
+          "raw_role": "Clause interpreted",
+          "role_description": "Clause interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F17",
+      "fact_type": "STATE",
+      "description": "The Court held that using the urgent procedure instead of three months' notice, when the matter had been decided five months earlier, is a sign of a wrong purpose.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "Departures from the normal procedural sequence affords evidence that improper purposes are playing a role in the decision-making process"
+      },
+      "predicate": {
+        "raw_predicate": "UNUSUAL_PROCEDURE_SUSPICIOUS",
+        "description": "Unusual procedure suspicious"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E5",
+          "raw_role": "Person who had decided early",
+          "role_description": "Person who had decided early"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E7",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E17",
+          "raw_role": "Clause used",
+          "role_description": "Clause used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F18",
+      "fact_type": "STATE",
+      "description": "The Court accepted the Minister's statement, as there was no proof of any direction by the Minister.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "I have no hesitation in accepting the Minister’s averments"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_NOT_RESPONSIBLE",
+        "description": "Minister not responsible"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E2",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F19",
+      "fact_type": "STATE",
+      "description": "The Court held that political motives of the Chairman and the Directors were not proved.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "the allegation that the Chairman and the Directors of the Corporation was politically motivated has not been established"
+      },
+      "predicate": {
+        "raw_predicate": "CHAIRMAN_AND_DIRECTORS_NOT_POLITICAL",
+        "description": "Chairman and directors not political"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E6",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E7",
+          "raw_role": "Persons cleared",
+          "role_description": "Persons cleared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F20",
+      "fact_type": "STATE",
+      "description": "The Court held that the Manager (Marketing), a supporter of the People's Alliance, was the force behind the termination and acted for political reasons, and that the Corporation is fully responsible for this.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "was the moving force behind the termination of the petitioner's agreement and that he was motivated by political considerations"
+      },
+      "predicate": {
+        "raw_predicate": "MANAGER_ACTED_FOR_POLITICS",
+        "description": "Manager acted for politics"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E5",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E9",
+          "raw_role": "Party supported",
+          "role_description": "Party supported"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Body responsible",
+          "role_description": "Body responsible"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Dealer removed",
+          "role_description": "Dealer removed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F21",
+      "fact_type": "DECISION",
+      "description": "There is no exact formula for executive or administrative action; all facts showing State involvement must be weighed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "There is no precise formula that has been fashioned that can be applied for recognition of state responsibility"
+      },
+      "predicate": {
+        "raw_predicate": "EXECUTIVE_ACTION_DECIDED_ON_ALL_FACTS",
+        "description": "Executive action decided on all facts"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E24",
+          "raw_role": "Rules interpreted",
+          "role_description": "Rules interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F22",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Corporation is an agent of the Government, because of its public money, monopoly, special powers and deep control by the Minister.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "the Petroleum Corporation of Ceylon is an instrumentality or agent of the Government"
+      },
+      "predicate": {
+        "raw_predicate": "CORPORATION_IS_STATE_AGENT",
+        "description": "Corporation is state agent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "State agent",
+          "role_description": "State agent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E20",
+          "raw_role": "Law considered",
+          "role_description": "Law considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F23",
+      "fact_type": "DECISION",
+      "description": "The State cannot escape the limits of the Constitution by giving its work to corporations.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "the State cannot free itself from the limitations of the Constitution in the operation of its governmental functions merely by delegating certain functions"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_CANNOT_ESCAPE_THROUGH_CORPORATIONS",
+        "description": "State cannot escape through corporations"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F24",
+      "fact_type": "DECISION",
+      "description": "Asking first whether a matter is public or private law is not a good way to decide if the Constitution applies.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "is an unsatisfactory approach to the question"
+      },
+      "predicate": {
+        "raw_predicate": "PUBLIC_PRIVATE_LABEL_NOT_HELPFUL",
+        "description": "Public private label not helpful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F25",
+      "fact_type": "DECISION",
+      "description": "\"Law\" in Article 12 is not only Acts of Parliament but also rules, guidelines and schemes for public authorities.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "it includes regulations, rules, directions, principles, guidelines and schemes that are designed to regulate public authorities"
+      },
+      "predicate": {
+        "raw_predicate": "LAW_INCLUDES_RULES_AND_SCHEMES",
+        "description": "Law includes rules and schemes"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E23",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F26",
+      "fact_type": "DECISION",
+      "description": "Public authorities must respect Article 12 also in contracts, before and after signing, and a person may use both contract and constitutional remedies.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "there is no justification in law for holding that only one of the available remedies can be availed of"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_APPLIES_IN_CONTRACTS",
+        "description": "Article 12 applies in contracts"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E23",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F27",
+      "fact_type": "DECISION",
+      "description": "The Court held that the agreement was ended on account of political opinion, against Article 12(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "hold that the Corporation has violated Article 12 (2) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_2_VIOLATED",
+        "description": "Article 12 2 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E21",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F28",
+      "fact_type": "DECISION",
+      "description": "The Court held that the termination also violated Article 14(1)(g), as nobody can deal in petroleum without the Corporation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "I hold that the Corporation violated Article 14 (1) (g) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_14_1_G_VIOLATED",
+        "description": "Article 14 1 g violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E22",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E20",
+          "raw_role": "Law that gives the monopoly",
+          "role_description": "Law that gives the monopoly"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F29",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the Minister did not violate the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "has not violated any provision of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_DID_NOT_VIOLATE",
+        "description": "Minister did not violate"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E2",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F30",
+      "fact_type": "DECISION",
+      "description": "An unconstitutional act has no legal effect, so the termination and the takeover need not be set aside.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 33,
+        "evidence_text": "An act that is unconstitutional is invalid and of no legal effect"
+      },
+      "predicate": {
+        "raw_predicate": "UNCONSTITUTIONAL_ACT_IS_VOID",
+        "description": "Unconstitutional act is void"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Body whose act is void",
+          "role_description": "Body whose act is void"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E4",
+          "raw_role": "New dealer affected",
+          "role_description": "New dealer affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F31",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Corporation to put the petitioner back as dealer at once, although the third respondent would lose the place.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 33,
+        "evidence_text": "to forthwith reinstate the petitioner as a Dealer"
+      },
+      "predicate": {
+        "raw_predicate": "DEALER_REINSTATED",
+        "description": "Dealer reinstated"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Body ordered",
+          "role_description": "Body ordered"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Dealer to return",
+          "role_description": "Dealer to return"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E4",
+          "raw_role": "Dealer displaced",
+          "role_description": "Dealer displaced"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E16",
+          "raw_role": "Contract",
+          "role_description": "Contract"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-027_F32",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Corporation to pay Rs. 100,000 for the violations and Rs. 25,000 as costs; the claim for Rs. 25 million was not proved.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "I make order that a sum of Rs. 100,000 be paid by the Ceylon Petroleum Corporation"
+      },
+      "predicate": {
+        "raw_predicate": "SOLATIUM_AND_COSTS_ORDERED",
+        "description": "Solatium and costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-027_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E3",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-027_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F1",
+      "target_fact_id": "SLLR-1998-V1-027_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DEALER_THEN_FACILITY_STOPPED",
+      "description": "The facility had been used for years.",
+      "evidence_text": "On the 11th of July, 1995"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F2",
+      "target_fact_id": "SLLR-1998-V1-027_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FACILITY_THEN_ADVERTISEMENT",
+      "description": "The advertisement came a month later.",
+      "evidence_text": "in English and Sinhala dailies on the 11th August, 1995"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F3",
+      "target_fact_id": "SLLR-1998-V1-027_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ADVERTISEMENT_THEN_DECISION",
+      "description": "The Board decided only later.",
+      "evidence_text": "steps had been taken before the Board had met on the 11th of January, 1996"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F4",
+      "target_fact_id": "SLLR-1998-V1-027_F5",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "DECISION_TO_TAKEOVER",
+      "description": "The station was taken the next day.",
+      "evidence_text": "the petitioner's occupation as a Dealer was brought to an end with equal suddenness due to a decision of the Board"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F5",
+      "target_fact_id": "SLLR-1998-V1-027_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TAKEOVER_TO_PETITION",
+      "description": "The petitioner went to court.",
+      "evidence_text": "the petitioner left his rights to be decided by a court of law"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F8",
+      "target_fact_id": "SLLR-1998-V1-027_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CHEQUE_REASON_REJECTED",
+      "description": "The Court rejected this reason.",
+      "evidence_text": "they are too remote and far removed from the termination of the facility"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F9",
+      "target_fact_id": "SLLR-1998-V1-027_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MALPRACTICE_REASON_REJECTED",
+      "description": "The reports do not support it.",
+      "evidence_text": "have not been borne out by the documents he has produced"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F10",
+      "target_fact_id": "SLLR-1998-V1-027_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "FREE_POWER_ARGUMENT_REJECTED",
+      "description": "The clause does not allow any reason whatever.",
+      "evidence_text": "This does not mean that the terms of the agreement permitted the Corporation to terminate the agreement merely because"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F12",
+      "target_fact_id": "SLLR-1998-V1-027_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MINISTERS_ACCOUNT_ACCEPTED",
+      "description": "The Court believed the Minister.",
+      "evidence_text": "There was no evidence that the Minister gave the Board any directions"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F11",
+      "target_fact_id": "SLLR-1998-V1-027_F22",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PRIVATE_ACT_ARGUMENT_REJECTED",
+      "description": "The Corporation acts for the State.",
+      "evidence_text": "deep and pervasive State control"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F21",
+      "target_fact_id": "SLLR-1998-V1-027_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ALL_FACTS_WEIGHED",
+      "description": "The Court looked at many facts together.",
+      "evidence_text": "Having regard to these matters in the aggregate"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F23",
+      "target_fact_id": "SLLR-1998-V1-027_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_ESCAPE_RULE_APPLIED",
+      "description": "The form of a corporation does not matter.",
+      "evidence_text": "does not mean that they are not subject to the control of Government"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F11",
+      "target_fact_id": "SLLR-1998-V1-027_F24",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PRIVATE_LAW_LABEL_REJECTED",
+      "description": "The Court did not follow this approach.",
+      "evidence_text": "that kind of sterile debate will only result in the waste of the Court's time"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F11",
+      "target_fact_id": "SLLR-1998-V1-027_F26",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CONTRACT_ARGUMENT_REJECTED",
+      "description": "The stage of the contract does not matter.",
+      "evidence_text": "is, in my view, artificial, narrow and inappropriate"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F25",
+      "target_fact_id": "SLLR-1998-V1-027_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WIDE_LAW_TO_CONTRACTS",
+      "description": "The wide meaning covers such dealings.",
+      "evidence_text": "I am unable to agree that \"law\" in Article 12 is confined to Acts of Parliament"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F2",
+      "target_fact_id": "SLLR-1998-V1-027_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SUDDEN_STOP_SHOWS_MOTIVE",
+      "description": "The trouble began after this manager was appointed.",
+      "evidence_text": "found himself in trouble in 1995"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F17",
+      "target_fact_id": "SLLR-1998-V1-027_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PROCEDURE_SHOWS_MOTIVE",
+      "description": "The strange procedure points to a wrong motive.",
+      "evidence_text": "such a step gave rise to a presumption that wrong motives were at work"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F15",
+      "target_fact_id": "SLLR-1998-V1-027_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FALSE_REASONS_SHOW_MOTIVE",
+      "description": "There was no good reason for the advice.",
+      "evidence_text": "although he had no grounds for making the recommendation to terminate the agreement"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F13",
+      "target_fact_id": "SLLR-1998-V1-027_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_GOOD_CAUSE_TO_VIOLATION",
+      "description": "The reasons given were not real.",
+      "evidence_text": "the Corporation has failed to establish its claim that the termination of the agreement was for just cause"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F7",
+      "target_fact_id": "SLLR-1998-V1-027_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POLITICAL_CLAIM_PARTLY_ACCEPTED",
+      "description": "The Court accepted that politics was the reason, but not that the Minister caused it.",
+      "evidence_text": "it has been established that the Agreement was terminated on account of political opinion"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F20",
+      "target_fact_id": "SLLR-1998-V1-027_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MOTIVE_TO_VIOLATION",
+      "description": "Article 12(2) forbids this motive.",
+      "evidence_text": "acted irrationally, in an arbitrary, capricious and invidious manner for political reasons"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F22",
+      "target_fact_id": "SLLR-1998-V1-027_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATE_AGENT_TO_VIOLATION",
+      "description": "The Corporation is bound by the Constitution.",
+      "evidence_text": "its public character requires that it be treated as an institution subject to the Constitutional commands"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F26",
+      "target_fact_id": "SLLR-1998-V1-027_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTRACT_RULE_APPLIED",
+      "description": "The rule covers this contract.",
+      "evidence_text": "If the Corporation arbitrarily terminates the contract of a Dealer"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F16",
+      "target_fact_id": "SLLR-1998-V1-027_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASONABLE_DUTY_TO_VIOLATION",
+      "description": "The Corporation did not act reasonably.",
+      "evidence_text": "no rational basis for the termination of the agreement has been adduced"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F5",
+      "target_fact_id": "SLLR-1998-V1-027_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LOST_BUSINESS_TO_VIOLATION",
+      "description": "The petitioner could not trade any more.",
+      "evidence_text": "was unable to engage himself in his business or occupation as a Dealer in petroleum"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F18",
+      "target_fact_id": "SLLR-1998-V1-027_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_PROOF_TO_MINISTER_CLEARED",
+      "description": "Nothing linked the Minister to it.",
+      "evidence_text": "the Minister cannot, in my view, merely by reason of the fact that the persons were appointed by him or her, be held blameworthy"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F27",
+      "target_fact_id": "SLLR-1998-V1-027_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VIOLATION_TO_VOID",
+      "description": "The termination broke the Constitution.",
+      "evidence_text": "was unconstitutional and therefore of no force or avail"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F30",
+      "target_fact_id": "SLLR-1998-V1-027_F31",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VOID_TO_REINSTATEMENT",
+      "description": "The old position comes back.",
+      "evidence_text": "is bound to take such steps as are necessary to reinstate the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F27",
+      "target_fact_id": "SLLR-1998-V1-027_F32",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The payment is for the violations.",
+      "evidence_text": "a ground specifically identified and explicitly condemned by the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-027_F28",
+      "target_fact_id": "SLLR-1998-V1-027_F32",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "BUSINESS_RIGHT_TO_PAYMENT",
+      "description": "The second violation also counts.",
+      "evidence_text": "Article 14 (1) (g) was also violated"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AC-1905-426",
+      "cited_case_title": "Westminster Corporation v. L. & N.W. Railway (1905) A.C. 426, 430",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must act in good faith and act reasonably"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Sevenoaks DC v. Emmett (1979) 39 P & CR 404",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the Corporation was nevertheless obliged to act reasonably"
+    },
+    {
+      "cited_case_id": "AC-1968-997",
+      "cited_case_title": "Padfield v. Minister of Agriculture, Fisheries and Food (1968) A.C. 997, 1032, 1053, 1061",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "in the absence of reasons he is in danger of being held to have acted arbitrarily"
+    },
+    {
+      "cited_case_id": "US-429-252",
+      "cited_case_title": "Village of Arlington Heights v. Metropolitan Housing Development Corporation 429 U.S. 252 (1977)",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Departures from the normal procedural sequence affords evidence that improper purposes are playing a role"
+    },
+    {
+      "cited_case_id": "AIR-1979-SC-1628",
+      "cited_case_title": "Ramana v. International Airports Authority of India AIR 1979 S.C. 1628",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "having regard to the aggregate of relevant facts pertaining to that case"
+    },
+    {
+      "cited_case_id": "AIR-1981-SC-487",
+      "cited_case_title": "Ajay Hasia v. Khalid Mujib AIR 1981 S.C. 487",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "indicating that the Corporation is a state agency or instrumentality"
+    },
+    {
+      "cited_case_id": "US-365-715",
+      "cited_case_title": "Burton v. Wilmington Parking Authority 365 U.S. 715 (1961)",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "is also a relevant matter as showing contact as well as symbiotic relationship"
+    },
+    {
+      "cited_case_id": "US-436-149",
+      "cited_case_title": "Flagg Brothers Inc. v. Brooks 436 U.S. 149 (1978)",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "having regard to the aggregate of relevant facts pertaining to that case"
+    },
+    {
+      "cited_case_id": "US-345-461",
+      "cited_case_title": "Terry v. Adams 345 U.S. 461 (1953)",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "there be an infusion of conduct by officials, panoplied with State power"
+    },
+    {
+      "cited_case_id": "SLLR-1996-V2-044",
+      "cited_case_title": "Rahuma Umma v. Berty Premalal Dissanayake (1996) 2 Sri LR 293",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "has been given a liberal interpretation"
+    },
+    {
+      "cited_case_id": "SLLR-1995-V1-034",
+      "cited_case_title": "Deshapriya and another v. Municipal Council, Nuwara Eliya and others (1995) 1 Sri LR 362",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "has been given a liberal interpretation"
+    },
+    {
+      "cited_case_id": "SLLR-1995-V1-035",
+      "cited_case_title": "Faiz v. Attorney-General and others (1995) 1 Sri LR 372",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "has been given a liberal interpretation"
+    },
+    {
+      "cited_case_id": "SLLR-1995-V1-019",
+      "cited_case_title": "Upaliratne v. Tikiri Banda and others (1995) 1 Sri LR 165",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "has been given a liberal interpretation"
+    },
+    {
+      "cited_case_id": "US-326-501",
+      "cited_case_title": "Marsh v. Alabama 326 U.S. 501 (1946)",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "A person who performs such functions may, therefore, be subject to Constitutional limitations"
+    },
+    {
+      "cited_case_id": "US-382-296",
+      "cited_case_title": "Evans v. Newton 382 U.S. 296 (1966)",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "A person who performs such functions may, therefore, be subject to Constitutional limitations"
+    },
+    {
+      "cited_case_id": "US-419-345",
+      "cited_case_title": "Jackson v. Metropolitan Edison Co. 419 U.S. 345 (1974)",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "found no State action involved in the operation of this utility"
+    },
+    {
+      "cited_case_id": "US-436-1",
+      "cited_case_title": "Memphis Light, Gas and Water Division v. Craft 436 U.S. 1 (1978)",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "utility companies that are operated by government agencies are required to provide their customers with fair notice"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-007",
+      "cited_case_title": "Dahanayake v. De Silva (1978-79-80) 1 Sri LR 47, 53-54",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "enters into contracts for services for the sale and distribution of petroleum products, it does so as agent of the State"
+    },
+    {
+      "cited_case_id": "AIR-1975-SC-1331",
+      "cited_case_title": "Sukhdev Singh v. Bhagatram A.I.R. 1975 S.C. 1331",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Why then should actions of these corporations be not State actions?"
+    },
+    {
+      "cited_case_id": "AIR-1981-SC-212",
+      "cited_case_title": "Somi Prakash v. Union of India A.I.R. 1981 S.C. 212",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Why then should actions of these corporations be not State actions?"
+    },
+    {
+      "cited_case_id": "US-457-830",
+      "cited_case_title": "Rendell-Baker v. Kohn 457 U.S. 830 (1982)",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "is another matter to be considered: See per Justice White"
+    },
+    {
+      "cited_case_id": "SLLR-1996-V1-022",
+      "cited_case_title": "Kuruppuge Don Somapala Gunaratne and others v. Ceylon Petroleum Corporation and others S.C. Application No. 99/96, S.C. Minutes 31 July 1996",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "If the Corporation arbitrarily terminates the contract of a Dealer, the Court would declare that the Corporation has violated Article 12"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Ratmalana Electorate Development Foundation v. Ceylon Petroleum Corporation and others S.C. 97/96, S.C. Minutes 1 August, 1997",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "the instant case the position is different as this court has to consider the writ jurisdiction of the Court of Appeal"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Basheshar Nath v. C.I.T. Delhi and Rajasthan (1959) Supp. 1 S.C.R. 528, 551",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "combines the English doctrine of the rule of law with the equal protection clause of the 14th Amendment"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V1-P0285",
+      "cited_case_title": "Perera v. Jayawickrema (1985) 1 Sri LR 285, 301",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "is a necessary corollary of the concept of the Rule of Law which underlies the Constitution"
+    },
+    {
+      "cited_case_id": "SLLR-1990-V1-036",
+      "cited_case_title": "Wijenayake v. Air Lanka (1990) 1 Sri LR 293",
+      "citation_treatment": "DEPARTED_FROM",
+      "evidence_text": "is, in my view, artificial, narrow and inappropriate"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V1-001",
+      "cited_case_title": "Wijeratne v. The People's Bank (1984) 1 Sri LR 1, 10, 13",
+      "citation_treatment": "DEPARTED_FROM",
+      "evidence_text": "is, in my view, artificial, narrow and inappropriate"
+    },
+    {
+      "cited_case_id": "SLLR-1986-V2-004",
+      "cited_case_title": "Roberts and another v. Ratnayake and Others (1986) 2 Sri LR 36",
+      "citation_treatment": "DEPARTED_FROM",
+      "evidence_text": "is, in my view, artificial, narrow and inappropriate"
+    },
+    {
+      "cited_case_id": "AIR-1959-SC-490",
+      "cited_case_title": "C. K. Achutan v. State of Kerala A.I.R. 1959 S.C. 490",
+      "citation_treatment": "DEPARTED_FROM",
+      "evidence_text": "is, in my view, artificial, narrow and inappropriate"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Akbar Ahad v. State of Orissa 1971 Orissa 207",
+      "citation_treatment": "DEPARTED_FROM",
+      "evidence_text": "is, in my view, artificial, narrow and inappropriate"
+    },
+    {
+      "cited_case_id": "AIR-1975-HP-10",
+      "cited_case_title": "Bal Krishnan v. The State of Himachal Pradesh and others A.I.R. 1975 Himachal Pradesh 10, 34",
+      "citation_treatment": "DEPARTED_FROM",
+      "evidence_text": "is, in my view, artificial, narrow and inappropriate"
+    },
+    {
+      "cited_case_id": "AIR-1977-SC-1496",
+      "cited_case_title": "Radhakrishna Agrawal v. Bihar (1977) 3 S.C.R. 249",
+      "citation_treatment": "DEPARTED_FROM",
+      "evidence_text": "is, in my view, artificial, narrow and inappropriate"
+    },
+    {
+      "cited_case_id": "SLLR-1997-V3-002",
+      "cited_case_title": "SmithKline Beecham Biologicals S.A. and another v. State Pharmaceutical Corporation and Others (1997) 3 Sri LR 20",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "unless there is a violation of statutory obligations"
+    },
+    {
+      "cited_case_id": "US-457-922",
+      "cited_case_title": "Lugar v. Edmonson Oil Co. Inc. 457 U.S. 922 (1982)",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "articulated the basic test to determine when the deprivation of a right may be fairly attributable to the State"
+    },
+    {
+      "cited_case_id": "US-118-356",
+      "cited_case_title": "Yick Wo v. Hopkins 118 U.S. 356 (1886)",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "or in a capricious, unreasonable or arbitrary manner"
+    },
+    {
+      "cited_case_id": "US-457-202",
+      "cited_case_title": "Plyler v. Doe 457 U.S. 202 (1982)",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "or in a capricious, unreasonable or arbitrary manner"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-010",
+      "cited_case_title": "Palihawadana v. Attorney-General F.R.D. Vol. 1, 1",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "This Court has consistently proceeded on that basis from the time of"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V2-012",
+      "cited_case_title": "Jayanetti v. Land Reform Commission (1984) 2 Sri LR 172, 184",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "This Court has consistently proceeded on that basis from the time of"
+    },
+    {
+      "cited_case_id": "US-334-1",
+      "cited_case_title": "Shelly v. Kraemer 334 U.S. 1 (1948)",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Article 12 erects no shield against merely private conduct, however discriminatory or wrongful"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Amzathul Zareena and others v. The National Housing Development Authority S.C. Application 283-293/94 S.C. Minutes 22 June, 1995",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must comply with the provisions of Article 12"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Nanayakkara v. Bandusena and others S.C. Application 572/95 S.C. Minutes 1 February, 1996",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must comply with the provisions of Article 12"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Peiris v. De Silva and others S.C. Application 221/95 S.C. Minutes 27 March, 1996",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must comply with the provisions of Article 12"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Gunasinghe v. Divisional Superintendent of Post Office, Matale S.C. Application 4/96 S.C. Minutes 26 July 1996",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must comply with the provisions of Article 12"
+    },
+    {
+      "cited_case_id": "SLLR-1996-V1-018",
+      "cited_case_title": "Gamini Atukorale and others v. De Silva (I.G.P.) and others (1996) 1 Sri LR 280",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must comply with the provisions of Article 12"
+    },
+    {
+      "cited_case_id": "SLLR-1996-V1-032",
+      "cited_case_title": "Priyangani v. Nanayakkara and others (1996) 1 Sri LR 399",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must comply with the provisions of Article 12"
+    },
+    {
+      "cited_case_id": "SLLR-1996-V2-058",
+      "cited_case_title": "Athukorala v. Jayaratne and others (1996) 2 Sri LR 413",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must comply with the provisions of Article 12"
+    },
+    {
+      "cited_case_id": "SLLR-1996-V2-032",
+      "cited_case_title": "Krishna Mining Co. (Ceylon) Ltd. v. Janatha Estates Development Board and others (1996) 2 Sri LR 209",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must comply with the provisions of Article 12"
+    },
+    {
+      "cited_case_id": "SLLR-1996-V2-049",
+      "cited_case_title": "Chandrasena v. Kulatunga and others (1996) 2 Sri LR 327",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must comply with the provisions of Article 12"
+    },
+    {
+      "cited_case_id": "SLLR-1997-V1-005",
+      "cited_case_title": "Tennakoon v. De Silva (I.G.P.) and others (1997) 1 Sri LR 16",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must comply with the provisions of Article 12"
+    },
+    {
+      "cited_case_id": "SLLR-1997-V1-027",
+      "cited_case_title": "Manage v. Kotakadeniya (P. Ms. General) and others (1997) 1 Sri LR 204",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must comply with the provisions of Article 12"
+    },
+    {
+      "cited_case_id": "SCC-1993-1-71",
+      "cited_case_title": "F.C.I. v. Kamedhenu Cattlefeed Industries (1993) 1 S.C.C. 71",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must comply with the provisions of Article 12"
+    },
+    {
+      "cited_case_id": "AIR-1991-SC-537",
+      "cited_case_title": "Srilekha Vidarthi v. State of U.P. A.I.R. (1991) S.C. 537, 550",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "we find no reason why the requirement of Article 14 should not extend even in the sphere of commercial matters"
+    }
+  ]
+}

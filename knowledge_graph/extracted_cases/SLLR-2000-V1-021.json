@@ -1,0 +1,857 @@
+{
+  "case_id": "SLLR-2000-V1-021",
+  "case_title": "BANDARA AND OTHERS v. JAGODA ARACHCHI OFFICER IN CHARGE POLICE STATION.",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2000-05-16",
+    "case_number": "S. C. APPLICATION Nos. 687/97, 688/97."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2000-V1-021_E1",
+      "name": "Bandara",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the petitioners in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E2",
+      "name": "Four petitioners",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "University students who helped to organise the protest."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E3",
+      "name": "Jagoda Arachchi",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, Officer in Charge of the Fort Police Station."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E4",
+      "name": "W. A. Don Gamini",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Superintendent of Police, the most senior officer present."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E5",
+      "name": "Inter University Students Federation",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The student body (IUSF) that decided to hold the protest."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E6",
+      "name": "Protesters",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The large crowd outside the railway station."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E7",
+      "name": "Fort Railway Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place of the protest, on the busy Olcott Mawatha."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E8",
+      "name": "Police",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The force that broke up the crowd."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E9",
+      "name": "Owners of nearby businesses",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Five persons who complained of damage by the protesters."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E10",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the applications."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E11",
+      "name": "S. N. Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E12",
+      "name": "Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E13",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E14",
+      "name": "Article 14(1)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of speech and expression."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E15",
+      "name": "Article 14(1)(b) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of peaceful assembly."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E16",
+      "name": "Article 15(7) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that these freedoms may be limited by law for public order."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-021_E17",
+      "name": "Section 95 of the Code of Criminal Procedure Act No. 15 of 1979",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power of police to order a crowd to leave and to use reasonable force."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2000-V1-021_F1",
+      "fact_type": "DECISION",
+      "description": "On 23 July 1997 the students' federation decided to protest outside the Fort Railway Station against the Government's school education reforms.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "decided to engage in a picketing campaign in front of the Fort Railway Station scheduled for 30.7.97"
+      },
+      "predicate": {
+        "raw_predicate": "PROTEST_PLANNED",
+        "description": "Protest planned"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E5",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E7",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E2",
+          "raw_role": "Organisers",
+          "role_description": "Organisers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F2",
+      "fact_type": "EVENT",
+      "description": "On 30 July 1997 at about noon a crowd of over 3000 people gathered with placards, at first without blocking the road.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "they occupied the paved area without obstructing the Olcott Mawatha"
+      },
+      "predicate": {
+        "raw_predicate": "CROWD_GATHERED",
+        "description": "Crowd gathered"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E6",
+          "raw_role": "Protesters",
+          "role_description": "Protesters"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E7",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F3",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners said that the police had buses parked in front of them so that the public could not read the placards.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "in order to prevent the public from reading the placards that were being exhibited by the protesters"
+      },
+      "predicate": {
+        "raw_predicate": "BUSES_USED_TO_HIDE_PLACARDS",
+        "description": "Buses used to hide placards"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E2",
+          "raw_role": "Persons making the statement",
+          "role_description": "Persons making the statement"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E8",
+          "raw_role": "Body accused",
+          "role_description": "Body accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F4",
+      "fact_type": "EVENT",
+      "description": "When buses stopped in front of them, the protesters went onto the main road.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the protesters went onto the main road"
+      },
+      "predicate": {
+        "raw_predicate": "PROTESTERS_ENTERED_ROAD",
+        "description": "Protesters entered road"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E6",
+          "raw_role": "Protesters",
+          "role_description": "Protesters"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E7",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F5",
+      "fact_type": "EVENT",
+      "description": "The police then used a water cannon, tear gas and batons to break up the crowd.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "gave instructions to the Police party to use tear gas and finally to baton charge the protesters"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_BROKE_UP_CROWD",
+        "description": "Police broke up crowd"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E8",
+          "raw_role": "Body that acted",
+          "role_description": "Body that acted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E4",
+          "raw_role": "Officer who gave the order",
+          "role_description": "Officer who gave the order"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E6",
+          "raw_role": "Protesters",
+          "role_description": "Protesters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "Four students complained that this violated their freedoms of speech and peaceful assembly, and leave was given.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "These applications have been filed by four university students"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_FILED",
+        "description": "Applications filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E1",
+          "raw_role": "First-named petitioner",
+          "role_description": "First-named petitioner"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E2",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E14",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E15",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners said that the police attacked them with batons and rubber bullets, and that the police themselves damaged the shops.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the Police attacked those who were picketing"
+      },
+      "predicate": {
+        "raw_predicate": "ATTACKED_WHILE_PICKETING",
+        "description": "Attacked while picketing"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E2",
+          "raw_role": "Persons making the statement",
+          "role_description": "Persons making the statement"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E8",
+          "raw_role": "Body accused",
+          "role_description": "Body accused"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E9",
+          "raw_role": "Persons whose shops were damaged",
+          "role_description": "Persons whose shops were damaged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F8",
+      "fact_type": "CONTENTION",
+      "description": "The police said that the protesters did not obey the order to leave, threw stones, damaged shops and vehicles and injured officers.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the protesters pelted stones causing damage to vehicles and shops and caused injuries to the Police officers"
+      },
+      "predicate": {
+        "raw_predicate": "PROTESTERS_BECAME_VIOLENT",
+        "description": "Protesters became violent"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E4",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E6",
+          "raw_role": "Persons accused",
+          "role_description": "Persons accused"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E9",
+          "raw_role": "Persons who complained",
+          "role_description": "Persons who complained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F9",
+      "fact_type": "STATE",
+      "description": "The Court accepted that the buses stopped there in the normal way at a regular bus halt.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "I have no difficulty in accepting the version of the Police on this point"
+      },
+      "predicate": {
+        "raw_predicate": "BUSES_STOPPED_NORMALLY",
+        "description": "Buses stopped normally"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E8",
+          "raw_role": "Body believed",
+          "role_description": "Body believed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E2",
+          "raw_role": "Persons not believed",
+          "role_description": "Persons not believed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F10",
+      "fact_type": "STATE",
+      "description": "The Court accepted that the protesters became unruly, did not obey the order, blocked the road and caused damage, as shop owners and medical reports confirm.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the protesters at a certain point of time became unruly and defied the orders of the Police to disperse"
+      },
+      "predicate": {
+        "raw_predicate": "CROWD_BECAME_UNRULY",
+        "description": "Crowd became unruly"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E6",
+          "raw_role": "Persons at fault",
+          "role_description": "Persons at fault"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E9",
+          "raw_role": "Witnesses",
+          "role_description": "Witnesses"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E3",
+          "raw_role": "Person believed",
+          "role_description": "Person believed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E4",
+          "raw_role": "Person believed",
+          "role_description": "Person believed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F11",
+      "fact_type": "DECISION",
+      "description": "The freedom of speech is not limited to matters that directly concern the speaker, so students may protest about school reforms.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "are not restricted to matters of immediate concern to a person who avails of these freedoms"
+      },
+      "predicate": {
+        "raw_predicate": "SPEECH_NOT_ONLY_ON_OWN_MATTERS",
+        "description": "Speech not only on own matters"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E14",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E5",
+          "raw_role": "Body that protested",
+          "role_description": "Body that protested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F12",
+      "fact_type": "DECISION",
+      "description": "These freedoms are vital but not absolute; an assembly is no longer peaceful when its behaviour gives reasonable fear of a disturbance of the peace.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "An assembly crosses the line of being peaceful when the general behaviour of those assembled leads to a reasonable apprehension"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_PEACEFUL_ASSEMBLY_PROTECTED",
+        "description": "Only peaceful assembly protected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E15",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E16",
+          "raw_role": "Limit relied on",
+          "role_description": "Limit relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F13",
+      "fact_type": "DECISION",
+      "description": "Under section 95 the police may order such a crowd to leave and use reasonable force if it does not; this does not violate Article 14(1)(b).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "empowers the Police to use reasonable force to disperse an assembly of persons who do not comply"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_MAY_USE_REASONABLE_FORCE",
+        "description": "Police may use reasonable force"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E17",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E8",
+          "raw_role": "Body with the power",
+          "role_description": "Body with the power"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E15",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that the protest was a lawful use of these freedoms at the start, and that the police did not violate them then.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "at the commencement of their campaign of protest, acted in the lawful exercise of their fundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "PROTEST_LAWFUL_AT_START",
+        "description": "Protest lawful at start"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E2",
+          "raw_role": "Persons using the right",
+          "role_description": "Persons using the right"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E6",
+          "raw_role": "Persons using the right",
+          "role_description": "Persons using the right"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E14",
+          "raw_role": "Right used",
+          "role_description": "Right used"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E15",
+          "raw_role": "Right used",
+          "role_description": "Right used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that the assembly stopped being peaceful when people came on to the road, so the order to leave and the force used were justified.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "is justified and do not constitute an infringement of their fundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "NO_VIOLATION_BY_POLICE",
+        "description": "No violation by police"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E3",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E2",
+          "raw_role": "Persons whose claim failed",
+          "role_description": "Persons whose claim failed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E14",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E15",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-021_F16",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the applications without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "The applications are accordingly dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_DISMISSED",
+        "description": "Applications dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-021_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-021_E2",
+          "raw_role": "Unsuccessful petitioners",
+          "role_description": "Unsuccessful petitioners"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2000-V1-021_F1",
+      "target_fact_id": "SLLR-2000-V1-021_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "PLAN_TO_CROWD",
+      "description": "The crowd came after the decision.",
+      "evidence_text": "pursuant to the decision of the IUSF referred to above, a large number of persons assembled"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-021_F2",
+      "target_fact_id": "SLLR-2000-V1-021_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CROWD_THEN_ROAD",
+      "description": "The protesters later moved on to the road.",
+      "evidence_text": "It is common ground that initially these persons assembled in front of the Fort Railway Station"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-021_F4",
+      "target_fact_id": "SLLR-2000-V1-021_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ROAD_TO_POLICE_ACTION",
+      "description": "The police acted after that.",
+      "evidence_text": "the Police action in dispersing the protesters commenced after the they came on to the main road"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-021_F5",
+      "target_fact_id": "SLLR-2000-V1-021_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "POLICE_ACTION_TO_CASES",
+      "description": "The students complained of this action.",
+      "evidence_text": "in respect of the action taken by the Police pursuant to a picketing campaign"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-021_F3",
+      "target_fact_id": "SLLR-2000-V1-021_F9",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "BUS_CLAIM_REJECTED",
+      "description": "The police could not have planned this.",
+      "evidence_text": "They certainly could not have intervened on the spur of the moment to compel drivers to park their buses"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-021_F7",
+      "target_fact_id": "SLLR-2000-V1-021_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "POLICE_DAMAGE_CLAIM_REJECTED",
+      "description": "The shop owners say otherwise.",
+      "evidence_text": "This version is completely contradicted by the affidavits and statements referred to above"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-021_F8",
+      "target_fact_id": "SLLR-2000-V1-021_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POLICE_ACCOUNT_ACCEPTED",
+      "description": "The Court accepted this account.",
+      "evidence_text": "I accept the version of the 1st Respondent and of the Superintendent of Police"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-021_F11",
+      "target_fact_id": "SLLR-2000-V1-021_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WIDE_SPEECH_TO_LAWFUL_START",
+      "description": "The subject of the protest was allowed.",
+      "evidence_text": "constitute an exercise of their fundamental freedom of speech and expression"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-021_F12",
+      "target_fact_id": "SLLR-2000-V1-021_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PEACEFUL_LIMIT_APPLIED",
+      "description": "The assembly was no longer peaceful.",
+      "evidence_text": "ceased to be peaceful when some of them came on to the road"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-021_F13",
+      "target_fact_id": "SLLR-2000-V1-021_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FORCE_RULE_APPLIED",
+      "description": "The police used this power.",
+      "evidence_text": "acted lawfully within his powers as provided in Section 95( 1)"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-021_F10",
+      "target_fact_id": "SLLR-2000-V1-021_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNRULY_CROWD_TO_NO_VIOLATION",
+      "description": "The crowd did not obey.",
+      "evidence_text": "upon failure to do so, the use of force"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-021_F15",
+      "target_fact_id": "SLLR-2000-V1-021_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_VIOLATION_TO_DISMISSAL",
+      "description": "The claim failed.",
+      "evidence_text": "The applications are accordingly dismissed"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1991-V2-006",
+      "cited_case_title": "Bernard Soysa v. The Attorney-General (1991) 2 SRI L.R. 56",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "was necessary to ensure the maintenance of public order and was justified"
+    },
+    {
+      "cited_case_id": "US-307-496",
+      "cited_case_title": "Hague, Mayor et al v. Committee for Industrial Organisation 307 US 496",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "The situation in the United States is similar and is fairly depicted in the observations of the Supreme Court"
+    }
+  ]
+}
