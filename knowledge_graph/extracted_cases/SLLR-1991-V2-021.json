@@ -1,0 +1,1548 @@
+{
+  "case_id": "SLLR-1991-V2-021",
+  "case_title": "DISSANAYAKA V. SUPERINTENDENT MAHARA PRISION AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1991-03-28",
+    "case_number": "S. C. (Spl.)6/90"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1991-V2-021_E1",
+      "name": "Dissanayaka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, an undergraduate in the Faculty of Agriculture of the Peradeniya University."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E2",
+      "name": "Superintendent, Mahara Prison",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E3",
+      "name": "Sub-Inspector Senapathi",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A member of the police party that arrested the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E4",
+      "name": "Sub-Inspector Ratnapriya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who led the police party and made the arrest, and who had died by the time of the case."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E5",
+      "name": "Officer-in-Charge, Galnewa Police Station",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who asked for the detention of the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E6",
+      "name": "Mr. Kumarasiri, Senior Superintendent of Police, Anuradhapura",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who allowed the first 72 hours of detention."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E7",
+      "name": "Minister",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Minister who made and extended the detention order."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E8",
+      "name": "Assistant Superintendent of Police Wijesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who recorded the petitioner's statement."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E9",
+      "name": "Abeyratne Banda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner's father, a Grama Sevaka."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E10",
+      "name": "Yaso Manike",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner's mother."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E11",
+      "name": "Mahinda Abeykoon",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Member of Parliament who telephoned the Police for the father."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E12",
+      "name": "Sunil Dissanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The other person arrested with the petitioner, who had document X."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E13",
+      "name": "Jayawardena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person whose murder was said to be planned."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E14",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E15",
+      "name": "Galnewa Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The police station where the petitioner was first held."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E16",
+      "name": "Boossa Detention Camp",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place of detention named in the detention order."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E17",
+      "name": "High Court of Colombo",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court where the petitioner was charged and remanded."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E18",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E19",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E20",
+      "name": "Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E21",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E22",
+      "name": "Nihal Jayasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Senior State Counsel for the State."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E23",
+      "name": "Detention order P5",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The order dated 6 April 1989 for detention at Boossa."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E24",
+      "name": "Document X",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "A handwritten document about Jayawardena found with the other suspect."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E25",
+      "name": "Section 6(1) of the Prevention of Terrorism Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to arrest without a warrant."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E26",
+      "name": "Section 9(1) of the Prevention of Terrorism Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Minister's power to order detention."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E27",
+      "name": "Section 31 of the Prevention of Terrorism Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The definition of unlawful activity."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E28",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to be arrested except by legal procedure."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-021_E29",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to be detained unlawfully."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1991-V2-021_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the arrest was on 8 March 1989 at Kalankuttiya, and that the Police gave no reason.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he was arrested by a party of police officers on 08.03.89, at Kalankuttiya and was taken to the Galnewa Police Station with his hands tied"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_DATE_8_MARCH",
+        "description": "Arrest date 8 march"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E4",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E15",
+          "raw_role": "Police station",
+          "role_description": "Police station"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the petitioner was blindfolded, assaulted and kept in a damp room at the station.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "He was then blindfolded and assaulted. Thereafter, he was put into a room which was damp"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_IN_CUSTODY",
+        "description": "Assaulted in custody"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E15",
+          "raw_role": "Police station",
+          "role_description": "Police station"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner and another person on bicycles ran away on seeing the Police, who were investigating subversive activity.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "on seeing the police they took to their heels; one of them had the document ‘X’"
+      },
+      "predicate": {
+        "raw_predicate": "RAN_ON_SEEING_POLICE",
+        "description": "Ran on seeing police"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person who ran",
+          "role_description": "Person who ran"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E12",
+          "raw_role": "Person who ran",
+          "role_description": "Person who ran"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E24",
+          "raw_role": "Document found",
+          "role_description": "Document found"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F4",
+      "fact_type": "EVENT",
+      "description": "The father said that the Police twice denied holding the petitioner, and on 26 March 1989 showed the petitioner blindfolded.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "showed him the petitioner and another boy both of whom were blindfolded"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_DENIED_THEN_SHOWED_PETITIONER",
+        "description": "Police denied then showed petitioner"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E9",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E5",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person held",
+          "role_description": "Person held"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E11",
+          "raw_role": "Person who telephoned the Police",
+          "role_description": "Person who telephoned the Police"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F5",
+      "fact_type": "ACTION",
+      "description": "On 4 April 1989 the Officer-in-Charge asked for 72 hours' detention at Galnewa and 90 days' detention at Boossa.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "requesting the authorisation of the detention of the petitioner and the other suspect at the Galnewa Police Station for 72 hours from 04.04.89"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_ORDER_REQUESTED",
+        "description": "Detention order requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E5",
+          "raw_role": "Officer who asked",
+          "role_description": "Officer who asked"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E6",
+          "raw_role": "Officer who received the request",
+          "role_description": "Officer who received the request"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person to be detained",
+          "role_description": "Person to be detained"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E16",
+          "raw_role": "Place asked for",
+          "role_description": "Place asked for"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F6",
+      "fact_type": "ACTION",
+      "description": "On 6 April 1989 the Minister ordered the petitioner's detention at Boossa under section 9(1), for robbery of a roneo machine and possession of leaflets.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "authorising his detention at the Boossa Detention Camp (P5)"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_ORDER_MADE",
+        "description": "Detention order made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E7",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E23",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E16",
+          "raw_role": "Place of detention",
+          "role_description": "Place of detention"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E26",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F7",
+      "fact_type": "ACTION",
+      "description": "On 25 April 1989 a statement was recorded, in which the petitioner admitted joining the J.V.P. but denied using weapons or knowing about document X.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "On 25.04.89 Assistant Superintendent of Police, Wijesekera recorded a statement of the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "STATEMENT_RECORDED",
+        "description": "Statement recorded"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E8",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E24",
+          "raw_role": "Document asked about",
+          "role_description": "Document asked about"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F8",
+      "fact_type": "EVENT",
+      "description": "Although the order named Boossa, the petitioner was kept at Galnewa and sent to Boossa only on 23 May 1989.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he was kept at the Galnewa Police Station until 23.05.89 on which date he was sent to Boossa"
+      },
+      "predicate": {
+        "raw_predicate": "KEPT_AT_GALNEWA",
+        "description": "Kept at galnewa"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E15",
+          "raw_role": "Actual place",
+          "role_description": "Actual place"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E16",
+          "raw_role": "Place in the order",
+          "role_description": "Place in the order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F9",
+      "fact_type": "ACTION",
+      "description": "The order was extended for three months at a time on 6 July, 25 September and 28 December 1989.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "These were X7 dated 06.07.89, X8 dated 25.09.89 and X9 dated 28.12.89"
+      },
+      "predicate": {
+        "raw_predicate": "ORDER_EXTENDED",
+        "description": "Order extended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E7",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E23",
+          "raw_role": "Order extended",
+          "role_description": "Order extended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F10",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 12 February 1990 the petitioner was brought before the High Court on a charge of having a gun and a cartridge, and was remanded.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "charged with certain offences and was remanded to Fiscal Custody at the Mahara Prison"
+      },
+      "predicate": {
+        "raw_predicate": "CHARGED_AND_REMANDED",
+        "description": "Charged and remanded"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Accused",
+          "role_description": "Accused"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E2",
+          "raw_role": "Officer in charge of the prison",
+          "role_description": "Officer in charge of the prison"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F11",
+      "fact_type": "ACTION",
+      "description": "Even after the remand the Minister extended the Boossa detention twice, on 2 April and 1 July 1990.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "the Minister has made two further extentions to his detention at Boossa by orders dated 02.04.90 (X10) and 01.07.90 (XI1)"
+      },
+      "predicate": {
+        "raw_predicate": "EXTENDED_AFTER_REMAND",
+        "description": "Extended after remand"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E7",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E16",
+          "raw_role": "Place in the orders",
+          "role_description": "Place in the orders"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F12",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 26 December 1989 the petitioner wrote to the Chief Justice, and the Court allowed a formal application on the arrest and detention.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "Pursuant to a complaint dated 26.12.89 addressed to His Lordship The Chief Justice by the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINT_TO_CHIEF_JUSTICE",
+        "description": "Complaint to chief justice"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F13",
+      "fact_type": "CONTENTION",
+      "description": "Sub-Inspector Senapathi said that the arrest was on 4 April 1989 and that the petitioner had a gun and a cartridge.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "states that he was arrested on 04.04.89 and not on 08.03.89 as alleged by him"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_DATE_4_APRIL",
+        "description": "Arrest date 4 april"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F14",
+      "fact_type": "CONTENTION",
+      "description": "Senapathi alleged four offences: a robbery, a triple murder, a plan of violence against Jayawardena, and possession of a gun and a cartridge.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "Senapathi has alleged four offences against the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "FOUR_OFFENCES_ALLEGED",
+        "description": "Four offences alleged"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E13",
+          "raw_role": "Person said to be the target",
+          "role_description": "Person said to be the target"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F15",
+      "fact_type": "CONTENTION",
+      "description": "Senapathi said that it was impossible to move the petitioner to Boossa with enough security until 23 May 1989.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "it was impossible to transfer him to Boossa with adequate security until 23.05.89"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFER_WAS_IMPOSSIBLE",
+        "description": "Transfer was impossible"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E16",
+          "raw_role": "Place of detention",
+          "role_description": "Place of detention"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F16",
+      "fact_type": "CONTENTION",
+      "description": "Senior State Counsel argued that only the detention is mandatory in the order, and not the place.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the place of detention is directory only"
+      },
+      "predicate": {
+        "raw_predicate": "PLACE_IS_NOT_MANDATORY",
+        "description": "Place is not mandatory"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E22",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E23",
+          "raw_role": "Order interpreted",
+          "role_description": "Order interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F17",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that there is no evidence of the alleged offences and denied having any weapon.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "there is no evidence whatsoever to connect him with the alleged offences"
+      },
+      "predicate": {
+        "raw_predicate": "NO_EVIDENCE_OR_WEAPON",
+        "description": "No evidence or weapon"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F18",
+      "fact_type": "DECISION",
+      "description": "The validity of an arrest without a warrant is decided by an objective test: if there was material for a reasonable officer to arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it is well settled that the validity of the arrest is determined by applying the objective test"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTIVE_TEST_FOR_ARREST",
+        "description": "Objective test for arrest"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E25",
+          "raw_role": "Power considered",
+          "role_description": "Power considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F19",
+      "fact_type": "DECISION",
+      "description": "The executive must give the Court enough material, such as investigation notes, and not only bare statements in affidavits.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The executive must place sufficient material before the Court to enable the Court to make a decision"
+      },
+      "predicate": {
+        "raw_predicate": "MATERIAL_MUST_BE_GIVEN",
+        "description": "Material must be given"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E14",
+          "raw_role": "Body with the duty",
+          "role_description": "Body with the duty"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F20",
+      "fact_type": "DECISION",
+      "description": "The Court held that the arrest was lawful, because the petitioner ran away from the Police in a period of insurgency.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "I therefore hold that the petitioner’s arrest is lawful and not violative of Article 13(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_LAWFUL",
+        "description": "Arrest lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E28",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F21",
+      "fact_type": "STATE",
+      "description": "The Court accepted that the arrest was on 8 March 1989 and that the petitioner was held unlawfully for nearly a month before an order was asked for.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "I am satisfied that the petitioner was arrested on 08.03.89 and kept in unlawful custody at the Galnewa Police Station for nearly a month"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_DATE_ACCEPTED",
+        "description": "Arrest date accepted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E9",
+          "raw_role": "Parent who supported the date",
+          "role_description": "Parent who supported the date"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E10",
+          "raw_role": "Parent who supported the date",
+          "role_description": "Parent who supported the date"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F22",
+      "fact_type": "DECISION",
+      "description": "The Court held that the whole order is mandatory, including the place of detention, except on exceptional grounds.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the entire order covering the detention , the place of detention and conditions thereof is mandatory"
+      },
+      "predicate": {
+        "raw_predicate": "PLACE_IN_ORDER_IS_MANDATORY",
+        "description": "Place in order is mandatory"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E23",
+          "raw_role": "Order interpreted",
+          "role_description": "Order interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F23",
+      "fact_type": "DECISION",
+      "description": "The Court held that the detention at Galnewa until 23 May 1989 was unlawful.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "I hold that the petitioner has been unlawfully detained at the Galnewa Police Station until 23.05.89"
+      },
+      "predicate": {
+        "raw_predicate": "GALNEWA_DETENTION_UNLAWFUL",
+        "description": "Galnewa detention unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F24",
+      "fact_type": "DECISION",
+      "description": "A detention order under section 9(1) needs objective grounds and a rational basis, and is an aid to investigation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "there must be objective grounds and a rational basis for the Minister’s belief or suspicion for making the order"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_NEEDS_OBJECTIVE_GROUNDS",
+        "description": "Minister needs objective grounds"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E7",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E26",
+          "raw_role": "Power interpreted",
+          "role_description": "Power interpreted"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E27",
+          "raw_role": "Definition considered",
+          "role_description": "Definition considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F25",
+      "fact_type": "DECISION",
+      "description": "The Court held that the first order of 6 April 1989 was lawfully made.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "I see no objection to the order P5 which was made on the basis of the initial application of the police"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_ORDER_LAWFUL",
+        "description": "First order lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E23",
+          "raw_role": "Lawful order",
+          "role_description": "Lawful order"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E7",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F26",
+      "fact_type": "DECISION",
+      "description": "The Court held that the detention after 25 September 1989 was unlawful, because the State showed no reason for it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "I hold that the petitioner’s detention under the impugned order after 25.09.89 is unlawful"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_AFTER_25_SEPTEMBER_UNLAWFUL",
+        "description": "Detention after 25 september unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E7",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E26",
+          "raw_role": "Power misused",
+          "role_description": "Power misused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F27",
+      "fact_type": "STATE",
+      "description": "The Court found that the orders after the remand were made mechanically.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "these orders were being made mechanically without the Minister giving his mind to the* necessity for making them"
+      },
+      "predicate": {
+        "raw_predicate": "LATER_ORDERS_MECHANICAL",
+        "description": "Later orders mechanical"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E7",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F28",
+      "fact_type": "DECISION",
+      "description": "The Court decided that the detention from 8 March to 25 May 1989 and from 25 September 1989 to 12 February 1990 violated Article 13(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "constitutes an infringement of his fundamental rights enshrined in Article 13(2) of the Constitution by executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_2_VIOLATED",
+        "description": "Article 13 2 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E29",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E14",
+          "raw_role": "Liable body",
+          "role_description": "Liable body"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F29",
+      "fact_type": "STATE",
+      "description": "The Court said that public funds will keep paying unless the officers responsible for such violations are identified.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "It would be ironical if the public themselves have to pay for the infringement of their rights on such a scale"
+      },
+      "predicate": {
+        "raw_predicate": "RESPONSIBLE_OFFICERS_SHOULD_BE_FOUND",
+        "description": "Responsible officers should be found"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E14",
+          "raw_role": "Body that pays",
+          "role_description": "Body that pays"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F30",
+      "fact_type": "DECISION",
+      "description": "The Court must give just relief whatever the petitioner's personal history is.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "regardless of the personal antecedents of the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_DO_NOT_DEPEND_ON_CHARACTER",
+        "description": "Rights do not depend on character"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-021_F31",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the petitioner Rs. 14,000 as compensation, without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "I direct the State to pay him a sum of Rs. 14,000/- (Rupees Fourteen Thousand) as compensation"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-021_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E20",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E21",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E14",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-021_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F3",
+      "target_fact_id": "SLLR-1991-V2-021_F1",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "RUNNING_TO_ARREST",
+      "description": "The petitioner was arrested after running away.",
+      "evidence_text": "he was arrested along with another person after they had taken to their heels on seeing the police"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F1",
+      "target_fact_id": "SLLR-1991-V2-021_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_FATHER_VISITS",
+      "description": "The father looked for the petitioner after the arrest.",
+      "evidence_text": "On 12.03.89 he learnt that the petitioner had been arrested by the Galnewa Police"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F4",
+      "target_fact_id": "SLLR-1991-V2-021_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "VISITS_THEN_REQUEST",
+      "description": "The request was made after the father's visits.",
+      "evidence_text": "the application dated 04.04.89"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F5",
+      "target_fact_id": "SLLR-1991-V2-021_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_ORDER",
+      "description": "The Minister made the order on the police material.",
+      "evidence_text": "on the material submitted by the police he made the detention order against the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F6",
+      "target_fact_id": "SLLR-1991-V2-021_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ORDER_THEN_STATEMENT",
+      "description": "The statement was recorded during the detention.",
+      "evidence_text": "in terms of S.16 of the P.T.A"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F7",
+      "target_fact_id": "SLLR-1991-V2-021_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "STATEMENT_THEN_TRANSFER",
+      "description": "The petitioner was moved to Boossa after the statement.",
+      "evidence_text": "he was sent to Boossa"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F6",
+      "target_fact_id": "SLLR-1991-V2-021_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ORDER_THEN_EXTENSIONS",
+      "description": "The order was extended later.",
+      "evidence_text": "His detention was then extended from time to time by successive orders"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F9",
+      "target_fact_id": "SLLR-1991-V2-021_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EXTENSIONS_THEN_CHARGE",
+      "description": "The petitioner was charged after the extensions.",
+      "evidence_text": "Thereafter the petitioner was produced before the High Court on 12.02.90"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F10",
+      "target_fact_id": "SLLR-1991-V2-021_F11",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMAND_THEN_MORE_EXTENSIONS",
+      "description": "The Minister extended the detention after the remand.",
+      "evidence_text": "even after the High Court remanded the petitioner to Fiscal Custody on 12.02.90"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F13",
+      "target_fact_id": "SLLR-1991-V2-021_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "APRIL_DATE_REJECTED",
+      "description": "The Court rejected this date.",
+      "evidence_text": "the contents of the affidavits relied upon by the petitioner appear to be intrinsically true"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F1",
+      "target_fact_id": "SLLR-1991-V2-021_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MARCH_DATE_ACCEPTED",
+      "description": "The Court accepted the petitioner's date.",
+      "evidence_text": "the petitioner has consistently maintained that he was arrested on 08.03.89"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F4",
+      "target_fact_id": "SLLR-1991-V2-021_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FATHER_SUPPORTS_DATE",
+      "description": "The father's account supports the date.",
+      "evidence_text": "This is well supported by the affidavits of his parents"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F18",
+      "target_fact_id": "SLLR-1991-V2-021_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TEST_APPLIED_TO_ARREST",
+      "description": "The Court applied the objective test to the arrest.",
+      "evidence_text": "could give sufficient justification to the police to have arrested them"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F3",
+      "target_fact_id": "SLLR-1991-V2-021_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RUNNING_JUSTIFIES_ARREST",
+      "description": "Running away justified the arrest.",
+      "evidence_text": "the fact of their running away could give sufficient justification"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F16",
+      "target_fact_id": "SLLR-1991-V2-021_F22",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PLACE_ARGUMENT_REJECTED",
+      "description": "The Court held that the place is also mandatory.",
+      "evidence_text": "the entire order covering the detention"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F15",
+      "target_fact_id": "SLLR-1991-V2-021_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "TRANSFER_EXCUSE_REJECTED",
+      "description": "The Court rejected this excuse.",
+      "evidence_text": "the excuse given by S.I. Senapathi for keeping the petitioner at Galnewa is untenable"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F22",
+      "target_fact_id": "SLLR-1991-V2-021_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PLACE_RULE_APPLIED",
+      "description": "The detention was not at the place in the order.",
+      "evidence_text": "Accordingly, I hold that the petitioner has been unlawfully detained"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F24",
+      "target_fact_id": "SLLR-1991-V2-021_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GROUNDS_RULE_APPLIED",
+      "description": "The first order met the test.",
+      "evidence_text": "Viewed in the light of the above principles, I see no objection to the order P5"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F24",
+      "target_fact_id": "SLLR-1991-V2-021_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GROUNDS_RULE_NOT_MET_LATER",
+      "description": "The later detention did not meet the test.",
+      "evidence_text": "to uphold the detention of the petitioner under the P.T.A. after 25.09.89 by the application of the objective test"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F21",
+      "target_fact_id": "SLLR-1991-V2-021_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_ORDER_TO_VIOLATION",
+      "description": "The first month had no detention order.",
+      "evidence_text": "his detention which is not covered by the detention order will be per se unlawful"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F23",
+      "target_fact_id": "SLLR-1991-V2-021_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WRONG_PLACE_TO_VIOLATION",
+      "description": "The detention at the wrong place violated the right.",
+      "evidence_text": "For the foregoing reasons, I determine"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F26",
+      "target_fact_id": "SLLR-1991-V2-021_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LATER_DETENTION_TO_VIOLATION",
+      "description": "The later detention violated the right.",
+      "evidence_text": "For the foregoing reasons, I determine"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F28",
+      "target_fact_id": "SLLR-1991-V2-021_F31",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "Compensation was ordered for the unlawful detention.",
+      "evidence_text": "The petitioner has been unlawfully detained for 7 months 4 days"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-021_F30",
+      "target_fact_id": "SLLR-1991-V2-021_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EQUAL_PROTECTION_TO_RELIEF",
+      "description": "The petitioner's politics do not remove the right to relief.",
+      "evidence_text": "Under no circumstances, can this Court condone any detention which is not permitted by law"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1981-V2-016",
+      "cited_case_title": "Senthilnayagam v. Seneviratne [1981] 2 Sri LR 187, 208",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Vide Senthilnayagam's case (supra)"
+    },
+    {
+      "cited_case_id": "NLR-52-324",
+      "cited_case_title": "Muttusamy v. Kannangara 52 NLR 324, 327",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "The need to furnish such material was emphasised by Gratiaen J, in Muttusamy’s case"
+    },
+    {
+      "cited_case_id": "NLR-75-246",
+      "cited_case_title": "Gunasekera v. de Fonseka 75 NLR 246",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "v. de Fonseka (3), Joseph Perera v."
+    },
+    {
+      "cited_case_id": "SLLR-1992-V1-027",
+      "cited_case_title": "Joseph Perera v. Attorney-General SC Nos 107-109/86",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "a reasonable suspicion or a reasonable complaint of the comniission of the offence suffices. Joseph Perera v. Attorney-General"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Somasiri v. Sub-Inspector Jayasena SC Application No. 147/88",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the decision of this Court in Somasiri v. Sub-Inspector Jayasena"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Withanachchi v. Cyril Herat, Leelaratne v. Cyril Herat SC Nos. 144-145/86",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Withanachchi v. Cyril Herat, Leelaratne v. Cyril Herat"
+    },
+    {
+      "cited_case_id": "SLLR-1990-V2-041",
+      "cited_case_title": "Wickremabandu v. Cyril Herat SC Application No. 27/88",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "a Bench of five Judges of this Court held in Wickremabandu v. Cyril Herat"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-014",
+      "cited_case_title": "Sudath Silva v. Kodituwakku [1987] 2 Sri LR 119, 127",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In Sudath Silva v. Kodituwakku (8) Atukorale J, said"
+    }
+  ]
+}

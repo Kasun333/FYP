@@ -1,0 +1,1695 @@
+{
+  "case_id": "SLLR-1994-V2-002",
+  "case_title": "JAYASINGHJE V. SAMARAWICKREMA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1994-01-12",
+    "case_number": "S.C. APPLICATION NO. 157/91."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1994-V2-002_E1",
+      "name": "Jayasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a mason aged 29 when arrested."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E2",
+      "name": "Samarawickrema",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E3",
+      "name": "First and second respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Two police constables who arrested the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E4",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer in charge of the Eheliyagoda Police Station."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E5",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A police constable of the Deraniyagala Police who took part in the torture."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E6",
+      "name": "Fifth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer in charge of the Deraniyagala Police Station."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E7",
+      "name": "Inspector General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The sixth respondent."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E8",
+      "name": "Secretary, Ministry of Defence",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The seventh respondent, who made the preventive detention order."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E9",
+      "name": "Mary Nona",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner's mother, who gave an affidavit."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E10",
+      "name": "International Committee of the Red Cross",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The body to which Mary Nona complained on 29 July 1991."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E11",
+      "name": "Presidential Commission of Inquiry into Involuntary Removal of Persons",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The commission that sent Mary Nona's complaint to the Inspector General of Police."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E12",
+      "name": "Janatha Vimukthi Peramuna",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The group with which the petitioner was suspected to have links."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E13",
+      "name": "Deshapremi Janatha Vyaparaya",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The group to which the petitioner's recorded statement says the petitioner belonged."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E14",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation and costs."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E15",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E16",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E17",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Justice, who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E18",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E19",
+      "name": "Eheliyagoda Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The police station where the petitioner was first held."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E20",
+      "name": "Deraniyagala Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The police station where the petitioner was tortured."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E21",
+      "name": "Avissawella Base Hospital, General Hospital Colombo and Deraniyagala Hospital",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The hospitals where the petitioner was treated."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E22",
+      "name": "Pelawatte detention camp",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place of detention named in the first detention order."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E23",
+      "name": "Gollahinna",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the police said the petitioner fell while trying to escape."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E24",
+      "name": "Police notes P1 and P2",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The police notes giving 6 August 1991 as the date of arrest."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E25",
+      "name": "Letter A5",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The letter of the Inspector General of Police giving 23 July 1991 as the date of arrest."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E26",
+      "name": "Medical records and reports",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The hospital records and medical officers' reports on the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E27",
+      "name": "Detention order Z",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The 90-day order under Regulation 19(2)."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E28",
+      "name": "Preventive detention order Z1",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The order of 2 November 1991 under Regulation 17(1)."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E29",
+      "name": "Regulation 19(2) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to hold a person for further investigation."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E30",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to suffer torture or cruel, inhuman or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E31",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be arrested only by lawful procedure and to be told the reason."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-002_E32",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be brought before a judge."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1994-V2-002_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the first and second respondents arrested the petitioner on 23 July 1991 and took the petitioner to the Eheliyagoda Police Station.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he was arrested on 23.07.91 by the 1st and 2nd respondents (Police Constables) at the Eheliyagoda bus stand"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_ON_23_JULY",
+        "description": "Arrested on 23 july"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E3",
+          "raw_role": "Officers who arrested",
+          "role_description": "Officers who arrested"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E19",
+          "raw_role": "Police station",
+          "role_description": "Police station"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E4",
+          "raw_role": "Officer in charge",
+          "role_description": "Officer in charge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F2",
+      "fact_type": "CONTENTION",
+      "description": "The respondents said that the arrest took place on 6 August 1991, because the petitioner was wanted for subversive activities.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner was arrested by officers of the Eheliyagoda Police Station not on 23.07.91 but on 06.08.91"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_ON_6_AUGUST",
+        "description": "Arrested on 6 august"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E4",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E3",
+          "raw_role": "Officers who arrested",
+          "role_description": "Officers who arrested"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E24",
+          "raw_role": "Notes relied on",
+          "role_description": "Notes relied on"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E12",
+          "raw_role": "Group in question",
+          "role_description": "Group in question"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F3",
+      "fact_type": "EVENT",
+      "description": "On 7 August 1991 the petitioner was taken to the Deraniyagala Police Station.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "took the petitioner from the Eheliyagoda Police Station to the Deraniyagala Police Station"
+      },
+      "predicate": {
+        "raw_predicate": "HANDED_TO_DERANIYAGALA_POLICE",
+        "description": "Handed to deraniyagala police"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person moved",
+          "role_description": "Person moved"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E5",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E19",
+          "raw_role": "First station",
+          "role_description": "First station"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E20",
+          "raw_role": "Second station",
+          "role_description": "Second station"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F4",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that on 8 August 1991 the fourth respondent and other officers tied the petitioner to a pole, turned the petitioner around it and beat the petitioner with clubs.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "In this position he was revolved around the pole and he was clubbed while his body was in motion"
+      },
+      "predicate": {
+        "raw_predicate": "TORTURED_ON_POLE",
+        "description": "Tortured on pole"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E5",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E20",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F5",
+      "fact_type": "CONTENTION",
+      "description": "The fourth and fifth respondents said that the injuries came from a fall when the petitioner tried to escape at Gollahinna, and from the use of minimum force.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "being attributable to his fall in attempting to escape and to the ensuing scuffle"
+      },
+      "predicate": {
+        "raw_predicate": "FELL_WHILE_ESCAPING",
+        "description": "Fell while escaping"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E5",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E6",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person said to have fallen",
+          "role_description": "Person said to have fallen"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E23",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F6",
+      "fact_type": "EVENT",
+      "description": "The police said that the petitioner's statement admitted pasting posters and collecting identity cards and firearms for a subversive group.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the petitioner confessed to having engaged in subversive activities as a member of the Deshapremi Janatha Vyaparaya"
+      },
+      "predicate": {
+        "raw_predicate": "CONFESSION_RECORDED",
+        "description": "Confession recorded"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person who made the statement",
+          "role_description": "Person who made the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E13",
+          "raw_role": "Group",
+          "role_description": "Group"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E5",
+          "raw_role": "Officer who reported it",
+          "role_description": "Officer who reported it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F7",
+      "fact_type": "EVENT",
+      "description": "From 8 August 1991 the petitioner was treated in three hospitals for a broken collarbone and other injuries, and could not speak until 22 August.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "He had a fracture of the collar-bone which was confirmed by an ‘X’ ray"
+      },
+      "predicate": {
+        "raw_predicate": "TREATED_IN_HOSPITALS",
+        "description": "Treated in hospitals"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E21",
+          "raw_role": "Hospitals",
+          "role_description": "Hospitals"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E26",
+          "raw_role": "Records",
+          "role_description": "Records"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F8",
+      "fact_type": "ACTION",
+      "description": "An order for 90 days at the Pelawatte camp from 6 August 1991 was followed by a preventive order of 2 November 1991 for detention at the Deraniyagala Police Station.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "authorising the petitioner's detention at the Pelawatte detention camp for 90 days from 06.08.91"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_ORDERS_MADE",
+        "description": "Detention orders made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E27",
+          "raw_role": "First order",
+          "role_description": "First order"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E28",
+          "raw_role": "Second order",
+          "role_description": "Second order"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E22",
+          "raw_role": "Place in the first order",
+          "role_description": "Place in the first order"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E20",
+          "raw_role": "Place in the second order",
+          "role_description": "Place in the second order"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E8",
+          "raw_role": "Person who made the second order",
+          "role_description": "Person who made the second order"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E7",
+          "raw_role": "Person who chose the place",
+          "role_description": "Person who chose the place"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F9",
+      "fact_type": "ACTION",
+      "description": "Mary Nona complained to the Red Cross on 29 July 1991 and to the Presidential Commission on 13 August 1991.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "on 29.07.91 she complained to the International Committee of the Red Cross"
+      },
+      "predicate": {
+        "raw_predicate": "MOTHER_COMPLAINED",
+        "description": "Mother complained"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E9",
+          "raw_role": "Person complaining",
+          "role_description": "Person complaining"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E10",
+          "raw_role": "Body addressed",
+          "role_description": "Body addressed"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E11",
+          "raw_role": "Body addressed",
+          "role_description": "Body addressed"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person missing",
+          "role_description": "Person missing"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F10",
+      "fact_type": "EVENT",
+      "description": "Mary Nona said that the petitioner's parents visited the petitioner daily at the Eheliyagoda Police Station from 26 July to 7 August 1991.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "visited the petitioner daily at the Eheliyagoda Police Station and supplied him with food and clothing"
+      },
+      "predicate": {
+        "raw_predicate": "MOTHER_VISITED_STATION",
+        "description": "Mother visited station"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E9",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person visited",
+          "role_description": "Person visited"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E19",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F11",
+      "fact_type": "EVENT",
+      "description": "The Inspector General of Police told Mary Nona in a letter of 31 October 1991 that the petitioner had been arrested on 23 July 1991.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the petitioner had been arrested by the Eheliyagoda Police on 23.07.91 for subversive activities"
+      },
+      "predicate": {
+        "raw_predicate": "IGP_LETTER_GAVE_23_JULY",
+        "description": "Igp letter gave 23 july"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E7",
+          "raw_role": "Person who wrote",
+          "role_description": "Person who wrote"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E9",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E25",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F12",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner claimed violations of Articles 11, 13(1) and 13(2) in the Supreme Court.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The petitioner alleges infringement of his fundamental rights under Articles 11, 13(1) & (2)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E3",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E6",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E7",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E8",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E30",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E31",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E32",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner was arrested on 23 July 1991 and that the respondents' account is false.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "conclusively establishes that the petitioner had been arrested on 23.07.91 and that the respondent’s version is false"
+      },
+      "predicate": {
+        "raw_predicate": "TRUE_DATE_IS_23_JULY",
+        "description": "True date is 23 july"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E25",
+          "raw_role": "Evidence relied on",
+          "role_description": "Evidence relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that the police notes on the date of arrest were made up.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "annexed to respondent's affidavits filed on 20.05.92 are fabrications"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_NOTES_FABRICATED",
+        "description": "Police notes fabricated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E24",
+          "raw_role": "False notes",
+          "role_description": "False notes"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E4",
+          "raw_role": "Officer at fault",
+          "role_description": "Officer at fault"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E3",
+          "raw_role": "Officers at fault",
+          "role_description": "Officers at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F15",
+      "fact_type": "STATE",
+      "description": "The Court held that the arrest itself was not shown to be unjustified, given the civil disorder and the material available.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "it cannot be said that on a balance of probabilities the petitioner's arrest was unjustified"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_NOT_UNJUSTIFIED",
+        "description": "Arrest not unjustified"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E31",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F16",
+      "fact_type": "STATE",
+      "description": "The Court held that the detention at Eheliyagoda from 23 July to 6 August 1991 was unlawful, as there was no valid order and the petitioner was not brought before a Magistrate.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "without a valid detention order and without being produced before a Magistrate"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_DETENTION_UNLAWFUL",
+        "description": "First detention unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E19",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E4",
+          "raw_role": "Officer in charge",
+          "role_description": "Officer in charge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F17",
+      "fact_type": "DECISION",
+      "description": "Detention under Regulation 19(2) can be justified only if it is for further investigation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "detention under Regulation 19(2) can be justified only if it is for the purpose of further investigation"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATION_19_2_ONLY_FOR_INVESTIGATION",
+        "description": "Regulation 19 2 only for investigation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E29",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F18",
+      "fact_type": "STATE",
+      "description": "The Court held that order Z was unlawful, because the petitioner was held at a different place from the one named and no further investigation was shown.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "I am of the view that it is unlawful for two reasons"
+      },
+      "predicate": {
+        "raw_predicate": "ORDER_Z_UNLAWFUL",
+        "description": "Order z unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E27",
+          "raw_role": "Unlawful order",
+          "role_description": "Unlawful order"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E22",
+          "raw_role": "Place named in the order",
+          "role_description": "Place named in the order"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E20",
+          "raw_role": "Actual place",
+          "role_description": "Actual place"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E29",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F19",
+      "fact_type": "STATE",
+      "description": "The Court did not find the preventive order Z1 unlawful, as the Secretary had the petitioner's statement and other facts.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "it cannot be said that the said order is unjustified"
+      },
+      "predicate": {
+        "raw_predicate": "ORDER_Z1_LAWFUL",
+        "description": "Order z1 lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E28",
+          "raw_role": "Lawful order",
+          "role_description": "Lawful order"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E8",
+          "raw_role": "Person who made the order",
+          "role_description": "Person who made the order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F20",
+      "fact_type": "STATE",
+      "description": "The Court held that the torture was proved, because a handcuffed person could not get these injuries from a fall and the petitioner was healthy when handed over.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "I, therefore, hold that the allegation of torture has been established"
+      },
+      "predicate": {
+        "raw_predicate": "TORTURE_PROVED",
+        "description": "Torture proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E5",
+          "raw_role": "Officer at fault",
+          "role_description": "Officer at fault"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E20",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E26",
+          "raw_role": "Evidence",
+          "role_description": "Evidence"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F21",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the petitioner's rights under Articles 11 and 13(2) were violated and that the State is liable.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "fundamental rights under Article 11 and 13(2) have been infringed and grant him a declaration accordingly"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLES_11_AND_13_2_VIOLATED",
+        "description": "Articles 11 and 13 2 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E14",
+          "raw_role": "Liable body",
+          "role_description": "Liable body"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E30",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E32",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F22",
+      "fact_type": "STATE",
+      "description": "The Court held the third respondent liable for the unlawful detention and for helping to make false records.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "has obviously been a party to fabricating records with the object of suppressing such unlawful detention"
+      },
+      "predicate": {
+        "raw_predicate": "THIRD_RESPONDENT_LIABLE",
+        "description": "Third respondent liable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E4",
+          "raw_role": "Person liable",
+          "role_description": "Person liable"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F23",
+      "fact_type": "STATE",
+      "description": "The Court held that the fourth respondent arranged the torture and took part in it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the 4th respondent arranged for the torture of the petitioner and himself participated in such conduct"
+      },
+      "predicate": {
+        "raw_predicate": "FOURTH_RESPONDENT_LIABLE",
+        "description": "Fourth respondent liable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E5",
+          "raw_role": "Person liable",
+          "role_description": "Person liable"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F24",
+      "fact_type": "STATE",
+      "description": "The Court held the fifth respondent liable, because this officer knew the facts and allowed the petitioner to stay at the station of the torture.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he deliberately encouraged, tolerated or acquiesced in the acts which infringed the petitioner’s fundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "FIFTH_RESPONDENT_LIABLE",
+        "description": "Fifth respondent liable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E6",
+          "raw_role": "Person liable",
+          "role_description": "Person liable"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E20",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F25",
+      "fact_type": "DECISION",
+      "description": "The Court cannot accept clear violations of rights on the ground of investigating subversive activities.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "committed under the guise of investigating subversive activities"
+      },
+      "predicate": {
+        "raw_predicate": "SUBVERSION_IS_NO_EXCUSE",
+        "description": "Subversion is no excuse"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F26",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the petitioner Rs. 18,500 and Rs. 1,500 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "I direct the State to pay the petitioner a sum of Rs. 18,500/-"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_TO_PAY",
+        "description": "State to pay"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E14",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F27",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the third, fourth and fifth respondents to pay Rs. 7,000, Rs. 5,000 and Rs. 8,000.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "the 5th respondent is directed to pay the petitioner a sum of Rs. 8,000/-"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICERS_TO_PAY",
+        "description": "Officers to pay"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E4",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E5",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E6",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-002_F28",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Inspector General of Police to keep a record of the findings, make sure that the money is paid early and report by 15 March 1994.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "to make a report to this Court on or before 15.03.94"
+      },
+      "predicate": {
+        "raw_predicate": "IGP_TO_RECORD_AND_REPORT",
+        "description": "Igp to record and report"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-002_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E7",
+          "raw_role": "Person ordered",
+          "role_description": "Person ordered"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E4",
+          "raw_role": "Officer recorded",
+          "role_description": "Officer recorded"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E5",
+          "raw_role": "Officer recorded",
+          "role_description": "Officer recorded"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-002_E6",
+          "raw_role": "Officer recorded",
+          "role_description": "Officer recorded"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F1",
+      "target_fact_id": "SLLR-1994-V2-002_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ARREST_TO_COMPLAINT",
+      "description": "The mother complained when the petitioner was missing.",
+      "evidence_text": "she found the petitioner missing after 23.07.91"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F9",
+      "target_fact_id": "SLLR-1994-V2-002_F11",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "COMPLAINT_TO_LETTER",
+      "description": "The letter answered the complaint.",
+      "evidence_text": "her complaint had been referred to the IGP for necessary action"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F3",
+      "target_fact_id": "SLLR-1994-V2-002_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "HANDOVER_THEN_TORTURE",
+      "description": "The petitioner said that the torture came the next day.",
+      "evidence_text": "On 08.08.91 the petitioner was tortured at that Police Station"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F4",
+      "target_fact_id": "SLLR-1994-V2-002_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TORTURE_TO_HOSPITAL",
+      "description": "The petitioner said that hospital treatment was needed after the torture.",
+      "evidence_text": "in consequence of such torture, he sustained a fracture of his collarbone"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F7",
+      "target_fact_id": "SLLR-1994-V2-002_F12",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "HOSPITAL_THEN_APPLICATION",
+      "description": "The petitioner was in hospital when signing the affidavit.",
+      "evidence_text": "when he signed his affidavit to this application he was an inmate of that hospital"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F2",
+      "target_fact_id": "SLLR-1994-V2-002_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LATER_DATE_REJECTED",
+      "description": "The Court rejected this date.",
+      "evidence_text": "the respondent’s version is false"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F1",
+      "target_fact_id": "SLLR-1994-V2-002_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EARLIER_DATE_ACCEPTED",
+      "description": "The Court accepted the petitioner's date.",
+      "evidence_text": "the police records supported the petitioner’s version as to the date of his arrest"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F10",
+      "target_fact_id": "SLLR-1994-V2-002_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VISITS_PROVE_DATE",
+      "description": "The visits began before 6 August.",
+      "evidence_text": "The above material conclusively establishes"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F11",
+      "target_fact_id": "SLLR-1994-V2-002_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LETTER_PROVES_DATE",
+      "description": "The police's own letter gives this date.",
+      "evidence_text": "The document A5 shows that as on 31.10.91"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F13",
+      "target_fact_id": "SLLR-1994-V2-002_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TRUE_DATE_TO_FALSE_NOTES",
+      "description": "The notes give a different date.",
+      "evidence_text": "the I.B. Extracts purporting to be the notes of investigation by the 3rd respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F13",
+      "target_fact_id": "SLLR-1994-V2-002_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TRUE_DATE_TO_UNLAWFUL_DETENTION",
+      "description": "The petitioner was held for two weeks before any order.",
+      "evidence_text": "in view of my finding that the petitioner was arrested on 23.07.91"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F17",
+      "target_fact_id": "SLLR-1994-V2-002_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INVESTIGATION_RULE_APPLIED",
+      "description": "No investigation was shown.",
+      "evidence_text": "no material whatever has been placed before this Court as to what further investigations were carried out"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F6",
+      "target_fact_id": "SLLR-1994-V2-002_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATEMENT_TO_PREVENTIVE_ORDER",
+      "description": "The Secretary had this statement.",
+      "evidence_text": "he also had before him the petitioner's statement P3"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F5",
+      "target_fact_id": "SLLR-1994-V2-002_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "FALL_STORY_REJECTED",
+      "description": "The Court rejected this account.",
+      "evidence_text": "the injuries found on him could not have been sustained by a mere fall"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F4",
+      "target_fact_id": "SLLR-1994-V2-002_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TORTURE_CLAIM_ACCEPTED",
+      "description": "The Court accepted the petitioner's account.",
+      "evidence_text": "is clearly consistent with the alleged torture at the Deraniyagala Police Station"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F7",
+      "target_fact_id": "SLLR-1994-V2-002_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MEDICAL_CONDITION_PROVES_TORTURE",
+      "description": "The condition at admission fits the torture.",
+      "evidence_text": "when he was admitted to the hospital on 08.08.91 he was a physical wreck and almost comatose"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F16",
+      "target_fact_id": "SLLR-1994-V2-002_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FIRST_DETENTION_TO_VIOLATION",
+      "description": "The unlawful detention violates Article 13(2).",
+      "evidence_text": "On the basis of the aforesaid findings"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F18",
+      "target_fact_id": "SLLR-1994-V2-002_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INVALID_ORDER_TO_VIOLATION",
+      "description": "The later detention was also unlawful.",
+      "evidence_text": "he remained throughout in custody at the Deraniyagala Police Station"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F20",
+      "target_fact_id": "SLLR-1994-V2-002_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TORTURE_TO_VIOLATION",
+      "description": "The torture violates Article 11.",
+      "evidence_text": "I determine that the petitioner’s fundamental rights under Article 11"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F14",
+      "target_fact_id": "SLLR-1994-V2-002_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FALSE_NOTES_TO_LIABILITY",
+      "description": "The third respondent took part in making the notes.",
+      "evidence_text": "kept him in detention at his Police Station from 23.07.91 to 06.08.91 unlawfully"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F20",
+      "target_fact_id": "SLLR-1994-V2-002_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TORTURE_TO_LIABILITY",
+      "description": "The fourth respondent took part in the torture.",
+      "evidence_text": "as alleged by the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F21",
+      "target_fact_id": "SLLR-1994-V2-002_F26",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_STATE_PAYMENT",
+      "description": "The State must pay for the violation.",
+      "evidence_text": "The State is liable for such infringement"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F25",
+      "target_fact_id": "SLLR-1994-V2-002_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_EXCUSE_TO_RELIEF",
+      "description": "Suspicion of subversion does not reduce the protection.",
+      "evidence_text": "In giving relief on account of such violations"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F22",
+      "target_fact_id": "SLLR-1994-V2-002_F27",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "THIRD_RESPONDENT_PAYS",
+      "description": "This officer must pay personally.",
+      "evidence_text": "The 3rd respondent is directed to pay the petitioner a sum"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F23",
+      "target_fact_id": "SLLR-1994-V2-002_F27",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "FOURTH_RESPONDENT_PAYS",
+      "description": "This officer must pay personally.",
+      "evidence_text": "The 4th respondent is directed to pay the petitioner a sum"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F24",
+      "target_fact_id": "SLLR-1994-V2-002_F27",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "FIFTH_RESPONDENT_PAYS",
+      "description": "This officer must pay personally.",
+      "evidence_text": "the 5th respondent is directed to pay"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-002_F27",
+      "target_fact_id": "SLLR-1994-V2-002_F28",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "PAYMENT_TO_REPORT",
+      "description": "The report must cover the payment.",
+      "evidence_text": "to ensure that the compensation awarded to the petitioner is paid early"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1985-V2-038",
+      "cited_case_title": "Nanayakkara v. Henry Perera [1985] 2 Sri LR 375, 385",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "detention under Regulation 19(2) can be justified only if it is for the purpose of further investigation"
+    },
+    {
+      "cited_case_id": "SLLR-1992-V1-028",
+      "cited_case_title": "Chandra Kalyani Perera v. Captain Siriwardena [1992] 1 Sri LR 251, 263",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "detention under Regulation 19(2) can be justified only if it is for the purpose of further investigation"
+    },
+    {
+      "cited_case_id": "SLLR-1993-V2-011",
+      "cited_case_title": "Wimal Vidyamuni v. Col. Jayatilleke S.C. Application No. 852/91 (spl)",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "detention under Regulation 19(2) can be justified only if it is for the purpose of further investigation"
+    },
+    {
+      "cited_case_id": "SLLR-1991-V2-010",
+      "cited_case_title": "Sirisena v. Perera [1991] 2 Sri LR 97",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "In the light of the decisions of this Court in Sirisena v."
+    },
+    {
+      "cited_case_id": "SLLR-1993-V1-025",
+      "cited_case_title": "Ratnapala v. Hector Dharmasiri S.C. Application No. 162/91",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the 3rd, 4th and 5th respondents are also responsible and liable for such infringement"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-014",
+      "cited_case_title": "Amal Sudath Silva v. Kodituwakku [1987] 2 Sri LR 119, 127",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "where he described torture by the police as"
+    },
+    {
+      "cited_case_id": "SLLR-1991-V2-025",
+      "cited_case_title": "Premalal de Silva v. Inspector Rodrigo [1991] 2 Sri LR 307",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "de Silva v. Inspector Rodrigo"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V2-016",
+      "cited_case_title": "Senthilnayagam v. Seneviratne [1981] 2 Sri LR 187, 208",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "The Courts have been jealous of any infringement of personal liberty"
+    },
+    {
+      "cited_case_id": "SLLR-1991-V2-021",
+      "cited_case_title": "Dissanayake v. Superintendent Mahara Prison [1991] 2 Sri LR 247, 263",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "See also Dissanayake v. Superintendent Mahara"
+    }
+  ]
+}

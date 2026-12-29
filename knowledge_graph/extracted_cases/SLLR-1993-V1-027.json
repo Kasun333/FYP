@@ -1,0 +1,983 @@
+{
+  "case_id": "SLLR-1993-V1-027",
+  "case_title": "IN THE MATTER OF PROCEEDINGS AGAINST AN ATTONEY AT LAW FOR CONTEMPT OF COURT",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1992-07-10",
+    "case_number": "* SC APPLICATION NO. 89/92."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1993-V1-027_E1",
+      "name": "Attorney-at-Law",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The respondent, a junior lawyer who was found guilty of contempt of court."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E2",
+      "name": "Bar Association",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The body that asked the Court to review the contempt order."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E3",
+      "name": "Mr. Wijedasa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer in charge of the Courts Branch in the Registry."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E4",
+      "name": "Mr. Anil Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyer retained to appear for the petitioner in the main application."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E5",
+      "name": "Ranjith Upananda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The brother of the petitioner in the main application, who gave an affidavit."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E6",
+      "name": "Ranjith Abeysuriya, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the Bar Association."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E7",
+      "name": "Deputy Registrar",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who advised the respondent to make an application in open court."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that made the contempt order and reviewed it."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E9",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who read the order of the Court."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E10",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge of the bench."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E11",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge of the bench."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E12",
+      "name": "Order dated 16.03.92",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The order that found the respondent guilty of contempt and fined the respondent Rs. 500."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E13",
+      "name": "Motion dated 9.3.92",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The respondent's motion asking for the case to be called on 16 March 1992."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-027_E14",
+      "name": "Supreme Court (Conduct of and Etiquette for Attorneys-at-Law) Rules 1988",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The rules on a lawyer's duty to the court, including Rules 50 and 51."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1993-V1-027_F1",
+      "fact_type": "ACTION",
+      "description": "On 9 March 1992 the respondent filed the fundamental rights application with a motion to call it on 16 March 1992.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he moved, inter alia, that the case be called in open Court on 16.03.92"
+      },
+      "predicate": {
+        "raw_predicate": "CASE_LISTED_FOR_16_MARCH",
+        "description": "Case listed for 16 march"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Lawyer who filed it",
+          "role_description": "Lawyer who filed it"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E13",
+          "raw_role": "Motion",
+          "role_description": "Motion"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F2",
+      "fact_type": "ACTION",
+      "description": "On 16 March 1992 the respondent told the Court that the case was listed by an error and that Mr. Wijedasa had said that it was listed for 17 March.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "submitted that it had been included in that day's list by an error"
+      },
+      "predicate": {
+        "raw_predicate": "TOLD_COURT_LISTING_WAS_ERROR",
+        "description": "Told court listing was error"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E3",
+          "raw_role": "Person said to have given the date",
+          "role_description": "Person said to have given the date"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F3",
+      "fact_type": "EVENT",
+      "description": "When shown the handwritten endorsement, the respondent changed the date from 16th to 17th without answering the question.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "without answering the respondent immediately altered the date “16th“ so that it then read “17th“"
+      },
+      "predicate": {
+        "raw_predicate": "DATE_CHANGED_ON_RECORD",
+        "description": "Date changed on record"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Person who changed the date",
+          "role_description": "Person who changed the date"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F4",
+      "fact_type": "EVENT",
+      "description": "Mr. Wijedasa told the Court that the respondent gave the date of 16 March and was never told that the case was fixed for 17 March.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "at no stage did he inform the respondent that this case was fixed for 17th March"
+      },
+      "predicate": {
+        "raw_predicate": "REGISTRY_OFFICER_DENIED_STATEMENT",
+        "description": "Registry officer denied statement"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Lawyer concerned",
+          "role_description": "Lawyer concerned"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F5",
+      "fact_type": "EVENT",
+      "description": "The respondent said that there was no cause to show against the charge and asked for the Court's pardon.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The respondent stated that he had no cause to show and begged pardon of the Court"
+      },
+      "predicate": {
+        "raw_predicate": "NO_CAUSE_SHOWN",
+        "description": "No cause shown"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Person charged",
+          "role_description": "Person charged"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F6",
+      "fact_type": "DECISION",
+      "description": "On 16 March 1992 the Court found the respondent guilty of contempt and imposed a fine of Rs. 500.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "we found the respondent guilty of contempt of this Court and imposed a fine of Rs. 500 on him"
+      },
+      "predicate": {
+        "raw_predicate": "FOUND_GUILTY_AND_FINED",
+        "description": "Found guilty and fined"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Person punished",
+          "role_description": "Person punished"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E12",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The Bar Association asked the Court to review the order, and the Court suspended the fine until the review was decided.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "an application made by the Bar Association seeking to review the decision of this Court dated 16.03.92"
+      },
+      "predicate": {
+        "raw_predicate": "REVIEW_REQUESTED",
+        "description": "Review requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E2",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E12",
+          "raw_role": "Order to be reviewed",
+          "role_description": "Order to be reviewed"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E6",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F8",
+      "fact_type": "STATE",
+      "description": "Mr. Anil Silva and Upananda said that on 9 March the respondent told them that the case was fixed for 17 March.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "on 9.03.92 the respentien: informed them that the application had been fixed for support on 17th March"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_WERE_TOLD_17_MARCH",
+        "description": "Others were told 17 march"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E4",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E5",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Person who told them",
+          "role_description": "Person who told them"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F9",
+      "fact_type": "CONTENTION",
+      "description": "The respondent said that when handing over the motion the respondent asked for 17 March and believed that this would be done.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "a request was made to list it for 17.03.92"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_FOR_17_MARCH",
+        "description": "Asked for 17 march"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E3",
+          "raw_role": "Officer asked",
+          "role_description": "Officer asked"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E7",
+          "raw_role": "Officer who later gave advice",
+          "role_description": "Officer who later gave advice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F10",
+      "fact_type": "CONTENTION",
+      "description": "The respondent said that it was the respondent's first appearance in the Supreme Court, and that there was no intention to deceive or show disrespect.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "this was his first appearance before the Supreme Court and that he was very excited when he addressed the Court"
+      },
+      "predicate": {
+        "raw_predicate": "JUNIOR_AND_NERVOUS",
+        "description": "Junior and nervous"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F11",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the Bar Association argued that the statement came from poor use of English and that the order should be set aside as made by mistake or under inherent powers.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "was due to the inelegant use of or inadequate knowledge of the English language"
+      },
+      "predicate": {
+        "raw_predicate": "ORDER_SHOULD_BE_RECALLED",
+        "description": "Order should be recalled"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E6",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E2",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E12",
+          "raw_role": "Order challenged",
+          "role_description": "Order challenged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F12",
+      "fact_type": "STATE",
+      "description": "The Court held that the respondent's statement was false or hid facts, because before coming to court the respondent knew that the case was listed for that day.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "on 16.03.92 before he came to Court the respondent was fully aware that this was not so"
+      },
+      "predicate": {
+        "raw_predicate": "STATEMENT_WAS_FALSE",
+        "description": "Statement was false"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Person who made the statement",
+          "role_description": "Person who made the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F13",
+      "fact_type": "STATE",
+      "description": "The Court concluded that the respondent intended to deceive the Court, as the respondent did not say that it was the respondent's own mistake.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "Hence our conclusion that he intended to deceive the Court"
+      },
+      "predicate": {
+        "raw_predicate": "INTENDED_TO_DECEIVE",
+        "description": "Intended to deceive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F14",
+      "fact_type": "DECISION",
+      "description": "An intention to interfere with justice is not needed for contempt; it is enough that the act is likely to interfere with justice.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "It is enough if the action complained of is inherently likely so to interfere"
+      },
+      "predicate": {
+        "raw_predicate": "INTENTION_NOT_NEEDED_FOR_CONTEMPT",
+        "description": "Intention not needed for contempt"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that the respondent's conduct was likely to interfere with the course of justice and is contempt.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "\" calculated to obstruct or interfere with the due course of justice “ is easily established"
+      },
+      "predicate": {
+        "raw_predicate": "CONDUCT_IS_CONTEMPT",
+        "description": "Conduct is contempt"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F16",
+      "fact_type": "DECISION",
+      "description": "A lawyer must help the proper administration of justice and not mislead the court; a breach may be misconduct or contempt, depending on the facts.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "may be dealt with for professional misconduct or for contempt of Court will depend on the facts and circumstances of each case"
+      },
+      "predicate": {
+        "raw_predicate": "LAWYERS_DUTY_TO_COURT",
+        "description": "Lawyers duty to court"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E14",
+          "raw_role": "Rules applied",
+          "role_description": "Rules applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F17",
+      "fact_type": "DECISION",
+      "description": "The power to punish for contempt protects the administration of justice and should be used sparingly.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the power to punish for contempt should be sparingly used only from a sense of duty"
+      },
+      "predicate": {
+        "raw_predicate": "POWER_TO_BE_USED_SPARINGLY",
+        "description": "Power to be used sparingly"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F18",
+      "fact_type": "DECISION",
+      "description": "The Court held that the order was not made by mistake and that the facts do not justify using inherent powers to recall it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the facts of the case before us do not justify the exercise of the inherent powers of this Court to recall or set aside its order"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASON_TO_RECALL_ORDER",
+        "description": "No reason to recall order"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E12",
+          "raw_role": "Order kept",
+          "role_description": "Order kept"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-027_F19",
+      "fact_type": "DECISION",
+      "description": "The Court rejected the Bar Association's application, confirmed the order and told the respondent to pay the fine by 31 July 1992.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "we reject the application made by the Bar Association, and affirm the order dated 16.03.92 against the respondent"
+      },
+      "predicate": {
+        "raw_predicate": "REVIEW_REJECTED",
+        "description": "Review rejected"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-027_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E2",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E1",
+          "raw_role": "Person to pay the fine",
+          "role_description": "Person to pay the fine"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-027_E12",
+          "raw_role": "Order confirmed",
+          "role_description": "Order confirmed"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F1",
+      "target_fact_id": "SLLR-1993-V1-027_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LISTING_THEN_STATEMENT",
+      "description": "The statement was made on the listed day.",
+      "evidence_text": "When the above application (No. 89/92) in which the petitioner alleged certain violations of his fundamental rights was called on 16.03.92"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F2",
+      "target_fact_id": "SLLR-1993-V1-027_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "STATEMENT_THEN_CHANGE",
+      "description": "The date was changed when the Court asked about it.",
+      "evidence_text": "The said handwritten endorsement was shown to the respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F3",
+      "target_fact_id": "SLLR-1993-V1-027_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CHANGE_THEN_OFFICER_CALLED",
+      "description": "The Court then called the registry officer.",
+      "evidence_text": "We sent for Mr. Wijedasa who confirmed that the date 16th March"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F4",
+      "target_fact_id": "SLLR-1993-V1-027_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "OFFICER_THEN_CHARGE",
+      "description": "The respondent was then asked to answer a contempt charge.",
+      "evidence_text": "whereupon the respondent was asked whether he had any cause to show"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F5",
+      "target_fact_id": "SLLR-1993-V1-027_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NO_ANSWER_TO_GUILT",
+      "description": "The Court found the respondent guilty after this.",
+      "evidence_text": "Accordingly, we found the respondent guilty of contempt of this Court"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F6",
+      "target_fact_id": "SLLR-1993-V1-027_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ORDER_TO_REVIEW",
+      "description": "The Bar Association asked for a review of the order.",
+      "evidence_text": "with a view to have our order dated 16.03.92 set aside"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F1",
+      "target_fact_id": "SLLR-1993-V1-027_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OWN_MOTION_TO_FALSE",
+      "description": "The respondent's own motion asked for 16 March.",
+      "evidence_text": "the respondent's own motion and endorsement, it was clear that the application could not have been, and was not, listed for the 17th"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F4",
+      "target_fact_id": "SLLR-1993-V1-027_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OFFICER_BELIEVED",
+      "description": "The Court believed the registry officer.",
+      "evidence_text": "we saw no reason to disbelieve Mr. Wijedasa"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F8",
+      "target_fact_id": "SLLR-1993-V1-027_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OTHER_STATEMENTS_NOT_ENOUGH",
+      "description": "The respondent knew the true date before speaking in court.",
+      "evidence_text": "Even accepting Mr. Anil Silva's statement"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F9",
+      "target_fact_id": "SLLR-1993-V1-027_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REQUEST_CLAIM_REJECTED",
+      "description": "The record does not fit this claim.",
+      "evidence_text": "quite inconsistent with any request that the case be listed on 17.03.92"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F10",
+      "target_fact_id": "SLLR-1993-V1-027_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NERVOUSNESS_REJECTED",
+      "description": "The Court rejected this explanation.",
+      "evidence_text": "we are unable to accept the position that the false statement made by him was due to excitement"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F12",
+      "target_fact_id": "SLLR-1993-V1-027_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FALSE_STATEMENT_TO_INTENTION",
+      "description": "A person is taken to intend the natural result of an act.",
+      "evidence_text": "he must be presumed to have intended the natural consequences of his act"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F14",
+      "target_fact_id": "SLLR-1993-V1-027_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTEMPT_RULE_APPLIED",
+      "description": "The Court applied this rule to the conduct.",
+      "evidence_text": "In these circumstances, it seems to us that the requirement"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F12",
+      "target_fact_id": "SLLR-1993-V1-027_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FALSE_STATEMENT_TO_CONTEMPT",
+      "description": "The false statement was made to get a postponement.",
+      "evidence_text": "the respondent intentionally made a false statement to Court presumably for the purpose of obtaining a postponement of the case"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F16",
+      "target_fact_id": "SLLR-1993-V1-027_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DUTY_BROKEN",
+      "description": "The respondent broke the duty not to mislead.",
+      "evidence_text": "He must not mislead the court"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F11",
+      "target_fact_id": "SLLR-1993-V1-027_F18",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "RECALL_ARGUMENT_REJECTED",
+      "description": "The Court rejected both grounds.",
+      "evidence_text": "Our order was therefore not one made per incuriam"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F15",
+      "target_fact_id": "SLLR-1993-V1-027_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTEMPT_TO_REJECTION",
+      "description": "The conduct was rightly punished.",
+      "evidence_text": "For the foregoing reasons we reject the application"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-027_F18",
+      "target_fact_id": "SLLR-1993-V1-027_F19",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_RECALL_TO_REJECTION",
+      "description": "The order stays in force.",
+      "evidence_text": "For the foregoing reasons we reject the application"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "QB-1963-1-696",
+      "cited_case_title": "Re AG's application, AG v. Butterworth (1963) 1 QB 696, 723, 726",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "makes it clear that an intention to interfere with the proper administration of justice is not an essential ingredient"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Pereira v. Nadarajah SC (SLA) Application No. 203/88",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "this Court made it clear that the Registrar cannot deal with such applications"
+    },
+    {
+      "cited_case_id": "SLLR-1991-V1-P0134",
+      "cited_case_title": "Re Garumunige Tilakaratne (1991) 1 Sri LR 134, 145",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "in which the accused was charged with contempt of the Supreme Court based on a newspaper report"
+    },
+    {
+      "cited_case_id": "NLR-39-475",
+      "cited_case_title": "Wahab v. Perera 39 NLR 475, 476",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "this has been laid down in a stream of previous decisions (Wahab v Perera"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "AG v. Laxapathy 6 CLW 148",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "this has been laid down in a stream of previous decisions"
+    },
+    {
+      "cited_case_id": "NLR-40-68",
+      "cited_case_title": "Jayasinghe v. Wijesinghe 40 NLR 68, 71",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "this has been laid down in a stream of previous decisions"
+    },
+    {
+      "cited_case_id": "NLR-40-99",
+      "cited_case_title": "Re Ratnayake 40 NLR 99",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "this has been laid down in a stream of previous decisions"
+    },
+    {
+      "cited_case_id": "NLR-42-481",
+      "cited_case_title": "Veerasamy v. Stewart 42 NLR 481, 482",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "this has been laid down in a stream of previous decisions"
+    },
+    {
+      "cited_case_id": "NLR-53-558",
+      "cited_case_title": "AG v. Vaikunthavasan 53 NLR 558, 564, 655",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "this has been laid down in a stream of previous decisions"
+    },
+    {
+      "cited_case_id": "NLR-68-372",
+      "cited_case_title": "R. v. Peiris 68 NLR 372, 373, 374",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "this has been laid down in a stream of previous decisions"
+    },
+    {
+      "cited_case_id": "AIR-1931-MADRAS-520",
+      "cited_case_title": "In re a First Grade Pleader AIR 1931 Mad. 520 (FB)",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In that case the Madras High Court punished the pleader for misconduct"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "In re Johnson (1887) 2 QBD 68",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "in the interest of the public in general. In re Johnson"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Packer v. Peacock 13 Commonwealth Law Reports 577",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Packer v. Peacock"
+    },
+    {
+      "cited_case_id": "AC-1899-549",
+      "cited_case_title": "Mcleod v. St. Aubyan (1899) AC 549",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "not so much to punish the particular offender as to deter like conduct in the future"
+    },
+    {
+      "cited_case_id": "NLR-68-414",
+      "cited_case_title": "Moosajee Ltd. v. Fernando 68 NLR 414",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "Our order was therefore not one made per incuriam and open to recall (before it is perfected) as was the case in"
+    },
+    {
+      "cited_case_id": "NLR-34-362",
+      "cited_case_title": "Wijeyesinghe et al v. Uluwita et al 34 NLR 362",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "includes the power of vacating an order which has been obtained from it on insufficient or inaccurate information"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V1-046",
+      "cited_case_title": "Ganeshanathan v. Goonewardene [1984] 1 Sri LR 319",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "it was held that as a Superior Court of record the Supreme Court has inherent powers to correct its errors"
+    }
+  ]
+}

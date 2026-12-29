@@ -1,0 +1,1455 @@
+{
+  "case_id": "SLLR-1997-V1-018",
+  "case_title": "VINAYAGAMOORTHY ATTORNEY AT LAW ON BEHALF OF WIMALENTHIRAN v. THE ARMY",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1996-12-20",
+    "case_number": "S.C. APPLICATION NO. 26/94"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1997-V1-018_E1",
+      "name": "A. Vinayagamoorthy",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, an attorney who applied for the detained person."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E2",
+      "name": "Vijayam Wimalenthiran",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who was arrested and detained."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E3",
+      "name": "Army Commander",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E4",
+      "name": "First and second respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Two of the three respondents held responsible."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E5",
+      "name": "Secretary to the Ministry of Defence",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent, who signed the detention orders."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E6",
+      "name": "Sergeant K. Gunadasa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The army officer who made the arrest."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E7",
+      "name": "O. K. Hemachandra",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Senior Superintendent of Police who gave the respondents' affidavit."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E8",
+      "name": "Deputy Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who made the first detention order."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E9",
+      "name": "Criminal Investigation Department",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The police unit (CID) that held the detained person from December 1993."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E10",
+      "name": "Human Rights Task Force",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that inquired into the detention for the Court."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E11",
+      "name": "Arulappu Jude Arulrajah",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A person detained at the same place."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E12",
+      "name": "Amnesty International",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The organization that reported on secret detention in Colombo."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E13",
+      "name": "Liberation Tigers of Tamil Eelam",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The group (LTTE) of which the detained person was said to be a member."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E14",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E15",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E16",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E17",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E18",
+      "name": "Anandacoomaraswamy, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E19",
+      "name": "R. K. W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E20",
+      "name": "Counsel for the respondents",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "V. K. Malalgoda, Senior State Counsel."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E21",
+      "name": "Lodge at No. 56, Old Moor Street",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the detained person says the arrest was made."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E22",
+      "name": "Army building behind the Indian High Commission",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "A secret place of detention in Colombo."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E23",
+      "name": "Panagoda Army Camp",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "An army camp that was not an authorized place of detention then."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E24",
+      "name": "Detention orders of 1993 and 1994",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "Orders of 23 and 29 October 1993, 1 January 1994 and 8 April 1994."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E25",
+      "name": "Emergency Regulation 17",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on preventive detention by the Secretary."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E26",
+      "name": "Emergency Regulation 18",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on arrest without a warrant and handing over to the police within 24 hours."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E27",
+      "name": "Emergency Regulation 19",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on time limits, authorized places and producing a person in court."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E28",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to be arrested except by legal procedure and to know the reason."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-018_E29",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be brought before a judge."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1997-V1-018_F1",
+      "fact_type": "EVENT",
+      "description": "The detained person said that army officers made the arrest on 2 October 1993 at a lodge in Colombo, without giving a reason.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "was taken into custody on the 2nd of October 1993 at about 3.30 a.m. at a lodge at No. 56 Old Moor Street"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_ON_2_OCTOBER",
+        "description": "Arrested on 2 october"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E21",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E1",
+          "raw_role": "Person who applied",
+          "role_description": "Person who applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F2",
+      "fact_type": "EVENT",
+      "description": "The detained person described being kept blindfolded in an army building by the sea until 11 December 1993.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "He was detained in that place, blindfolded"
+      },
+      "predicate": {
+        "raw_predicate": "HELD_BLINDFOLDED_IN_SECRET",
+        "description": "Held blindfolded in secret"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E22",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E11",
+          "raw_role": "Person held there too",
+          "role_description": "Person held there too"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F3",
+      "fact_type": "EVENT",
+      "description": "The respondents said that Sergeant Gunadasa made the arrest at a Kotahena check point on 23 October 1993, on reasonable suspicion, and gave the reason.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "Wimalenthiran was taken into custody on the 23rd of October 1993 by the army at an army check point at Kotahena"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_ON_23_OCTOBER",
+        "description": "Arrested on 23 october"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E7",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E6",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F4",
+      "fact_type": "ACTION",
+      "description": "An order for seven days at Panagoda was made on 23 October 1993, followed by three orders of the Secretary that covered the time until April 1994.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "The Detention Orders dated the 29th of October 1993, 1st January 1994 and 8th April 1994 were issued by the Secretary to the Ministry of Defence"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_ORDERS_MADE",
+        "description": "Detention orders made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E8",
+          "raw_role": "Person who made the first order",
+          "role_description": "Person who made the first order"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E5",
+          "raw_role": "Person who made the later orders",
+          "role_description": "Person who made the later orders"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E24",
+          "raw_role": "Orders",
+          "role_description": "Orders"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E23",
+          "raw_role": "Place named",
+          "role_description": "Place named"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F5",
+      "fact_type": "ACTION",
+      "description": "In mid-December 1993 the army handed the detained person to the CID.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "On the 15th of December 1993, he was handed over to the Criminal Investigation Department"
+      },
+      "predicate": {
+        "raw_predicate": "HANDED_TO_CID",
+        "description": "Handed to cid"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E9",
+          "raw_role": "Unit that took custody",
+          "role_description": "Unit that took custody"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E23",
+          "raw_role": "Earlier place",
+          "role_description": "Earlier place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 31 January 1994 the attorney applied to the Court for the detained person; leave was later given only on Articles 13(1) and 13(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "filed an application under Article 126 of the Constitution on the 31st of January 1994 on behalf of Vijayam Wimalenthiran"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person for whom it was filed",
+          "role_description": "Person for whom it was filed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E4",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E28",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E29",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F7",
+      "fact_type": "STATE",
+      "description": "In March 1994 the Human Rights Task Force reported that the Army could not explain the arrest and that it had told the Secretary to order a release.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the Army Intelligence Unit has been unable to give a plausible explanation"
+      },
+      "predicate": {
+        "raw_predicate": "TASK_FORCE_REPORT",
+        "description": "Task force report"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E10",
+          "raw_role": "Body that reported",
+          "role_description": "Body that reported"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E5",
+          "raw_role": "Person told to order the release",
+          "role_description": "Person told to order the release"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court that asked for the report",
+          "role_description": "Court that asked for the report"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F8",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "State Counsel promised on 29 March 1994 to charge or release the detained person by 15 May, but neither was done by then.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "having regard to the failure of the State to satisfy the conditions upon which such abandonment was proposed"
+      },
+      "predicate": {
+        "raw_predicate": "UNDERTAKING_NOT_KEPT",
+        "description": "Undertaking not kept"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E14",
+          "raw_role": "Body that failed",
+          "role_description": "Body that failed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F9",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The detained person was first produced before a Magistrate on 23 April 1994 and was released on bail in September 1995.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "He was produced before a Magistrate on the 23rd of April 1994 and detained on the orders of the Magistrate"
+      },
+      "predicate": {
+        "raw_predicate": "PRODUCED_IN_APRIL_1994",
+        "description": "Produced in april 1994"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person produced",
+          "role_description": "Person produced"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F10",
+      "fact_type": "CONTENTION",
+      "description": "The respondents said that later investigations showed that the detained person was an LTTE member who gave information for the killing of President Premadasa.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the evidence against him clearly establishes that he was an active member of the LTTE"
+      },
+      "predicate": {
+        "raw_predicate": "LINKED_TO_ASSASSINATION",
+        "description": "Linked to assassination"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E7",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E13",
+          "raw_role": "Group",
+          "role_description": "Group"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F11",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that there were no grounds for a reasonable suspicion or for a preventive detention order.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "Wimalenthiran was arrested without grounds that justified the entertainment of a reasonable suspicion"
+      },
+      "predicate": {
+        "raw_predicate": "NO_GROUNDS_FOR_ARREST_OR_ORDERS",
+        "description": "No grounds for arrest or orders"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E26",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E25",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F12",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the detained person was not handed to the Kotahena Police, and that neither the Task Force nor the family was told.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "specifically states that the respondents failed to comply with the procedures established by law"
+      },
+      "predicate": {
+        "raw_predicate": "SAFEGUARDS_NOT_FOLLOWED",
+        "description": "Safeguards not followed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E10",
+          "raw_role": "Body not told",
+          "role_description": "Body not told"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F13",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the date of 2 October must be rejected because the father, said to be present, gave no affidavit.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "if the father was present, an affidavit by the father should have been filed"
+      },
+      "predicate": {
+        "raw_predicate": "FATHERS_AFFIDAVIT_MISSING",
+        "description": "Fathers affidavit missing"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E20",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F14",
+      "fact_type": "DECISION",
+      "description": "An arrest must rest on reasonable suspicion at that time; later discoveries cannot justify it, though clear proof is not needed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the matter in issue is not what subsequent investigations may have revealed, but whether at the time of the arrest the person was committing an offence"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPICION_JUDGED_AT_ARREST",
+        "description": "Suspicion judged at arrest"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E26",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F15",
+      "fact_type": "STATE",
+      "description": "The Court held that the arrest was made on a vague suspicion in the hope of finding evidence, so no reason could be given.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "on some vague, general suspicion, hoping that some evidence would turn up"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_ON_VAGUE_SUSPICION",
+        "description": "Arrest on vague suspicion"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E6",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E8",
+          "raw_role": "Officer who ordered detention",
+          "role_description": "Officer who ordered detention"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E28",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F16",
+      "fact_type": "DECISION",
+      "description": "A person arrested or detained must be told the material facts, not just the general purpose, to be able to answer the suspicion or seek release.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "he or she must be given the grounds - the material facts and particulars - for his arrest and detention"
+      },
+      "predicate": {
+        "raw_predicate": "MATERIAL_FACTS_MUST_BE_GIVEN",
+        "description": "Material facts must be given"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E28",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E24",
+          "raw_role": "Orders without reasons",
+          "role_description": "Orders without reasons"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F17",
+      "fact_type": "STATE",
+      "description": "The Court held that the army broke Regulation 18(1) by keeping the detained person for more than 24 hours and then handing over to the CID instead of the nearest police station.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "By detaining Wimalenthiran for more than twenty-four hours in military custody, the army officers failed to act in accordance with procedure established by law"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_HANDED_TO_POLICE",
+        "description": "Not handed to police"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E26",
+          "raw_role": "Rule broken",
+          "role_description": "Rule broken"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E9",
+          "raw_role": "Unit that took custody",
+          "role_description": "Unit that took custody"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F18",
+      "fact_type": "DECISION",
+      "description": "The safeguards in the regulations must be strictly followed to prevent disappearances and abuse; there was no proof that they were followed here.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "it is of paramount importance that the requirements laid down by the regulations should be strictly observed"
+      },
+      "predicate": {
+        "raw_predicate": "SAFEGUARDS_MUST_BE_STRICTLY_FOLLOWED",
+        "description": "Safeguards must be strictly followed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E26",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E27",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F19",
+      "fact_type": "DECISION",
+      "description": "A place of detention is authorized only when its name is published in the Gazette; Panagoda was published in February 1994, so detention there before that was unlawful.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "The Panagoda Army Camp was not an authorized place of detention, and therefore, the detention order was bad in law"
+      },
+      "predicate": {
+        "raw_predicate": "PANAGODA_NOT_AUTHORIZED",
+        "description": "Panagoda not authorized"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E23",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E27",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E5",
+          "raw_role": "Person who had to publish it",
+          "role_description": "Person who had to publish it"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E24",
+          "raw_role": "Order at fault",
+          "role_description": "Order at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F20",
+      "fact_type": "STATE",
+      "description": "The Court held that the Secretary was not in fact satisfied that detention was needed and signed the orders mechanically, as no material or affidavit was given.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "he had acted mechanically in issuing the detention orders"
+      },
+      "predicate": {
+        "raw_predicate": "SECRETARY_ACTED_MECHANICALLY",
+        "description": "Secretary acted mechanically"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E5",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E24",
+          "raw_role": "Orders",
+          "role_description": "Orders"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E25",
+          "raw_role": "Rule not followed",
+          "role_description": "Rule not followed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F21",
+      "fact_type": "STATE",
+      "description": "The Court accepted that the arrest was on 2 October 1993, supported by the Amnesty International report, and noted that the respondents had no order for the first three weeks.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "they had no detention order covering that period"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_ARREST_DATE_ACCEPTED",
+        "description": "Earlier arrest date accepted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person believed",
+          "role_description": "Person believed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E12",
+          "raw_role": "Organization whose report supports it",
+          "role_description": "Organization whose report supports it"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E11",
+          "raw_role": "Person arrested the same day",
+          "role_description": "Person arrested the same day"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F22",
+      "fact_type": "STATE",
+      "description": "The Court held that the detained person had to be produced before a Magistrate within 48 hours, or at most seven days, of 2 October 1993.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "Having failed to bring Wimalenthiran before a Magistrate within the prescribed time"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_BROUGHT_TO_JUDGE_IN_TIME",
+        "description": "Not brought to judge in time"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E27",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E29",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F23",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the first, second and third respondents violated Articles 13(1) and 13(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "fundamental rights under Article 13(1) and Article 13(2) of the Constitution were violated by the 1st, 2nd and 3rd respondents"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLES_13_1_AND_13_2_VIOLATED",
+        "description": "Articles 13 1 and 13 2 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E4",
+          "raw_role": "Violators",
+          "role_description": "Violators"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E5",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E28",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E29",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-018_F24",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the detained person Rs. 25,000 as compensation and Rs. 5,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "The State shall pay Vijayam Wimalenthiran a sum of Rs. 25,000/as compensation"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS_ORDERED",
+        "description": "Compensation and costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-018_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E14",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-018_E2",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F1",
+      "target_fact_id": "SLLR-1997-V1-018_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_SECRET_DETENTION",
+      "description": "The secret detention followed the arrest.",
+      "evidence_text": "He was blindfolded and taken to a house"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F3",
+      "target_fact_id": "SLLR-1997-V1-018_F1",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "TWO_ACCOUNTS_OF_ARREST",
+      "description": "The two sides give different dates and places.",
+      "evidence_text": "There are two versions of the facts"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F4",
+      "target_fact_id": "SLLR-1997-V1-018_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ORDERS_THEN_HANDOVER",
+      "description": "The first orders came before the handing over.",
+      "evidence_text": "from where he was handed over to the Criminal Investigation Department"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F5",
+      "target_fact_id": "SLLR-1997-V1-018_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "HANDOVER_THEN_APPLICATION",
+      "description": "The application was made during the CID detention.",
+      "evidence_text": "alleging that the said Wimalenthiran's Fundamental Rights"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F6",
+      "target_fact_id": "SLLR-1997-V1-018_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPLICATION_TO_REPORT",
+      "description": "The Court asked for this report.",
+      "evidence_text": "the Court directed that the application be referred to the Human Rights Task Force for inquiry and report"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F7",
+      "target_fact_id": "SLLR-1997-V1-018_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REPORT_TO_UNDERTAKING",
+      "description": "The promise was made after the report.",
+      "evidence_text": "State Counsel undertakes to revoke the detention order and to release the petitioner if no indictment is sent"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F10",
+      "target_fact_id": "SLLR-1997-V1-018_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LATER_EVIDENCE_NOT_ENOUGH",
+      "description": "Later discoveries do not justify the arrest.",
+      "evidence_text": "is not what subsequent investigations may have revealed"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F14",
+      "target_fact_id": "SLLR-1997-V1-018_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SUSPICION_RULE_APPLIED",
+      "description": "No reasonable ground was shown.",
+      "evidence_text": "The arrest of a person on a speculative basis is insufficient"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F11",
+      "target_fact_id": "SLLR-1997-V1-018_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_GROUNDS_ACCEPTED",
+      "description": "The Court found no grounds.",
+      "evidence_text": "He had none"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F7",
+      "target_fact_id": "SLLR-1997-V1-018_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REPORT_SHOWS_NO_REASON",
+      "description": "The Army still had no explanation.",
+      "evidence_text": "had even at that date been"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F12",
+      "target_fact_id": "SLLR-1997-V1-018_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SAFEGUARD_COMPLAINT_ACCEPTED",
+      "description": "The Court agreed with the petitioner.",
+      "evidence_text": "Indeed, I go further in holding that there is no evidence"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F13",
+      "target_fact_id": "SLLR-1997-V1-018_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "FATHER_ARGUMENT_REJECTED",
+      "description": "Other evidence supports the earlier date.",
+      "evidence_text": "there is other evidence supporting the version that the arrest was on the 2nd of October"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F3",
+      "target_fact_id": "SLLR-1997-V1-018_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LATER_DATE_REJECTED",
+      "description": "The respondents had a reason to give the later date.",
+      "evidence_text": "there was an understandable reason why the 1st, 2nd and 3rd respondents should insist that the arrest was on the 23rd of October"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F1",
+      "target_fact_id": "SLLR-1997-V1-018_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARREST_ACCOUNT_ACCEPTED",
+      "description": "The same date was in the application from the start.",
+      "evidence_text": "the 2nd of October was the date specified in the application to this Court"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F21",
+      "target_fact_id": "SLLR-1997-V1-018_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DATE_TO_LATE_PRODUCTION",
+      "description": "The time runs from the real date of arrest.",
+      "evidence_text": "Since Wimalenthiran was arrested on the 2nd of October, 1993"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F9",
+      "target_fact_id": "SLLR-1997-V1-018_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "APRIL_PRODUCTION_TOO_LATE",
+      "description": "This was months later.",
+      "evidence_text": "till 23rd April 1994 when he was produced before a Magistrate"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F15",
+      "target_fact_id": "SLLR-1997-V1-018_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VAGUE_SUSPICION_TO_VIOLATION",
+      "description": "The arrest did not follow the legal procedure.",
+      "evidence_text": "was therefore acting in violation of Article 13(1) of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F16",
+      "target_fact_id": "SLLR-1997-V1-018_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_REASONS_TO_VIOLATION",
+      "description": "The orders gave no reasons.",
+      "evidence_text": "In failing to state the grounds for arrest and detention"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F17",
+      "target_fact_id": "SLLR-1997-V1-018_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_HANDOVER_TO_VIOLATION",
+      "description": "The army custody was too long.",
+      "evidence_text": "thereby contravened the provisions of Article 13(1) of Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F18",
+      "target_fact_id": "SLLR-1997-V1-018_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BROKEN_SAFEGUARDS_TO_VIOLATION",
+      "description": "The procedure was not followed.",
+      "evidence_text": "the basic obligation of the State to ensure the personal security and liberty of all persons"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F19",
+      "target_fact_id": "SLLR-1997-V1-018_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNAUTHORIZED_PLACE_TO_VIOLATION",
+      "description": "The place of detention was not lawful.",
+      "evidence_text": "it was in transgression of Article 13(1) of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F20",
+      "target_fact_id": "SLLR-1997-V1-018_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MECHANICAL_ORDERS_TO_VIOLATION",
+      "description": "The orders did not make the detention lawful.",
+      "evidence_text": "in the absence of materials to establish that the Secretary was \"satisfied”"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F22",
+      "target_fact_id": "SLLR-1997-V1-018_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LATE_PRODUCTION_TO_VIOLATION",
+      "description": "The time limit was not kept.",
+      "evidence_text": "acted in violation of his Constitutional rights guaranteed by Article 13(2)"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-018_F23",
+      "target_fact_id": "SLLR-1997-V1-018_F24",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The payment is for the violations.",
+      "evidence_text": "For the reasons explained in my judgment"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "ALLER-1944-1-326",
+      "cited_case_title": "Dumbell v. Roberts (1944) 1 All ER 326",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "except on grounds in which the particular circumstances of the arrest justified the entertainment of a reasonable suspicion"
+    },
+    {
+      "cited_case_id": "NLR-52-324",
+      "cited_case_title": "Mutthusamy v. Kannangara (1951) 52 N.L.R. 324",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "followed in Mutthusamy v. Kannangara"
+    },
+    {
+      "cited_case_id": "SLLR-1995-V1-035",
+      "cited_case_title": "Faiz v. Attorney-General (1995) 2 Sri L.R. 372",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "except on grounds in which the particular circumstances of the arrest justified the entertainment of a reasonable suspicion"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Faurdeen v. Jayatilleke S.C. Application 366/93, S.C. Minutes 8 September, 1994",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "except on grounds in which the particular circumstances of the arrest justified the entertainment of a reasonable suspicion"
+    },
+    {
+      "cited_case_id": "SLLR-1992-V1-028",
+      "cited_case_title": "Chandra Kalyani Perera v. Siriwardena and Others (1992) 1 Sri L.R. 251, 260",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "taking into account the circumstances, including the prevailing situation at the relevant time"
+    },
+    {
+      "cited_case_id": "SLLR-1992-V1-027",
+      "cited_case_title": "Joseph Perera v. Attorney-General and Others (1992) 1 Sri L.R. 199, 235",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "taking into account the circumstances, including the prevailing situation at the relevant time"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Kumara v. Rohan Fernando and Others S.C. Application 22/90 S.C. Minutes 21 July 1994",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "objectively regarded, that should have induced him to reasonably suspect"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Anura v. Rohan Fernando and Others S.C. Application 23/90 S.C. Minutes 21 July 1994",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "objectively regarded, that should have induced him to reasonably suspect"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Mahinda v. Rohan Fernando and Others S.C. Application 31/90 S.C. Minutes 21 July 1994",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "objectively regarded, that should have induced him to reasonably suspect"
+    },
+    {
+      "cited_case_id": "SLLR-1994-V1-001",
+      "cited_case_title": "Peiris and Others v. Attorney-General (1994) 1 Sri L.R. 1",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "See Peiris and Others v. Attorney-General"
+    },
+    {
+      "cited_case_id": "AC-1977-1014",
+      "cited_case_title": "Secretary of State v. Tameside 1976 3 All ER 665",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "be a decision which a reasonable person might reasonably reach"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Fernando v. Silva and Others S.C. Application 7/89 S.C. Minutes 3 May 1991",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "he must take steps to have the relevant material placed before the Court"
+    },
+    {
+      "cited_case_id": "NLR-75-67",
+      "cited_case_title": "Hirdaramani v. Ratnavale (1971) 75 N.L.R. 67",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "he must take steps to have the relevant material placed before the Court"
+    },
+    {
+      "cited_case_id": "SLLR-1989-V2-040",
+      "cited_case_title": "Sasanasiritissa Thero v. De Silva and Others (1989) 2 Sri L.R. 356",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "acting mechanically as a rubber stamp at the behest of the police"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Leelaratne v. Cyril Herath S.C. Application 145/86 S.C. Minutes 9 March 1987",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "The accepted procedure is that the material is made available to the Chief Justice"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Weerakoon v. Weeraratne S.C. Application 42/92 S.C. Minutes 16 November 1992",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "acting mechanically as a rubber stamp at the behest of the police"
+    }
+  ]
+}

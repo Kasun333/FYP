@@ -1,0 +1,937 @@
+{
+  "case_id": "SLLR-1994-V3-037",
+  "case_title": "HETTIARACHCHI v. SENEVIRATNE DEPUTY BRIBERY COMMISSIONER AND OTHERS NO.2",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1994-07-04",
+    "case_number": "S.C. APPLICATION 127/94"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1994-V3-037_E1",
+      "name": "Hettiarachchi",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, an officer of the Bribery Commissioner's Department."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E2",
+      "name": "Seneviratne, Deputy Bribery Commissioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, whose appointment was challenged."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E3",
+      "name": "Cabinet of Ministers",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that made the appointment."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E4",
+      "name": "Chief Justice",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who sent the motion to the same three judges."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E5",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that made both orders in this case."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E6",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who read the order of the Court."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E7",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge of the bench."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E8",
+      "name": "P. R. P. Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge of the bench."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E9",
+      "name": "R. K. W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel who now appears for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E10",
+      "name": "Counsel who first appeared for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyer who argued only two grounds on 28 April 1994."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E11",
+      "name": "Order of 28 April 1994",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The first order, which refused leave to proceed."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E12",
+      "name": "Supreme Court Rules, 1990 and 1991 rules",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "Rules that made fundamental rights applications easier, with fee exemptions and assigned Counsel."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E13",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E14",
+      "name": "Article 55(5) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision under which Cabinet decisions on public officers can be reviewed in fundamental rights cases."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E15",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power in fundamental rights cases, for which leave is needed."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-037_E16",
+      "name": "Article 132(3) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Chief Justice's power to send a matter to five or more judges."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1994-V3-037_F1",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 15 April 1994 the petitioner complained that the first respondent's appointment as Deputy Bribery Commissioner violated Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "On 15.4.94 the petitioner filed a petition under Article 126 of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "PETITION_FILED",
+        "description": "Petition filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E13",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E15",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F2",
+      "fact_type": "DECISION",
+      "description": "On 28 April 1994 the Court refused leave, as Counsel argued only two grounds and both failed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "we held, for the reasons stated, that those grounds could not be sustained"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_FIRST_REFUSED",
+        "description": "Leave first refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E11",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F3",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 30 May 1994 the petitioner asked for further arguments before five judges, but the Chief Justice sent the matter to the same three judges.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "On 30.5.94 the petitioner moved the Court to permit further submissions in support of his application"
+      },
+      "predicate": {
+        "raw_predicate": "MOTION_FOR_NEW_ARGUMENT",
+        "description": "Motion for new argument"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E4",
+          "raw_role": "Judge who gave directions",
+          "role_description": "Judge who gave directions"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E16",
+          "raw_role": "Provision in question",
+          "role_description": "Provision in question"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F4",
+      "fact_type": "DECISION",
+      "description": "A decision of the bench is the decision of the Supreme Court and is final in that case; other or more judges cannot hear an appeal from it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "it was final as far as that case was concerned"
+      },
+      "predicate": {
+        "raw_predicate": "ORDER_WAS_FINAL",
+        "description": "Order was final"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E11",
+          "raw_role": "Final order",
+          "role_description": "Final order"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E16",
+          "raw_role": "Provision that gives no appeal",
+          "role_description": "Provision that gives no appeal"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F5",
+      "fact_type": "DECISION",
+      "description": "Leave to proceed is not a formality; the petitioner must first show a prima facie case.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The onus is on a petitioner seeking relief to establish a prima facie case"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_IS_NOT_A_FORMALITY",
+        "description": "Leave is not a formality"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E15",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F6",
+      "fact_type": "DECISION",
+      "description": "In general a court cannot hear again or change its own judgment, because cases must come to an end.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "in general a court cannot rehear, review, alter or vary its own judgment once delivered"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_CANNOT_REHEAR_OWN_JUDGMENT",
+        "description": "Court cannot rehear own judgment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F7",
+      "fact_type": "CONTENTION",
+      "description": "Counsel cited several decisions to argue that the Court should change its own order.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "In support of his submission that this Court should vary its own order"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_MAY_VARY_OWN_ORDER",
+        "description": "Court may vary own order"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E11",
+          "raw_role": "Order to be changed",
+          "role_description": "Order to be changed"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F8",
+      "fact_type": "STATE",
+      "description": "The Court held that the decisions cited do not apply, as there was no error, omission or oversight by the Court in this case.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "Not being a case of error, omission or inadvertence, the decisions cited have no relevance"
+      },
+      "predicate": {
+        "raw_predicate": "CITED_DECISIONS_DO_NOT_HELP",
+        "description": "Cited decisions do not help"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E9",
+          "raw_role": "Advocate who cited them",
+          "role_description": "Advocate who cited them"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F9",
+      "fact_type": "DECISION",
+      "description": "A decision is per incuriam if it overlooks a law or a binding decision, but not only because the best argument was not made.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "A decision will be regarded as given per incuriam if it was in ignorance of some inconsistent statute or binding decision"
+      },
+      "predicate": {
+        "raw_predicate": "MEANING_OF_PER_INCURIAM",
+        "description": "Meaning of per incuriam"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F10",
+      "fact_type": "DECISION",
+      "description": "The Court may ask questions and guide the argument, but it must stay neutral and not present a party's case.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the Court must refrain from entering into the arena by initiating and presenting legal and factual submissions on behalf of a party"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_MUST_NOT_ARGUE_FOR_A_PARTY",
+        "description": "Court must not argue for a party"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E10",
+          "raw_role": "Counsel who had the choice",
+          "role_description": "Counsel who had the choice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F11",
+      "fact_type": "DECISION",
+      "description": "Judges must apply the law and cannot change it to fit their own views under the name of interpretation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "in order to give effect to their personal preferences as to what the law ought to be"
+      },
+      "predicate": {
+        "raw_predicate": "JUDGES_MUST_APPLY_LAW",
+        "description": "Judges must apply law"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F12",
+      "fact_type": "STATE",
+      "description": "The Court said that it has made fundamental rights cases easier by informal applications since 1990 and by its rules.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the Court has simplified and facilitated the invocation of the fundamental rights jurisdiction"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_MADE_ACCESS_EASIER",
+        "description": "Court made access easier"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E12",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the claims of influence in a bribery investigation were vague hearsay and could not support leave.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "which thus remained as pure hearsay"
+      },
+      "predicate": {
+        "raw_predicate": "VAGUE_ALLEGATIONS_NOT_ENOUGH",
+        "description": "Vague allegations not enough"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E1",
+          "raw_role": "Person who made the claims",
+          "role_description": "Person who made the claims"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F14",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the petitioner had long experience in the Department while the first respondent had none, and that not letting the petitioner apply violates Article 12(1).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the failure to permit the Petitioner to offer himself for consideration prima facie violated his right to equality under Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "NO_CHANCE_TO_APPLY",
+        "description": "No chance to apply"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E1",
+          "raw_role": "Officer with experience",
+          "role_description": "Officer with experience"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E2",
+          "raw_role": "Officer appointed",
+          "role_description": "Officer appointed"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E3",
+          "raw_role": "Body that appointed",
+          "role_description": "Body that appointed"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E13",
+          "raw_role": "Right relied on",
+          "role_description": "Right relied on"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E14",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F15",
+      "fact_type": "STATE",
+      "description": "The Court said that it is certain that Cabinet decisions can be reviewed in fundamental rights cases, by the same principles as other executive decisions.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "That decisions of the Cabinet are subject to review in the exercise of the fundamental rights jurisdiction of this Court is a matter on which there is no uncertainty"
+      },
+      "predicate": {
+        "raw_predicate": "CABINET_DECISIONS_REVIEWABLE",
+        "description": "Cabinet decisions reviewable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E3",
+          "raw_role": "Body whose decisions can be reviewed",
+          "role_description": "Body whose decisions can be reviewed"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E14",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F16",
+      "fact_type": "STATE",
+      "description": "The Court said that it would have given leave on 28 April if the matter had been argued in this way.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "we have no doubt whatever that we would have granted leave to proceed"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_WOULD_HAVE_BEEN_GIVEN",
+        "description": "Leave would have been given"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-037_F17",
+      "fact_type": "DECISION",
+      "description": "In the exceptional circumstances the Court gave leave on one question: whether Article 12(1) was violated by not letting the petitioner apply for the post.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "leave to procee'd should be granted on the sole question whether the Petitioner’s right to equality under Article 12(1) had been violated"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_GRANTED",
+        "description": "Leave granted"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-037_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E1",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-037_E13",
+          "raw_role": "Right in question",
+          "role_description": "Right in question"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1994-V3-037_F1",
+      "target_fact_id": "SLLR-1994-V3-037_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PETITION_THEN_REFUSAL",
+      "description": "Leave was considered two weeks after the petition.",
+      "evidence_text": "was taken up for consideration on 28.4.94"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-037_F2",
+      "target_fact_id": "SLLR-1994-V3-037_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_MOTION",
+      "description": "The motion asks for a new chance to argue.",
+      "evidence_text": "so that \"senior Counsel may make further and full submissions\""
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-037_F3",
+      "target_fact_id": "SLLR-1994-V3-037_F4",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LARGER_BENCH_REQUEST_REJECTED",
+      "description": "A larger bench has no power of appeal here.",
+      "evidence_text": "was filed under a misapprehension"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-037_F7",
+      "target_fact_id": "SLLR-1994-V3-037_F8",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CITED_CASES_ARGUMENT_REJECTED",
+      "description": "The cited decisions are about other situations.",
+      "evidence_text": "That decision does not support Mr. Goonesekera's contention that we should vary our own order"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-037_F6",
+      "target_fact_id": "SLLR-1994-V3-037_F8",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FINALITY_RULE_APPLIED",
+      "description": "The first order finally ended the matter.",
+      "evidence_text": "our order of 28.4.94 finally disposed of the matter"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-037_F9",
+      "target_fact_id": "SLLR-1994-V3-037_F8",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PER_INCURIAM_RULE_APPLIED",
+      "description": "The first order did not overlook any law.",
+      "evidence_text": "unreservedly accepted the correctness of the Court’s decision on the two matters that had originally been argued"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-037_F11",
+      "target_fact_id": "SLLR-1994-V3-037_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RULE_OF_LAW_TO_NEUTRALITY",
+      "description": "There is no special duty to act for a petitioner.",
+      "evidence_text": "In reaching the conclusion that there is no such duty to intervene"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-037_F12",
+      "target_fact_id": "SLLR-1994-V3-037_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HELP_BY_RULES_AND_NOT_BY_JUDGES",
+      "description": "The Court helps by rules that keep judges neutral.",
+      "evidence_text": "these rules were so framed as to exclude their involvement in giving advice"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-037_F15",
+      "target_fact_id": "SLLR-1994-V3-037_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REVIEW_POWER_TO_LEAVE",
+      "description": "The Court can examine this appointment.",
+      "evidence_text": "yet that power was neither absolute nor unreviewable"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-037_F14",
+      "target_fact_id": "SLLR-1994-V3-037_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EQUALITY_ARGUMENT_ACCEPTED",
+      "description": "This argument was enough for leave.",
+      "evidence_text": "Had the matter been presented in that way on 28.4.94"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-037_F16",
+      "target_fact_id": "SLLR-1994-V3-037_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WOULD_HAVE_TO_LEAVE",
+      "description": "The Court therefore gave leave now.",
+      "evidence_text": "in the exceptional circumstances of the case"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1985-V1-P0285",
+      "cited_case_title": "Perera v. Jayawickrama (1985) 1 Sri LR 285",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "but this has been confirmed in decisions of this Court"
+    },
+    {
+      "cited_case_id": "SLLR-1994-V1-010",
+      "cited_case_title": "Bandara v. Premachandra S.C. 213/93",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "but this has been confirmed in decisions of this Court"
+    },
+    {
+      "cited_case_id": "QB-1968-2-150",
+      "cited_case_title": "Ex parte Blackburn [1968] 2 QB 150, 155",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "will deter us from doing what we believe is right"
+    },
+    {
+      "cited_case_id": "ALLER-1993-1-42",
+      "cited_case_title": "Pepper v. Hart (1993) 1 All ER 42",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "This decision does not help the Petitioner, as the question of the House of Lords setting aside its own order did not arise"
+    },
+    {
+      "cited_case_id": "NLR-58-262",
+      "cited_case_title": "Fernando v. Fernando (1956) 58 NLR 262",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "are instances of manifest error, omission, or inadvertence by the Court itself"
+    },
+    {
+      "cited_case_id": "NLR-73-517",
+      "cited_case_title": "Raju v. Jacob (1968) 73 NLR 517",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "are instances of manifest error, omission, or inadvertence by the Court itself"
+    },
+    {
+      "cited_case_id": "NLR-75-228",
+      "cited_case_title": "Katirmanthamby v. Hadjiar (1971) 75 NLR 228",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "That decision does not support Mr. Goonesekera's contention that we should vary our own order"
+    },
+    {
+      "cited_case_id": "NLR-77-195",
+      "cited_case_title": "Kariapperuma v. Kotelawala (1971) 77 NLR 195",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "are instances of manifest error, omission, or inadvertence by the Court itself"
+    },
+    {
+      "cited_case_id": "NLR-23-275",
+      "cited_case_title": "In revision (1921) 23 NLR 275",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "are instances of manifest error, omission, or inadvertence by the Court itself"
+    },
+    {
+      "cited_case_id": "NLR-52-409",
+      "cited_case_title": "Menchinahamy v. Muniweera (1950) 52 NLR 409",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "are instances of manifest error, omission, or inadvertence by the Court itself"
+    },
+    {
+      "cited_case_id": "NLR-63-31",
+      "cited_case_title": "Sirinivasa Thero v. Sudassi Thero (1960) 63 NLR 31",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "are instances of manifest error, omission, or inadvertence by the Court itself"
+    },
+    {
+      "cited_case_id": "NLR-65-214",
+      "cited_case_title": "Ranmenikhamy v. Tissera (1962) 65 NLR 214",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "are instances of manifest error, omission, or inadvertence by the Court itself"
+    },
+    {
+      "cited_case_id": "NLR-68-414",
+      "cited_case_title": "Moosajees Ltd. v. Fernando (1966) 68 NLR 414",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "an order which has not attained finality according to the law or practice obtaining in a Court can be revoked"
+    },
+    {
+      "cited_case_id": "NLR-68-73",
+      "cited_case_title": "Walker Sons and Co. Ltd. v. Fernando (1964) 68 NLR 73",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "A bench of five Judges decided a preliminary question of law arising in a number of cases"
+    },
+    {
+      "cited_case_id": "NLR-68-265",
+      "cited_case_title": "Liyanage v. The Queen (1965) 68 NLR 265",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "in view of the subsequent decision of the Privy Council upon a related question of law"
+    },
+    {
+      "cited_case_id": "AC-1958-495",
+      "cited_case_title": "Bryers v. Canadian Pacific Steamships Ltd. (1957) 1 QB 134, (1958) AC 495",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "but not simply because the Court had not the benefit of the best argument"
+    },
+    {
+      "cited_case_id": "QB-1957-2-55",
+      "cited_case_title": "Jones v. National Coal Board (1957) 2 QB 55, 64",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "must keep his vision unclouded"
+    },
+    {
+      "cited_case_id": "SLLR-1990-V2-009",
+      "cited_case_title": "Somawathie v. Weerasinghe (1990) 2 Sri LR 121, 128-129",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "in order to give effect to their personal preferences as to what the law ought to be"
+    },
+    {
+      "cited_case_id": "SLLR-1995-V1-035",
+      "cited_case_title": "Faiz v. Attorney-General SC 89/91",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "in order to give effect to their personal preferences as to what the law ought to be"
+    }
+  ]
+}

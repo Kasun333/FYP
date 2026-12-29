@@ -1,0 +1,912 @@
+{
+  "case_id": "SLLR-1995-V2-057",
+  "case_title": "DHARMARATNE AND ANOTHER V. SRL LANKA EXPORT DEVELOPMENT BOARD AND 13 OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1995-01-01",
+    "case_number": "S.C. 115/94"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1995-V2-057_E1",
+      "name": "Dharmaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner named first in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E2",
+      "name": "Two petitioners",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Assistant Directors of the Board who were not promoted; they scored 34 and 33 marks."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E3",
+      "name": "Sri Lanka Export Development Board",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent and the employer."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E4",
+      "name": "Chairman of the Export Development Board",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who headed the Board of Interview."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E5",
+      "name": "Board of Interview",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The second to sixth respondents, who interviewed the candidates."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E6",
+      "name": "Seventh to twelfth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Internal candidates who were promoted; they scored 37 to 44 marks."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E7",
+      "name": "Thirteenth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An external candidate whose appointment was not challenged."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E9",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the main judgment."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E10",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E11",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed and added further reasons."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E12",
+      "name": "Faisz Musthapha, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E13",
+      "name": "Deputy Director, Grade 2",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The senior post that was advertised."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E14",
+      "name": "Document P1",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The scheme of promotion on which the petitioners relied."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E15",
+      "name": "Mark-sheet 2R5",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The marks of each candidate under six criteria."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-057_E16",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1995-V2-057_F1",
+      "fact_type": "ACTION",
+      "description": "In March 1993 the Board advertised posts of Deputy Director, Grade 2, for internal and external candidates.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "vacancies for Posts of Deputy Director, Grade 2 in the 1st Respondent Board were advertised in the newspapers on 1.3.93"
+      },
+      "predicate": {
+        "raw_predicate": "POSTS_ADVERTISED",
+        "description": "Posts advertised"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E13",
+          "raw_role": "Post",
+          "role_description": "Post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioners and other candidates were interviewed in January 1994.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the 1st petitioner was summoned for an interview on 31.1.94 and the 2nd petitioner, on 28.1.94"
+      },
+      "predicate": {
+        "raw_predicate": "CANDIDATES_INTERVIEWED",
+        "description": "Candidates interviewed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E2",
+          "raw_role": "Candidates",
+          "role_description": "Candidates"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E5",
+          "raw_role": "Interviewers",
+          "role_description": "Interviewers"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E6",
+          "raw_role": "Candidates",
+          "role_description": "Candidates"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F3",
+      "fact_type": "ACTION",
+      "description": "On 9 March 1994 the seventh to thirteenth respondents were appointed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "letters of appointment had been issued to the 7th to 13th Respondents"
+      },
+      "predicate": {
+        "raw_predicate": "SEVEN_APPOINTED",
+        "description": "Seven appointed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E6",
+          "raw_role": "Persons promoted",
+          "role_description": "Persons promoted"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E7",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E13",
+          "raw_role": "Post",
+          "role_description": "Post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F4",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioners claimed a violation of Article 12(1), asked for the promotions to be cancelled and claimed Rs. 100,000 each.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "that the appointments of the 7th to 12th Respondents be quashed and that they be awarded damages in a sum of Rs. 100,000/- each"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E1",
+          "raw_role": "First-named petitioner",
+          "role_description": "First-named petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E2",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E5",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E6",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F5",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that there was no scheme with criteria for selection, so the criteria used were made for the occasion and were vague.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "there was no scheme of recruitment setting out criteria and guidelines for selection"
+      },
+      "predicate": {
+        "raw_predicate": "NO_SCHEME_OR_CRITERIA",
+        "description": "No scheme or criteria"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E2",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E5",
+          "raw_role": "Body criticised",
+          "role_description": "Body criticised"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E14",
+          "raw_role": "Scheme relied on earlier",
+          "role_description": "Scheme relied on earlier"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F6",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that seniority should get at least one third of the marks and the interview much less, because it is subjective.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "at least a third of the total of marks out of a hundred should have been given for seniority"
+      },
+      "predicate": {
+        "raw_predicate": "SENIORITY_UNDERVALUED",
+        "description": "Seniority undervalued"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E2",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E15",
+          "raw_role": "Marks criticised",
+          "role_description": "Marks criticised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F7",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that without a performance appraisal system, experience and ability could not be judged.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "there was no mechanism to determine experience and managerial ability and no scheme for performance appraisal"
+      },
+      "predicate": {
+        "raw_predicate": "NO_PERFORMANCE_APPRAISAL",
+        "description": "No performance appraisal"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E2",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E3",
+          "raw_role": "Body criticised",
+          "role_description": "Body criticised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F8",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners said that the Board of Interview acted under political pressure.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the 2nd to 6th Respondents had acted under political pressure"
+      },
+      "predicate": {
+        "raw_predicate": "POLITICAL_PRESSURE",
+        "description": "Political pressure"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E2",
+          "raw_role": "Persons making the claim",
+          "role_description": "Persons making the claim"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E5",
+          "raw_role": "Persons accused",
+          "role_description": "Persons accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F9",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent said that marks were given for seniority, qualifications, experience, performance, communication and managerial ability, and that the Directors of the divisions were consulted.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "due consideration was given to seniority (one mark for each year’s service in Grade 3)"
+      },
+      "predicate": {
+        "raw_predicate": "SIX_CRITERIA_USED",
+        "description": "Six criteria used"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E4",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E5",
+          "raw_role": "Interviewers",
+          "role_description": "Interviewers"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E15",
+          "raw_role": "Marks",
+          "role_description": "Marks"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that seniority, qualifications and experience are objective, and that the marks for performance and communication were not capricious.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "for the greater part, the interviews were conducted quite objectively"
+      },
+      "predicate": {
+        "raw_predicate": "CRITERIA_MOSTLY_OBJECTIVE",
+        "description": "Criteria mostly objective"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E5",
+          "raw_role": "Interviewers",
+          "role_description": "Interviewers"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E15",
+          "raw_role": "Marks considered",
+          "role_description": "Marks considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F11",
+      "fact_type": "STATE",
+      "description": "The Court believed the second respondent that the heads of the divisions were consulted on managerial ability.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "I see no reason as to why the 2nd Respondent should not be believed on this point"
+      },
+      "predicate": {
+        "raw_predicate": "DIRECTORS_WERE_CONSULTED",
+        "description": "Directors were consulted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E4",
+          "raw_role": "Person believed",
+          "role_description": "Person believed"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E5",
+          "raw_role": "Interviewers",
+          "role_description": "Interviewers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F12",
+      "fact_type": "STATE",
+      "description": "The Court held that the system was not perfect, but its faults were not serious enough to cancel the decisions.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "are in no way serious enough to render the decisions of the Board of Interview nugatory"
+      },
+      "predicate": {
+        "raw_predicate": "SYSTEM_IMPERFECT_BUT_NOT_INVALID",
+        "description": "System imperfect but not invalid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E5",
+          "raw_role": "Interviewers",
+          "role_description": "Interviewers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F13",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that it is desirable to publish the criteria before the interview, but that failing to do so is in general not fatal.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "the failure to do so is, in general, not a fatal flaw"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_CRITERIA_SHOULD_BE_DISCLOSED",
+        "description": "Separate criteria should be disclosed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F14",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that the interview board may decide the weight of seniority, which can be less for posts with more responsibility.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The weightage for seniority must depend on the nature of the post"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_WEIGHT_DEPENDS_ON_POST",
+        "description": "Separate weight depends on post"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E5",
+          "raw_role": "Body with the discretion",
+          "role_description": "Body with the discretion"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E13",
+          "raw_role": "Post",
+          "role_description": "Post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F15",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that a yearly appraisal system is very desirable but not yet required by law.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "it is not presently a mandatory requirement"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_APPRAISAL_NOT_MANDATORY",
+        "description": "Separate appraisal not mandatory"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F16",
+      "fact_type": "DECISION",
+      "description": "The Court held that the respondents did not violate the petitioners' rights under Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "there has been no violation by the 1st to the 6th Respondents of the fundamental rights of the petitioners under Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_NOT_VIOLATED",
+        "description": "Article 12 1 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E2",
+          "raw_role": "Unsuccessful parties",
+          "role_description": "Unsuccessful parties"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E3",
+          "raw_role": "Body cleared",
+          "role_description": "Body cleared"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E5",
+          "raw_role": "Persons cleared",
+          "role_description": "Persons cleared"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E16",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-057_F17",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "The application is therefore dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-057_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-057_E2",
+          "raw_role": "Unsuccessful parties",
+          "role_description": "Unsuccessful parties"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F1",
+      "target_fact_id": "SLLR-1995-V2-057_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ADVERTISEMENT_THEN_INTERVIEW",
+      "description": "The interviews followed the advertisement.",
+      "evidence_text": "The appointments were to be made after an interview"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F2",
+      "target_fact_id": "SLLR-1995-V2-057_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "INTERVIEW_TO_APPOINTMENT",
+      "description": "Those with the highest marks were chosen.",
+      "evidence_text": "those who fared best and obtained the highest marks were selected"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F3",
+      "target_fact_id": "SLLR-1995-V2-057_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPOINTMENT_TO_APPLICATION",
+      "description": "The petitioners challenged the internal promotions.",
+      "evidence_text": "the promotions and appointments of the 7th to 12th Respondents were arbitrary and without any rational basis"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F5",
+      "target_fact_id": "SLLR-1995-V2-057_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_SCHEME_ARGUMENT_REJECTED",
+      "description": "The board was allowed to make criteria itself.",
+      "evidence_text": "the interview board was quite justified in formulating the relevant criteria and weightage"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F6",
+      "target_fact_id": "SLLR-1995-V2-057_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SENIORITY_ARGUMENT_REJECTED",
+      "description": "The weight was a matter for the board.",
+      "evidence_text": "was a matter within the discretion of the interview board"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F7",
+      "target_fact_id": "SLLR-1995-V2-057_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "APPRAISAL_ARGUMENT_REJECTED",
+      "description": "The missing system does not make the selection invalid.",
+      "evidence_text": "The absence of such a system did not vitiate the selection process"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F9",
+      "target_fact_id": "SLLR-1995-V2-057_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CRITERIA_EXPLAINED",
+      "description": "The Court looked at each criterion.",
+      "evidence_text": "Taking the criteria in the order set out in the mark-sheet, 2R5"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F9",
+      "target_fact_id": "SLLR-1995-V2-057_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONSULTATION_ACCEPTED",
+      "description": "The Court accepted this statement.",
+      "evidence_text": "the Directors of the relevant divisions in which the applicants worked were consulted before decisions were taken"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F10",
+      "target_fact_id": "SLLR-1995-V2-057_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OBJECTIVE_TO_NO_VIOLATION",
+      "description": "The selection was not arbitrary.",
+      "evidence_text": "can in no way be said to have"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F11",
+      "target_fact_id": "SLLR-1995-V2-057_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONSULTATION_TO_NO_VIOLATION",
+      "description": "The consultation shows care.",
+      "evidence_text": "the Board of Interview exercised due responsibility"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F12",
+      "target_fact_id": "SLLR-1995-V2-057_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SMALL_FAULTS_TO_NO_VIOLATION",
+      "description": "The faults were only small.",
+      "evidence_text": "constitute, in my view, blemishes at the most"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F13",
+      "target_fact_id": "SLLR-1995-V2-057_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOT_FATAL_TO_NO_VIOLATION",
+      "description": "The missing notice of criteria is not fatal here.",
+      "evidence_text": "but this is not one of them"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F14",
+      "target_fact_id": "SLLR-1995-V2-057_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCRETION_TO_NO_VIOLATION",
+      "description": "The board used its discretion fairly.",
+      "evidence_text": "it cannot be said that the interview board exercised its discretion arbitrarily or unreasonably"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F15",
+      "target_fact_id": "SLLR-1995-V2-057_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_DUTY_TO_NO_VIOLATION",
+      "description": "The board did its best without such a system.",
+      "evidence_text": "naturally they had to do the best they could in the circumstances"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-057_F16",
+      "target_fact_id": "SLLR-1995-V2-057_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_VIOLATION_TO_DISMISSAL",
+      "description": "The application failed.",
+      "evidence_text": "The application is therefore dismissed"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1993-V1-003",
+      "cited_case_title": "Perera v. Ranatunga 1993 1 SLR 39",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "it cannot be said that the interview board exercised its discretion arbitrarily or unreasonably (unlike in"
+    },
+    {
+      "cited_case_id": "SLLR-1996-V2-007",
+      "cited_case_title": "Abeysinghe v. CECB SC 356/93",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the failure to do so is, in general, not a fatal flaw"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Hewamallikage v. People's Bank S.C. 291/93",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "There are, however, exceptions"
+    },
+    {
+      "cited_case_id": "SLLR-1994-V1-002",
+      "cited_case_title": "Perera v. Monetary Board S.C. 246/93",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "There are, however, exceptions"
+    },
+    {
+      "cited_case_id": "SLLR-1994-V2-004",
+      "cited_case_title": "Piyasena v. People's Bank S.C. 359/93",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "There are, however, exceptions"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Wickremasinghe v. Loku Bandara SC 59/93",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "there was no suggestion that any other relevant criterion had been omitted or that the scheme was irrational"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Ariyasinghe v. State Timber Corporation S.C. 283/93",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "indirectly recognised seniority as well"
+    }
+  ]
+}

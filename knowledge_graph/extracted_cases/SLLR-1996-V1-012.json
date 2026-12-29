@@ -1,0 +1,1537 @@
+{
+  "case_id": "SLLR-1996-V1-012",
+  "case_title": "FAROOK V. RAYMOND AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1996-08-02",
+    "case_number": "S. C. APPLICATION No. 156/95."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1996-V1-012_E1",
+      "name": "M.T.A. Farook",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a trader whose goods were found in the car."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E2",
+      "name": "Raymond",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The police officer at Minuwangoda who arrested and detained the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The police officer who stopped the car at the road block."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E5",
+      "name": "Two employees of the petitioner",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The two passengers in the car."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E6",
+      "name": "Driver of the vehicle",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The driver of the hired car."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E7",
+      "name": "Inspector Pathirana",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who was to record the petitioner's statement."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E8",
+      "name": "Magistrate of Minuwangoda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who ordered the detention in police custody."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E9",
+      "name": "Minuwangoda Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the petitioner was held."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E10",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E11",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E12",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E13",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E14",
+      "name": "R. K. W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E15",
+      "name": "Kolitha Dharmawardena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Deputy Solicitor-General for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E16",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay costs."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E17",
+      "name": "Judicial Service Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body to which the judgment and record were sent."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E18",
+      "name": "Customs receipt",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The receipt for duty issued to the petitioner on 11 April 1995."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E19",
+      "name": "Passport of the petitioner",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The passport kept by the first respondent."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E20",
+      "name": "Section 126(1) of the Customs Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The only provision on which the police action could be based."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E21",
+      "name": "Section 127 of the Customs Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that a person must be taken quickly to a Customs officer."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E22",
+      "name": "Section 124 of the Code of Criminal Procedure Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on a Magistrate's help in an investigation."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E23",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom from arrest except by legal procedure."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E24",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on being brought before a judge and further detention."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E25",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power over violations by executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E26",
+      "name": "Article 17 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to apply to the Supreme Court about executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-012_E27",
+      "name": "District Secretary",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer to whom the goods were to be given."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1996-V1-012_F1",
+      "fact_type": "EVENT",
+      "description": "On 12 April 1995 the second respondent stopped a car at a road block and found ties, bags, children's goods and watch parts, with a Customs receipt in the petitioner's name.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "a road block was set up, and the vehicle was stopped by the 2nd Respondent and a police constable"
+      },
+      "predicate": {
+        "raw_predicate": "CAR_STOPPED_WITH_GOODS",
+        "description": "Car stopped with goods"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E4",
+          "raw_role": "Officer who stopped the car",
+          "role_description": "Officer who stopped the car"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E18",
+          "raw_role": "Receipt found",
+          "role_description": "Receipt found"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Person named in the receipt",
+          "role_description": "Person named in the receipt"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F2",
+      "fact_type": "ACTION",
+      "description": "The second respondent arrested the driver and the two passengers, suspecting that the goods were stolen or smuggled.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "therefore arrested the driver and the two passengers and took them to the Minuwangoda police station for further investigation"
+      },
+      "predicate": {
+        "raw_predicate": "DRIVER_AND_PASSENGERS_ARRESTED",
+        "description": "Driver and passengers arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E4",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E6",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E5",
+          "raw_role": "Persons arrested",
+          "role_description": "Persons arrested"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E9",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F3",
+      "fact_type": "ACTION",
+      "description": "On 13 April 1995 the first respondent called the petitioner to the police station and arrested him for a Customs offence.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "explained to the Petitioner that he had committed an offence under the Customs Ordinance and arrested him"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ARRESTED",
+        "description": "Petitioner arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E3",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E9",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F4",
+      "fact_type": "ACTION",
+      "description": "The first respondent took the petitioner's passport, which was returned only after the Supreme Court ordered it on 22 March 1996.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The passport was not returned until the Supreme Court on the 22nd of March 1996 ordered its return"
+      },
+      "predicate": {
+        "raw_predicate": "PASSPORT_TAKEN",
+        "description": "Passport taken"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E3",
+          "raw_role": "Officer who took it",
+          "role_description": "Officer who took it"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Owner",
+          "role_description": "Owner"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E19",
+          "raw_role": "Passport",
+          "role_description": "Passport"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court that ordered its return",
+          "role_description": "Court that ordered its return"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F5",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the first respondent had him put in a cell, did not let him explain, and abused him when he tried to show the Customs receipt.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the 1st Respondent directed a police officer to put him in a cell"
+      },
+      "predicate": {
+        "raw_predicate": "PUT_IN_CELL_AND_ABUSED",
+        "description": "Put in cell and abused"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E7",
+          "raw_role": "Officer who recorded the statement",
+          "role_description": "Officer who recorded the statement"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E18",
+          "raw_role": "Receipt",
+          "role_description": "Receipt"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E9",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F6",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The petitioner, the employees and the driver were produced before the Magistrate, and the police asked to keep the petitioner and the employees in police custody.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "requesting that the Petitioner and his two employees be detained at the Minuwangoda Police Station pending further investigations"
+      },
+      "predicate": {
+        "raw_predicate": "PRODUCED_BEFORE_MAGISTRATE",
+        "description": "Produced before magistrate"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E4",
+          "raw_role": "Officer who produced them",
+          "role_description": "Officer who produced them"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E3",
+          "raw_role": "Officer who made the request",
+          "role_description": "Officer who made the request"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Person produced",
+          "role_description": "Person produced"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E5",
+          "raw_role": "Persons produced",
+          "role_description": "Persons produced"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E6",
+          "raw_role": "Person produced",
+          "role_description": "Person produced"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E8",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F7",
+      "fact_type": "DECISION",
+      "description": "The Magistrate ordered that the petitioner and the two employees be kept in custody at the police station, and gave the driver bail.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "ordered that the petitioner and his two employees be kept in the custody of the police at the Minuwangoda police station"
+      },
+      "predicate": {
+        "raw_predicate": "MAGISTRATE_ORDERED_POLICE_DETENTION",
+        "description": "Magistrate ordered police detention"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E8",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E5",
+          "raw_role": "Persons detained",
+          "role_description": "Persons detained"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E6",
+          "raw_role": "Person given bail",
+          "role_description": "Person given bail"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E9",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F8",
+      "fact_type": "EVENT",
+      "description": "They were released on bail on 17 April 1995, and the goods were sent to the District Secretary for action under the Customs Ordinance.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "They were released on bail on the 17th of April"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASED_ON_BAIL",
+        "description": "Released on bail"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E5",
+          "raw_role": "Persons released",
+          "role_description": "Persons released"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E8",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E27",
+          "raw_role": "Officer who got the goods",
+          "role_description": "Officer who got the goods"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that the rights under Article 13 were violated.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The Petitioner complains that his rights guaranteed by Article 13 of the Constitution were violated"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F10",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Court asked for written submissions on whether it can hear a complaint that arises from a judge's order.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The Court therefore called for written submissions on that matter"
+      },
+      "predicate": {
+        "raw_predicate": "WRITTEN_SUBMISSIONS_ASKED",
+        "description": "Written submissions asked"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F11",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the police could act only under section 126(1) and then had to follow section 127 of the Customs Ordinance.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "their actions can be referable only to section 126 (1) of the Customs Ordinance"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_HAD_TO_GO_TO_CUSTOMS",
+        "description": "Police had to go to customs"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E3",
+          "raw_role": "Officer concerned",
+          "role_description": "Officer concerned"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E20",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E21",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F12",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the judiciary is part of the State, so the State is liable when a judge violates a right.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "A transgression by a judge made the State liable"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_LIABLE_FOR_JUDGES",
+        "description": "State liable for judges"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E16",
+          "raw_role": "Body said to be liable",
+          "role_description": "Body said to be liable"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F13",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the Magistrate acted mechanically and simply followed the police proposal.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the learned magistrate had acted ‘mechanically’ and complied with the proposal made by the police"
+      },
+      "predicate": {
+        "raw_predicate": "MAGISTRATE_ACTED_MECHANICALLY",
+        "description": "Magistrate acted mechanically"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E8",
+          "raw_role": "Magistrate concerned",
+          "role_description": "Magistrate concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F14",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General accepted that neither the Customs Ordinance nor section 124 allowed the Magistrate to order detention in police custody.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the order of detention made by the learned magistrate is not in accordance with procedures established by law"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_ORDER_NOT_LEGAL_CONCEDED",
+        "description": "Detention order not legal conceded"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E8",
+          "raw_role": "Magistrate concerned",
+          "role_description": "Magistrate concerned"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F15",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General pointed out that the Supreme Court has always held that a judge's judicial acts, even if wrong, are outside Article 126.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "will not attract the provisions of Article 126 of the Consitution"
+      },
+      "predicate": {
+        "raw_predicate": "JUDICIAL_ACTS_OUTSIDE_ARTICLE_126",
+        "description": "Judicial acts outside article 126"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E25",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F16",
+      "fact_type": "STATE",
+      "description": "The Court believed the petitioner's account of 13 April 1995, as the respondents did not clearly deny the use of the cell.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "I am inclined to believe the Petitioner’s narration of the events of the 13th of April 1995"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONERS_ACCOUNT_BELIEVED",
+        "description": "Petitioners account believed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Person believed",
+          "role_description": "Person believed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F17",
+      "fact_type": "DECISION",
+      "description": "An officer must strictly follow the legal procedure for arrest and cannot take powers that the law does not give.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "a law enforcement officer cannot arrogate to himself powers that the law does not expressly confer on him"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICERS_HAVE_ONLY_GIVEN_POWERS",
+        "description": "Officers have only given powers"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F18",
+      "fact_type": "STATE",
+      "description": "The Court held that the law did not allow the first respondent to jail the petitioner, keep the passport or ask for more police detention, and that the petitioner had to be taken quickly to Customs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "were things the 1st Respondent was neither required nor authorized by law to do"
+      },
+      "predicate": {
+        "raw_predicate": "CUSTOMS_PROCEDURE_NOT_FOLLOWED",
+        "description": "Customs procedure not followed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E3",
+          "raw_role": "Officer at fault",
+          "role_description": "Officer at fault"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E19",
+          "raw_role": "Passport kept",
+          "role_description": "Passport kept"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E21",
+          "raw_role": "Provision not followed",
+          "role_description": "Provision not followed"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F19",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the first respondent violated Article 13(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the 1st respondent violated the fundamental rights of the Petitioner guaranteed by Article 13 (1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_1_VIOLATED",
+        "description": "Article 13 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E23",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F20",
+      "fact_type": "DECISION",
+      "description": "The Court held that the second respondent had no part in the petitioner's arrest or detention.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "I therefore hold that he is not guilty of any transgression"
+      },
+      "predicate": {
+        "raw_predicate": "SECOND_RESPONDENT_NOT_GUILTY",
+        "description": "Second respondent not guilty"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E4",
+          "raw_role": "Officer cleared",
+          "role_description": "Officer cleared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F21",
+      "fact_type": "STATE",
+      "description": "The Court held that the Magistrate's order was not made by legal procedure, because the law gave no power to order police detention.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "not “upon and in terms of the order of such judge made in accordance with procedure establishd by law”"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_ORDER_NOT_LEGAL",
+        "description": "Detention order not legal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E8",
+          "raw_role": "Magistrate who made the order",
+          "role_description": "Magistrate who made the order"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E22",
+          "raw_role": "Provision that gives no such power",
+          "role_description": "Provision that gives no such power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F22",
+      "fact_type": "DECISION",
+      "description": "Article 13(2) also protects against arbitrary orders by judges, so it is broken when a judge detains a person without following legal procedure.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "If in depriving a person of his liberty a judge does not act according to procedure established by law, there is a contravention"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_2_BINDS_JUDGES",
+        "description": "Article 13 2 binds judges"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E24",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F23",
+      "fact_type": "DECISION",
+      "description": "The Supreme Court's fundamental rights power covers only executive or administrative action, unlike in India and the United States.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "expressly limits the jurisdiction of the Court to an infringement or imminent infringement by executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_EXECUTIVE_ACTION_COVERED",
+        "description": "Only executive action covered"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E25",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E26",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F24",
+      "fact_type": "DECISION",
+      "description": "A judge who gives up the power to decide and simply follows the police is not acting judicially.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "consenting rather than assenting, he would not, in my opinion, be acting judicially"
+      },
+      "predicate": {
+        "raw_predicate": "BLINDLY_FOLLOWING_POLICE_IS_NOT_JUDICIAL",
+        "description": "Blindly following police is not judicial"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F25",
+      "fact_type": "STATE",
+      "description": "The Court held that there was not enough evidence that this Magistrate simply followed the police.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "there is insufficient evidence adduced before us to arrive at such a conclusion"
+      },
+      "predicate": {
+        "raw_predicate": "MECHANICAL_ACTION_NOT_PROVED",
+        "description": "Mechanical action not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E8",
+          "raw_role": "Magistrate concerned",
+          "role_description": "Magistrate concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F26",
+      "fact_type": "DECISION",
+      "description": "The Court held that the detention from 13 to 17 April 1995 broke Article 13(2), but that it has no power over this complaint because the detention came from a judicial act.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "this Court has no jurisdiction to entertain any complaint relating to that im prisonment"
+      },
+      "predicate": {
+        "raw_predicate": "NO_POWER_OVER_ARTICLE_13_2_COMPLAINT",
+        "description": "No power over article 13 2 complaint"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E24",
+          "raw_role": "Right broken",
+          "role_description": "Right broken"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E25",
+          "raw_role": "Limit on power",
+          "role_description": "Limit on power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F27",
+      "fact_type": "DECISION",
+      "description": "The Court ordered that the judgment and the record be sent to the Judicial Service Commission for any action it finds proper.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "be submitted by the Registrar of the Supreme Court to the Judicial Service Commission"
+      },
+      "predicate": {
+        "raw_predicate": "JUDGMENT_SENT_TO_COMMISSION",
+        "description": "Judgment sent to commission"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E17",
+          "raw_role": "Body that receives them",
+          "role_description": "Body that receives them"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E8",
+          "raw_role": "Magistrate concerned",
+          "role_description": "Magistrate concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-012_F28",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the petitioner Rs. 7,500 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "The State shall pay the petitioner a sum of Rs. 7,500/- as costs"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_ORDERED",
+        "description": "Costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-012_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E16",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-012_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F1",
+      "target_fact_id": "SLLR-1996-V1-012_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "GOODS_TO_ARREST",
+      "description": "The goods and the unclear receipt caused suspicion.",
+      "evidence_text": "entertained a reasonable suspicion that the goods found in the vehicle were either stolen or smuggled goods"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F2",
+      "target_fact_id": "SLLR-1996-V1-012_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "FIRST_ARREST_TO_PETITIONER",
+      "description": "The goods were found to belong to the petitioner.",
+      "evidence_text": "When it transpired that the goods belonged to M.T.A. Farook"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F3",
+      "target_fact_id": "SLLR-1996-V1-012_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_MAGISTRATE",
+      "description": "The petitioner was produced later that day.",
+      "evidence_text": "the Petitioner was produced before the Magistrate of Minuwangoda at 3.50 p.m."
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F6",
+      "target_fact_id": "SLLR-1996-V1-012_F7",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "REQUEST_TO_ORDER",
+      "description": "The Magistrate agreed to the police request.",
+      "evidence_text": "The learned magistrate acceded to the request of the 1 st respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F7",
+      "target_fact_id": "SLLR-1996-V1-012_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DETENTION_THEN_RELEASE",
+      "description": "They were held until 17 April.",
+      "evidence_text": "The Petitioner was imprisoned from 13th April 1995 to 17th April 1995"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F16",
+      "target_fact_id": "SLLR-1996-V1-012_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BELIEVED_ACCOUNT_TO_BREACH",
+      "description": "The petitioner was put in a cell instead of being taken to Customs.",
+      "evidence_text": "There is no specific denial by the 1 st or 2nd Respondents that the Petitioner was placed in a cell"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F5",
+      "target_fact_id": "SLLR-1996-V1-012_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ACCOUNT_ACCEPTED",
+      "description": "The police record matches the petitioner's account.",
+      "evidence_text": "This was, as the Petitioner states, about two hours"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F11",
+      "target_fact_id": "SLLR-1996-V1-012_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CUSTOMS_ARGUMENT_ACCEPTED",
+      "description": "The Court agreed with this argument.",
+      "evidence_text": "I find myself in agreement with Mr. Goonesekere’s submissions"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F17",
+      "target_fact_id": "SLLR-1996-V1-012_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POWERS_RULE_APPLIED",
+      "description": "No law allowed the passport to be taken.",
+      "evidence_text": "Under what provision of law was the petitioner deprived of his passport?"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F4",
+      "target_fact_id": "SLLR-1996-V1-012_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PASSPORT_TO_BREACH",
+      "description": "Keeping the passport was one of the acts without legal power.",
+      "evidence_text": "Imprisoning the Petitioner and confiscating his passport"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F18",
+      "target_fact_id": "SLLR-1996-V1-012_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BREACH_TO_VIOLATION",
+      "description": "The arrest did not follow legal procedure.",
+      "evidence_text": "he failed to act according to procedure established by law"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F14",
+      "target_fact_id": "SLLR-1996-V1-012_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONCESSION_ACCEPTED",
+      "description": "The Court agreed with the State's counsel.",
+      "evidence_text": "I find myself in agreement with the submissions of Mr. Dharmawardene"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F21",
+      "target_fact_id": "SLLR-1996-V1-012_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ILLEGAL_ORDER_TO_ARTICLE_13_2",
+      "description": "The order did not follow legal procedure.",
+      "evidence_text": "in violation of Article 13 (2) of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F22",
+      "target_fact_id": "SLLR-1996-V1-012_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JUDGE_CAN_BREAK_ARTICLE_13_2",
+      "description": "A judge's order can break the right.",
+      "evidence_text": "a judicial officer may be involved in the violation of a fundamental right in the exercise of his duties"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F15",
+      "target_fact_id": "SLLR-1996-V1-012_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EARLIER_CASES_ACCEPTED",
+      "description": "The earlier cases take the same view.",
+      "evidence_text": "the Supreme Court has consistently taken the view"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F23",
+      "target_fact_id": "SLLR-1996-V1-012_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMIT_TO_NO_POWER",
+      "description": "The Court has no power over judicial acts.",
+      "evidence_text": "the consequence of a judicial as distinguished from an executive or administrative action"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F12",
+      "target_fact_id": "SLLR-1996-V1-012_F26",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "STATE_LIABILITY_ARGUMENT_REJECTED",
+      "description": "The Constitution of Sri Lanka limits this power.",
+      "evidence_text": "the Constitution of Sri Lanka expressly confines the justiciability of fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F13",
+      "target_fact_id": "SLLR-1996-V1-012_F25",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MECHANICAL_ARGUMENT_REJECTED",
+      "description": "The evidence was not enough.",
+      "evidence_text": "Although learned counsel for the petitioner did submit"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F25",
+      "target_fact_id": "SLLR-1996-V1-012_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ACT_REMAINS_JUDICIAL",
+      "description": "The order was therefore still a judicial act.",
+      "evidence_text": "on the evidence placed before us"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F21",
+      "target_fact_id": "SLLR-1996-V1-012_F27",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ILLEGAL_ORDER_TO_COMMISSION",
+      "description": "The Commission can look at what the Magistrate did.",
+      "evidence_text": "for such action as it may deem to be appropriate"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-012_F19",
+      "target_fact_id": "SLLR-1996-V1-012_F28",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COSTS",
+      "description": "The costs follow the declaration.",
+      "evidence_text": "For the reasons set out in my judgment"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AIR-1967-SC-1",
+      "cited_case_title": "Naresh Mirajkar v. Maharashtra AIR 1967 SC 1",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "in India and in the United States, it had been held that, judges could be involved in the violation of fundamental rights"
+    },
+    {
+      "cited_case_id": "AIR-1955-SC-191",
+      "cited_case_title": "Budan Choudhary v. Bihar AIR 1955 SC 191",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "in India and in the United States, it had been held that, judges could be involved in the violation of fundamental rights"
+    },
+    {
+      "cited_case_id": "US-321-1",
+      "cited_case_title": "Snowden v. Hughes (1944) 321 US 1",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "Unlike the American and Indian Constitutions, the Constitution of Sri Lanka expressly confines the justiciability of fundamental rights"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "Perera v. University Grants Commission 1 FRD 103",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "The liability for violations of fundamental rights was the liability of the State"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V1-038",
+      "cited_case_title": "Velmurugu v. A.G. 1 FRD 180, 223",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "violations of fundamental rights by a judge acting judicially or by someone executing his orders, will not attract the provisions of Article 126"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V1-003",
+      "cited_case_title": "Goonewardena v. Perera 2 FRD 246",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "The liability for violations of fundamental rights was the liability of the State"
+    },
+    {
+      "cited_case_id": "SLLR-1989-V1-001",
+      "cited_case_title": "Saman v. Leeladasa [1989] 1 Sri LR 1",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "violations of fundamental rights by a judge acting judicially or by someone executing his orders, will not attract the provisions of Article 126"
+    },
+    {
+      "cited_case_id": "CLR-8-330",
+      "cited_case_title": "Huddart, Parker Pty. Ltd. v. Moorehead (1908-1909) 8 CLR 330, 357",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "The exercise of judicial power does not begin until some court, tribunal or institution"
+    },
+    {
+      "cited_case_id": "AC-1931-275",
+      "cited_case_title": "Shell Co. of Australia Ltd. v. Federal Commissioner of Taxation (1931) AC 275, 295",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "approved by the Privy Council in Shell Co. of Australia Ltd."
+    },
+    {
+      "cited_case_id": "AC-1949-134",
+      "cited_case_title": "Labour Relations Board of Saskatchewan v. John East Iron Works Ltd. (1949) AC 134, 149",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "in Labour Relations Board of Saskatchewan v John East Iron Works Ltd."
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Kumarasinghe v. A.G. S.C. Application 52/62 S.C. Minutes of 06 September, 1982",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the Supreme Court has consistently taken the view that violations of fundamental rights by a judge acting judicially"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-018",
+      "cited_case_title": "Siriwardena v. Liyanage (1983) 2 FRD 310, 342-343",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the Supreme Court has consistently taken the view that violations of fundamental rights by a judge acting judicially"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-009",
+      "cited_case_title": "Dayananda v. Weerasinghe (1983) 2 FRD 292, 297",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the Supreme Court has consistently taken the view that violations of fundamental rights by a judge acting judicially"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V2-037",
+      "cited_case_title": "Leo Fernando v. A.G. [1985] 2 Sri LR 341",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the Supreme Court has consistently taken the view that violations of fundamental rights by a judge acting judicially"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V1-020",
+      "cited_case_title": "Jayasinghe v. Mahendran and Others [1987] 1 Sri LR 206",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the Supreme Court has consistently taken the view that violations of fundamental rights by a judge acting judicially"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Dharmatilleke v. Abeynaike S.C. Application 156/86 S.C. Minutes of 15 February, 1988",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the Supreme Court has consistently taken the view that violations of fundamental rights by a judge acting judicially"
+    },
+    {
+      "cited_case_id": "SLLR-1991-V2-018",
+      "cited_case_title": "Cannosa Investments Ltd. v. Ernest Perera and Others (1991) 2 Sri L.R. 214",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the Supreme Court has consistently taken the view that violations of fundamental rights by a judge acting judicially"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Siriyawathie v. Pasupathi and Jansz S.C. Application 112/86 S.C. Minutes of 28 April, 1987",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "There is no reference in the judgment to the effect of Article 126 read with Article 17"
+    },
+    {
+      "cited_case_id": "SLLR-1992-V1-027",
+      "cited_case_title": "Joseph Perera v. The Attorney-General",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "where discretion is ousted by law, the duties, functions and powers appurtenant to judicial office are also taken away"
+    }
+  ]
+}

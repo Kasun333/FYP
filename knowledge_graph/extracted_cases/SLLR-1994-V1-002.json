@@ -1,0 +1,2914 @@
+{
+  "case_id": "SLLR-1994-V1-002",
+  "case_title": "PERERA AND NINE OTHERS v. MONETARY BOARD OF THE CENTRAL BANK OF SR",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1994-11-01",
+    "case_number": "SC APPLICATIONS (F/R) NO. 246/93"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1994-V1-002_E1",
+      "name": "G. F. L. Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first petitioner, a Non-Staff Class Grade 5 officer."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E2",
+      "name": "K. M. P. Wijekoon",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second petitioner, a Non-Staff Class Grade 5 officer."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E3",
+      "name": "W. D. P. M. Samaratunge",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third petitioner, a Non-Staff Class Grade 4 officer."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E4",
+      "name": "D. Jayasuriya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourth petitioner, a Non-Staff Class Grade 4 officer."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E5",
+      "name": "R. S. Liyanage",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fifth petitioner, a Non-Staff Class Grade 5 officer."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E6",
+      "name": "J. Gurugamage",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The sixth petitioner, a Non-Staff Class Grade 4 officer."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E7",
+      "name": "T. H. Wickramasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The seventh petitioner, a Non-Staff Class Grade 5 officer."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E8",
+      "name": "W. R. de Alwis",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The eighth petitioner, a Non-Staff Class Grade 4 officer with a degree."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E9",
+      "name": "M. G. W. Karunaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The ninth petitioner, a Non-Staff Class Grade 4 officer."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E10",
+      "name": "K. N. W. Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The tenth petitioner, a Non-Staff Class Grade 4 officer."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E11",
+      "name": "Ten petitioners",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Central Bank employees who were not selected for promotion."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E12",
+      "name": "Central Bank of Sri Lanka",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent and the employer of the parties."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E13",
+      "name": "Monetary Board",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The board that runs the Central Bank and has the power to recruit staff."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E14",
+      "name": "Governor of the Central Bank",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent and Chairman of the Board."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E15",
+      "name": "Deputy-Governor of the Central Bank",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fifth respondent."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E16",
+      "name": "Mr. Easparanathan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The sixth respondent, an Executive Director who gave the Bank's affidavit."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E17",
+      "name": "Nagahawatte",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The seventh respondent, an Executive Director on the interview panel."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E18",
+      "name": "G. M. P. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The eighth respondent, an Executive Director who was present for only part of the interviews."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E19",
+      "name": "Director of Establishments",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The tenth respondent, who kept the time at the interviews."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E20",
+      "name": "Eleventh to twenty-second respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Twelve Grade 4 officers who were selected instead of the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E21",
+      "name": "D. J. Wansapura",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The eleventh respondent, who had no degree or diploma."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E22",
+      "name": "N. Z. Musafer",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The twelfth respondent, who had a commendation from a Governor but no degree."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E23",
+      "name": "S. P. Mendis",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourteenth respondent, promoted after failing at three earlier interviews."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E24",
+      "name": "W. A. Sirisena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The sixteenth respondent, promoted after failing at three earlier interviews."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E25",
+      "name": "S. R. Gnanamuttu",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The seventeenth respondent, who had a Diploma in Library Science."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E26",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The twenty-third respondent."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E27",
+      "name": "Establishments Committee",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The Bank committee that chose the candidates for interview."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E28",
+      "name": "Interview Committee",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The panel of senior officers that held the only interview."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E29",
+      "name": "Central Bank Employees Union",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The union that discussed promotions with the Bank."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E30",
+      "name": "Commission for the Elimination of Discrimination and Monitoring of Fundamental Rights",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body to which the Court sent the case for mediation."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E31",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E32",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E33",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E34",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E35",
+      "name": "Faiz Mustapha, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E36",
+      "name": "A. S. M. Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Deputy Solicitor-General for the first to tenth respondents."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E37",
+      "name": "Non-Staff Class Grade 5 officers",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Officers in the highest non-staff grade, promoted from Grade 4."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E38",
+      "name": "Staff Class Grade 1",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The lowest staff grade, to which the promotions were made."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E39",
+      "name": "Scheme P4",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The promotion scheme of 15 February 1973 on which the respondents relied."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E40",
+      "name": "Scheme P1",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The later promotion scheme, effective from 1 January 1993."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E41",
+      "name": "Amendments R1 and R2",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Board's decisions of 10 January 1989 and 16 January 1990 that changed Scheme P4."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E42",
+      "name": "Public Administration Circulars",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "Government instructions on promotions."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E43",
+      "name": "Annual personnel evaluation reports P12",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Yearly reports on each employee's work and abilities."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E44",
+      "name": "Letter P15",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The Bank's reply of 12 April 1993 giving its reasons for the selection."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E45",
+      "name": "Section 10 of the Monetary Law Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to recruit staff for the Bank."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E46",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-002_E47",
+      "name": "Article 126(4) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power to give just and equitable relief."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1994-V1-002_F1",
+      "fact_type": "STATE",
+      "description": "The petitioners and the eleventh to twenty-second respondents work for the Central Bank.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "The ten petitioners and the 11th to 22nd respondents are employees of the Central Bank of Sri Lanka"
+      },
+      "predicate": {
+        "raw_predicate": "PARTIES_WORK_FOR_BANK",
+        "description": "Parties work for bank"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Employees",
+          "role_description": "Employees"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E20",
+          "raw_role": "Employees",
+          "role_description": "Employees"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F2",
+      "fact_type": "ACTION",
+      "description": "The Monetary Board changed Scheme P4 in 1989 and 1990: committees were to choose candidates, two committees were to interview them, and the Board was to make the final selection.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "The Monetary Board to interview those recommended by the Second Interview Committee and selecting those who are considered fit for promotion to Staff Class"
+      },
+      "predicate": {
+        "raw_predicate": "SCHEME_CHANGED_BY_BOARD",
+        "description": "Scheme changed by board"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E13",
+          "raw_role": "Body that made the change",
+          "role_description": "Body that made the change"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E41",
+          "raw_role": "Changes",
+          "role_description": "Changes"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E39",
+          "raw_role": "Scheme changed",
+          "role_description": "Scheme changed"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E27",
+          "raw_role": "Committee",
+          "role_description": "Committee"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E38",
+          "raw_role": "Grade concerned",
+          "role_description": "Grade concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F3",
+      "fact_type": "EVENT",
+      "description": "The Establishments Committee recommended candidates on 30 July 1992 and the Monetary Board approved them on 4 September 1992.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 35,
+        "evidence_text": "on the recommendations of the Establishments Committee on 30th, July, 1992 as approved by the Monetary Board on 4th September, 1992"
+      },
+      "predicate": {
+        "raw_predicate": "CANDIDATES_RECOMMENDED",
+        "description": "Candidates recommended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E27",
+          "raw_role": "Committee",
+          "role_description": "Committee"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E13",
+          "raw_role": "Approving body",
+          "role_description": "Approving body"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Candidates",
+          "role_description": "Candidates"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E20",
+          "raw_role": "Candidates",
+          "role_description": "Candidates"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F4",
+      "fact_type": "EVENT",
+      "description": "One interview panel of senior officers interviewed the candidates on 5, 6 and 7 January 1993.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 37,
+        "evidence_text": "the interviews were held on 5th, 6th and 7th January, 1993"
+      },
+      "predicate": {
+        "raw_predicate": "SINGLE_INTERVIEW_HELD",
+        "description": "Single interview held"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Panel",
+          "role_description": "Panel"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Candidates",
+          "role_description": "Candidates"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E20",
+          "raw_role": "Candidates",
+          "role_description": "Candidates"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F5",
+      "fact_type": "ACTION",
+      "description": "The Bank announced on 15 March 1993 the selection of the eleventh to twenty-second respondents for Staff Class Grade 1.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "the selections announced on 15th March, 1993 (P8), which they challenge in these proceedings"
+      },
+      "predicate": {
+        "raw_predicate": "SELECTIONS_ANNOUNCED",
+        "description": "Selections announced"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E20",
+          "raw_role": "Persons selected",
+          "role_description": "Persons selected"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E38",
+          "raw_role": "Grade",
+          "role_description": "Grade"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F6",
+      "fact_type": "ACTION",
+      "description": "The petitioners objected to the selection by a letter dated March 1993.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "they wrote on 3rd March 1993 (P7) objecting to the latest selection"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONERS_OBJECTED",
+        "description": "Petitioners objected"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Persons objecting",
+          "role_description": "Persons objecting"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 2 April 1993 the ten petitioners complained to the Supreme Court of a violation of Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "On 2nd April, 1993, in an application under Article 126 of the Constitution, the ten petitioners"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E2",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E3",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E4",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E5",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E6",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E7",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E8",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E9",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E10",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E14",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E15",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E16",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E17",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E18",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E19",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E20",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E26",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E46",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F8",
+      "fact_type": "EVENT",
+      "description": "On 12 April 1993 the Bank replied that it had selected on the interview, seniority, experience and general capability.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 46,
+        "evidence_text": "the selections were made on the basis of performance at the interview, seniority, experience, and general capability in their work"
+      },
+      "predicate": {
+        "raw_predicate": "BANK_REPLIED",
+        "description": "Bank replied"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Persons informed",
+          "role_description": "Persons informed"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E44",
+          "raw_role": "Reply",
+          "role_description": "Reply"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F9",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "After giving leave on 13 May 1993 the Court sent the case for mediation, which failed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "By its communication dated 10th August, 1993 the Commission reported a negative outcome"
+      },
+      "predicate": {
+        "raw_predicate": "MEDIATION_FAILED",
+        "description": "Mediation failed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E30",
+          "raw_role": "Mediator",
+          "role_description": "Mediator"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Parties",
+          "role_description": "Parties"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F10",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners argued that Public Administration Circulars bind the Monetary Board and that they would have been selected under them.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "The petitioners maintained that the Monetary Board was bound by the directives of the Government"
+      },
+      "predicate": {
+        "raw_predicate": "GOVERNMENT_CIRCULARS_APPLY",
+        "description": "Government circulars apply"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E13",
+          "raw_role": "Body said to be bound",
+          "role_description": "Body said to be bound"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E42",
+          "raw_role": "Circulars",
+          "role_description": "Circulars"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F11",
+      "fact_type": "CONTENTION",
+      "description": "Mr. Easparanathan said that the Circulars do not apply to the Central Bank because of section 10 of the Monetary Law Act.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "Public Administration Circulars do not apply to the Central Bank in view of the provisions contained in Section 10"
+      },
+      "predicate": {
+        "raw_predicate": "CIRCULARS_DO_NOT_APPLY",
+        "description": "Circulars do not apply"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E16",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Bank",
+          "role_description": "Bank"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E42",
+          "raw_role": "Circulars",
+          "role_description": "Circulars"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E45",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F12",
+      "fact_type": "STATE",
+      "description": "The Court found that the Bank had not rejected the Circulars in general, but did not decide whether they bind the Bank.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "there was no general rejection of Public Administration Circulars"
+      },
+      "predicate": {
+        "raw_predicate": "CIRCULARS_NOT_REJECTED_IN_GENERAL",
+        "description": "Circulars not rejected in general"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Bank",
+          "role_description": "Bank"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E42",
+          "raw_role": "Circulars",
+          "role_description": "Circulars"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F13",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that section 10 lets the Bank select staff at its own discretion, and that objective criteria are not in its best interests.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the right to select staff according to its discretion in terms of its own schemes of recruitment"
+      },
+      "predicate": {
+        "raw_predicate": "BANK_FREE_TO_SELECT",
+        "description": "Bank free to select"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E36",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Bank",
+          "role_description": "Bank"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E45",
+          "raw_role": "Power relied on",
+          "role_description": "Power relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F14",
+      "fact_type": "DECISION",
+      "description": "The Bank must follow the law, including Article 12, in its promotion schemes and in selecting staff.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "must comply with the law, including Article 12 of the Constitution, in the formulation of its schemes of promotion and in the selection process"
+      },
+      "predicate": {
+        "raw_predicate": "RECRUITMENT_POWER_HAS_LIMITS",
+        "description": "Recruitment power has limits"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Body bound",
+          "role_description": "Body bound"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E45",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E46",
+          "raw_role": "Right that limits the power",
+          "role_description": "Right that limits the power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F15",
+      "fact_type": "DECISION",
+      "description": "A promotion scheme must be justifiable in what it says and just in how it is used.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "A scheme of promotion must be justifiable in its formulation and just in its application"
+      },
+      "predicate": {
+        "raw_predicate": "SCHEME_MUST_BE_JUST",
+        "description": "Scheme must be just"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E46",
+          "raw_role": "Right applied",
+          "role_description": "Right applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F16",
+      "fact_type": "DECISION",
+      "description": "The petitioner must prove a violation of Article 12, but those who made the selection must show with evidence that it was rational.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the burden of adducing evidence to show that the discrimination made was rational and justifiable lies on those who had the authority to do so"
+      },
+      "predicate": {
+        "raw_predicate": "BURDEN_TO_EXPLAIN_SELECTION",
+        "description": "Burden to explain selection"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E46",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Body with the burden to explain",
+          "role_description": "Body with the burden to explain"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F17",
+      "fact_type": "DECISION",
+      "description": "The number of posts, the criteria, the method and the marks should be made known to those concerned.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "Transparency in recruitment proceedings would go a long way in achieving public expectations of equal treatment"
+      },
+      "predicate": {
+        "raw_predicate": "RECRUITMENT_SHOULD_BE_OPEN",
+        "description": "Recruitment should be open"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F18",
+      "fact_type": "DECISION",
+      "description": "The Court held that objective standards are in the interests of the Bank and must be used at every stage of recruitment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "to adhere to objective standards"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTIVE_STANDARDS_NEEDED",
+        "description": "Objective standards needed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Bank",
+          "role_description": "Bank"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F19",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners argued that the selections should follow Scheme P1, and that in any case Scheme P4 was irrational and was not followed.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "it was irrational, and in any event not adhered to, and that the selections were arbitrary and violative of Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "NEW_SCHEME_SHOULD_APPLY",
+        "description": "New scheme should apply"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E40",
+          "raw_role": "Scheme relied on",
+          "role_description": "Scheme relied on"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E39",
+          "raw_role": "Scheme criticised",
+          "role_description": "Scheme criticised"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E46",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F20",
+      "fact_type": "CONTENTION",
+      "description": "The respondents said that Scheme P4 as amended applied, because the selection process began in 1992.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "the selections in question, although announced on 15th March, 1993, were made in terms of P4"
+      },
+      "predicate": {
+        "raw_predicate": "OLD_SCHEME_APPLIED",
+        "description": "Old scheme applied"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E16",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E39",
+          "raw_role": "Scheme relied on",
+          "role_description": "Scheme relied on"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E41",
+          "raw_role": "Amendments relied on",
+          "role_description": "Amendments relied on"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E40",
+          "raw_role": "Scheme said not to apply",
+          "role_description": "Scheme said not to apply"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F21",
+      "fact_type": "STATE",
+      "description": "The Court decided the case on the respondents' position that Scheme P4 as amended applied.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "It is sufficient for me to dispose of this matter on the basis of the respondents’ position that the recruitments were in terms of P4 as amended"
+      },
+      "predicate": {
+        "raw_predicate": "CASE_DECIDED_ON_OLD_SCHEME",
+        "description": "Case decided on old scheme"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E39",
+          "raw_role": "Scheme",
+          "role_description": "Scheme"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E41",
+          "raw_role": "Amendments",
+          "role_description": "Amendments"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F22",
+      "fact_type": "STATE",
+      "description": "The Court held that it was unsatisfactory that the Bank did not publish the amendments R1 and R2 and gave no reason for this.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "it was unsatisfactory that the modifications of P4 by R1 and R2 by the Board were not publicized"
+      },
+      "predicate": {
+        "raw_predicate": "AMENDMENTS_KEPT_SECRET",
+        "description": "Amendments kept secret"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E41",
+          "raw_role": "Unpublished amendments",
+          "role_description": "Unpublished amendments"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F23",
+      "fact_type": "STATE",
+      "description": "The Court held that the selections used criteria made for the occasion, which were not published or approved by the Monetary Board.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "the selections were made by reference to ad hoc, undisclosed, criteria which were not decided upon or at least ratified by the Board"
+      },
+      "predicate": {
+        "raw_predicate": "SECRET_CRITERIA_USED",
+        "description": "Secret criteria used"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Body that used them",
+          "role_description": "Body that used them"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E13",
+          "raw_role": "Body that did not approve them",
+          "role_description": "Body that did not approve them"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F24",
+      "fact_type": "STATE",
+      "description": "The Court noted that the Bank did not disclose any interview marks, so the way of the final selection is unknown.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "How the final selection was made remains a mystery, for the marks obtained at the interview were not disclosed by the Bank"
+      },
+      "predicate": {
+        "raw_predicate": "MARKS_NOT_DISCLOSED",
+        "description": "Marks not disclosed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E20",
+          "raw_role": "Persons selected",
+          "role_description": "Persons selected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F25",
+      "fact_type": "STATE",
+      "description": "Four petitioners were Grade 5 officers and were called to the interview as eligible, while the selected respondents were in Grade 4.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "Four of the petitioners were in NSC Grade 5 while the other petitioners and each of the 11th"
+      },
+      "predicate": {
+        "raw_predicate": "GRADE_5_PETITIONERS_INTERVIEWED",
+        "description": "Grade 5 petitioners interviewed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E1",
+          "raw_role": "Grade 5 officer",
+          "role_description": "Grade 5 officer"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E2",
+          "raw_role": "Grade 5 officer",
+          "role_description": "Grade 5 officer"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E5",
+          "raw_role": "Grade 5 officer",
+          "role_description": "Grade 5 officer"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E7",
+          "raw_role": "Grade 5 officer",
+          "role_description": "Grade 5 officer"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E20",
+          "raw_role": "Grade 4 officers",
+          "role_description": "Grade 4 officers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F26",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that Grade 5 officers were placed there because they could no longer develop.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "simply because they were people who could no longer"
+      },
+      "predicate": {
+        "raw_predicate": "GRADE_5_COULD_NOT_PROGRESS",
+        "description": "Grade 5 could not progress"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E36",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E37",
+          "raw_role": "Officers described",
+          "role_description": "Officers described"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F27",
+      "fact_type": "DECISION",
+      "description": "The Court held that judging Grade 4 and the higher Grade 5 by the same criteria treats unequal persons equally and violates Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "treating unequals equally was unjust and violative of Article 12(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "UNEQUALS_TREATED_EQUALLY",
+        "description": "Unequals treated equally"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E37",
+          "raw_role": "Officers in the higher grade",
+          "role_description": "Officers in the higher grade"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E46",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F28",
+      "fact_type": "STATE",
+      "description": "The Court held that Grade 5 officers could legitimately expect to be treated at least as equals of Grade 4 officers.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "Grade 5 officers therefore had a legitimate and reasonable expectation"
+      },
+      "predicate": {
+        "raw_predicate": "GRADE_5_LEGITIMATE_EXPECTATION",
+        "description": "Grade 5 legitimate expectation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E37",
+          "raw_role": "Persons with the expectation",
+          "role_description": "Persons with the expectation"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E15",
+          "raw_role": "Officer who gave the assurance",
+          "role_description": "Officer who gave the assurance"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E29",
+          "raw_role": "Union that raised the matter",
+          "role_description": "Union that raised the matter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F29",
+      "fact_type": "STATE",
+      "description": "The Court held that Grade 5 officers were secretly excluded as a class, out of prejudice and without a rational basis.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "They were excluded on account of prejudice. There was no rational basis for their exclusion"
+      },
+      "predicate": {
+        "raw_predicate": "GRADE_5_EXCLUDED_BY_PREJUDICE",
+        "description": "Grade 5 excluded by prejudice"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E37",
+          "raw_role": "Persons excluded",
+          "role_description": "Persons excluded"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Panel",
+          "role_description": "Panel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F30",
+      "fact_type": "CONTENTION",
+      "description": "Mr. Easparanathan said that all the petitioners had failed at similar interviews before.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "All the petitioners were persons who had been considered at similar interviews for promotion from Non-staff Grade to Staff Grade on several prior instances"
+      },
+      "predicate": {
+        "raw_predicate": "FAILED_AT_EARLIER_INTERVIEWS",
+        "description": "Failed at earlier interviews"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E16",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Persons concerned",
+          "role_description": "Persons concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F31",
+      "fact_type": "STATE",
+      "description": "The Court held that earlier failures were not used in the same way for all, as two selected respondents had also failed three times.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "the interview panel did not adhere to it but had to zigzag its way, arbitrarily, avoiding its own criteria"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_FAILURES_USED_UNEVENLY",
+        "description": "Earlier failures used unevenly"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Panel at fault",
+          "role_description": "Panel at fault"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E23",
+          "raw_role": "Person promoted",
+          "role_description": "Person promoted"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E24",
+          "raw_role": "Person promoted",
+          "role_description": "Person promoted"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E9",
+          "raw_role": "Person with the same number of failures",
+          "role_description": "Person with the same number of failures"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F32",
+      "fact_type": "STATE",
+      "description": "The Court concluded that the Bank held back the yearly ratings because they would not support the selected respondents.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 36,
+        "evidence_text": "the disclosure of that information would have been adverse and unfavourable to the respondents’ selection of the 11th"
+      },
+      "predicate": {
+        "raw_predicate": "HIGHER_RATINGS_NOT_PROVED",
+        "description": "Higher ratings not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Body that held back information",
+          "role_description": "Body that held back information"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E20",
+          "raw_role": "Persons selected",
+          "role_description": "Persons selected"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E43",
+          "raw_role": "Reports with the ratings",
+          "role_description": "Reports with the ratings"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F33",
+      "fact_type": "STATE",
+      "description": "The Court held that one panel made the final selection after a single interview, although the Board's own scheme required three interviews with the last by the Board.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 38,
+        "evidence_text": "the procedure approved by the Monetary Board as set out in R1, which the respondents say was the procedure applied, required three interviews"
+      },
+      "predicate": {
+        "raw_predicate": "THREE_INTERVIEWS_NOT_HELD",
+        "description": "Three interviews not held"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Panel that selected",
+          "role_description": "Panel that selected"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E13",
+          "raw_role": "Body that should have selected",
+          "role_description": "Body that should have selected"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E41",
+          "raw_role": "Scheme not followed",
+          "role_description": "Scheme not followed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F34",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners said that each interview lasted at most five minutes, with the tenth respondent announcing the end.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 40,
+        "evidence_text": "each candidate was interviewed for a maximum of five minutes"
+      },
+      "predicate": {
+        "raw_predicate": "FIVE_MINUTE_INTERVIEWS",
+        "description": "Five minute interviews"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Persons making the statement",
+          "role_description": "Persons making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E19",
+          "raw_role": "Timekeeper",
+          "role_description": "Timekeeper"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Panel",
+          "role_description": "Panel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F35",
+      "fact_type": "CONTENTION",
+      "description": "Mr. Easparanathan said that the interviews were not limited to five minutes.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 40,
+        "evidence_text": "not restricted to five minutes and that the candidates were interviewed for as long as it was necessary"
+      },
+      "predicate": {
+        "raw_predicate": "INTERVIEWS_AS_LONG_AS_NEEDED",
+        "description": "Interviews as long as needed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E16",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Panel",
+          "role_description": "Panel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F36",
+      "fact_type": "STATE",
+      "description": "The Court held that the selections were made arbitrarily and without enough consideration.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 41,
+        "evidence_text": "the selections were not made after sufficient and careful consideration, but arbitrarily"
+      },
+      "predicate": {
+        "raw_predicate": "SELECTIONS_MADE_WITHOUT_CARE",
+        "description": "Selections made without care"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Panel at fault",
+          "role_description": "Panel at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F37",
+      "fact_type": "STATE",
+      "description": "The Court held that the panel's use of personal knowledge of the candidates made the selection subjective.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 42,
+        "evidence_text": "subjectivity was introduced into the selection process"
+      },
+      "predicate": {
+        "raw_predicate": "PERSONAL_KNOWLEDGE_USED",
+        "description": "Personal knowledge used"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Panel",
+          "role_description": "Panel"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E16",
+          "raw_role": "Person whose affidavit showed this",
+          "role_description": "Person whose affidavit showed this"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F38",
+      "fact_type": "STATE",
+      "description": "The Court held that the interview questions were uneven, which led to unequal treatment, and that no record of them was kept.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 45,
+        "evidence_text": "the questioning was uneven and therefore resulted in unequal treatment"
+      },
+      "predicate": {
+        "raw_predicate": "QUESTIONS_UNEVEN",
+        "description": "Questions uneven"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Panel at fault",
+          "role_description": "Panel at fault"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Persons questioned",
+          "role_description": "Persons questioned"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E17",
+          "raw_role": "Panel member",
+          "role_description": "Panel member"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E18",
+          "raw_role": "Panel member",
+          "role_description": "Panel member"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F39",
+      "fact_type": "CONTENTION",
+      "description": "Mr. Easparanathan said that candidates were judged equally on seniority, academic qualifications, general awareness and performance.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 51,
+        "evidence_text": "were judged on the basis of their seniority, academic qualifications, general awareness and their performance. Equal weightage was given to the above criteria"
+      },
+      "predicate": {
+        "raw_predicate": "FOUR_EQUAL_CRITERIA",
+        "description": "Four equal criteria"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E16",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Panel",
+          "role_description": "Panel"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E20",
+          "raw_role": "Persons selected",
+          "role_description": "Persons selected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F40",
+      "fact_type": "STATE",
+      "description": "The Court held that there were no certain standards, as the Bank gave different criteria at different times and first gave them after the selection.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 53,
+        "evidence_text": "There were no certain standards and understandably"
+      },
+      "predicate": {
+        "raw_predicate": "NO_CERTAIN_STANDARDS",
+        "description": "No certain standards"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E44",
+          "raw_role": "One of the different explanations",
+          "role_description": "One of the different explanations"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F41",
+      "fact_type": "STATE",
+      "description": "The Court found that all the petitioners had served longer in Grade 4 than the selected respondents, so seniority does not explain the selection.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 49,
+        "evidence_text": "In terms of years of service in Non-Staff Class Grade 4, all of the petitioners were senior to the 11th to 22nd respondents"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONERS_WERE_SENIOR",
+        "description": "Petitioners were senior"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Senior officers",
+          "role_description": "Senior officers"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E20",
+          "raw_role": "Junior officers",
+          "role_description": "Junior officers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F42",
+      "fact_type": "STATE",
+      "description": "The Court held that it is not clear that merit was considered at all.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 50,
+        "evidence_text": "It is by no means clear that merit was taken into account"
+      },
+      "predicate": {
+        "raw_predicate": "MERIT_NOT_SHOWN",
+        "description": "Merit not shown"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Panel",
+          "role_description": "Panel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F43",
+      "fact_type": "STATE",
+      "description": "The Court held that academic qualifications had no place in this scheme and were used unevenly: a petitioner with a degree was left out, while persons without one were selected.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 53,
+        "evidence_text": "there is nothing that suggests that academic and/or professional qualifications play any part in the promotion of Staff Assistants to Staff Class Grade 1"
+      },
+      "predicate": {
+        "raw_predicate": "QUALIFICATIONS_USED_WRONGLY",
+        "description": "Qualifications used wrongly"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E8",
+          "raw_role": "Person with a degree left out",
+          "role_description": "Person with a degree left out"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E25",
+          "raw_role": "Person with a diploma selected",
+          "role_description": "Person with a diploma selected"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E21",
+          "raw_role": "Person without a degree selected",
+          "role_description": "Person without a degree selected"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E39",
+          "raw_role": "Scheme",
+          "role_description": "Scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F44",
+      "fact_type": "STATE",
+      "description": "The Court held that using an old commendation to select Musafer was a special criterion that unfairly favoured this respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 53,
+        "evidence_text": "It was an ad hoc criterion adopted for the particular purpose of selecting Musafer"
+      },
+      "predicate": {
+        "raw_predicate": "MUSAFER_UNFAIRLY_FAVOURED",
+        "description": "Musafer unfairly favoured"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E22",
+          "raw_role": "Person favoured",
+          "role_description": "Person favoured"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F45",
+      "fact_type": "STATE",
+      "description": "The Court held that the panel could not judge knowledge and ability better in this time than five years of yearly reports already had.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 58,
+        "evidence_text": "than those already made year by year for five years by the immediate supervising officer of each candidate"
+      },
+      "predicate": {
+        "raw_predicate": "PANEL_COULD_NOT_JUDGE_BETTER",
+        "description": "Panel could not judge better"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E28",
+          "raw_role": "Panel",
+          "role_description": "Panel"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E43",
+          "raw_role": "Better evaluation",
+          "role_description": "Better evaluation"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F46",
+      "fact_type": "STATE",
+      "description": "The Court held that the respondents did not prove that the selections were fair and justifiable.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 59,
+        "evidence_text": "The respondents have failed to discharge their burden of adducing evidence to show that the selections they made were even-handed, fair and justifiable"
+      },
+      "predicate": {
+        "raw_predicate": "RESPONDENTS_FAILED_TO_JUSTIFY",
+        "description": "Respondents failed to justify"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Party that failed to prove",
+          "role_description": "Party that failed to prove"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F47",
+      "fact_type": "DECISION",
+      "description": "The Court declared that selecting the eleventh to twenty-second respondents instead of the petitioners violated Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 59,
+        "evidence_text": "the selection of the eleventh to twenty-second respondents in preference to the petitioners was in violation of Article 12(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E33",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E34",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Victims",
+          "role_description": "Victims"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E20",
+          "raw_role": "Persons selected",
+          "role_description": "Persons selected"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E46",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E35",
+          "raw_role": "Advocate for the successful parties",
+          "role_description": "Advocate for the successful parties"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F48",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the appointments of the eleventh to twenty-second respondents to Staff Class Grade 1 are void.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 59,
+        "evidence_text": "were therefore of no force or avail and null and void"
+      },
+      "predicate": {
+        "raw_predicate": "APPOINTMENTS_VOID",
+        "description": "Appointments void"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E33",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E34",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E20",
+          "raw_role": "Persons who lost their appointments",
+          "role_description": "Persons who lost their appointments"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E38",
+          "raw_role": "Grade",
+          "role_description": "Grade"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F49",
+      "fact_type": "DECISION",
+      "description": "The Court refused to order the promotion of the petitioners, because the choice of staff belongs to the Monetary Board.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 59,
+        "evidence_text": "I do not deem it just and equitable that I should accede to the prayer of the petitioners that the Central Bank of Sri Lanka should be directed to promote the petitioners"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTION_OF_PETITIONERS_REFUSED",
+        "description": "Promotion of petitioners refused"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Persons who asked for promotion",
+          "role_description": "Persons who asked for promotion"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E13",
+          "raw_role": "Body that must choose",
+          "role_description": "Body that must choose"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E47",
+          "raw_role": "Power considered",
+          "role_description": "Power considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F50",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Central Bank to fill ten posts by promoting serving Grade 4 and 5 officers within two months.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 59,
+        "evidence_text": "I direct the Central Bank to make such recruitments by way of promotions within two months of this order"
+      },
+      "predicate": {
+        "raw_predicate": "NEW_PROMOTIONS_ORDERED",
+        "description": "New promotions ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E33",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E34",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Body ordered",
+          "role_description": "Body ordered"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E38",
+          "raw_role": "Grade to be filled",
+          "role_description": "Grade to be filled"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F51",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Bank to pay Rs. 20,000 to each of the four Grade 5 petitioners.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 60,
+        "evidence_text": "shall each be paid forthwith a sum of Rs. 20,000 by the First Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "PAYMENT_TO_GRADE_5_PETITIONERS",
+        "description": "Payment to grade 5 petitioners"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E33",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E34",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E2",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E5",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E7",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F52",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Bank to pay Rs. 10,000 to each of the other six petitioners.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 60,
+        "evidence_text": "the First Respondent shall pay forthwith a sum of Rs. 10,000 each"
+      },
+      "predicate": {
+        "raw_predicate": "PAYMENT_TO_OTHER_PETITIONERS",
+        "description": "Payment to other petitioners"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E33",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E34",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E3",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E4",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E6",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E8",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E9",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E10",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-002_F53",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Bank to pay Rs. 5,000 as costs to each petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 60,
+        "evidence_text": "to each and every one of the petitioners a sum of Rs. 5000 as costs"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_ORDERED",
+        "description": "Costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-002_E31",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E32",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E33",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E34",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E12",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-002_E11",
+          "raw_role": "Persons to be paid",
+          "role_description": "Persons to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F2",
+      "target_fact_id": "SLLR-1994-V1-002_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SCHEME_THEN_CANDIDATES",
+      "description": "Candidates were chosen under the amended scheme.",
+      "evidence_text": "taking into consideration the criteria laid down by the Monetary Board as set out in documents marked R1 and R2"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F3",
+      "target_fact_id": "SLLR-1994-V1-002_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CANDIDATES_THEN_INTERVIEW",
+      "description": "The interview followed the approval of candidates.",
+      "evidence_text": "letters inviting the eligible candidates to present themselves for interviews were issued on 28th December 1992"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F4",
+      "target_fact_id": "SLLR-1994-V1-002_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "INTERVIEW_TO_SELECTION",
+      "description": "The selection was made at this interview.",
+      "evidence_text": "a final selection was made at the first and only interviews"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F5",
+      "target_fact_id": "SLLR-1994-V1-002_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SELECTION_TO_APPLICATION",
+      "description": "The application is about this selection.",
+      "evidence_text": "by the appointment of the 11th to 22nd respondents as Staff-Class Grade 1 Officers"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F6",
+      "target_fact_id": "SLLR-1994-V1-002_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "OBJECTION_THEN_APPLICATION",
+      "description": "The petitioners first wrote to the Bank.",
+      "evidence_text": "This petition was filed on 2nd April 1993"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F6",
+      "target_fact_id": "SLLR-1994-V1-002_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OBJECTION_TO_REPLY",
+      "description": "The Bank's letter answered the objection.",
+      "evidence_text": "protested against their exclusion from promotion (P7), the response of the Bank"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F7",
+      "target_fact_id": "SLLR-1994-V1-002_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_MEDIATION",
+      "description": "The Court tried mediation after the application.",
+      "evidence_text": "to explore the possibility of the resolution of the matter by mediation"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F11",
+      "target_fact_id": "SLLR-1994-V1-002_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "TOTAL_REJECTION_NOT_SHOWN",
+      "description": "The Bank's earlier statements to the Union were different.",
+      "evidence_text": "The problem was merely with regard to the application of a particular circular in the special circumstances of the case"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F13",
+      "target_fact_id": "SLLR-1994-V1-002_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "FREE_DISCRETION_REJECTED",
+      "description": "The Court rejected an unlimited power.",
+      "evidence_text": "that the power is absolute, uncontrolled and unlimited"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F13",
+      "target_fact_id": "SLLR-1994-V1-002_F18",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_OBJECTIVE_CRITERIA_ARGUMENT_REJECTED",
+      "description": "The Court held that objective standards are needed.",
+      "evidence_text": "Otherwise, the selection process is likely to degenerate into something akin to a lottery"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F14",
+      "target_fact_id": "SLLR-1994-V1-002_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMITS_TO_JUST_SCHEME",
+      "description": "A power used within the law must be used justly.",
+      "evidence_text": "The liberty or power must be exercised within the limits allowed by law"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F19",
+      "target_fact_id": "SLLR-1994-V1-002_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NEW_SCHEME_NOT_USED",
+      "description": "The Court used the older scheme for its decision.",
+      "evidence_text": "they had, at the time of filling the petition in the matter before us, a very good reason to suppose"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F20",
+      "target_fact_id": "SLLR-1994-V1-002_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OLD_SCHEME_ACCEPTED_FOR_DECISION",
+      "description": "The Court worked on the respondents' own position.",
+      "evidence_text": "since the selection process in question was commenced in 1992"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F17",
+      "target_fact_id": "SLLR-1994-V1-002_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OPENNESS_APPLIED_TO_AMENDMENTS",
+      "description": "Changes to a published scheme should also be published.",
+      "evidence_text": "that the modification of such a scheme should also be publicized"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F17",
+      "target_fact_id": "SLLR-1994-V1-002_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OPENNESS_APPLIED_TO_MARKS",
+      "description": "The marks should have been made known.",
+      "evidence_text": "There was certainly a lack of what the Governor"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F25",
+      "target_fact_id": "SLLR-1994-V1-002_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HIGHER_GRADE_TO_UNEQUAL",
+      "description": "Grade 5 was higher than Grade 4.",
+      "evidence_text": "superior in rank to NSC Grade 4 officers"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F26",
+      "target_fact_id": "SLLR-1994-V1-002_F29",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "GRADE_5_ARGUMENT_REJECTED",
+      "description": "The evidence shows that Grade 5 officers were promoted for good work.",
+      "evidence_text": "they were promoted to Grade 5 because they deserved well"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F28",
+      "target_fact_id": "SLLR-1994-V1-002_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXPECTATION_BROKEN",
+      "description": "The officers were told that they would be considered.",
+      "evidence_text": "they had been given the assurance that they would be considered for promotion with Grade 4 officers"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F30",
+      "target_fact_id": "SLLR-1994-V1-002_F31",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EARLIER_FAILURE_REASON_REJECTED",
+      "description": "The same failures did not stop two respondents.",
+      "evidence_text": "If failure at previous interviews was a decisive factor"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F2",
+      "target_fact_id": "SLLR-1994-V1-002_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BOARD_SCHEME_NOT_FOLLOWED",
+      "description": "The Board's decision required three interviews.",
+      "evidence_text": "It did not modify the provisions of R1 regarding the need for three interviews"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F35",
+      "target_fact_id": "SLLR-1994-V1-002_F36",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LONGER_INTERVIEWS_NOT_PROVED",
+      "description": "The Bank gave no evidence for this statement.",
+      "evidence_text": "he should have adduced evidence to support it"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F34",
+      "target_fact_id": "SLLR-1994-V1-002_F36",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SHORT_INTERVIEWS_TO_NO_CARE",
+      "description": "So short a time does not allow a careful choice.",
+      "evidence_text": "what kind of assessment of capability could have been made in five minutes"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F33",
+      "target_fact_id": "SLLR-1994-V1-002_F36",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ONE_INTERVIEW_TO_NO_CARE",
+      "description": "More interviews would have reduced arbitrary choices.",
+      "evidence_text": "was intended to minimize arbitrariness and ensure a fair evaluation of the candidates"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F18",
+      "target_fact_id": "SLLR-1994-V1-002_F37",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OBJECTIVE_RULE_NOT_MET",
+      "description": "Personal knowledge is not an objective standard.",
+      "evidence_text": "Objective, and not subjective standards, must be used at every stage of a recruitment process"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F39",
+      "target_fact_id": "SLLR-1994-V1-002_F40",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CRITERIA_CLAIM_REJECTED",
+      "description": "The Bank's statements do not agree with each other.",
+      "evidence_text": "the variously expressed positions of the Bank cannot be reconciled"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F8",
+      "target_fact_id": "SLLR-1994-V1-002_F40",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LETTER_DIFFERS_FROM_AFFIDAVIT",
+      "description": "The letter did not mention academic qualifications.",
+      "evidence_text": "No mention is made of academic and/or professional qualifications having been taken into account"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F23",
+      "target_fact_id": "SLLR-1994-V1-002_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SECRET_CRITERIA_TO_VIOLATION",
+      "description": "Secret criteria made the selection unfair.",
+      "evidence_text": "an effective ad hoc undoing of the directions of the Board"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F16",
+      "target_fact_id": "SLLR-1994-V1-002_F46",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BURDEN_RULE_APPLIED",
+      "description": "The respondents had to explain the selection.",
+      "evidence_text": "they should account for their decisions and unfold the reasons for their decisions"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F24",
+      "target_fact_id": "SLLR-1994-V1-002_F46",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_MARKS_TO_NO_PROOF",
+      "description": "No mark sheet was produced.",
+      "evidence_text": "Not even the aggregate mark sheet was produced in these proceedings"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F32",
+      "target_fact_id": "SLLR-1994-V1-002_F46",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_RATINGS_TO_NO_PROOF",
+      "description": "The Bank did not show better ratings for the selected persons.",
+      "evidence_text": "that fact has not been established by evidence"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F40",
+      "target_fact_id": "SLLR-1994-V1-002_F46",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_STANDARDS_TO_NO_PROOF",
+      "description": "The Bank could not show a clear basis for the selection.",
+      "evidence_text": "it is evident that there were no certain standards of selection"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F41",
+      "target_fact_id": "SLLR-1994-V1-002_F46",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SENIORITY_TO_NO_PROOF",
+      "description": "Seniority was in the petitioners' favour.",
+      "evidence_text": "How many marks each candidate earned and how that was determined have not been established by the Bank"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F42",
+      "target_fact_id": "SLLR-1994-V1-002_F46",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MERIT_TO_NO_PROOF",
+      "description": "Merit was not shown either.",
+      "evidence_text": "how seniority and merit were to be ascertained"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F43",
+      "target_fact_id": "SLLR-1994-V1-002_F46",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "QUALIFICATIONS_TO_NO_PROOF",
+      "description": "The use of qualifications was not explained.",
+      "evidence_text": "The respondents have made no explanation"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F45",
+      "target_fact_id": "SLLR-1994-V1-002_F46",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PANEL_EVALUATION_TO_NO_PROOF",
+      "description": "The interview could not show who was better.",
+      "evidence_text": "one wonders how their relevant knowledge, abilities and skills were ascertained"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F15",
+      "target_fact_id": "SLLR-1994-V1-002_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JUST_SCHEME_RULE_APPLIED",
+      "description": "The selection was not even-handed.",
+      "evidence_text": "just conduct entails the even-handed treatment of those who might be affected by the exercise of a power"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F27",
+      "target_fact_id": "SLLR-1994-V1-002_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNEQUAL_GRADES_TO_VIOLATION",
+      "description": "This is one of the breaches of equality.",
+      "evidence_text": "a procedure in terms of which all Staff Assistants were to be judged by the same criteria was flawed"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F29",
+      "target_fact_id": "SLLR-1994-V1-002_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PREJUDICE_TO_VIOLATION",
+      "description": "The secret exclusion was unfair.",
+      "evidence_text": "albeit secretly, despised as a class and looked upon with an evil eye"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F31",
+      "target_fact_id": "SLLR-1994-V1-002_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNEVEN_USE_TO_VIOLATION",
+      "description": "The panel did not keep to its own criteria.",
+      "evidence_text": "to be able to appoint certain persons"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F36",
+      "target_fact_id": "SLLR-1994-V1-002_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARBITRARY_TO_VIOLATION",
+      "description": "An arbitrary selection violates equality.",
+      "evidence_text": "At best they were as equal as are the purchasers of lottery tickets"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F37",
+      "target_fact_id": "SLLR-1994-V1-002_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SUBJECTIVE_TO_VIOLATION",
+      "description": "The Board might have chosen other persons on objective grounds.",
+      "evidence_text": "the Board in making the final selections may well have selected other persons"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F38",
+      "target_fact_id": "SLLR-1994-V1-002_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNEVEN_QUESTIONS_TO_VIOLATION",
+      "description": "The questions treated candidates unequally.",
+      "evidence_text": "The evidence adduced by the petitioners certainly supports their claim"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F44",
+      "target_fact_id": "SLLR-1994-V1-002_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAVOUR_TO_VIOLATION",
+      "description": "A petitioner was left out because of this favour.",
+      "evidence_text": "unfairly discriminatory in her favour, resulting in the unjustifiable exclusion of one of the petitioners"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F46",
+      "target_fact_id": "SLLR-1994-V1-002_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_JUSTIFICATION_TO_VIOLATION",
+      "description": "The unequal treatment was not justified.",
+      "evidence_text": "The evidence in fact points in the opposite direction"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F47",
+      "target_fact_id": "SLLR-1994-V1-002_F48",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_VOID_APPOINTMENTS",
+      "description": "The appointments fell because of the violation.",
+      "evidence_text": "the appointments of the eleventh to twenty-second respondents to Staff Class Grade 1"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F48",
+      "target_fact_id": "SLLR-1994-V1-002_F50",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "VOID_POSTS_TO_NEW_PROMOTIONS",
+      "description": "The Bank still needs officers in this grade.",
+      "evidence_text": "requires ten more persons in Staff Class Grade 1"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F29",
+      "target_fact_id": "SLLR-1994-V1-002_F51",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GRADE_5_HIGHER_PAYMENT",
+      "description": "These four petitioners were paid more for this reason.",
+      "evidence_text": "the victims of a cruel charade aggravating the disappointment of unequal treatment"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F47",
+      "target_fact_id": "SLLR-1994-V1-002_F51",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_FIRST_PAYMENT",
+      "description": "The payment is for the violation.",
+      "evidence_text": "in violation of their fundamental right of equality"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F47",
+      "target_fact_id": "SLLR-1994-V1-002_F52",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_SECOND_PAYMENT",
+      "description": "The payment is for the violation.",
+      "evidence_text": "for the violation of their fundamental right of equality"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-002_F47",
+      "target_fact_id": "SLLR-1994-V1-002_F53",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "VIOLATION_TO_COSTS",
+      "description": "Costs were given to the successful petitioners.",
+      "evidence_text": "Additionally, I direct that the First Respondent shall pay"
+    }
+  ],
+  "citations": []
+}

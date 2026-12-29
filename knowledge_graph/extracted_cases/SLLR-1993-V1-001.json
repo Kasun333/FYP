@@ -1,0 +1,1632 @@
+{
+  "case_id": "SLLR-1993-V1-001",
+  "case_title": "LANKA JATHIKA SARVODAYA SHRAMADANA SANGAMAYA v. HEENGAMA DIRECTOR GENERAL OF",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1993-02-12",
+    "case_number": "S.C. APPLICATION NO. 173/91."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1993-V1-001_E1",
+      "name": "Lanka Jathika Sarvodaya Shramadana Sangamaya",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The petitioner, a non-governmental organisation that imported a printing press."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E2",
+      "name": "Heengama, Director General of Customs",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, who refused to reduce the forfeiture."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E3",
+      "name": "Director of Customs",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who decided that the goods are forfeited."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E4",
+      "name": "Susiri de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Managing Director of the petitioner's press, Vishva Lekha."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E5",
+      "name": "Neville Nanayakkara",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Government Printer, who valued the machine at Rs. 18 Million."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E6",
+      "name": "Rotatech Grafiche Machines BV",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The company in Holland that sold the machine."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E7",
+      "name": "SGS Inspection (Denmark) A/S",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The firm that issued the inspection certificate P7."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E8",
+      "name": "Express Newspapers Ceylon Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "Another importer of a printing machine."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E9",
+      "name": "Dr. A. T. Ariyaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The President of the petitioner's organisation."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E10",
+      "name": "District Court of Colombo",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court where the petitioner also filed an action."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E11",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E12",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E13",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Justice, who agreed."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E14",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E15",
+      "name": "R. K. W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E16",
+      "name": "A. S. M. Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Deputy Solicitor-General for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E17",
+      "name": "Harris Web V15A Press and accessories",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The second-hand printing press held by Customs."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E18",
+      "name": "Section 52 of the Customs Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that undervalued goods are forfeited."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E19",
+      "name": "Section 163 of the Customs Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Director General's power to reduce a forfeiture."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E20",
+      "name": "Section 164 of the Customs Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Minister's power to give back goods."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E21",
+      "name": "Section 154 of the Customs Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The procedure for claiming seized goods in court."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E22",
+      "name": "Section 125 of the Customs Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The duty to seize forfeited goods."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E23",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E24",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power in fundamental rights cases."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-001_E25",
+      "name": "Other importers",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Importers in fifteen other cases whose forfeitures were reduced."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1993-V1-001_F1",
+      "fact_type": "ACTION",
+      "description": "The petitioner bought the second-hand press from a company in Holland under an agreement of 30 January 1991.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "purchased by the petitioner from Rotatech Grafiche Machines BV of Holland as per sale agreement dated 30.01.91"
+      },
+      "predicate": {
+        "raw_predicate": "PRESS_BOUGHT",
+        "description": "Press bought"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Buyer",
+          "role_description": "Buyer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E6",
+          "raw_role": "Seller",
+          "role_description": "Seller"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E17",
+          "raw_role": "Goods",
+          "role_description": "Goods"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F2",
+      "fact_type": "ACTION",
+      "description": "On 5 April 1991 the machine was declared to Customs at Rs. 11,091,929 and duty of Rs. 3,155,544 was paid.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "was entered for duty at a value of Rs. 11,091,929/- in Customs Bill of Entry No. 04C 1833 dated 05.04.91"
+      },
+      "predicate": {
+        "raw_predicate": "PRESS_DECLARED_AT_11_MILLION",
+        "description": "Press declared at 11 million"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Importer",
+          "role_description": "Importer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E17",
+          "raw_role": "Goods",
+          "role_description": "Goods"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F3",
+      "fact_type": "EVENT",
+      "description": "Senior officials, including both respondents, inspected the machine on 12 and 23 April 1991.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "On 12.04.91 a customs inspection of the machine was held at the customs premises after opening the containers"
+      },
+      "predicate": {
+        "raw_predicate": "CUSTOMS_INSPECTIONS",
+        "description": "Customs inspections"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Official present",
+          "role_description": "Official present"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E3",
+          "raw_role": "Official present",
+          "role_description": "Official present"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E5",
+          "raw_role": "Official present",
+          "role_description": "Official present"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E17",
+          "raw_role": "Goods",
+          "role_description": "Goods"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F4",
+      "fact_type": "EVENT",
+      "description": "After an inquiry held on nine dates, Customs fixed the value at Rs. 18 Million.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the Customs fixed the value of the goods at Rs. 18 Million"
+      },
+      "predicate": {
+        "raw_predicate": "CUSTOMS_INQUIRY_FIXED_18_MILLION",
+        "description": "Customs inquiry fixed 18 million"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E4",
+          "raw_role": "Witness",
+          "role_description": "Witness"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E5",
+          "raw_role": "Witness",
+          "role_description": "Witness"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E17",
+          "raw_role": "Goods",
+          "role_description": "Goods"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F5",
+      "fact_type": "ACTION",
+      "description": "On 1 November 1991 the second respondent told the petitioner that the machine was forfeited under section 52 for undervaluation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "informing Susiri de Silva that the machine and its accessories were forfeit in terms of S. 52 of the Ordinance"
+      },
+      "predicate": {
+        "raw_predicate": "GOODS_DECLARED_FORFEITED",
+        "description": "Goods declared forfeited"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E4",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E17",
+          "raw_role": "Goods",
+          "role_description": "Goods"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E18",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Owner",
+          "role_description": "Owner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F6",
+      "fact_type": "ACTION",
+      "description": "Counsel for the petitioner asked the first respondent to reduce the forfeiture under section 163, keeping the right to challenge it in court.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "was an application for a mitigation of the forfeiture of the goods in the exercise of the powers of the 1st respondent under S. 163"
+      },
+      "predicate": {
+        "raw_predicate": "REDUCTION_REQUESTED",
+        "description": "Reduction requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Officer asked",
+          "role_description": "Officer asked"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E19",
+          "raw_role": "Power relied on",
+          "role_description": "Power relied on"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E17",
+          "raw_role": "Goods",
+          "role_description": "Goods"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F7",
+      "fact_type": "ACTION",
+      "description": "The first respondent refused to change the forfeiture.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the 1st respondent declined to vary the forfeiture of the goods"
+      },
+      "predicate": {
+        "raw_predicate": "REDUCTION_REFUSED",
+        "description": "Reduction refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Officer refusing",
+          "role_description": "Officer refusing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E17",
+          "raw_role": "Goods",
+          "role_description": "Goods"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner filed an action in the District Court of Colombo for the goods and Rs. 21,565,184 as damages.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "filed an action in the District Court of Colombo praying for the following reliefs"
+      },
+      "predicate": {
+        "raw_predicate": "DISTRICT_COURT_ACTION",
+        "description": "District court action"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Plaintiff",
+          "role_description": "Plaintiff"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E21",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained to the Supreme Court that the refusal is discriminatory and violates Article 12(1), and asked for Rs. 3,500,000 as compensation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the refusal of the 1st respondent to mitigate the forfeiture under section 163 of the Customs Ordinance is discriminatory and hence violative of Article 12 (1)"
+      },
+      "predicate": {
+        "raw_predicate": "FUNDAMENTAL_RIGHTS_APPLICATION",
+        "description": "Fundamental rights application"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E23",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F10",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner cited 15 other cases in which the goods were badly undervalued but the forfeiture was reduced.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "where the goods had been grossly undervalued but the 1st respondent had mitigated the forfeiture after payment of duty on an uplifted value"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_GOT_REDUCTIONS",
+        "description": "Others got reductions"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Party making the claim",
+          "role_description": "Party making the claim"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E25",
+          "raw_role": "Persons treated better",
+          "role_description": "Persons treated better"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F11",
+      "fact_type": "CONTENTION",
+      "description": "Susiri de Silva said that Express Newspapers imported a similar machine at about Rs. 11 Million without delay.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "was imported by Express Newspapers Ceylon Ltd. on 24.12.91"
+      },
+      "predicate": {
+        "raw_predicate": "SIMILAR_MACHINE_CLEARED",
+        "description": "Similar machine cleared"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E4",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E8",
+          "raw_role": "Other importer",
+          "role_description": "Other importer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F12",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that, without fraud, the price paid must be accepted and that the Government Printer is not an expert on this type of machine.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "in the absence of fraud the value declared by the petitioner on the basis of which a duty of Rs. 3 Million was computed and paid (in the light of import documents) should be accepted"
+      },
+      "predicate": {
+        "raw_predicate": "PRICE_PAID_IS_THE_VALUE",
+        "description": "Price paid is the value"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Importer",
+          "role_description": "Importer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E5",
+          "raw_role": "Person said not to be an expert",
+          "role_description": "Person said not to be an expert"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F13",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the refusal was unfair compared with other importers and was influenced by outside matters.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "the decision to refuse mitigation was not fairly taken having regard to the other importers and that it is tainted by extraneous considerations"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSAL_WAS_UNFAIR",
+        "description": "Refusal was unfair"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E25",
+          "raw_role": "Persons treated better",
+          "role_description": "Persons treated better"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F14",
+      "fact_type": "CONTENTION",
+      "description": "It was claimed that the press was held to stop the organisation from criticising the government, as shown by a newspaper campaign against it.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the motive for seizing it is to prevent criticism of the government by the petitioner's organization"
+      },
+      "predicate": {
+        "raw_predicate": "AIM_TO_STOP_CRITICISM",
+        "description": "Aim to stop criticism"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Party making the claim",
+          "role_description": "Party making the claim"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E9",
+          "raw_role": "Person attacked in newspapers",
+          "role_description": "Person attacked in newspapers"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F15",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that section 163 does not apply after seizure, that only the Minister may give back the goods, and that the other reductions were invalid.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the 1st respondent had no power to mitigate (even if he had mistakenly thought otherwise)"
+      },
+      "predicate": {
+        "raw_predicate": "NO_POWER_TO_REDUCE",
+        "description": "No power to reduce"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Officer said to have no power",
+          "role_description": "Officer said to have no power"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E19",
+          "raw_role": "Provision in issue",
+          "role_description": "Provision in issue"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E20",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F16",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that the refusal was reasonable, because the undervaluation of Rs. 6 Million was greater than in any other case.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "in view of the amount of undervaluation, which was as much as Rs. 6 Million"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSAL_WAS_REASONABLE",
+        "description": "Refusal was reasonable"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Officer defended",
+          "role_description": "Officer defended"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E25",
+          "raw_role": "Persons compared",
+          "role_description": "Persons compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F17",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent denied the practice and the other cases, but did not produce the files that were asked for.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "He also denies the averment that the established practice in the Customs House is that a forfeiture is not inflicted on a mere undervaluation"
+      },
+      "predicate": {
+        "raw_predicate": "PRACTICE_DENIED",
+        "description": "Practice denied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Person denying",
+          "role_description": "Person denying"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F18",
+      "fact_type": "EVENT",
+      "description": "The Deputy Solicitor-General accepted that using section 163 is executive action and that a person may also apply under Article 126.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "conceded that the exercise of the power of mitigation under S. 163 of the Customs Ordinance constitutes executive and administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "EXECUTIVE_ACTION_ADMITTED",
+        "description": "Executive action admitted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E16",
+          "raw_role": "Advocate who accepted this",
+          "role_description": "Advocate who accepted this"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E19",
+          "raw_role": "Power concerned",
+          "role_description": "Power concerned"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E24",
+          "raw_role": "Provision concerned",
+          "role_description": "Provision concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F19",
+      "fact_type": "STATE",
+      "description": "The Court held that the Express Newspapers machine was not similar, so that import is not evidence of discrimination.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the importation by Express Newspapers Ceylon Ltd. cannot be considered as evidence of discrimination"
+      },
+      "predicate": {
+        "raw_predicate": "EXPRESS_NEWSPAPERS_NOT_SIMILAR",
+        "description": "Express newspapers not similar"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E8",
+          "raw_role": "Other importer",
+          "role_description": "Other importer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F20",
+      "fact_type": "STATE",
+      "description": "The Court rejected the first respondent's denial of the other cases.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "I reject the 1st respondent's bald denial of the cases of mitigation relied upon by the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "DENIAL_OF_OTHER_CASES_REJECTED",
+        "description": "Denial of other cases rejected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Person not believed",
+          "role_description": "Person not believed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F21",
+      "fact_type": "DECISION",
+      "description": "Under the amended section 52, undervalued goods are forfeited automatically by law.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the legislature has provided for the automatic forfeiture of undervalued goods, by operation of law"
+      },
+      "predicate": {
+        "raw_predicate": "UNDERVALUED_GOODS_FORFEITED_BY_LAW",
+        "description": "Undervalued goods forfeited by law"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E18",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F22",
+      "fact_type": "DECISION",
+      "description": "An action under section 154 was once the only remedy for seized goods, but Article 126 now gives an extra remedy in proper cases.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "Article 126 of the Constitution has since provided an additional remedy in appropriate cases"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_126_IS_EXTRA_REMEDY",
+        "description": "Article 126 is extra remedy"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E21",
+          "raw_role": "Earlier only remedy",
+          "role_description": "Earlier only remedy"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E24",
+          "raw_role": "Extra remedy",
+          "role_description": "Extra remedy"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F23",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Customs value of Rs. 18 Million is justified and that the petitioner undervalued the goods, though without fraud.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "the customs decision that the value of the machine is Rs. 18 Million is justified"
+      },
+      "predicate": {
+        "raw_predicate": "VALUE_OF_18_MILLION_JUSTIFIED",
+        "description": "Value of 18 million justified"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E5",
+          "raw_role": "Witness accepted",
+          "role_description": "Witness accepted"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Importer",
+          "role_description": "Importer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E17",
+          "raw_role": "Goods",
+          "role_description": "Goods"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E7",
+          "raw_role": "Firm whose certificate was considered",
+          "role_description": "Firm whose certificate was considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F24",
+      "fact_type": "DECISION",
+      "description": "The Court held that the forfeiture is valid.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "I hold that the impugned forfeiture is valid"
+      },
+      "predicate": {
+        "raw_predicate": "FORFEITURE_VALID",
+        "description": "Forfeiture valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E17",
+          "raw_role": "Goods",
+          "role_description": "Goods"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E18",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F25",
+      "fact_type": "STATE",
+      "description": "The Court held that the first respondent's letter of refusal amounts to a seizure of the goods.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "it constitutes a seizure of the goods within the ambit of S. 125"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSAL_LETTER_IS_SEIZURE",
+        "description": "Refusal letter is seizure"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Writer of the letter",
+          "role_description": "Writer of the letter"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E22",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F26",
+      "fact_type": "DECISION",
+      "description": "The Court held that the first respondent had the power to reduce the forfeiture, because the request came before the seizure, and that the other reductions were valid.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "The application for mitigation (though subject to an unusual reservation of the right to challenge the forfeiture in Court) was made prior to the seizure and hence it was a valid application"
+      },
+      "predicate": {
+        "raw_predicate": "POWER_TO_REDUCE_EXISTED",
+        "description": "Power to reduce existed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Officer with the power",
+          "role_description": "Officer with the power"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E25",
+          "raw_role": "Persons with valid reductions",
+          "role_description": "Persons with valid reductions"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F27",
+      "fact_type": "DECISION",
+      "description": "The Court held that the amount of undervaluation alone is not a reasonable guide for refusing.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "the amount of the undervaluation is not a reasonable guide for refusal"
+      },
+      "predicate": {
+        "raw_predicate": "AMOUNT_ALONE_NOT_A_GUIDE",
+        "description": "Amount alone not a guide"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F28",
+      "fact_type": "DECISION",
+      "description": "The Court held that the refusal was unreasonable and discriminatory, because it ignored that the goods are a printing press and that no fraud was alleged.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "the refusal to mitigate the instant forfeiture was unreasonable and hence discriminatory"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSAL_UNREASONABLE",
+        "description": "Refusal unreasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Officer at fault",
+          "role_description": "Officer at fault"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F29",
+      "fact_type": "STATE",
+      "description": "The Court found no strong evidence of bad faith, but found that the request was not fairly considered.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "there is no cogent evidence to establish the allegation that the seizure of the goods without mitigation was mala fide and for a collateral purpose"
+      },
+      "predicate": {
+        "raw_predicate": "BAD_FAITH_NOT_PROVED",
+        "description": "Bad faith not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F30",
+      "fact_type": "DECISION",
+      "description": "The Court held that this discrimination violated the petitioner's right to equal protection under Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "by reason of such discrimination the petitioner's right to the equal protection of the law under Article 12 (1) has been infringed"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E23",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F31",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the first respondent to release the machine when duty is paid on Rs. 18 Million, without a right to challenge that value elsewhere.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "an order directing the 1st respondent to release to the petitioner the said machine together with its accessories and spares on payment of duty on the value of Rs. 18 Million"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASE_ON_PAYMENT_ORDERED",
+        "description": "Release on payment ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E2",
+          "raw_role": "Person ordered",
+          "role_description": "Person ordered"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Person to get the goods",
+          "role_description": "Person to get the goods"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E17",
+          "raw_role": "Goods",
+          "role_description": "Goods"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-001_F32",
+      "fact_type": "DECISION",
+      "description": "The Court granted the petitioner Rs. 662,664.24 as compensation and Rs. 5,500 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "being the sum equal to legal interest for 21 months on duty paid by the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-001_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-001_E1",
+          "raw_role": "Party to be paid",
+          "role_description": "Party to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F1",
+      "target_fact_id": "SLLR-1993-V1-001_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PURCHASE_THEN_DECLARATION",
+      "description": "The machine was declared when it arrived.",
+      "evidence_text": "The said machine arrived in Sri Lanka by ship"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F2",
+      "target_fact_id": "SLLR-1993-V1-001_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DECLARATION_THEN_INSPECTION",
+      "description": "The inspections followed the declaration.",
+      "evidence_text": "On 23.04.91 there was another customs inspection"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F3",
+      "target_fact_id": "SLLR-1993-V1-001_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "INSPECTION_THEN_INQUIRY",
+      "description": "The inquiry followed the inspections.",
+      "evidence_text": "This was followed by a customs inquiry"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F4",
+      "target_fact_id": "SLLR-1993-V1-001_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "VALUE_TO_FORFEITURE",
+      "description": "The higher value led to the forfeiture.",
+      "evidence_text": "on the ground of undervaluation"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F5",
+      "target_fact_id": "SLLR-1993-V1-001_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "FORFEITURE_TO_REQUEST",
+      "description": "The petitioner then asked for a reduction.",
+      "evidence_text": "whereupon the petitioner applied to the 1st respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F6",
+      "target_fact_id": "SLLR-1993-V1-001_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_REFUSAL",
+      "description": "The first respondent refused the request.",
+      "evidence_text": "This was refused; whereupon the petitioner gave the 1st respondent a notice of an action"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F7",
+      "target_fact_id": "SLLR-1993-V1-001_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_DISTRICT_COURT",
+      "description": "The petitioner went to the District Court after the refusal.",
+      "evidence_text": "gave the 1st respondent a notice of an action in terms of S. 154(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F7",
+      "target_fact_id": "SLLR-1993-V1-001_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_APPLICATION",
+      "description": "The application is about the refusal.",
+      "evidence_text": "In the instant case the request for mitigation was refused arbitrarily"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F12",
+      "target_fact_id": "SLLR-1993-V1-001_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PRICE_ARGUMENT_REJECTED",
+      "description": "The Court held that the price paid cannot be accepted here.",
+      "evidence_text": "the price paid cannot be accepted as the value for customs purposes"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F21",
+      "target_fact_id": "SLLR-1993-V1-001_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AUTOMATIC_RULE_APPLIED",
+      "description": "The goods were forfeited by law.",
+      "evidence_text": "I hold that the goods are forfeit on the ground of undervaluation"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F23",
+      "target_fact_id": "SLLR-1993-V1-001_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNDERVALUE_TO_FORFEITURE",
+      "description": "The goods were undervalued.",
+      "evidence_text": "the petitioner had undervalued the goods when he declared its value as Rs. 11 Million"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F11",
+      "target_fact_id": "SLLR-1993-V1-001_F19",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SIMILAR_MACHINE_CLAIM_REJECTED",
+      "description": "The Court held that the machines are not similar.",
+      "evidence_text": "the said machine is not similar to the one imported by the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F17",
+      "target_fact_id": "SLLR-1993-V1-001_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DENIAL_REJECTED",
+      "description": "The files were not produced.",
+      "evidence_text": "he makes no references to the files called for"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F15",
+      "target_fact_id": "SLLR-1993-V1-001_F26",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_POWER_ARGUMENT_REJECTED",
+      "description": "The Court rejected this argument.",
+      "evidence_text": "I cannot accept the D.S.G.'s submission that S. 163 had no application"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F16",
+      "target_fact_id": "SLLR-1993-V1-001_F27",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "AMOUNT_ARGUMENT_REJECTED",
+      "description": "The Court rejected the amount as the test.",
+      "evidence_text": "such amount would depend on the nature of the article"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F10",
+      "target_fact_id": "SLLR-1993-V1-001_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OTHER_CASES_TO_DISCRIMINATION",
+      "description": "Others in a similar position were treated better.",
+      "evidence_text": "vis a vis others who are similarly circumstanced"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F13",
+      "target_fact_id": "SLLR-1993-V1-001_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNFAIR_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted that the refusal was unfair.",
+      "evidence_text": "there has been a failure to fairly consider the petitioner's application for mitigation"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F27",
+      "target_fact_id": "SLLR-1993-V1-001_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WRONG_TEST_TO_UNREASONABLE",
+      "description": "The refusal was based on the wrong test.",
+      "evidence_text": "was not on that ground but in view of the amount of the undervaluation"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F26",
+      "target_fact_id": "SLLR-1993-V1-001_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POWER_NOT_USED_FAIRLY",
+      "description": "The first respondent had the power but did not use it fairly.",
+      "evidence_text": "Such conduct constitutes an arbitrary exercise of discretion"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F14",
+      "target_fact_id": "SLLR-1993-V1-001_F29",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "HIDDEN_AIM_NOT_PROVED",
+      "description": "The Court found no strong evidence for this claim.",
+      "evidence_text": "there is no cogent evidence to establish the allegation"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F28",
+      "target_fact_id": "SLLR-1993-V1-001_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNREASONABLE_TO_VIOLATION",
+      "description": "The unreasonable refusal violated equality.",
+      "evidence_text": "I hold that by reason of such discrimination"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F18",
+      "target_fact_id": "SLLR-1993-V1-001_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXECUTIVE_ACTION_TO_VIOLATION",
+      "description": "The refusal is an act that the Court may review.",
+      "evidence_text": "may seek relief from this Court in the exercise of its jurisdiction under Article 126"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F30",
+      "target_fact_id": "SLLR-1993-V1-001_F31",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_RELEASE",
+      "description": "The release was ordered because of the violation.",
+      "evidence_text": "the seizure of the forfeited goods is vitiated by reason of discrimination"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F23",
+      "target_fact_id": "SLLR-1993-V1-001_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VALUE_TO_DUTY_CONDITION",
+      "description": "Duty must be paid on the value that the Court accepted.",
+      "evidence_text": "In view of my finding upholding the said value"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-001_F30",
+      "target_fact_id": "SLLR-1993-V1-001_F32",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "Compensation was granted because of the violation.",
+      "evidence_text": "after which the petitioner was not permitted to clear the machine"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Moosajees v. Attorney-General S.C. Appeal No. 62/87",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "This principle of automatic forfeiture is not affected by the decision of this Court in Moosajees case"
+    },
+    {
+      "cited_case_id": "SLLR-1986-V1-030",
+      "cited_case_title": "C.W. Mackie & Co. v. Commissioner-General of Inland Revenue (1986) 1 Sri L.R. 300, 301, 308",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "decisions in C. W. Mackie & Co. v. Commissioner General Inland"
+    },
+    {
+      "cited_case_id": "SLLR-1991-V2-029",
+      "cited_case_title": "Abeywardena v. The I.G.P. S. C. Appeal 92/91",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "and Abeywardena v. The I.G.P."
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-020",
+      "cited_case_title": "Neville Fernando v. Liyanage F.R.D. Vol. 2 p. 300",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "by reason of the decision in Neville Fernando v. Liyanage"
+    },
+    {
+      "cited_case_id": "US-118-356",
+      "cited_case_title": "Yick Wo v. Hopkins 118 US 356",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Yick Wo v. Hopkins 118 US 356 (5)"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-016",
+      "cited_case_title": "Gooneratne v. Commissioner of Elections (1987) 2 Sri LR 165",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Gooneratne v. Commissioner of Elections"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V2-012",
+      "cited_case_title": "Jayanetti v. The Land Reform Commission (1984) 2 Sri LR 172",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Jayanetti v. The Land Reform Commission (7)"
+    },
+    {
+      "cited_case_id": "SLLR-1986-V2-004",
+      "cited_case_title": "Roberts v. Ratnayake (1986) 2 Sri LR 36, 79",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Roberts v. Ratnayake (8)"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V1-P0285",
+      "cited_case_title": "Elmore Perera v. Jayawickrema (1985) 1 Sri LR 285",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Elmore Perera v. Jayawickrema (9)"
+    },
+    {
+      "cited_case_id": "NLR-51-520",
+      "cited_case_title": "Palasamy Nadar v. Lanktree 51 N.L.R. 520, 522, 523, 526",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "In Palasamy Nadar v. Lanktree (10) (a case in which the goods became forfeited"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "The Anandale (1877) 38 LT 139",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the decisions of the English Courts in the Anandale"
+    },
+    {
+      "cited_case_id": "KB-1936-1-224",
+      "cited_case_title": "De Keyser v. Harris (1936) 1 K.B. 224",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "in the Anandale (11) and De Keyser v. Harris"
+    },
+    {
+      "cited_case_id": "NLR-72-25",
+      "cited_case_title": "Jayawardena v. Silva 72 NLR 25, 29, 30, 38, 39",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "adopted the above view with approval"
+    },
+    {
+      "cited_case_id": "NLR-48-510",
+      "cited_case_title": "Arumugaperumal v. The Attorney-General 48 N.L.R. 510, 514, 515",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "is necessary to complete the ownership of the State to the goods-Arumugaperumal v. The Attorney"
+    }
+  ]
+}

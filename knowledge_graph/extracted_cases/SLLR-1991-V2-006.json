@@ -1,0 +1,1645 @@
+{
+  "case_id": "SLLR-1991-V2-006",
+  "case_title": "BERNARD SOYSA AND TWO OTHERS V THE ATTORNEY GENERAL AND TWO OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1991-10-16",
+    "case_number": "S.C. APPLICATION NO. 2/91,"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1991-V2-006_E1",
+      "name": "Bernard Soysa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the petitioners in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E2",
+      "name": "First petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The General Secretary of the Lanka Samasamaja Party."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E3",
+      "name": "Second petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The General Secretary of the Communist Party of Sri Lanka, who claimed a fractured finger."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E4",
+      "name": "Third petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The General Secretary of the Bahujana Nidahas Peramuna."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E5",
+      "name": "Petitioners' supporters",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "About 300 members of the three parties who went to Kandy."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E6",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E7",
+      "name": "Chief Inspector of Police, Kandy",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who led the officers that dispersed the gathering."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E8",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E9",
+      "name": "Superintendent of Police, Kandy",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who sent the second respondent for duty near the Dalada Maligawa."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E10",
+      "name": "Inspector of Police Senaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who arrested a participant and reported the behaviour of the crowd."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E11",
+      "name": "Mr. Neranjan Wijeyaratne, Diyawadana Nilame",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person in control of the Dalada Maligawa premises."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E12",
+      "name": "Rev. Palipane Siri Nivasa Thero",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officiating monk at the Dalada Maligawa, who made a statement to the Police."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E13",
+      "name": "Minister of State for Defence",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The writer of letter P1 on the distribution of leaflets."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E14",
+      "name": "Police",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The officers who dispersed the gathering."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E15",
+      "name": "Sri Dalada Maligawa",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The sacred place in Kandy that owns the Maha Maluwa."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E16",
+      "name": "Maha Maluwa",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The open area opposite the Dalada Maligawa where the satyagraha was held."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E17",
+      "name": "Letter dated 26.09.90 (P1)",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The Minister's letter that the petitioners relied on."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E18",
+      "name": "Medical Reports 3R3 and 3R4",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The reports on the petitioners' injuries."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E19",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E20",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge whose judgment the other judges agreed with."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E21",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed and gave separate reasons."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E22",
+      "name": "Goonewardena, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E23",
+      "name": "Faiz Musthapha, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E24",
+      "name": "Article 14(1)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of speech and expression."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E25",
+      "name": "Article 14(1)(b) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of peaceful assembly."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E26",
+      "name": "Section 95 of the Code of Criminal Procedure Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The police power to disperse an assembly likely to disturb the peace."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E27",
+      "name": "Section 97 of the Code of Criminal Procedure Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The protection for officers who use this power in good faith."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E28",
+      "name": "Section 56 of the Police Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The duty of the Police to preserve the public peace."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-006_E29",
+      "name": "Madduma Bandara Park",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The Kandy Municipal Council park said to be joined to the Maha Maluwa."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1991-V2-006_F1",
+      "fact_type": "ACTION",
+      "description": "In October 1990 the three parties decided to protest against living costs, falling wages and human rights violations, and planned events in Kandy after one in Colombo.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "They decided to follow it up with a Sathyagraha and a picket in Kandy and similar events in other principal towns"
+      },
+      "predicate": {
+        "raw_predicate": "PROTESTS_PLANNED",
+        "description": "Protests planned"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E2",
+          "raw_role": "Organiser",
+          "role_description": "Organiser"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E3",
+          "raw_role": "Organiser",
+          "role_description": "Organiser"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E4",
+          "raw_role": "Organiser",
+          "role_description": "Organiser"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F2",
+      "fact_type": "EVENT",
+      "description": "On 15 December 1990 the petitioners and about 300 supporters visited the Dalada Maligawa and paid their respects.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "All of them first visited the Dalada Maligawa and paid their respects there"
+      },
+      "predicate": {
+        "raw_predicate": "VISITED_MALIGAWA",
+        "description": "Visited maligawa"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E2",
+          "raw_role": "Visitor",
+          "role_description": "Visitor"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E3",
+          "raw_role": "Visitor",
+          "role_description": "Visitor"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E4",
+          "raw_role": "Visitor",
+          "role_description": "Visitor"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E5",
+          "raw_role": "Visitors",
+          "role_description": "Visitors"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F3",
+      "fact_type": "EVENT",
+      "description": "On the way, Inspector Senaratne arrested a participant for having a poster, and the petitioners protested, relying on the Minister's letter.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "Inspector of Police Senaratne took into custody one of the participants on the ground that he had with him a poster"
+      },
+      "predicate": {
+        "raw_predicate": "PARTICIPANT_ARRESTED",
+        "description": "Participant arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E10",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E5",
+          "raw_role": "Group of the person arrested",
+          "role_description": "Group of the person arrested"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E17",
+          "raw_role": "Letter relied on",
+          "role_description": "Letter relied on"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E13",
+          "raw_role": "Writer of the letter",
+          "role_description": "Writer of the letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F4",
+      "fact_type": "EVENT",
+      "description": "After worship the petitioners and supporters went to the Maha Maluwa and sat down for the satyagraha.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "After worshipping at the Maligawa they returned to the Maha Maluwa (which they describe as a public place) to perform Sathyagraha"
+      },
+      "predicate": {
+        "raw_predicate": "SATYAGRAHA_STARTED",
+        "description": "Satyagraha started"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E2",
+          "raw_role": "Participant",
+          "role_description": "Participant"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E3",
+          "raw_role": "Participant",
+          "role_description": "Participant"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E4",
+          "raw_role": "Participant",
+          "role_description": "Participant"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E5",
+          "raw_role": "Participants",
+          "role_description": "Participants"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E16",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F5",
+      "fact_type": "STATE",
+      "description": "The petitioners did not get permission from the Diyawadana Nilame or inform that person.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the Petitioners had not obtained the permission of the Diyawadana Nilame (and had not even extended the courtesy of informing him)"
+      },
+      "predicate": {
+        "raw_predicate": "NO_PERMISSION_OBTAINED",
+        "description": "No permission obtained"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E2",
+          "raw_role": "Organiser",
+          "role_description": "Organiser"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E3",
+          "raw_role": "Organiser",
+          "role_description": "Organiser"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E4",
+          "raw_role": "Organiser",
+          "role_description": "Organiser"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E11",
+          "raw_role": "Person who could give permission",
+          "role_description": "Person who could give permission"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E16",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F6",
+      "fact_type": "ACTION",
+      "description": "The Police, led by the second respondent, dispersed the gathering.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "The respondents admit the dispersal of the Sathyagrahis"
+      },
+      "predicate": {
+        "raw_predicate": "GATHERING_DISPERSED",
+        "description": "Gathering dispersed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E14",
+          "raw_role": "Police",
+          "role_description": "Police"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E7",
+          "raw_role": "Officer in charge",
+          "role_description": "Officer in charge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E5",
+          "raw_role": "Persons dispersed",
+          "role_description": "Persons dispersed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioners applied to the Supreme Court, claiming violations of Articles 14(1)(a) and 14(1)(b).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "thereby infringed their freedom of expression and peaceful assembly guaranteed by Articles 14(1) (a) and 14(l)(b)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E1",
+          "raw_role": "First-named petitioner",
+          "role_description": "First-named petitioner"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E2",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E3",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E4",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E6",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E7",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E8",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E24",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E25",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F8",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners said that the Police suddenly attacked them, had planned this in advance, and destroyed films.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "suddenly pounced on the participants and assaulted them"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_ATTACKED_GATHERING",
+        "description": "Police attacked gathering"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E2",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E3",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E4",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E7",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E14",
+          "raw_role": "Police accused",
+          "role_description": "Police accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F9",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners claimed that the assault caused injuries, including a fracture of the second petitioner's hand.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "they also allege that as a result of the assault injuries were caused to them including a fracture"
+      },
+      "predicate": {
+        "raw_predicate": "FRACTURE_CLAIMED",
+        "description": "Fracture claimed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E3",
+          "raw_role": "Person said to be injured",
+          "role_description": "Person said to be injured"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E14",
+          "raw_role": "Police accused",
+          "role_description": "Police accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F10",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners said that the satyagraha was peaceful and that nobody shouted slogans or was unruly.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "they did not conduct themselves in an unruly manner or shout slogans"
+      },
+      "predicate": {
+        "raw_predicate": "GATHERING_WAS_PEACEFUL",
+        "description": "Gathering was peaceful"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E2",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E4",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F11",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the public uses the Maha Maluwa as an open green, so no permission was needed.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the petitioners were entitled to meet there without the permission of the Maligawa authorities"
+      },
+      "predicate": {
+        "raw_predicate": "PUBLIC_PLACE_NEEDS_NO_PERMISSION",
+        "description": "Public place needs no permission"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E23",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E16",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E29",
+          "raw_role": "Park said to be joined to it",
+          "role_description": "Park said to be joined to it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F12",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent said that the crowd shouted slogans against the government, disturbed the peace and ignored advice to disperse.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "conducting an unauthorised demonstration and shouting anti-government slogans and thereby disturbing the peace"
+      },
+      "predicate": {
+        "raw_predicate": "CROWD_WAS_UNRULY",
+        "description": "Crowd was unruly"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E7",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E5",
+          "raw_role": "Crowd",
+          "role_description": "Crowd"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F13",
+      "fact_type": "CONTENTION",
+      "description": "The third respondent said that the Diyawadana Nilame asked the Police to stop the crowd's unruly behaviour.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "had himself requested the Police Post at the Maligawa premises to take necessary action"
+      },
+      "predicate": {
+        "raw_predicate": "DIYAWADANA_NILAME_ASKED_FOR_POLICE",
+        "description": "Diyawadana nilame asked for police"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E8",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E11",
+          "raw_role": "Person who asked for help",
+          "role_description": "Person who asked for help"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E12",
+          "raw_role": "Person who also made a statement",
+          "role_description": "Person who also made a statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E14",
+          "raw_role": "Police",
+          "role_description": "Police"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E9",
+          "raw_role": "Officer who took their statements",
+          "role_description": "Officer who took their statements"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F14",
+      "fact_type": "CONTENTION",
+      "description": "The respondents said that the Maha Maluwa is private property of the Dalada Maligawa and not a public place.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the Maha Maluwa is private property owned, by the Dalada Maligawa"
+      },
+      "predicate": {
+        "raw_predicate": "MALIGAWA_OWNS_PLACE",
+        "description": "Maligawa owns place"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E7",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E8",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E16",
+          "raw_role": "Property",
+          "role_description": "Property"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E15",
+          "raw_role": "Owner",
+          "role_description": "Owner"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E11",
+          "raw_role": "Person in control",
+          "role_description": "Person in control"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F15",
+      "fact_type": "STATE",
+      "description": "The medical reports show abrasions and contusions, and no fracture.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "These are non-grievous. There was no fracture"
+      },
+      "predicate": {
+        "raw_predicate": "MEDICAL_REPORTS_SHOW_MINOR_INJURIES",
+        "description": "Medical reports show minor injuries"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E18",
+          "raw_role": "Reports",
+          "role_description": "Reports"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E2",
+          "raw_role": "Injured person",
+          "role_description": "Injured person"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E3",
+          "raw_role": "Injured person",
+          "role_description": "Injured person"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F16",
+      "fact_type": "STATE",
+      "description": "The Court found that the Police had information about the events and acted to keep the peace, and did not conspire against the petitioners.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the police did not engage in a conspiracy to deny the petitioners their right of peaceful assembly and expression"
+      },
+      "predicate": {
+        "raw_predicate": "NO_POLICE_CONSPIRACY",
+        "description": "No police conspiracy"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E20",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E14",
+          "raw_role": "Police cleared",
+          "role_description": "Police cleared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F17",
+      "fact_type": "STATE",
+      "description": "The Court accepted that the Diyawadana Nilame asked for police help and that the petitioners' group had caused some unrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the Diyawadana Nilame himself had sought police assistance to maintain the public peace"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_HELP_WAS_ASKED_FOR",
+        "description": "Police help was asked for"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E20",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E11",
+          "raw_role": "Person who asked for help",
+          "role_description": "Person who asked for help"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E5",
+          "raw_role": "Group that caused unrest",
+          "role_description": "Group that caused unrest"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F18",
+      "fact_type": "STATE",
+      "description": "The Court did not accept that the petitioners were entirely calm and peaceful.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "I do not accept the claim that the petitioners were entirely calm and peaceful"
+      },
+      "predicate": {
+        "raw_predicate": "GATHERING_NOT_FULLY_PEACEFUL",
+        "description": "Gathering not fully peaceful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E20",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E2",
+          "raw_role": "Participant",
+          "role_description": "Participant"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E3",
+          "raw_role": "Participant",
+          "role_description": "Participant"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E4",
+          "raw_role": "Participant",
+          "role_description": "Participant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F19",
+      "fact_type": "STATE",
+      "description": "The Court found that the crowd resisted the order to disperse, which required the Police to use force.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the crowd viewed with displeasure the order by the police to disperse and resisted it which in turn required the police to use force"
+      },
+      "predicate": {
+        "raw_predicate": "CROWD_RESISTED_ORDER",
+        "description": "Crowd resisted order"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E20",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E5",
+          "raw_role": "Crowd",
+          "role_description": "Crowd"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E14",
+          "raw_role": "Police",
+          "role_description": "Police"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F20",
+      "fact_type": "STATE",
+      "description": "The Court held that the Minister's letter does not allow posters in the Maligawa premises.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "that letter does not constitute any such authority"
+      },
+      "predicate": {
+        "raw_predicate": "LETTER_GIVES_NO_AUTHORITY",
+        "description": "Letter gives no authority"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E20",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E17",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F21",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioners had no right to be at the Maha Maluwa for a political purpose without the Maligawa's permission.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "they had no right to be there without the permission of the Maligawa authorities"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RIGHT_WITHOUT_PERMISSION",
+        "description": "No right without permission"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E20",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E16",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E15",
+          "raw_role": "Owner",
+          "role_description": "Owner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F22",
+      "fact_type": "DECISION",
+      "description": "The Court held that permission cannot be presumed for a political event there, and that express permission was needed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "The Sathyagraha was a political event for which no implied permission can be presumed in relation to the Dalada Maligawa"
+      },
+      "predicate": {
+        "raw_predicate": "NO_IMPLIED_PERMISSION",
+        "description": "No implied permission"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E20",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F23",
+      "fact_type": "DECISION",
+      "description": "The Court held that these rights are limited by law for public order, including the Code of Criminal Procedure Act and the Police Ordinance.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "the rights invoked by them shall be subject to such restrictions as may be prescribed by law in the interests of public order"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_SUBJECT_TO_PUBLIC_ORDER",
+        "description": "Rights subject to public order"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E20",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E24",
+          "raw_role": "Right limited",
+          "role_description": "Right limited"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E25",
+          "raw_role": "Right limited",
+          "role_description": "Right limited"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E26",
+          "raw_role": "Limiting law",
+          "role_description": "Limiting law"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E28",
+          "raw_role": "Limiting law",
+          "role_description": "Limiting law"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E27",
+          "raw_role": "Protection for officers",
+          "role_description": "Protection for officers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F24",
+      "fact_type": "DECISION",
+      "description": "The Court held that all the steps taken by the Police were justified.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "all the steps taken by the police are justified"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_ACTION_JUSTIFIED",
+        "description": "Police action justified"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E20",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E14",
+          "raw_role": "Police cleared",
+          "role_description": "Police cleared"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E26",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E28",
+          "raw_role": "Duty performed",
+          "role_description": "Duty performed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F25",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Police did not violate the petitioners' fundamental rights by dispersing them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "not infringed their fundamental rights in dispersing them"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_NOT_VIOLATED",
+        "description": "Rights not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E20",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E24",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E25",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E14",
+          "raw_role": "Police cleared",
+          "role_description": "Police cleared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F26",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application with costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "In the result, I dismiss this application with costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E20",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E21",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E22",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E2",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E3",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E4",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E7",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E8",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F27",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that permission for one purpose does not mean permission for other purposes, and earlier use gives no public right to hold a satyagraha there.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the grant of permission for one purpose cannot lead to any inference of permission for other dissimilar purposes"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_ACCESS_FOR_ONE_PURPOSE_ONLY",
+        "description": "Separate access for one purpose only"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E16",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F28",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that freedom of speech has limits and that what is allowed depends on the place, with more care needed near religious places.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "freedom of speech (and its associated rights) is not absolute; it has inherent limitations"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_SPEECH_DEPENDS_ON_PLACE",
+        "description": "Separate speech depends on place"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E24",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E25",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F29",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Fernando, J. found that the Police dispersed an unruly gathering near a religious place in good faith.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "anything more sinister than the bonafide dispersal of an unruly gathering near a religious place"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_GOOD_FAITH_DISPERSAL",
+        "description": "Separate good faith dispersal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E14",
+          "raw_role": "Police cleared",
+          "role_description": "Police cleared"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E15",
+          "raw_role": "Religious place",
+          "role_description": "Religious place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-006_F30",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that the petitioners had no right to hold the satyagraha there without permission and that their rights were not violated.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the Petitioners did not have the right to conduct a “satyagraha” at the Maha Maluwa without the prior permission of the Diyawadana Nilame"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NO_RIGHT_AND_NO_VIOLATION",
+        "description": "Separate no right and no violation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-006_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E16",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E11",
+          "raw_role": "Person who could give permission",
+          "role_description": "Person who could give permission"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E24",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-006_E25",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F1",
+      "target_fact_id": "SLLR-1991-V2-006_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PLAN_THEN_VISIT",
+      "description": "The visit was on the planned day.",
+      "evidence_text": "On 15.12.1990 at about 9.00 a.m. the petitioners met about 300 of their supporters in Kandy"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F2",
+      "target_fact_id": "SLLR-1991-V2-006_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "WORSHIP_THEN_SATYAGRAHA",
+      "description": "The satyagraha began after the worship.",
+      "evidence_text": "After worshipping at the Maligawa they returned to the Maha Maluwa"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F3",
+      "target_fact_id": "SLLR-1991-V2-006_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_SATYAGRAHA",
+      "description": "The arrest was made while they were walking to the Maligawa.",
+      "evidence_text": "While they were walking to the Maligawa"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F4",
+      "target_fact_id": "SLLR-1991-V2-006_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SATYAGRAHA_THEN_DISPERSAL",
+      "description": "The Police dispersed the gathering after it began.",
+      "evidence_text": "They were seated on the ground when they observed a large number of police officers standing by"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F6",
+      "target_fact_id": "SLLR-1991-V2-006_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DISPERSAL_TO_APPLICATION",
+      "description": "The application is about the dispersal.",
+      "evidence_text": "They complain that the police have unlawfully disrupted a Sathyagraha"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F15",
+      "target_fact_id": "SLLR-1991-V2-006_F9",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "REPORTS_AGAINST_FRACTURE",
+      "description": "The medical reports show no fracture.",
+      "evidence_text": "However, no X-ray was produced before us"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F8",
+      "target_fact_id": "SLLR-1991-V2-006_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PLANNED_ATTACK_REJECTED",
+      "description": "The Court found no conspiracy.",
+      "evidence_text": "hence took steps to maintain the public peace"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F13",
+      "target_fact_id": "SLLR-1991-V2-006_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REQUEST_ACCEPTED",
+      "description": "The Court accepted this version.",
+      "evidence_text": "I accept the 2nd respondent's version"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F10",
+      "target_fact_id": "SLLR-1991-V2-006_F18",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PEACEFUL_CLAIM_REJECTED",
+      "description": "The Court did not accept this claim.",
+      "evidence_text": "shows that the crowd was very active"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F12",
+      "target_fact_id": "SLLR-1991-V2-006_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNRULY_CLAIM_SUPPORTED",
+      "description": "The Court found some unrest.",
+      "evidence_text": "some degree of unrest had arisen by reason of the conduct of the petitioners and their supporters"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F11",
+      "target_fact_id": "SLLR-1991-V2-006_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PUBLIC_PLACE_ARGUMENT_REJECTED",
+      "description": "The Court held that the area belongs to the Dalada Maligawa.",
+      "evidence_text": "the petitioners were seated in the Maha Maluwa area which is the property of the Dalada Maligawa"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F14",
+      "target_fact_id": "SLLR-1991-V2-006_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OWNERSHIP_ACCEPTED",
+      "description": "The Court accepted that the Maligawa owns the area.",
+      "evidence_text": "the Maha Maluwa area which is the property of the Dalada Maligawa"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F5",
+      "target_fact_id": "SLLR-1991-V2-006_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_PERMISSION_TO_NO_RIGHT",
+      "description": "The petitioners had no permission.",
+      "evidence_text": "the fact that the petitioners had no permission to use the Maha Maluwa"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F22",
+      "target_fact_id": "SLLR-1991-V2-006_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_IMPLIED_PERMISSION_TO_NO_RIGHT",
+      "description": "There was no implied permission either.",
+      "evidence_text": "I am of the view that they had no such permission"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F17",
+      "target_fact_id": "SLLR-1991-V2-006_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REQUEST_TO_JUSTIFIED_ACTION",
+      "description": "The Police were asked to keep the peace.",
+      "evidence_text": "In the light of the evidence before this Court and the applicable law"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F19",
+      "target_fact_id": "SLLR-1991-V2-006_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RESISTANCE_TO_JUSTIFIED_ACTION",
+      "description": "The law allows reasonable force when a crowd does not disperse.",
+      "evidence_text": "by the use of such force as may reasonably be necessary to disperse such assembly"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F23",
+      "target_fact_id": "SLLR-1991-V2-006_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAW_TO_JUSTIFIED_ACTION",
+      "description": "The laws give the Police this duty and power.",
+      "evidence_text": "the Code of Criminal Procedure Act confers necessary powers on the police in that regard"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F21",
+      "target_fact_id": "SLLR-1991-V2-006_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_RIGHT_TO_NO_VIOLATION",
+      "description": "The petitioners had no right to hold the event there.",
+      "evidence_text": "They have no such right; and as I have found, the meeting itself was not peaceful"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F18",
+      "target_fact_id": "SLLR-1991-V2-006_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOT_PEACEFUL_TO_NO_VIOLATION",
+      "description": "The meeting was not peaceful.",
+      "evidence_text": "They have no such right; and as I have found, the meeting itself was not peaceful"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F24",
+      "target_fact_id": "SLLR-1991-V2-006_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JUSTIFIED_ACTION_TO_NO_VIOLATION",
+      "description": "The justified action did not violate rights.",
+      "evidence_text": "I am of the view that all the steps taken by the police are justified"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F25",
+      "target_fact_id": "SLLR-1991-V2-006_F26",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_VIOLATION_TO_DISMISSAL",
+      "description": "The application was dismissed because no right was violated.",
+      "evidence_text": "In the result, I dismiss this application"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F27",
+      "target_fact_id": "SLLR-1991-V2-006_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_ACCESS_RULE_APPLIED",
+      "description": "Access for worship or leisure gives no right to a satyagraha.",
+      "evidence_text": "cannot create a prescriptive public right to use the Maha Maluwa for satyagrahas without permission"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F28",
+      "target_fact_id": "SLLR-1991-V2-006_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_PLACE_RULE_APPLIED",
+      "description": "The conduct did not suit the place.",
+      "evidence_text": "what occurred was not a legitimate, proper or acceptable exercise of the freedom of speech, expression or assembly"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F29",
+      "target_fact_id": "SLLR-1991-V2-006_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_GOOD_FAITH_TO_NO_VIOLATION",
+      "description": "The Police acted in good faith.",
+      "evidence_text": "For these reasons, I am of the opinion that the Petitioners did not have the right"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-006_F30",
+      "target_fact_id": "SLLR-1991-V2-006_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_FINDING_TO_DISMISSAL",
+      "description": "Fernando, J. also held that the application must fail.",
+      "evidence_text": "Their application must therefore be dismissed with costs"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "US-274-357",
+      "cited_case_title": "Whitney v. California (1927) 274 US 357, 375",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "thus vital for a free society (cf Whitney v California)"
+    },
+    {
+      "cited_case_id": "US-249-47",
+      "cited_case_title": "Schenck v. US. (1949) 249 US 47, 52",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "falsely shouting “fire” in a theatre and causing panic"
+    },
+    {
+      "cited_case_id": "US-460-37",
+      "cited_case_title": "Perry Education Association v. Perry Local Educators' Association (1983) 460 US 37, 45 - 46",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "three categories of public places were identified"
+    },
+    {
+      "cited_case_id": "US-307-496",
+      "cited_case_title": "Haque v. C.I.O. (1939) 307 US 496, 515",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "communicating thoughts between citizens, and discussing public questions” (Haque v"
+    },
+    {
+      "cited_case_id": "SCC-1969-1-502",
+      "cited_case_title": "Railway Board v. Niranjan Singh (1969) 1 SCC 502",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "There is no right to hold meetings on the lands belonging to others Railway Board v. Niranjan Singh"
+    }
+  ]
+}

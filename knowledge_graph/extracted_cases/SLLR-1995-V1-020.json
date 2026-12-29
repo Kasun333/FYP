@@ -1,0 +1,896 @@
+{
+  "case_id": "SLLR-1995-V1-020",
+  "case_title": "SENERATH v. CHANDRARATNE COMMISSIONER OF EXCISE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1995-08-24",
+    "case_number": null
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1995-V1-020_E1",
+      "name": "Senerath",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a liquor seller whose licences for 1995 were not renewed."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E2",
+      "name": "Chandraratne, Commissioner of Excise",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, who issues liquor licences."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E3",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An official who was said to have refused the renewal."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E4",
+      "name": "Additional Secretary to the President",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The ninth respondent, who was said to send lists of recommended applicants."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E5",
+      "name": "Chandrika Bandaranaike Kumaratunga",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The President of the Republic, who was said not to have recommended the renewal."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E6",
+      "name": "Shibly Aziz, P.C., Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who objected to the application."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E7",
+      "name": "D. Weerasuriya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E8",
+      "name": "Peoples' Alliance",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The ruling party whose members were said to choose who gets a licence."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that made the order."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E10",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Justice, who read the order of the Court."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E11",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge of the bench."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E12",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge of the bench."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E13",
+      "name": "Order of 21 July 1995",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The order that gave the petitioner leave to proceed."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E14",
+      "name": "Article 35 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The immunity of the President from court proceedings."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E15",
+      "name": "Article 126(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that leave to proceed is needed in fundamental rights cases."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E16",
+      "name": "Article 12(1) and (2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality and the rule against discrimination."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-020_E17",
+      "name": "Article 4(d) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The duty of all organs of government to respect fundamental rights."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1995-V1-020_F1",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that officials violated Articles 12(1), 12(2) and 14(1)(g) by not renewing the petitioner's liquor licences for 1995.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "by reason of their failure to renew the petitioner’s licences for 1995 to sell liquor"
+      },
+      "predicate": {
+        "raw_predicate": "PETITION_OVER_LICENCES",
+        "description": "Petition over licences"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the President was displeased because the petitioner had stopped working for the party, and that officials refused the renewal because of the President.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "she did not recommend the renewal sought by him; and that on her instigation, the 1st and 4th respondents refused to renew his licences"
+      },
+      "predicate": {
+        "raw_predicate": "RENEWAL_REFUSED_BECAUSE_OF_PRESIDENT",
+        "description": "Renewal refused because of president"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E5",
+          "raw_role": "Person said to be displeased",
+          "role_description": "Person said to be displeased"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E2",
+          "raw_role": "Official accused",
+          "role_description": "Official accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E3",
+          "raw_role": "Official accused",
+          "role_description": "Official accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F3",
+      "fact_type": "STATE",
+      "description": "In about 184 similar cases the petitioners said that licences were given only to persons recommended by the Peoples' Alliance member or organiser of the area.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "licences have been issued only to persons recommended by the People’s Alliance Member of Parliament of the area"
+      },
+      "predicate": {
+        "raw_predicate": "LICENCES_ONLY_FOR_PARTY_CHOICES",
+        "description": "Licences only for party choices"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E8",
+          "raw_role": "Party said to choose",
+          "role_description": "Party said to choose"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E2",
+          "raw_role": "Official who issues licences",
+          "role_description": "Official who issues licences"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E4",
+          "raw_role": "Official said to send the lists",
+          "role_description": "Official said to send the lists"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F4",
+      "fact_type": "DECISION",
+      "description": "On 21 July 1995 the Court gave leave to proceed under Articles 12(1) and 12(2) and a short interim order for the licences.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "On 21.07.95 we granted the petitioner leave to proceed in respect of the alleged infringements of Articles 12(1) and 12(2)"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_GRANTED",
+        "description": "Leave granted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E13",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F5",
+      "fact_type": "CONTENTION",
+      "description": "The Attorney-General argued that leave should be set aside, because the claim against the President breaks Article 35 indirectly and would force the President to answer.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "which would be tantamount to doing in an indirect or circuitous manner that which it has prohibited or enjoined"
+      },
+      "predicate": {
+        "raw_predicate": "PRESIDENT_IS_IMMUNE",
+        "description": "President is immune"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E6",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E5",
+          "raw_role": "Person protected",
+          "role_description": "Person protected"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E14",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E13",
+          "raw_role": "Order challenged",
+          "role_description": "Order challenged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F6",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that Article 35 only stops proceedings against the President, and that relief is asked only against officials.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "in any event the petitioner has sought relief against officials"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_OFFICIALS_SUED",
+        "description": "Only officials sued"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E7",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E14",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F7",
+      "fact_type": "DECISION",
+      "description": "An order on leave is final in that case; the Court can only correct slips, clear errors or orders made per incuriam.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "such decision is final, as far as the case is concerned"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_ORDER_IS_FINAL",
+        "description": "Leave order is final"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E15",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E13",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F8",
+      "fact_type": "DECISION",
+      "description": "An order on leave is of its own kind and is not an ex parte judgment that can be opened again, as respondents have no right to be heard before leave.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "It is an order sui generis, not having the character of an exparte judgment"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_AN_EX_PARTE_ORDER",
+        "description": "Not an ex parte order"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E13",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E15",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F9",
+      "fact_type": "STATE",
+      "description": "The Court held that the order was not made per incuriam, as the objection only raises a question of interpretation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the question which has been raised is merely one of interpretation; hence there is no order per incuriam"
+      },
+      "predicate": {
+        "raw_predicate": "ORDER_NOT_PER_INCURIAM",
+        "description": "Order not per incuriam"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E13",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F10",
+      "fact_type": "STATE",
+      "description": "The Court found no exceptional circumstances for reversing the order.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "there are no exceptional circumstances for reversing the order"
+      },
+      "predicate": {
+        "raw_predicate": "NO_EXCEPTIONAL_CIRCUMSTANCES",
+        "description": "No exceptional circumstances"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E13",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F11",
+      "fact_type": "DECISION",
+      "description": "Article 35 gives a personal immunity while in office: it stops proceedings against the President in which relief or liability is claimed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "provides for the personal immunity of the President during his tenure of office"
+      },
+      "predicate": {
+        "raw_predicate": "IMMUNITY_IS_PERSONAL",
+        "description": "Immunity is personal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E14",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F12",
+      "fact_type": "STATE",
+      "description": "The Court held that this case is only against officials and not against the President.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Relief has been sought against the officials only"
+      },
+      "predicate": {
+        "raw_predicate": "NO_CASE_AGAINST_PRESIDENT",
+        "description": "No case against president"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E2",
+          "raw_role": "Official sued",
+          "role_description": "Official sued"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E3",
+          "raw_role": "Official sued",
+          "role_description": "Official sued"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E5",
+          "raw_role": "Person not sued",
+          "role_description": "Person not sued"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the President has no duty to file an affidavit; the petitioner has the heavy burden of proving the claim.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "We are of the view that there is no such legal obligation. The burden is clearly on the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "PRESIDENT_NEED_NOT_ANSWER",
+        "description": "President need not answer"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E5",
+          "raw_role": "Person with no duty to answer",
+          "role_description": "Person with no duty to answer"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E1",
+          "raw_role": "Party with the burden",
+          "role_description": "Party with the burden"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F14",
+      "fact_type": "DECISION",
+      "description": "The Court held that Article 35 needs no wider meaning, above all because Article 4(d) tells all organs of government to respect fundamental rights.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "There is no need to give a wider meaning to that Article"
+      },
+      "predicate": {
+        "raw_predicate": "NO_WIDER_MEANING_NEEDED",
+        "description": "No wider meaning needed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E14",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E17",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-020_F15",
+      "fact_type": "DECISION",
+      "description": "The Court rejected the objection and fixed the petition for a full hearing.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "The objection raised by the State is accordingly rejected. The petition is set down for hearing on the merits"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTION_REJECTED",
+        "description": "Objection rejected"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-020_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E6",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-020_E1",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F1",
+      "target_fact_id": "SLLR-1995-V1-020_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PETITION_THEN_LEAVE",
+      "description": "Leave was given on the petition.",
+      "evidence_text": "the Counsel for the petitioner did not press for relief in respect of Article 14(1) (g)"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F4",
+      "target_fact_id": "SLLR-1995-V1-020_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LEAVE_THEN_OBJECTION",
+      "description": "The objection was raised a week after leave.",
+      "evidence_text": "On 28.07.95 the Attorney-General himself appeared and objected"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F2",
+      "target_fact_id": "SLLR-1995-V1-020_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CLAIM_TO_OBJECTION",
+      "description": "The objection is about these claims in the petition.",
+      "evidence_text": "in view of certain averments in the petition"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F5",
+      "target_fact_id": "SLLR-1995-V1-020_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "WIDE_IMMUNITY_REJECTED",
+      "description": "The Court read the immunity in a narrower way.",
+      "evidence_text": "The reference is to proceedings in which some relief is claimed or liability is alleged"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F5",
+      "target_fact_id": "SLLR-1995-V1-020_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DUTY_TO_ANSWER_REJECTED",
+      "description": "The Court held that the President need not answer.",
+      "evidence_text": "There is, therefore, no warrant for the opinion expressed by the Attorney-General"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F6",
+      "target_fact_id": "SLLR-1995-V1-020_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ONLY_OFFICIALS_ACCEPTED",
+      "description": "The Court accepted this argument.",
+      "evidence_text": "The respondents to this application are officials"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F7",
+      "target_fact_id": "SLLR-1995-V1-020_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FINALITY_RULE_APPLIED",
+      "description": "The order could be changed only on narrow grounds.",
+      "evidence_text": "In the light of the above principles and the language of Article 35"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F8",
+      "target_fact_id": "SLLR-1995-V1-020_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OWN_KIND_OF_ORDER_TO_REJECTION",
+      "description": "The order cannot be opened again on this ground.",
+      "evidence_text": "which may be reopened in the exercise of the inherent power of the Court"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F9",
+      "target_fact_id": "SLLR-1995-V1-020_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_ERROR_TO_REJECTION",
+      "description": "There was no error to correct.",
+      "evidence_text": "On this basis, the objection raised by the Attorney-General fails"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F10",
+      "target_fact_id": "SLLR-1995-V1-020_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_SPECIAL_REASON_TO_REJECTION",
+      "description": "There was no other reason to reverse the order.",
+      "evidence_text": "That order was not made per incuriam"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F11",
+      "target_fact_id": "SLLR-1995-V1-020_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "IMMUNITY_RULE_APPLIED",
+      "description": "The immunity covers only cases against the President.",
+      "evidence_text": "It bars the institution of proceedings against him in any Court"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F12",
+      "target_fact_id": "SLLR-1995-V1-020_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_BREACH_TO_REJECTION",
+      "description": "Article 35 is not avoided by this case.",
+      "evidence_text": "no question of evasion of Article 35 arises"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F13",
+      "target_fact_id": "SLLR-1995-V1-020_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_BURDEN_TO_REJECTION",
+      "description": "The President is not harmed by the case.",
+      "evidence_text": "The respondents are at liberty to decide what material they will place before this Court"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-020_F14",
+      "target_fact_id": "SLLR-1995-V1-020_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PLAIN_MEANING_TO_REJECTION",
+      "description": "The plain meaning does not stop this case.",
+      "evidence_text": "is supported by the plain meaning of its language"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1994-V3-037",
+      "cited_case_title": "Hettiarachchi v. Seneviratne S.C. Application No. 127/94",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "has no application to the case before us"
+    },
+    {
+      "cited_case_id": "NLR-9-26",
+      "cited_case_title": "Gargial v. Somasundram Chetty 9 NLR 26, 29",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "to open up a judgment given in the"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V2-017",
+      "cited_case_title": "Kumaratunga v. Jayakody (1985) 2 Sri LR 124",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Prior to this amendment, an election petition could not be validly filed making the President a respondent"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Alasupillai v. Yapetipillai 39 CLW 107",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "A decision per incuriam is one given when a case or a statute has not been brought to the attention of the Court"
+    },
+    {
+      "cited_case_id": "ALLER-1947-2-193",
+      "cited_case_title": "Huddersfield Police Authority v. Watson (1947) 2 All ER 193",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "following the case of Huddersfield Police Authority"
+    },
+    {
+      "cited_case_id": "ALLER-1955-1-708",
+      "cited_case_title": "Morelle Ltd. v. Wakeling (1955) 1 All ER 708, 718",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "As a general rule the only cases in which decisions should be held to have been given per incuriam"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V1-046",
+      "cited_case_title": "Ganeshananthan v. Goonewardena (1984) 1 Sri LR 321",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "has inherent powers to correct its errors which are demonstrably and manifestly wrong"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Magdalen College Case (1616) 11 Rep. 661",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "to make such construction as will suppress the mischief and advance the remedy"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Cross v. Watts (1863) 32 LJMC 73",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "a shopkeeper who was licensed only to sell beer for consumption off the premises was held to be in breach"
+    },
+    {
+      "cited_case_id": "NLR-54-433",
+      "cited_case_title": "Kodakan Pillai v. Mudannayake 54 NLR 433, 438",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "there may be circumstances in which legislation so framed so as not to offend directly against a constitutional limitation"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V1-002",
+      "cited_case_title": "Bandaranaike v. Weeraratne (1981) 1 Sri LR 10",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "what a Court or a person is prohibited from doing directly, it may not do indirectly"
+    },
+    {
+      "cited_case_id": "NLR-75-67",
+      "cited_case_title": "Hirdaramani v. Ratnavale 75 NLR 67, 113",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "The burden of proving such an allegation is on the party who makes it"
+    },
+    {
+      "cited_case_id": "AIR-1953-SC-451",
+      "cited_case_title": "Ashutosh v. State of Delhi AIR 1953 SC 451",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "The raising of mere suspicion is not sufficient"
+    }
+  ]
+}

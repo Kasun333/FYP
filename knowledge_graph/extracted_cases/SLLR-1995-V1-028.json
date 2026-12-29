@@ -1,0 +1,1646 @@
+{
+  "case_id": "SLLR-1995-V1-028",
+  "case_title": "SENARATNE v. PUNYA DE SILVA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1995-11-03",
+    "case_number": "S. C. APPLICATION NO : 18/95."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1995-V1-028_E1",
+      "name": "Dr. Rajitha Senaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Member of Parliament, dental surgeon and President of the trade union."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E2",
+      "name": "Punya de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An officer of the Criminal Investigation Department who arrested the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E4",
+      "name": "Mahesh Perera, Assistant Superintendent of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who questioned the petitioner on 14 December 1994."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E5",
+      "name": "Lin Sin Hui and Jayantha de Silva",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The General Manager and the Assistant Manager of the Bakery, who were held as hostages."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E6",
+      "name": "Amaradasa Gunawardene",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Administrative Manager of Prima (Ceylon) Ltd., who agreed to the workers' demands."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E7",
+      "name": "S. Wijeratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A union member whose police statement named the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E8",
+      "name": "D. A. Punchihetti",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The union's Secretary, who was named in the same statement but not arrested."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E9",
+      "name": "Superintendent of Police, Nugegoda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who asked the petitioner to help free the hostages."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E10",
+      "name": "Minister of Labour",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Minister who was asked to help settle the dispute."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E11",
+      "name": "Paul Perera, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyer whom the petitioner telephoned during the arrest."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E12",
+      "name": "Lakshman Ranasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A lawyer who spoke to the first respondent by telephone."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E13",
+      "name": "Dr. Sujatha Senaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner's spouse, who confirmed part of the petitioner's account."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E14",
+      "name": "Nidahas Sevaka Sangamaya",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The registered trade union led by the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E15",
+      "name": "Prima Bakery, Rajagiriya",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The bakery where the dispute took place."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E16",
+      "name": "Workers who took the hostages",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Employees who held the two managers on the roof top."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E17",
+      "name": "Criminal Investigation Department",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The police department that questioned the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E18",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay costs."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E19",
+      "name": "Magistrate",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that gave the petitioner bail and later discharged the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E20",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E21",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E22",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E23",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E24",
+      "name": "C. R. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Deputy Solicitor-General for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E25",
+      "name": "Agreement P1",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The agreement of 7 December 1994 that ended the hostage crisis."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E26",
+      "name": "Section 32(1)(b) of the Code of Criminal Procedure",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to arrest without a warrant a person concerned in a cognizable offence."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E27",
+      "name": "Sections 36 and 37 of the Code of Criminal Procedure",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that an arrested person must be taken to a Magistrate without delay and within 24 hours."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E28",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be arrested only by lawful procedure and to be told the reason."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E29",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be brought before a judge."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-028_E30",
+      "name": "Article 126(4) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power to give just and equitable relief."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1995-V1-028_F1",
+      "fact_type": "EVENT",
+      "description": "On 7 December 1994, during a union protest, some workers held two managers of the Bakery on the roof top.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "some of the employees took the General Manager of the Bakery"
+      },
+      "predicate": {
+        "raw_predicate": "HOSTAGES_TAKEN",
+        "description": "Hostages taken"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E16",
+          "raw_role": "Persons who took the hostages",
+          "role_description": "Persons who took the hostages"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E5",
+          "raw_role": "Hostages",
+          "role_description": "Hostages"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E14",
+          "raw_role": "Union in dispute",
+          "role_description": "Union in dispute"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F2",
+      "fact_type": "EVENT",
+      "description": "The Superintendent of Police, Nugegoda asked the petitioner, as union President, to help free the hostages.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The petitioner was requested to intervene in his capacity as the President of the Nidahas Sevaka Sangamaya to secure the release of the hostages"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_ASKED_PETITIONER_TO_HELP",
+        "description": "Police asked petitioner to help"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E9",
+          "raw_role": "Officer who asked",
+          "role_description": "Officer who asked"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Person asked",
+          "role_description": "Person asked"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E14",
+          "raw_role": "Union",
+          "role_description": "Union"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E5",
+          "raw_role": "Hostages",
+          "role_description": "Hostages"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F3",
+      "fact_type": "ACTION",
+      "description": "After talks at the Welikada Police Station the petitioner signed an agreement for the workers, and the management accepted their minimum demands.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "The agreement was signed on behalf of the workers by the petitioner in his capacity as President of the Trade Union"
+      },
+      "predicate": {
+        "raw_predicate": "AGREEMENT_SIGNED",
+        "description": "Agreement signed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Person who signed",
+          "role_description": "Person who signed"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E6",
+          "raw_role": "Manager who agreed",
+          "role_description": "Manager who agreed"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E25",
+          "raw_role": "Agreement",
+          "role_description": "Agreement"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E10",
+          "raw_role": "Minister kept informed",
+          "role_description": "Minister kept informed"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E16",
+          "raw_role": "Workers represented",
+          "role_description": "Workers represented"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F4",
+      "fact_type": "EVENT",
+      "description": "The workers freed the two managers after the agreement was signed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the hostages were released after the signing of the agreement"
+      },
+      "predicate": {
+        "raw_predicate": "HOSTAGES_FREED",
+        "description": "Hostages freed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E5",
+          "raw_role": "Persons freed",
+          "role_description": "Persons freed"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E16",
+          "raw_role": "Persons who freed them",
+          "role_description": "Persons who freed them"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E25",
+          "raw_role": "Agreement",
+          "role_description": "Agreement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F5",
+      "fact_type": "EVENT",
+      "description": "On 14 December 1994 Mahesh Perera questioned the petitioner at the Criminal Investigation Department and recorded a statement.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "who interrogated him from about 10.20 a.m. till 6.15 p.m."
+      },
+      "predicate": {
+        "raw_predicate": "QUESTIONED_FOR_A_DAY",
+        "description": "Questioned for a day"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E4",
+          "raw_role": "Officer who questioned",
+          "role_description": "Officer who questioned"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Person questioned",
+          "role_description": "Person questioned"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E17",
+          "raw_role": "Department",
+          "role_description": "Department"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Officer who sent the petitioner there",
+          "role_description": "Officer who sent the petitioner there"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F6",
+      "fact_type": "EVENT",
+      "description": "On 23 December 1994 at about 9 a.m. the first respondent arrested the petitioner at home without a warrant.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "On 23rd December 1994 at about 9 a.m. the First respondent, accompanied by other Police Officers, went to the residence of the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_AT_HOME",
+        "description": "Arrested at home"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Officer who arrested",
+          "role_description": "Officer who arrested"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E17",
+          "raw_role": "Department",
+          "role_description": "Department"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F7",
+      "fact_type": "EVENT",
+      "description": "The petitioner was brought before the Magistrate at about 2.45 p.m. the same day and released on bail.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "He was produced before the Magistrate at about 2.45 p.m. and released on bail"
+      },
+      "predicate": {
+        "raw_predicate": "BROUGHT_TO_MAGISTRATE",
+        "description": "Brought to magistrate"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E19",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F8",
+      "fact_type": "DECISION",
+      "description": "On 27 December 1994 the Magistrate discharged the petitioner, finding that the petitioner had only brought about a settlement.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the Magistrate had found that all that the petitioner had done was to have brought about a settlement"
+      },
+      "predicate": {
+        "raw_predicate": "DISCHARGED_BY_MAGISTRATE",
+        "description": "Discharged by magistrate"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E19",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Person discharged",
+          "role_description": "Person discharged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner claimed violations of Articles 13(1) and 13(2) and asked for Rs. 5,000,000.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "The petitioner has claimed a sum of Rs. 5,000,000/- as compensation and costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E28",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E29",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F10",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent said that the petitioner did not try to settle the dispute but pressed Mr. Lin to accept the workers' demands.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the petitioner had made no attempt whatsoever to settle the dispute"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_HELPED_HOSTAGE_TAKERS",
+        "description": "Petitioner helped hostage takers"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E5",
+          "raw_role": "Hostages",
+          "role_description": "Hostages"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F11",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent said that statements showed that the petitioner was involved in offences such as unlawful assembly, wrongful confinement and conspiracy.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the statements recorded in the course of the investigations indicated that the petitioner was involved in the commission of offences"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_WAS_CONCERNED_IN_OFFENCES",
+        "description": "Petitioner was concerned in offences"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E24",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E7",
+          "raw_role": "Person whose statement was relied on",
+          "role_description": "Person whose statement was relied on"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E26",
+          "raw_role": "Power relied on",
+          "role_description": "Power relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F12",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that the first respondent had no reasonable cause for the arrest.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the First respondent had no reasonable cause to arrest him"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASONABLE_CAUSE",
+        "description": "No reasonable cause"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E28",
+          "raw_role": "Right relied on",
+          "role_description": "Right relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the evidence shows that the petitioner acted as a peacemaker.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "clearly acknowledges the petitioner’s real role, namely that of a peacemaker"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_WAS_PEACEMAKER",
+        "description": "Petitioner was peacemaker"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Peacemaker",
+          "role_description": "Peacemaker"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Person whose statement was not supported",
+          "role_description": "Person whose statement was not supported"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F14",
+      "fact_type": "DECISION",
+      "description": "An arrest needs no proof, but the suspicion must be definite and rest on reasonable grounds seen objectively.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the suspicion must not have been of an uncertain and vague nature, but of a positive and definite character"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPICION_MUST_BE_DEFINITE",
+        "description": "Suspicion must be definite"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E26",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F15",
+      "fact_type": "STATE",
+      "description": "The Court held that the first respondent did not read the petitioner's earlier statement before the arrest, which a reasonable person would have done.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "he did not inform himself of what had been stated therein before he arrested the petitioner nine days later"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_STATEMENT_NOT_READ",
+        "description": "Earlier statement not read"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Officer at fault",
+          "role_description": "Officer at fault"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E4",
+          "raw_role": "Officer who recorded the statement",
+          "role_description": "Officer who recorded the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F16",
+      "fact_type": "STATE",
+      "description": "The Court found that only S. Wijeratne's statement named the petitioner, and that Punchihetti, named in the same way, was not arrested.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "there is only one statement referred to or filed by him, namely, that of Mr. S. Wijeratne"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_ONE_STATEMENT_AGAINST_PETITIONER",
+        "description": "Only one statement against petitioner"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E7",
+          "raw_role": "Person who made the statement",
+          "role_description": "Person who made the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E8",
+          "raw_role": "Person also named but not arrested",
+          "role_description": "Person also named but not arrested"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Officer relying on it",
+          "role_description": "Officer relying on it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F17",
+      "fact_type": "DECISION",
+      "description": "\"Concerned\" in an offence means being one of those responsible for it, and not only being involved in settling the matter.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "in the sense that he was one of the group of persons responsible for the criminal activities"
+      },
+      "predicate": {
+        "raw_predicate": "MEANING_OF_CONCERNED",
+        "description": "Meaning of concerned"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E26",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F18",
+      "fact_type": "DECISION",
+      "description": "The Court held that the arrest did not follow the lawful procedure and violated Article 13(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "his arrest was not in accordance with the applicable procedure established by law and therefore that the First respondent violated Article 13(1)"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_VIOLATED_ARTICLE_13_1",
+        "description": "Arrest violated article 13 1"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E26",
+          "raw_role": "Rule not met",
+          "role_description": "Rule not met"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E28",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F19",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the first respondent gave no reason and only promised to tell the charges at the Department.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "The 1st respondent replied that I would be informed of the charges against me at the C.I.D."
+      },
+      "predicate": {
+        "raw_predicate": "REASON_NOT_TOLD",
+        "description": "Reason not told"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E11",
+          "raw_role": "Lawyer who advised",
+          "role_description": "Lawyer who advised"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E13",
+          "raw_role": "Supporting witness",
+          "role_description": "Supporting witness"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F20",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent said that the petitioner was told of being arrested for offences during the hostage crisis, and that the reasons were also given to the petitioner's spouse and lawyer.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "I informed the petitioner that he was being taken into custody for offences committed during the hostage crisis"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_WAS_TOLD",
+        "description": "Reason was told"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Person said to be told",
+          "role_description": "Person said to be told"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E13",
+          "raw_role": "Person said to be told",
+          "role_description": "Person said to be told"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E12",
+          "raw_role": "Person said to be told",
+          "role_description": "Person said to be told"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F21",
+      "fact_type": "DECISION",
+      "description": "The arrested person must be told of the offence suspected; other explanations, or telling only the family or lawyer, are not enough.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "A reason for depriving a person of his personal liberty within the meaning of Article 13 (1) of the Constitution must be a ground for arrest"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_MUST_BE_A_REAL_GROUND",
+        "description": "Reason must be a real ground"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E28",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F22",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner was not told the reason for the arrest, which also violated Article 13(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "The petitioner was not informed of reasons for his arrest"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASON_GIVEN_VIOLATED_ARTICLE_13_1",
+        "description": "No reason given violated article 13 1"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E28",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F23",
+      "fact_type": "DECISION",
+      "description": "Under Article 13(2) the question is whether the person was brought before a judge in time, and not whether the arrest was lawful.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "does not enter into the picture"
+      },
+      "predicate": {
+        "raw_predicate": "LEGALITY_OF_ARREST_NOT_THE_TEST",
+        "description": "Legality of arrest not the test"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E29",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F24",
+      "fact_type": "DECISION",
+      "description": "The 24-hour limit is a maximum; a shorter delay that is unnecessary or unreasonable also violates Article 13(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "does not necessarily satisfy the constitutional requirement prescribed in Article 13(2)"
+      },
+      "predicate": {
+        "raw_predicate": "SHORT_DELAY_CAN_VIOLATE",
+        "description": "Short delay can violate"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E27",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E29",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F25",
+      "fact_type": "DECISION",
+      "description": "The Court held that the unexplained delay until 2.45 p.m. was unreasonable and violated Article 13(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the delay in producing the petitioner was in the circumstances unnecessary and unreasonable"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_2_VIOLATED",
+        "description": "Article 13 2 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E27",
+          "raw_role": "Rule broken",
+          "role_description": "Rule broken"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E29",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F26",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the first respondent violated Articles 13(1) and 13(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "I declare that the First respondent violated the Fundamental Rights of the Petitioner guaranteed by Article 13(1) and 13(2)"
+      },
+      "predicate": {
+        "raw_predicate": "DECLARATION_OF_VIOLATIONS",
+        "description": "Declaration of violations"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E22",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E23",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E28",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E29",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F27",
+      "fact_type": "DECISION",
+      "description": "The Court gave no compensation, as the declaration itself is enough satisfaction in this case.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "no useful purpose would be served by awarding compensation in this case"
+      },
+      "predicate": {
+        "raw_predicate": "NO_COMPENSATION",
+        "description": "No compensation"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E22",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E23",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E30",
+          "raw_role": "Power applied",
+          "role_description": "Power applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-028_F28",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the petitioner Rs. 15,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "I order the State to pay the petitioner a sum of Rs. 15,000/- as costs"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_TO_PAY_COSTS",
+        "description": "State to pay costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-028_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E22",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E23",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E18",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-028_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F1",
+      "target_fact_id": "SLLR-1995-V1-028_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "HOSTAGES_TO_REQUEST",
+      "description": "The police asked for help because of the hostages.",
+      "evidence_text": "were threatening to push them off the roof top where they were being held"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F2",
+      "target_fact_id": "SLLR-1995-V1-028_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_AGREEMENT",
+      "description": "The petitioner's talks ended in the agreement.",
+      "evidence_text": "with a view to settling the dispute and the release of the two hostages"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F3",
+      "target_fact_id": "SLLR-1995-V1-028_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "AGREEMENT_TO_RELEASE",
+      "description": "The hostages were freed because of the agreement.",
+      "evidence_text": "the release of the hostages was obtained upon the signing of an agreement"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F4",
+      "target_fact_id": "SLLR-1995-V1-028_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RELEASE_THEN_QUESTIONS",
+      "description": "The petitioner was questioned a week later.",
+      "evidence_text": "to make a statement regarding the dispute at the Prima Bakery"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F5",
+      "target_fact_id": "SLLR-1995-V1-028_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "QUESTIONS_THEN_ARREST",
+      "description": "The arrest came nine days later.",
+      "evidence_text": "The petitioner was arrested and taken to the C.I.D. Office"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F6",
+      "target_fact_id": "SLLR-1995-V1-028_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_MAGISTRATE",
+      "description": "The petitioner was brought to court in the afternoon.",
+      "evidence_text": "The petitioner was arrested at about 9 a.m. on 23 December 1994"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F7",
+      "target_fact_id": "SLLR-1995-V1-028_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "BAIL_THEN_DISCHARGE",
+      "description": "The discharge came four days later.",
+      "evidence_text": "In discharging the petitioner on 27 December 1994"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F6",
+      "target_fact_id": "SLLR-1995-V1-028_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ARREST_TO_APPLICATION",
+      "description": "The application is about this arrest.",
+      "evidence_text": "his arrest by the First respondent on 23 December 1994 was"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F10",
+      "target_fact_id": "SLLR-1995-V1-028_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "HELPER_CLAIM_REJECTED",
+      "description": "The hostages' own statements do not support this claim.",
+      "evidence_text": "he has failed to adduce evidence in support of his position"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F3",
+      "target_fact_id": "SLLR-1995-V1-028_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AGREEMENT_SHOWS_PEACEMAKER",
+      "description": "The petitioner's part ended the crisis.",
+      "evidence_text": "was instrumental in bringing about an end to the hostage crisis"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F8",
+      "target_fact_id": "SLLR-1995-V1-028_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCHARGE_SHOWS_PEACEMAKER",
+      "description": "The Court agreed with the Magistrate.",
+      "evidence_text": "that is a finding that is justified by the evidence placed before this Court"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F11",
+      "target_fact_id": "SLLR-1995-V1-028_F18",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "INVOLVEMENT_ARGUMENT_REJECTED",
+      "description": "The Court rejected this argument.",
+      "evidence_text": "The petitioner was not implicated in any cognizable offence"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F12",
+      "target_fact_id": "SLLR-1995-V1-028_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_CAUSE_ACCEPTED",
+      "description": "The Court accepted this argument.",
+      "evidence_text": "There were no grounds for reasonable suspicion"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F13",
+      "target_fact_id": "SLLR-1995-V1-028_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PEACEMAKER_TO_VIOLATION",
+      "description": "Helping to end the crisis is no ground for arrest.",
+      "evidence_text": "the fact that the crisis was brought to an end by the petitioner’s intervention did not entangle him"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F14",
+      "target_fact_id": "SLLR-1995-V1-028_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SUSPICION_RULE_APPLIED",
+      "description": "There was no definite suspicion.",
+      "evidence_text": "the subjective satisfaction of the officer making the arrest is not enough"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F15",
+      "target_fact_id": "SLLR-1995-V1-028_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNREAD_STATEMENT_TO_VIOLATION",
+      "description": "The first respondent did not check the facts.",
+      "evidence_text": "Had he read that statement, he would have been put on his guard"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F16",
+      "target_fact_id": "SLLR-1995-V1-028_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WEAK_EVIDENCE_TO_VIOLATION",
+      "description": "One doubtful statement was not enough.",
+      "evidence_text": "why have they not been produced"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F17",
+      "target_fact_id": "SLLR-1995-V1-028_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONCERNED_RULE_APPLIED",
+      "description": "The petitioner was not responsible for the crimes.",
+      "evidence_text": "some quite extra-ordinary and unexpected consequences must follow"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F20",
+      "target_fact_id": "SLLR-1995-V1-028_F22",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REASON_CLAIM_REJECTED",
+      "description": "What was said did not give the ground for arrest.",
+      "evidence_text": "how was he to -know that he was himself suspected of being an offender"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F19",
+      "target_fact_id": "SLLR-1995-V1-028_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_REASON_ACCEPTED",
+      "description": "The Court found this account more probable.",
+      "evidence_text": "It seems more probable than not that because he had not been given reasons for the arrest"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F21",
+      "target_fact_id": "SLLR-1995-V1-028_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REAL_GROUND_RULE_APPLIED",
+      "description": "The petitioner was not told of the offence suspected.",
+      "evidence_text": "The petitioner should have been informed of the offences of which he was suspected"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F23",
+      "target_fact_id": "SLLR-1995-V1-028_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TIME_IS_THE_TEST",
+      "description": "The Court looked only at the time taken.",
+      "evidence_text": "Article 13(2) is not concerned with the lawfulness of the arrest"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F24",
+      "target_fact_id": "SLLR-1995-V1-028_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SHORT_DELAY_RULE_APPLIED",
+      "description": "A few hours were too long here.",
+      "evidence_text": "Admittedly, he was detained for only a few hours"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F18",
+      "target_fact_id": "SLLR-1995-V1-028_F26",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "UNLAWFUL_ARREST_TO_DECLARATION",
+      "description": "The declaration covers this violation.",
+      "evidence_text": "For the reasons set out in my judgment"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F22",
+      "target_fact_id": "SLLR-1995-V1-028_F26",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_REASON_TO_DECLARATION",
+      "description": "The declaration covers this violation.",
+      "evidence_text": "in that regard was violated by the First respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F25",
+      "target_fact_id": "SLLR-1995-V1-028_F26",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "DELAY_TO_DECLARATION",
+      "description": "The declaration covers this violation.",
+      "evidence_text": "it was therefore in violation of the petitioner’s fundamental right guaranteed by Article 13(2)"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F26",
+      "target_fact_id": "SLLR-1995-V1-028_F27",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DECLARATION_IS_ENOUGH",
+      "description": "The declaration already gives satisfaction.",
+      "evidence_text": "constitutes just satisfaction in that regard"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-028_F26",
+      "target_fact_id": "SLLR-1995-V1-028_F28",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DECLARATION_TO_COSTS",
+      "description": "A successful petitioner normally gets costs.",
+      "evidence_text": "the general practice of this Court of recognizing claims in respect of costs incurred by a successful applicant"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1994-V1-001",
+      "cited_case_title": "Malinda Channa Pieris & Others v. A.G. & Others [1994] 1 Sri LR 1",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the subjective satisfaction of the officer making the arrest is not enough"
+    },
+    {
+      "cited_case_id": "SLLR-1993-V1-017",
+      "cited_case_title": "Elasinghe v. Wijewickreme [1993] 1 Sri LR 163",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the subjective satisfaction of the officer making the arrest is not enough"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Kumara v. Rohan Fernando & Others SC App. 22/90",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the time for production was limited to the time for travel between the home of the petitioner and the nearest Magistrate"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Wijenayake v. Chandrasiri & Others SC Appl. 380/93",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the subjective satisfaction of the officer making the arrest is not enough"
+    },
+    {
+      "cited_case_id": "ALLER-1944-1-326",
+      "cited_case_title": "Dumbell v. Roberts [1994] 1 All ER 326",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "every man should be presumed innocent until he is found guilty applies also to the police function of arrest"
+    },
+    {
+      "cited_case_id": "NLR-52-324",
+      "cited_case_title": "Muttusamy v. Kannangara (1951) 52 NLR 324",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "every man should be presumed innocent until he is found guilty applies also to the police function of arrest"
+    },
+    {
+      "cited_case_id": "SLLR-1995-V1-035",
+      "cited_case_title": "Faiz v. A.G. S.C. App. 89/91",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "it is perhaps hazardous to characterize a particular action as an"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Faurdeen v. Jayatilleke SC App. 366/93",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "every man should be presumed innocent until he is found guilty applies also to the police function of arrest"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Selvakumar v. Douglas Devananda SC App. 150/93",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "must necessarily be given a strict interpretation"
+    },
+    {
+      "cited_case_id": "NLR-75-246",
+      "cited_case_title": "Gunasekera v. De Fonseka [1972] 75 NLR 246",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Only if a person is informed of the ground for his arrest, or in other words, of the offence of which he is suspected"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Garusinghe v. Kadurugamuwa SC App. 133/87",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Merely describing an arrest or detention as being illegal does not amount to an allegation of an infringement"
+    },
+    {
+      "cited_case_id": "SLLR-1988-V1-012",
+      "cited_case_title": "Piyasiri v. Fernando [1988] 1 Sri LR 173",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "for whatever the period may be"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Mahinda Rajapakse and Vasudeva Nanayakkara v. Chief Inspector Karunaratne & Others SC App. 2 and 4/93",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "No distinction ought to be drawn between lawful and unlawful custody, detention or deprivation of liberty"
+    },
+    {
+      "cited_case_id": "SLLR-2002-V3-042",
+      "cited_case_title": "Wijeratne v. Vijitha Perera SC App. 379/93",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "see also per Goonewardene, J. in Wijeratne"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Kumarasena v. Shriyantha & Others SC App. 257/93",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "such a detention being unnecessary and unreasonable was not according to procedure established by law"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V1-031",
+      "cited_case_title": "Nallanayagam v. Gunatilleke [1987] 1 Sri LR 293",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "embodies a salutary principle safeguarding the life and liberty of the subject"
+    }
+  ]
+}

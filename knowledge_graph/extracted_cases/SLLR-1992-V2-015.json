@@ -1,0 +1,1380 @@
+{
+  "case_id": "SLLR-1992-V2-015",
+  "case_title": "PARAMESWARY JAYATHEVAN v. ATTORNEY GENERAL AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1992-09-17",
+    "case_number": "S.C. APPLICATION NO. 192/91"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1992-V2-015_E1",
+      "name": "Parameswary Jayathevan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a pharmacist at the Base Hospital, Vavuniya."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E2",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first-named respondent, whose role in cases about Provincial Councils was in question."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E3",
+      "name": "Regional Director of Health Services, Vavuniya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, a medical officer who wanted to use the quarters."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E4",
+      "name": "District Medical Officer, Vavuniya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E5",
+      "name": "Secretary, Ministry of Health and Women's Affairs of the North-East Province",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourth respondent, who transferred the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E6",
+      "name": "Secretary, Provincial Public Service Commission, North-East Province",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fifth respondent."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E7",
+      "name": "North-East Provincial Council",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The Provincial Council that employed the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E8",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The Republic, whose liability for the acts of a Provincial Council was in question."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application with five judges."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E10",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the main judgment."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E11",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who agreed with the result and gave separate views on two questions."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E12",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E13",
+      "name": "P. R. P. Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E14",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E15",
+      "name": "R. E. Thambiratnam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E16",
+      "name": "R. K. W. Goonasekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the second to fifth respondents."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E17",
+      "name": "Old D.M.O.'s quarters, Vavuniya",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The government quarters that the petitioner refused to leave."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E18",
+      "name": "General Hospital, Batticaloa",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The hospital to which the petitioner was transferred."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E19",
+      "name": "I.P.K.F.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The force that took over the petitioner's rented house in 1989."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E20",
+      "name": "Mrs. Paramakulasingham",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Another pharmacist who the petitioner said should have been transferred."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E21",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E22",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power over violations by executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E23",
+      "name": "Article 17 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to apply for a violation by executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E24",
+      "name": "Article 134(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Attorney-General's right to be heard in the Supreme Court."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E25",
+      "name": "Article 154C of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on the use of executive power in a Province."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E26",
+      "name": "13th Amendment to the Constitution",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The amendment that set up Provincial Councils."
+    },
+    {
+      "entity_id": "SLLR-1992-V2-015_E27",
+      "name": "Chief Justice",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who sent the case to five judges."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1992-V2-015_F1",
+      "fact_type": "EVENT",
+      "description": "In 1989 the petitioner was allowed to live in medical quarters, after the I.P.K.F. took over the petitioner's rented house.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "she was permitted to occupy the old D.M.O.'s quarters which was vacated by a Medical Officer"
+      },
+      "predicate": {
+        "raw_predicate": "ALLOWED_TO_USE_QUARTERS",
+        "description": "Allowed to use quarters"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Person allowed to live there",
+          "role_description": "Person allowed to live there"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E19",
+          "raw_role": "Force that took the house",
+          "role_description": "Force that took the house"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E17",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F2",
+      "fact_type": "EVENT",
+      "description": "On 27 September 1990 the petitioner moved back to the old D.M.O.'s quarters on instructions.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "shifted to the old D.M.O.’s quarters on 27.09.90"
+      },
+      "predicate": {
+        "raw_predicate": "MOVED_BACK_TO_OLD_QUARTERS",
+        "description": "Moved back to old quarters"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Person who moved",
+          "role_description": "Person who moved"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E17",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F3",
+      "fact_type": "EVENT",
+      "description": "At a conference on 21 November 1990 it was agreed that the second respondent would use part of the quarters until the petitioner left for Negombo at the end of December.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "it was agreed that he would immediately occupy a part of the said quarters until the end of December 1990"
+      },
+      "predicate": {
+        "raw_predicate": "CONFERENCE_ON_QUARTERS",
+        "description": "Conference on quarters"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E3",
+          "raw_role": "Person who would use the quarters",
+          "role_description": "Person who would use the quarters"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Person attending",
+          "role_description": "Person attending"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E17",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F4",
+      "fact_type": "EVENT",
+      "description": "On 30 December 1990 the petitioner refused to go to Negombo, saying that the old transfer order no longer applied to an employee of the Provincial Council.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "pending clarification of this issue she was not prepared to proceed to Negombo"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSED_TO_GO_TO_NEGOMBO",
+        "description": "Refused to go to negombo"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Person refusing",
+          "role_description": "Person refusing"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E7",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F5",
+      "fact_type": "ACTION",
+      "description": "On 25 January 1991 the second respondent asked the petitioner to leave the quarters by the end of the month.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "requested her to do so before the end of January 1991"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_TO_LEAVE_QUARTERS",
+        "description": "Asked to leave quarters"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E3",
+          "raw_role": "Officer asking",
+          "role_description": "Officer asking"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Person asked",
+          "role_description": "Person asked"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E17",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F6",
+      "fact_type": "ACTION",
+      "description": "The Attorney-General first advised the second respondent not to remove the petitioner, but on 12 September 1991 refused to intervene.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "declined to intervene in the matter in view of the fact that she was an employee of the Provincial Council"
+      },
+      "predicate": {
+        "raw_predicate": "ATTORNEY_GENERAL_ADVISED_THEN_WITHDREW",
+        "description": "Attorney general advised then withdrew"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E2",
+          "raw_role": "Adviser",
+          "role_description": "Adviser"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E3",
+          "raw_role": "Person advised",
+          "role_description": "Person advised"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Person who had asked for help",
+          "role_description": "Person who had asked for help"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F7",
+      "fact_type": "ACTION",
+      "description": "On 28 September 1991 the fourth respondent ordered the petitioner to leave the quarters at once or face disciplinary action.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "directed the petitioner to vacate the quarters forthwith on pain of disciplinary action"
+      },
+      "predicate": {
+        "raw_predicate": "ORDERED_TO_LEAVE",
+        "description": "Ordered to leave"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E5",
+          "raw_role": "Officer giving the order",
+          "role_description": "Officer giving the order"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Person ordered",
+          "role_description": "Person ordered"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E17",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F8",
+      "fact_type": "ACTION",
+      "description": "On 30 November 1991 the fourth respondent transferred the petitioner to Batticaloa from 1 January 1992 for 'administrative reasons'.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "an order transferring the petitioner to the General Hospital, Batticaloa with effect from 01.01.92, for \"administrative reasons\""
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFERRED_TO_BATTICALOA",
+        "description": "Transferred to batticaloa"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E5",
+          "raw_role": "Officer who made the transfer",
+          "role_description": "Officer who made the transfer"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Officer transferred",
+          "role_description": "Officer transferred"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E18",
+          "raw_role": "New place of work",
+          "role_description": "New place of work"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F9",
+      "fact_type": "ACTION",
+      "description": "On 11 December 1991 the petitioner appealed to the Provincial Public Service Commission against the transfer.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the petitioner appealed to the North-East Provincial Public Service Commission against her transfer"
+      },
+      "predicate": {
+        "raw_predicate": "APPEALED_AGAINST_TRANSFER",
+        "description": "Appealed against transfer"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Person appealing",
+          "role_description": "Person appealing"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E6",
+          "raw_role": "Secretary of the Commission",
+          "role_description": "Secretary of the Commission"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F10",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied to the Supreme Court, claiming that the loss of the quarters and the transfer violate Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the said transfer are discriminatory and violative of her rights under Article 12(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E6",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F11",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Chief Justice sent the case to five judges, because it was the first about violations by officers of a Provincial Council.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "has directed that this application be heard by a Bench of five Judges"
+      },
+      "predicate": {
+        "raw_predicate": "SENT_TO_FIVE_JUDGES",
+        "description": "Sent to five judges"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E27",
+          "raw_role": "Judge who sent the case",
+          "role_description": "Judge who sent the case"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E7",
+          "raw_role": "Body concerned",
+          "role_description": "Body concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F12",
+      "fact_type": "EVENT",
+      "description": "Counsel for the petitioner did not press the claim of discrimination about the quarters.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "did not press the allegation of discrimination based on the orders given to the petitioner to vacate the quarters"
+      },
+      "predicate": {
+        "raw_predicate": "QUARTERS_CLAIM_NOT_PRESSED",
+        "description": "Quarters claim not pressed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E17",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F13",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the transfer was made out of ill will because of the dispute over the quarters, and was hostile discrimination.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "due to illwill created by her refusal to vacate government quarters"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFER_WAS_HOSTILE",
+        "description": "Transfer was hostile"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Officer transferred",
+          "role_description": "Officer transferred"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E5",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E3",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F14",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that two other pharmacists were more suitable for transfer.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "there were two other pharmacists who were more eligible for transfer than her"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_SHOULD_HAVE_BEEN_TRANSFERRED",
+        "description": "Others should have been transferred"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E20",
+          "raw_role": "Person said to be more suitable",
+          "role_description": "Person said to be more suitable"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F15",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the transfer was needed because the petitioner misused the quarters, challenged superiors and caused a serious problem at the hospital.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "she had created a serious problem by refusing to surrender medical quarters which are specially meant for medical officers"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFER_WAS_JUSTIFIED",
+        "description": "Transfer was justified"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Officer transferred",
+          "role_description": "Officer transferred"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E5",
+          "raw_role": "Officer defended",
+          "role_description": "Officer defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F16",
+      "fact_type": "DECISION",
+      "description": "The Court held that the acts of these Provincial Council officers are executive or administrative action that it may review under Article 126.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the impugned acts constitute “executive or administrative action” within the ambit of Article 17"
+      },
+      "predicate": {
+        "raw_predicate": "PROVINCIAL_ACTS_ARE_EXECUTIVE_ACTION",
+        "description": "Provincial acts are executive action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E7",
+          "raw_role": "Body whose officers acted",
+          "role_description": "Body whose officers acted"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E22",
+          "raw_role": "Source of power",
+          "role_description": "Source of power"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E23",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E25",
+          "raw_role": "Source of the executive power",
+          "role_description": "Source of the executive power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F17",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Attorney-General has the right to be heard and was properly made a party.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the Attorney-General has the right to be heard in these proceedings in terms of Article 134 (1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ATTORNEY_GENERAL_MAY_BE_HEARD",
+        "description": "Attorney general may be heard"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E2",
+          "raw_role": "Party with the right",
+          "role_description": "Party with the right"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E24",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F18",
+      "fact_type": "DECISION",
+      "description": "The State is primarily liable for violations, but the officer is also liable, and either or both may be ordered to pay.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "in addition to the State (which is primarily liable) the offending officer is also liable"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_AND_OFFICER_MAY_BOTH_BE_LIABLE",
+        "description": "State and officer may both be liable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E8",
+          "raw_role": "Body primarily liable",
+          "role_description": "Body primarily liable"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F19",
+      "fact_type": "STATE",
+      "description": "The Court held that a Provincial Council does not have the same position as the State, and left open if relief may be given against a Council alone.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "The status of a Provincial Council is, therefore, not analogous to that of the State in fundamental rights cases"
+      },
+      "predicate": {
+        "raw_predicate": "COUNCIL_NOT_LIKE_THE_STATE",
+        "description": "Council not like the state"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E7",
+          "raw_role": "Body compared",
+          "role_description": "Body compared"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E8",
+          "raw_role": "Body compared",
+          "role_description": "Body compared"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E26",
+          "raw_role": "Law considered",
+          "role_description": "Law considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F20",
+      "fact_type": "DECISION",
+      "description": "The Court held that it has full power to enforce its orders everywhere in Sri Lanka, and that the 13th Amendment did not reduce this.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "this Court has the full power to enforce its orders, including those made under Article 126(4)"
+      },
+      "predicate": {
+        "raw_predicate": "ORDERS_BIND_WHOLE_COUNTRY",
+        "description": "Orders bind whole country"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E26",
+          "raw_role": "Law that did not reduce the power",
+          "role_description": "Law that did not reduce the power"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E22",
+          "raw_role": "Source of power",
+          "role_description": "Source of power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F21",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner had no right to medical quarters and was allowed there only out of sympathy, so the order to leave is not discrimination.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "She has no right to such quarters. No other pharmacist had been allowed to occupy such quarters"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RIGHT_TO_MEDICAL_QUARTERS",
+        "description": "No right to medical quarters"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Person without the right",
+          "role_description": "Person without the right"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E17",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E3",
+          "raw_role": "Person entitled to medical quarters",
+          "role_description": "Person entitled to medical quarters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F22",
+      "fact_type": "STATE",
+      "description": "The Court found that the real aim of the case was to keep the quarters and that the transfer was not the real complaint.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the real object of these proceedings has been to secure her occupation of medical quarters"
+      },
+      "predicate": {
+        "raw_predicate": "REAL_AIM_WAS_TO_KEEP_QUARTERS",
+        "description": "Real aim was to keep quarters"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E17",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F23",
+      "fact_type": "DECISION",
+      "description": "The Court held that hostile discrimination and a violation of Article 12(1) were not proved.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the alleged infringement of the petitioner’s fundamental rights under Article 12(1) has not been established"
+      },
+      "predicate": {
+        "raw_predicate": "DISCRIMINATION_NOT_PROVED",
+        "description": "Discrimination not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E21",
+          "raw_role": "Right not proved violated",
+          "role_description": "Right not proved violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F24",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "dismiss her application, but without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E11",
+          "raw_role": "Judge agreeing with the result",
+          "role_description": "Judge agreeing with the result"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E3",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E5",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F25",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that the test is if the act is executive or administrative, and not the status of the body or person.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "the test must always be whether the impugned act was \"executive or administrative\""
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_TEST_IS_THE_ACT",
+        "description": "Separate test is the act"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E23",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F26",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that the acts here were done under the executive power in Article 154C and so are executive or administrative action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "Those acts were therefore “executive or administrative action\", regardless of the character or status of the institutions and the officials involved"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_PROVINCIAL_ACTS_COVERED",
+        "description": "Separate provincial acts covered"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E25",
+          "raw_role": "Source of the power",
+          "role_description": "Source of the power"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E7",
+          "raw_role": "Body whose officers acted",
+          "role_description": "Body whose officers acted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V2-015_F27",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Fernando, J. said that it is not necessary to decide if the State is primarily liable.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "it is nevertheless unnecessary to decide whether the State is “primarily” liable"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_PRIMARY_LIABILITY_LEFT_OPEN",
+        "description": "Separate primary liability left open"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V2-015_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V2-015_E8",
+          "raw_role": "Body concerned",
+          "role_description": "Body concerned"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F1",
+      "target_fact_id": "SLLR-1992-V2-015_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FIRST_STAY_THEN_RETURN",
+      "description": "The petitioner came back to the quarters later.",
+      "evidence_text": "on 26.09.90 the R.D.H.S. instructed her to hand over the R.M.O.'s quarters"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F2",
+      "target_fact_id": "SLLR-1992-V2-015_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RETURN_THEN_CONFERENCE",
+      "description": "The conference was held two months later.",
+      "evidence_text": "On 21.11.90 the 2nd respondent held a conference"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F3",
+      "target_fact_id": "SLLR-1992-V2-015_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CONFERENCE_THEN_REFUSAL",
+      "description": "The petitioner refused the move that was discussed.",
+      "evidence_text": "to which she protested by a writing dated 30.12.90"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F4",
+      "target_fact_id": "SLLR-1992-V2-015_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REFUSAL_THEN_REQUEST",
+      "description": "The request came after the refusal.",
+      "evidence_text": "in terms of the decision made on 21.11.90, she should have vacated the quarters"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F5",
+      "target_fact_id": "SLLR-1992-V2-015_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REQUEST_THEN_ADVICE",
+      "description": "The Attorney-General wrote after the request.",
+      "evidence_text": "On 30.01.91 the 2nd respondent received a letter from the Attorney- General"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F6",
+      "target_fact_id": "SLLR-1992-V2-015_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ADVICE_TO_ORDER",
+      "description": "The matter was reported to the fourth respondent after the Attorney-General's decision.",
+      "evidence_text": "Following the Attorney-General’s ruling, the 2nd respondent reported the matter to the 4th respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F7",
+      "target_fact_id": "SLLR-1992-V2-015_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_TRANSFER",
+      "description": "The transfer was made when the petitioner did not leave.",
+      "evidence_text": "when it was clear that she would not surrender the D.M.O'.s quarters even on the threat of disciplinary action"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F8",
+      "target_fact_id": "SLLR-1992-V2-015_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TRANSFER_TO_APPEAL",
+      "description": "The petitioner appealed against the transfer.",
+      "evidence_text": "alleging that it was motivated solely by the desire to deprive her of the quarters occupied by her"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F21",
+      "target_fact_id": "SLLR-1992-V2-015_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_RIGHT_TO_NO_DISCRIMINATION",
+      "description": "The petitioner was not entitled to the quarters.",
+      "evidence_text": "Her conduct is tainted by the desire to enjoy a facility to which she is not entitled"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F22",
+      "target_fact_id": "SLLR-1992-V2-015_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REAL_AIM_TO_NO_DISCRIMINATION",
+      "description": "The transfer was not the real complaint.",
+      "evidence_text": "If so, her real grievance is not the transfer"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F13",
+      "target_fact_id": "SLLR-1992-V2-015_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "HOSTILITY_ARGUMENT_REJECTED",
+      "description": "The Court rejected the claim of hostile discrimination.",
+      "evidence_text": "she has failed to establish the charge of “hostile discrimination\""
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F15",
+      "target_fact_id": "SLLR-1992-V2-015_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JUSTIFICATION_ACCEPTED",
+      "description": "The Court accepted the respondents' argument.",
+      "evidence_text": "I am in agreement with the submissions of the learned Counsel for the respondents"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F16",
+      "target_fact_id": "SLLR-1992-V2-015_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXECUTIVE_ACTION_TO_RIGHT_TO_BE_HEARD",
+      "description": "The Attorney-General's right follows from this finding.",
+      "evidence_text": "It follows from my above finding"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F23",
+      "target_fact_id": "SLLR-1992-V2-015_F24",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NOT_PROVED_TO_DISMISSAL",
+      "description": "The application was dismissed because no violation was proved.",
+      "evidence_text": "For the foregoing reasons, I hold"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F25",
+      "target_fact_id": "SLLR-1992-V2-015_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_TEST_APPLIED",
+      "description": "Fernando, J. applied this test.",
+      "evidence_text": "Article 154C provides for the exercise of the executive power"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V2-015_F26",
+      "target_fact_id": "SLLR-1992-V2-015_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_SAME_CONCLUSION",
+      "description": "Fernando, J. reached the same conclusion for a different reason.",
+      "evidence_text": "there is no dispute that the impugned acts were done in pursuance thereof"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Karunaratne v. Rupasinghe S.C. Application No. 71/90",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "are referred to in the recent decisions in Karunaratne v. Rupasinghe"
+    },
+    {
+      "cited_case_id": "SLLR-1991-V2-010",
+      "cited_case_title": "Sirisena v. Perera S.C. Application No. 14/90",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "(supra) and Sirisena v. Perera (supra)"
+    },
+    {
+      "cited_case_id": "SLLR-1991-V2-018",
+      "cited_case_title": "Cannossa Investment Ltd. v. E. E. B. Perera S.C. Application No. 12/90",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "See Cannossa Investments Ltd. v. E. E. B. Perera"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-029",
+      "cited_case_title": "In re Thirteenth Amendment to the Constitution and the Provincial Councils Bill [1987] 1 Sri L.R. 312, 323, 327",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "In the determination of this Court on the 13th Amendment and the Provincial Councils Bill this Court said"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V1-012",
+      "cited_case_title": "Ratnasara Thero v. Udugampola 2 F.R.D. 364",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "relief may be granted against the offender alone. Ratna"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "Perera v. The University Grants Commission 1 F.R.D. 103, 104",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Perera v. The University Grants Commission"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V1-P0285",
+      "cited_case_title": "Elmore Perera v. Jayawickrema [1985] 1 Sri L.R. 285, 358, 359",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "see Elmore Perera v."
+    },
+    {
+      "cited_case_id": "SLLR-1986-V1-033",
+      "cited_case_title": "Gunaratne v. People's Bank [1986] 1 Sri L.R. 338, 354",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "almost any institution performing public functions’ (Gunaratne v. People's Bank"
+    },
+    {
+      "cited_case_id": "SLLR-1986-V2-004",
+      "cited_case_title": "Roberts v. Ratnayake [1986] 2 Sri L.R. 36",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "(Roberts v. Ratnayake"
+    },
+    {
+      "cited_case_id": "NLR-64-313",
+      "cited_case_title": "A. G. v. Liyanage [1962] N.L.R. 313, 354, 359",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "where an essentially administrative power was held to be ancillary to the judicial power"
+    }
+  ]
+}

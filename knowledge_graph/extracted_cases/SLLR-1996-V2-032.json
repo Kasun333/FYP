@@ -1,0 +1,996 @@
+{
+  "case_id": "SLLR-1996-V2-032",
+  "case_title": "KRISHNA MINING CO. CEYLON LTD v. JANATHA ESTATES DEVELOPMENT BOA",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1996-09-12",
+    "case_number": "S.C. APPLICATION NO. 515/92"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1996-V2-032_E1",
+      "name": "Krishna Mining Co. (Ceylon) Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The petitioner, a company that mines silica quartz."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E2",
+      "name": "Janatha Estates Development Board",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent (JEDB), which sold the land."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E3",
+      "name": "General Metals Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The fifth respondent, the company that bought the land."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E4",
+      "name": "Minister of Plantation Industries",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Minister who approved, refused or proposed the land sales."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E5",
+      "name": "Cabinet of Ministers",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that decided how the land must be sold."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E6",
+      "name": "Land Reform Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that sold the first five acres to the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E8",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who read the order of the Court."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E9",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who signed the order."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E10",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who signed the order."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E11",
+      "name": "E.D. Wickramanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E12",
+      "name": "R.K.W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the fifth respondent."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E13",
+      "name": "Ambalamana Estate",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The estate with the silica quartz land."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E14",
+      "name": "Land in Plan No. 86",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The ten acres first approved for the fifth respondent in 1989."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E15",
+      "name": "Lot 1 in Plan No. 618",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "A part of the land sold in 1992 that the petitioner had asked for."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E16",
+      "name": "Cabinet decision of 21 August 1991",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The decision allowing one private sale and public tenders for the rest."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E17",
+      "name": "Cabinet Memorandum of 30 June 1991",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The paper that explained the unfairness to the fifth respondent."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E18",
+      "name": "Deed No. 4631",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The deed of 20 July 1992 that transferred the land."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-032_E19",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1996-V2-032_F1",
+      "fact_type": "ACTION",
+      "description": "In 1985 and 1986 the petitioner bought five acres of the estate by private sale and mined silica quartz there.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "purchased by private treaty two allotments of land five acres in extent out of Ambalamana Estate"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_BOUGHT_FIVE_ACRES",
+        "description": "Petitioner bought five acres"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E1",
+          "raw_role": "Buyer",
+          "role_description": "Buyer"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E6",
+          "raw_role": "Seller",
+          "role_description": "Seller"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E13",
+          "raw_role": "Land",
+          "role_description": "Land"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F2",
+      "fact_type": "DECISION",
+      "description": "In September 1989 the Minister approved the sale of ten acres to the fifth respondent, which then had the land surveyed in Plan 86.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "has approved the sale of 10 acres of Ambalamana Estate"
+      },
+      "predicate": {
+        "raw_predicate": "SALE_TO_FIFTH_RESPONDENT_APPROVED",
+        "description": "Sale to fifth respondent approved"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E4",
+          "raw_role": "Person who approved",
+          "role_description": "Person who approved"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Buyer",
+          "role_description": "Buyer"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E2",
+          "raw_role": "Seller",
+          "role_description": "Seller"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E14",
+          "raw_role": "Land approved",
+          "role_description": "Land approved"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F3",
+      "fact_type": "ACTION",
+      "description": "In November 1989 the Board stopped this sale on instructions, although the fifth respondent had already made contracts with Japanese buyers.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "it had been instructed by the Ministry to stay action with regard to the proposed sale of the 10 acres"
+      },
+      "predicate": {
+        "raw_predicate": "SALE_SUSPENDED",
+        "description": "Sale suspended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E2",
+          "raw_role": "Body that stopped it",
+          "role_description": "Body that stopped it"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Company affected",
+          "role_description": "Company affected"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E14",
+          "raw_role": "Land concerned",
+          "role_description": "Land concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F4",
+      "fact_type": "DECISION",
+      "description": "In November 1990 the Minister refused the petitioner's request for another eight acres, saying that the land would be sold by public tender.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "there are several applicants for this land and I have decided to tender the land by advertisement"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONERS_REQUEST_REFUSED",
+        "description": "Petitioners request refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E4",
+          "raw_role": "Person who refused",
+          "role_description": "Person who refused"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E1",
+          "raw_role": "Company refused",
+          "role_description": "Company refused"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E13",
+          "raw_role": "Land",
+          "role_description": "Land"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F5",
+      "fact_type": "DECISION",
+      "description": "On 21 August 1991 the Cabinet approved a sale of up to ten acres to the fifth respondent at a fresh valuation, and public tenders for the rest.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "to dispose the balance silica Quartz Lands of the Ambalamana Estate by calling for public tenders"
+      },
+      "predicate": {
+        "raw_predicate": "CABINET_ALLOWED_ONE_SALE",
+        "description": "Cabinet allowed one sale"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E5",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E16",
+          "raw_role": "Decision",
+          "role_description": "Decision"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Buyer",
+          "role_description": "Buyer"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E13",
+          "raw_role": "Land",
+          "role_description": "Land"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E17",
+          "raw_role": "Paper considered",
+          "role_description": "Paper considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F6",
+      "fact_type": "ACTION",
+      "description": "On 20 July 1992 the Board sold the fifth respondent a different ten-acre block, including a part that the petitioner had asked for.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "not the original ten-acre block already approved but another ten-acre block adjacent to the Petitioner's land"
+      },
+      "predicate": {
+        "raw_predicate": "DIFFERENT_LAND_SOLD",
+        "description": "Different land sold"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E2",
+          "raw_role": "Seller",
+          "role_description": "Seller"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Buyer",
+          "role_description": "Buyer"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E15",
+          "raw_role": "Part of the land sold",
+          "role_description": "Part of the land sold"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E18",
+          "raw_role": "Deed",
+          "role_description": "Deed"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E1",
+          "raw_role": "Company that wanted the land",
+          "role_description": "Company that wanted the land"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner filed the application on 17 August 1992, within a month of being told of the sale.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The present application was filed on 17.8.92, within one month thereafter"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F8",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The fifth respondent promised to report each month the quartz mined from the land, so the petitioner did not ask for an interim order.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "a statement setting out the quantities of silica quartz mined from the portion of land purchased on that Deed"
+      },
+      "predicate": {
+        "raw_predicate": "UNDERTAKING_TO_REPORT_MINING",
+        "description": "Undertaking to report mining"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Company that promised",
+          "role_description": "Company that promised"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F9",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that a private sale to the fifth respondent of land refused to the petitioner was unequal, and that the Cabinet's exception covered only the land approved in 1989.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "was a denial of equal treatment"
+      },
+      "predicate": {
+        "raw_predicate": "PRIVATE_SALE_UNEQUAL",
+        "description": "Private sale unequal"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E1",
+          "raw_role": "Company treated worse",
+          "role_description": "Company treated worse"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Company treated better",
+          "role_description": "Company treated better"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E16",
+          "raw_role": "Decision interpreted",
+          "role_description": "Decision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F10",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the fifth respondent argued that the Cabinet allowed the sale of any ten acres, to be chosen later.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the Cabinet decision authorized the sale of 10 acres, leaving the selection of the land to be done at a future date"
+      },
+      "predicate": {
+        "raw_predicate": "ANY_TEN_ACRES_ALLOWED",
+        "description": "Any ten acres allowed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E16",
+          "raw_role": "Decision interpreted",
+          "role_description": "Decision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Buyer",
+          "role_description": "Buyer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F11",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that the application was out of time, as the petitioner knew of the plan to sell long before.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "The Respondents took a preliminary objection that the application had been filed out of time"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_TOO_LATE",
+        "description": "Application too late"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E2",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F12",
+      "fact_type": "STATE",
+      "description": "The Court held that the Cabinet made only one exception to public tender, for the land in Plan 86, to cure the unfairness to the fifth respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "with a single exception only, in the case of the land previously approved for allocation to the 5th Respondent and shown in Plan 86"
+      },
+      "predicate": {
+        "raw_predicate": "EXCEPTION_ONLY_FOR_PLAN_86",
+        "description": "Exception only for plan 86"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E16",
+          "raw_role": "Decision interpreted",
+          "role_description": "Decision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E14",
+          "raw_role": "Land covered",
+          "role_description": "Land covered"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Company helped",
+          "role_description": "Company helped"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E17",
+          "raw_role": "Paper considered",
+          "role_description": "Paper considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F13",
+      "fact_type": "STATE",
+      "description": "The Court found that much of the land sold was the same as in Plan 86, but that Lot 1 in Plan 618 was not covered by the Cabinet decision.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "That Lot was not covered by the Cabinet decision"
+      },
+      "predicate": {
+        "raw_predicate": "LOT_1_NOT_COVERED",
+        "description": "Lot 1 not covered"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E15",
+          "raw_role": "Land not covered",
+          "role_description": "Land not covered"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E16",
+          "raw_role": "Decision",
+          "role_description": "Decision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F14",
+      "fact_type": "DECISION",
+      "description": "The Court rejected the time objection: a person may challenge an expected violation but may also wait until it actually happens.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "was nevertheless entitled to wait until there was an actual infringement"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_IN_TIME",
+        "description": "Application in time"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F15",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the Board violated Article 12(1) by selling Lot 1 to the fifth respondent, as the petitioner lost an equal chance to buy it by public tender.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "by the sale of Lot 1 in Plan No. 618 to the 5th Respondent, violated the petitioner's fundamental rights guaranteed by Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E2",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E15",
+          "raw_role": "Land sold",
+          "role_description": "Land sold"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E19",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F16",
+      "fact_type": "DECISION",
+      "description": "The Court declared the sale of Lot 1 void and gave the fifth respondent a refund for that part.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "is null and void, and that the 5th Respondent is entitled to a refund, pro tanto, of the purchase consideration"
+      },
+      "predicate": {
+        "raw_predicate": "SALE_OF_LOT_1_VOID",
+        "description": "Sale of lot 1 void"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E15",
+          "raw_role": "Land",
+          "role_description": "Land"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E18",
+          "raw_role": "Deed",
+          "role_description": "Deed"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Company to be refunded",
+          "role_description": "Company to be refunded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F17",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Board to offer Lot 1 by public tender within six months, with both companies allowed to bid.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "to put up the said lot 1 for sale by public tender"
+      },
+      "predicate": {
+        "raw_predicate": "PUBLIC_TENDER_ORDERED",
+        "description": "Public tender ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E2",
+          "raw_role": "Body ordered",
+          "role_description": "Body ordered"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E15",
+          "raw_role": "Land",
+          "role_description": "Land"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E1",
+          "raw_role": "Company that may bid",
+          "role_description": "Company that may bid"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Company that may bid",
+          "role_description": "Company that may bid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F18",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Board to pay the petitioner Rs. 15,000 as costs, but gave no compensation because the petitioner had possessed the lot for a long time before 1992.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "We award the Petitioner costs in a sum of Rs. 15,000/- payable by the 1st Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_BUT_NO_COMPENSATION",
+        "description": "Costs but no compensation"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E2",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E1",
+          "raw_role": "Company to be paid",
+          "role_description": "Company to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-032_F19",
+      "fact_type": "DECISION",
+      "description": "The Court did not order the fifth respondent to pay for the quartz already mined, or the Board to pay interest on the refund.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "we do not consider it equitable either to direct the 5th Respondent to account to the JEDB for the silica quartz mined"
+      },
+      "predicate": {
+        "raw_predicate": "NO_ACCOUNT_FOR_MINED_QUARTZ",
+        "description": "No account for mined quartz"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E3",
+          "raw_role": "Company concerned",
+          "role_description": "Company concerned"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-032_E2",
+          "raw_role": "Body concerned",
+          "role_description": "Body concerned"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F2",
+      "target_fact_id": "SLLR-1996-V2-032_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPROVAL_THEN_STOP",
+      "description": "The sale was stopped two months later.",
+      "evidence_text": "was stayed just two months later"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F1",
+      "target_fact_id": "SLLR-1996-V2-032_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FIRST_PURCHASE_THEN_REFUSAL",
+      "description": "The petitioner asked for more land next to its own.",
+      "evidence_text": "the Petitioner repeatedly asked for another eight acre block adjoining the land it already owned"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F3",
+      "target_fact_id": "SLLR-1996-V2-032_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "STOP_TO_CABINET_DECISION",
+      "description": "The Cabinet wanted to correct this unfairness.",
+      "evidence_text": "Conscious of that injustice, a Cabinet Memorandum dated 30.6.91 was presented"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F5",
+      "target_fact_id": "SLLR-1996-V2-032_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DECISION_THEN_OTHER_SALE",
+      "description": "Different land was then given.",
+      "evidence_text": "The Petitioner's complaint is that thereafter the 5th Respondent was allocated"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F6",
+      "target_fact_id": "SLLR-1996-V2-032_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SALE_TO_APPLICATION",
+      "description": "The petitioner challenged the sale.",
+      "evidence_text": "It was that sale which the Petitioner challenged"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F7",
+      "target_fact_id": "SLLR-1996-V2-032_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_UNDERTAKING",
+      "description": "The promise was made in Court on 27 August 1992.",
+      "evidence_text": "On 27.8.92, learned President's Counsel who then appeared for the 5th Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F9",
+      "target_fact_id": "SLLR-1996-V2-032_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SINGLE_EXCEPTION_ACCEPTED",
+      "description": "The Court read the decision in this way.",
+      "evidence_text": "the remedy was to make one exception in regard to the particular land"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F10",
+      "target_fact_id": "SLLR-1996-V2-032_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ANY_LAND_ARGUMENT_REJECTED",
+      "description": "The words \"fresh valuation\" show that known land was meant.",
+      "evidence_text": "the other available material does not permit that interpretation"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F12",
+      "target_fact_id": "SLLR-1996-V2-032_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXCEPTION_DOES_NOT_REACH_LOT_1",
+      "description": "Lot 1 was not in Plan 86.",
+      "evidence_text": "the only exception which the Cabinet made was in respect of lots 1 to 5 in Plan No. 86"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F11",
+      "target_fact_id": "SLLR-1996-V2-032_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "TIME_OBJECTION_REJECTED",
+      "description": "The case was filed within a month of the sale.",
+      "evidence_text": "hence the preliminary objection fails"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F13",
+      "target_fact_id": "SLLR-1996-V2-032_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LOT_1_SALE_TO_VIOLATION",
+      "description": "Lot 1 had to be sold by public tender.",
+      "evidence_text": "its alienation to the 5th Respondent was in violation of the petitioner's right to equal treatment"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F4",
+      "target_fact_id": "SLLR-1996-V2-032_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REFUSAL_COMPARED",
+      "description": "The petitioner was told that a tender would be held.",
+      "evidence_text": "an equal opportunity to purchase by public tender"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F15",
+      "target_fact_id": "SLLR-1996-V2-032_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_VOID_SALE",
+      "description": "This part of the sale cannot stand.",
+      "evidence_text": "the transfer must be pro tanto set aside"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F16",
+      "target_fact_id": "SLLR-1996-V2-032_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VOID_SALE_TO_TENDER",
+      "description": "The lot must now be offered to all.",
+      "evidence_text": "the Petitioner and the 5th Respondent will also be entitled to bid"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-032_F15",
+      "target_fact_id": "SLLR-1996-V2-032_F18",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COSTS",
+      "description": "The costs follow the declaration.",
+      "evidence_text": "For the foregoing reasons, we grant the Petitioner a declaration"
+    }
+  ],
+  "citations": []
+}

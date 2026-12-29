@@ -1,0 +1,623 @@
+{
+  "case_id": "SLLR-1995-V2-024",
+  "case_title": "JAYAWEERA V. NATIONAL FILM CORPORATION",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1995-08-04",
+    "case_number": "S.C. APPLICATION 119/93"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1995-V2-024_E1",
+      "name": "Jayaweera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner named in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E2",
+      "name": "Petitioners",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Officers of the Corporation who were not promoted."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E3",
+      "name": "National Film Corporation",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent and the petitioners' employer."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E4",
+      "name": "Chairman of the Corporation",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who confirmed the promotions in 1993."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E5",
+      "name": "Former Chairman of the Corporation",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who rejected the petitioners' first appeal in 1990."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E6",
+      "name": "Wijeratne Banda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who held an inquiry into the petitioners' appeals."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E7",
+      "name": "Thirty-one promoted officers",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Officers promoted in October 1990 and later added as parties."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the applications."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E9",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E10",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Justice, who agreed."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E11",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E12",
+      "name": "R. K. W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E13",
+      "name": "Counsel for the respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "A Deputy Solicitor-General and L. C. Seneviratne, P.C."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-024_E14",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that sets one month for filing a fundamental rights application."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1995-V2-024_F1",
+      "fact_type": "EVENT",
+      "description": "In 1990 the Corporation called for applications for promotion and interviewed 169 applicants, including the petitioners, on 20 and 27 October.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "There were 169 applicants (including the petitioners) who were interviewed by an Interview Board"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICANTS_INTERVIEWED",
+        "description": "Applicants interviewed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-024_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E2",
+          "raw_role": "Applicants",
+          "role_description": "Applicants"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E7",
+          "raw_role": "Applicants",
+          "role_description": "Applicants"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-024_F2",
+      "fact_type": "ACTION",
+      "description": "On 30 October 1990 the Corporation published a list of 31 promoted officers, whose letters of appointment were dated 29 October.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "On 30.10.90 the Corporation published a list of 31 promotees"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTIONS_PUBLISHED",
+        "description": "Promotions published"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-024_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E7",
+          "raw_role": "Officers promoted",
+          "role_description": "Officers promoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-024_F3",
+      "fact_type": "ACTION",
+      "description": "The petitioners appealed, but the former Chairman answered on 7 December 1990 that it would be useless to send the appeal on.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "who replied on 07.12.90 that no useful purpose will be served by forwarding the representations"
+      },
+      "predicate": {
+        "raw_predicate": "APPEAL_REJECTED",
+        "description": "Appeal rejected"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-024_E2",
+          "raw_role": "Persons who appealed",
+          "role_description": "Persons who appealed"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E5",
+          "raw_role": "Person who answered",
+          "role_description": "Person who answered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-024_F4",
+      "fact_type": "EVENT",
+      "description": "After further appeals an inquiry was held, and in November 1992 the Board decided to charge some officers with misleading the Interview Board.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "certain officers should be charge sheeted for allegedly misleading the Interview Board by presenting wrong information"
+      },
+      "predicate": {
+        "raw_predicate": "INQUIRY_HELD",
+        "description": "Inquiry held"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-024_E6",
+          "raw_role": "Person who held the inquiry",
+          "role_description": "Person who held the inquiry"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E2",
+          "raw_role": "Persons who appealed",
+          "role_description": "Persons who appealed"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-024_F5",
+      "fact_type": "ACTION",
+      "description": "On 1 February 1993 the Chairman confirmed the promotions and decided to pay the salary increments that had been held back.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "confirmed the impugned promotions and decided to pay the increments of the promotees which had been withheld pending inquiry"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTIONS_CONFIRMED",
+        "description": "Promotions confirmed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-024_E4",
+          "raw_role": "Person who confirmed",
+          "role_description": "Person who confirmed"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E7",
+          "raw_role": "Officers promoted",
+          "role_description": "Officers promoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-024_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 22 February 1993 the petitioners complained to the Supreme Court that the promotions were unfair.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioners filed these applications on 22.02.93"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_FILED",
+        "description": "Applications filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-024_E1",
+          "raw_role": "Named petitioner",
+          "role_description": "Named petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E2",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E7",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E14",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-024_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners said that the selections were unfair and ignored seniority, experience and the scheme of recruitment.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the selections were unfairly made, overlooking relevant considerations such as seniority and experience"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTIONS_DISCRIMINATORY",
+        "description": "Promotions discriminatory"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-024_E2",
+          "raw_role": "Persons making the claim",
+          "role_description": "Persons making the claim"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E3",
+          "raw_role": "Body accused",
+          "role_description": "Body accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E7",
+          "raw_role": "Officers promoted",
+          "role_description": "Officers promoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-024_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the respondents argued that the violation was in October 1990 and that appeals to the administration do not stop the one-month time limit.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioners have failed to come before this Court within one month of the alleged infringement"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_TOO_LATE",
+        "description": "Applications too late"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-024_E13",
+          "raw_role": "Advocates",
+          "role_description": "Advocates"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E2",
+          "raw_role": "Persons said to be late",
+          "role_description": "Persons said to be late"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E14",
+          "raw_role": "Time limit",
+          "role_description": "Time limit"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-024_F9",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioners argued that the promotions were not final during the inquiry, as the increments were not paid.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "there was no finality to those appointments, pending inquiry into the appeals by the petitioners"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTIONS_NOT_FINAL_UNTIL_1993",
+        "description": "Promotions not final until 1993"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-024_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E2",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E7",
+          "raw_role": "Officers promoted",
+          "role_description": "Officers promoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-024_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that the promotions of October 1990 were final, as the officers were never told of a suspension and later got all their increments.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "They were not informed of any suspension of those appointments"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTIONS_WERE_NEVER_SUSPENDED",
+        "description": "Promotions were never suspended"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-024_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E7",
+          "raw_role": "Officers promoted",
+          "role_description": "Officers promoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-024_F11",
+      "fact_type": "DECISION",
+      "description": "The Court held that the alleged violation took place in October 1990, so the applications are out of time.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the alleged violation of rights occurred in October, 1990"
+      },
+      "predicate": {
+        "raw_predicate": "VIOLATION_DATED_OCTOBER_1990",
+        "description": "Violation dated october 1990"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-024_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E2",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E14",
+          "raw_role": "Time limit applied",
+          "role_description": "Time limit applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-024_F12",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed all the applications without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "are accordingly dismissed, but without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_DISMISSED",
+        "description": "Applications dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-024_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-024_E2",
+          "raw_role": "Unsuccessful parties",
+          "role_description": "Unsuccessful parties"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1995-V2-024_F1",
+      "target_fact_id": "SLLR-1995-V2-024_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "INTERVIEWS_TO_PROMOTIONS",
+      "description": "The promotions followed the interviews.",
+      "evidence_text": "Letters of appointment dated 29.10.90 were given to the promotees"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-024_F2",
+      "target_fact_id": "SLLR-1995-V2-024_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "PROMOTIONS_TO_APPEAL",
+      "description": "The petitioners appealed against the promotions.",
+      "evidence_text": "whereupon the petitioners appealed to the former Chairman of the Corporation"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-024_F3",
+      "target_fact_id": "SLLR-1995-V2-024_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REJECTION_THEN_INQUIRY",
+      "description": "The petitioners appealed again after the rejection.",
+      "evidence_text": "On further appeals by the petitioners"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-024_F4",
+      "target_fact_id": "SLLR-1995-V2-024_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "INQUIRY_THEN_CONFIRMATION",
+      "description": "The promotions were confirmed after the inquiry.",
+      "evidence_text": "However, on 01.02.93 the 2nd respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-024_F5",
+      "target_fact_id": "SLLR-1995-V2-024_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CONFIRMATION_TO_APPLICATIONS",
+      "description": "The petitioners came to the Court after this.",
+      "evidence_text": "Whereupon the petitioners filed these applications"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-024_F7",
+      "target_fact_id": "SLLR-1995-V2-024_F6",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNFAIRNESS_IS_THE_CLAIM",
+      "description": "This is the complaint in the applications.",
+      "evidence_text": "The petitioners allege that the said promotions were discriminatory"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-024_F9",
+      "target_fact_id": "SLLR-1995-V2-024_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "FINALITY_ARGUMENT_REJECTED",
+      "description": "The Court rejected this argument.",
+      "evidence_text": "No question of finality, as a matter of law arose"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-024_F8",
+      "target_fact_id": "SLLR-1995-V2-024_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LATE_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted the objection.",
+      "evidence_text": "I hold that the applications of the petitioners are time barred"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-024_F10",
+      "target_fact_id": "SLLR-1995-V2-024_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FINAL_PROMOTIONS_TO_DATE",
+      "description": "The time runs from the final promotions.",
+      "evidence_text": "The impugned appointments were published on 30.10.90"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-024_F11",
+      "target_fact_id": "SLLR-1995-V2-024_F12",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "OUT_OF_TIME_TO_DISMISSAL",
+      "description": "The applications failed because they were late.",
+      "evidence_text": "For the foregoing reasons"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1988-V1-036",
+      "cited_case_title": "Gamaethige v. Siriwardane 1988 1 SLR 384",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "pursuit of administrative remedies does not interrupt the operation of time limit"
+    },
+    {
+      "cited_case_id": "SLLR-1990-V1-036",
+      "cited_case_title": "Wijenaike v. Air Lanka Ltd. 1990 1 SLR 293",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "case has no application to the instant case"
+    }
+  ]
+}

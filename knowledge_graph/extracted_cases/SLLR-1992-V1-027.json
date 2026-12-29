@@ -1,0 +1,2151 @@
+{
+  "case_id": "SLLR-1992-V1-027",
+  "case_title": "JOSEPH PERERA ALIAS BRUTEN PERERA v. THE ATTORNEY GENERAL AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1987-05-25",
+    "case_number": "S.C. 107/86;"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1992-V1-027_E1",
+      "name": "Joseph Perera alias Bruten Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner in application No. 107/86, organiser of the Young Socialist in Chilaw."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E2",
+      "name": "Lorenz Perera alias Ruman Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner in application No. 108/86, a brother of Joseph Perera."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E3",
+      "name": "Lionel Dias Wijegunasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner in application No. 109/86, a former university lecturer who was to give the lecture."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E4",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first-named respondent."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E5",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer whom the petitioners named as leader of the police party, who denied making the arrest."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E6",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who held the petitioners at the Chilaw Police Station."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E7",
+      "name": "Dhanapala Abeysinghe, Sergeant Major",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who said that they made the arrest."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E8",
+      "name": "M. C. Mendis, Senior Superintendent of Police, Chilaw",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who made the detention order."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E9",
+      "name": "Principal, St. Mary's College, Chilaw",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A person who complained to the Police about the meeting."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E10",
+      "name": "Vice Principal, Ananda College, Chilaw",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Another person who complained to the Police about the meeting."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E11",
+      "name": "Revolutionary Communist League",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The political party that organised the lecture."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E12",
+      "name": "Magistrate of Chilaw",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that remanded the petitioners and later gave bail."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E13",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the applications with five judges."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E14",
+      "name": "Sharvananda, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Justice, who held that the arrest was also unlawful."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E15",
+      "name": "Atukorale, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who agreed with the Chief Justice."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E16",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge of the majority, who held that the arrest was lawful."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E17",
+      "name": "L. H. de Alwis, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge of the majority, who wrote a separate judgment."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E18",
+      "name": "Seneviratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge of the majority, who wrote a separate judgment."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E19",
+      "name": "Deputy Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the State."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E20",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation and costs."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E21",
+      "name": "President",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person with power to make Emergency Regulations."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E22",
+      "name": "Luxmi Hall, Chilaw",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place of the lecture and the arrest."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E23",
+      "name": "Chilaw Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The police station where the petitioners were held."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E24",
+      "name": "Leaflet X1",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The leaflet that criticised the Government and invited people to the lecture."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E25",
+      "name": "Poster X",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The poster advertising the lecture."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E26",
+      "name": "Pamphlets Y1 and Y2",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Two publications on education found with the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E27",
+      "name": "Detention order 3R4",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The order of 27 June 1986 for the petitioners' detention."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E28",
+      "name": "Regulation 28 of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that needed police permission for posters, handbills and leaflets."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E29",
+      "name": "Regulation 18(1) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to arrest without a warrant."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E30",
+      "name": "Regulation 19 of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rules on detention after such an arrest."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E31",
+      "name": "Regulation 26 of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The offences of bringing the Government into hatred and creating discontent."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E32",
+      "name": "Regulation 33 of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The offence of having documents prejudicial to national security."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E33",
+      "name": "Section 5 of the Public Security Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The President's power to make Emergency Regulations."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E34",
+      "name": "Section 8 of the Public Security Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The section saying that emergency regulations may not be questioned in court."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E35",
+      "name": "Article 155(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that Emergency Regulations cannot override the Constitution."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E36",
+      "name": "Article 15 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The allowed grounds for restricting fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E37",
+      "name": "Article 14(1)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of speech and expression."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E38",
+      "name": "Article 12 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E39",
+      "name": "Article 13 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to freedom from arbitrary arrest and detention."
+    },
+    {
+      "entity_id": "SLLR-1992-V1-027_E40",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power in fundamental rights cases."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1992-V1-027_F1",
+      "fact_type": "EVENT",
+      "description": "On 23 June 1986 the Principal received a letter signed 'Eelam Tigers' that threatened to blow up the school.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 43,
+        "evidence_text": "The letter had been received by the Principal on the 23rd of June"
+      },
+      "predicate": {
+        "raw_predicate": "THREAT_LETTER_RECEIVED",
+        "description": "Threat letter received"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E9",
+          "raw_role": "Person who received it",
+          "role_description": "Person who received it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F2",
+      "fact_type": "ACTION",
+      "description": "The League organised a lecture on free education for 26 June 1986, and posters and leaflets were distributed two days earlier without police permission.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "Copies of printed poster ‘X’ were affixed and some copies of leaflet"
+      },
+      "predicate": {
+        "raw_predicate": "LECTURE_ADVERTISED",
+        "description": "Lecture advertised"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E11",
+          "raw_role": "Organiser",
+          "role_description": "Organiser"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Person who distributed them",
+          "role_description": "Person who distributed them"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Lecturer",
+          "role_description": "Lecturer"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E24",
+          "raw_role": "Leaflet",
+          "role_description": "Leaflet"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E25",
+          "raw_role": "Poster",
+          "role_description": "Poster"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E22",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F3",
+      "fact_type": "ACTION",
+      "description": "On 26 June 1986 the Principal and the Vice Principal complained to the Police that the meeting was meant to create unrest among students.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "the Police had received two complaints from two responsible persons"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINTS_TO_POLICE",
+        "description": "Complaints to police"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E9",
+          "raw_role": "Person complaining",
+          "role_description": "Person complaining"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E10",
+          "raw_role": "Person complaining",
+          "role_description": "Person complaining"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E11",
+          "raw_role": "Group complained about",
+          "role_description": "Group complained about"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E23",
+          "raw_role": "Police station",
+          "role_description": "Police station"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F4",
+      "fact_type": "EVENT",
+      "description": "Before the lecture began, the Police sent the crowd away and arrested the three petitioners.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "dispersed the crowd who had come to hear the lecture and took into custody these three petitioners"
+      },
+      "predicate": {
+        "raw_predicate": "MEETING_STOPPED_AND_ARRESTS_MADE",
+        "description": "Meeting stopped and arrests made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E7",
+          "raw_role": "Officer who arrested",
+          "role_description": "Officer who arrested"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E22",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F5",
+      "fact_type": "ACTION",
+      "description": "On 27 June 1986 the Senior Superintendent ordered the petitioners' detention for offences under Regulations 26(a), 26(d) and 33.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "the petitioners were detained at the Chilaw Police Station in terms of a written order 3R4"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_ORDER_MADE",
+        "description": "Detention order made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E8",
+          "raw_role": "Officer who made the order",
+          "role_description": "Officer who made the order"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E27",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E30",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E31",
+          "raw_role": "Offence named",
+          "role_description": "Offence named"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E32",
+          "raw_role": "Offence named",
+          "role_description": "Offence named"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E23",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E6",
+          "raw_role": "Officer who held them",
+          "role_description": "Officer who held them"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F6",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 15 July 1986 the Magistrate remanded all three petitioners, including Lorenz Perera, who was in hospital.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "the Magistrate made order remanding him also and he was removed to the prison hospital, Negombo"
+      },
+      "predicate": {
+        "raw_predicate": "REMANDED",
+        "description": "Remanded"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 25 July 1986, while in detention, the petitioners applied to the Supreme Court, claiming violations of Articles 12(2), 13(1) and 14(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "The Petitioners filed their applications to this court on 25th July 1986, while they were still under detention"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_FILED",
+        "description": "Applications filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E6",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E38",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E39",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E37",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F8",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 7 August 1986 the petitioners were released on bail.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 48,
+        "evidence_text": "They were however released on bail on 7.8.86"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASED_ON_BAIL",
+        "description": "Released on bail"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F9",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners said that the Police never told them the reason for the arrest.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "they were not at any stage informed by the Police the reason for dispersing the crowd and the reason for their arrest"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASON_GIVEN",
+        "description": "No reason given"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F10",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners argued that Regulation 28 is invalid, because it needs permission for every poster and leaves this to the free will of the Police.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "They submitted that Regulation 28(1) was ultra vires the regulation-making power of the President"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATION_28_IS_INVALID",
+        "description": "Regulation 28 is invalid"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E28",
+          "raw_role": "Regulation challenged",
+          "role_description": "Regulation challenged"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E33",
+          "raw_role": "Power in issue",
+          "role_description": "Power in issue"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E35",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F11",
+      "fact_type": "CONTENTION",
+      "description": "Sergeant Major Abeysinghe said that the documents would bring the Government into hatred and contempt, and that the petitioners were told so when arrested.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "I suspected that the meeting had been organised with a view of causing hatred and to incite the feelings of disaffection against the Government"
+      },
+      "predicate": {
+        "raw_predicate": "DOCUMENTS_CAUSED_HATRED",
+        "description": "Documents caused hatred"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E7",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E26",
+          "raw_role": "Documents",
+          "role_description": "Documents"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E31",
+          "raw_role": "Offence suspected",
+          "role_description": "Offence suspected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F12",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent denied making the arrest.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "denied that he arrested the Petitioner and stated that he had nothing to do with their arrest and detention"
+      },
+      "predicate": {
+        "raw_predicate": "SECOND_RESPONDENT_DENIED_ARREST",
+        "description": "Second respondent denied arrest"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E5",
+          "raw_role": "Person denying",
+          "role_description": "Person denying"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F13",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that parts of the leaflet go beyond criticism and create discontent.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "these passages go beyond criticism of the Government and are calculated to create discontent or disaffection"
+      },
+      "predicate": {
+        "raw_predicate": "LEAFLET_WENT_BEYOND_CRITICISM",
+        "description": "Leaflet went beyond criticism"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E24",
+          "raw_role": "Leaflet",
+          "role_description": "Leaflet"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F14",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that the petitioners broke Regulation 28 by distributing the documents without permission, and that this regulation is a lawful restriction.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "violated Regulation 28(1) of the Emergency Regulations. For committing that offence they could lawfully be arrested and detained"
+      },
+      "predicate": {
+        "raw_predicate": "PERMISSION_RULE_WAS_BROKEN",
+        "description": "Permission rule was broken"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E28",
+          "raw_role": "Regulation relied on",
+          "role_description": "Regulation relied on"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E36",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F15",
+      "fact_type": "DECISION",
+      "description": "Freedom of speech is the basis of nearly every other freedom, but it is not absolute.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "This freedom is not absolute. There is no such thing as absolute or unrestricted freedom of speech and expression"
+      },
+      "predicate": {
+        "raw_predicate": "FREE_SPEECH_IMPORTANT_BUT_LIMITED",
+        "description": "Free speech important but limited"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E37",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F16",
+      "fact_type": "DECISION",
+      "description": "The grounds of restriction in Article 15 are complete, and a restriction must be closely and directly connected to security or public order.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The grounds of restriction specified in the limitation Article 15 are exhaustive and any other restriction is invalid"
+      },
+      "predicate": {
+        "raw_predicate": "LIMITS_ON_RESTRICTIONS",
+        "description": "Limits on restrictions"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E36",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F17",
+      "fact_type": "DECISION",
+      "description": "The Court held that the President cannot restrict fundamental rights by Emergency Regulations beyond Article 15.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "It is not competent for the President to restrict via Emergency Regulations the exercise, and operation of the fundamental rights of the citizen beyond that warranted by Article 15"
+      },
+      "predicate": {
+        "raw_predicate": "PRESIDENTS_POWER_IS_LIMITED",
+        "description": "Presidents power is limited"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E21",
+          "raw_role": "Person with limited power",
+          "role_description": "Person with limited power"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E33",
+          "raw_role": "Power interpreted",
+          "role_description": "Power interpreted"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E35",
+          "raw_role": "Limit applied",
+          "role_description": "Limit applied"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E36",
+          "raw_role": "Limit applied",
+          "role_description": "Limit applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F18",
+      "fact_type": "DECISION",
+      "description": "The Court held that it may decide if an Emergency Regulation is valid, and that section 8 gives way to Article 155(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "Section 8 of the Public Security Ordinance has to yield to Article 155(2) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_MAY_REVIEW_REGULATIONS",
+        "description": "Court may review regulations"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E34",
+          "raw_role": "Provision limited",
+          "role_description": "Provision limited"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E35",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F19",
+      "fact_type": "DECISION",
+      "description": "The respondents have the burden to justify the arrest and detention.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the burden rests on the respondents to justify the arrest and detention of the petitioners"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_MUST_JUSTIFY_ARREST",
+        "description": "State must justify arrest"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E20",
+          "raw_role": "Party with the burden",
+          "role_description": "Party with the burden"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F20",
+      "fact_type": "STATE",
+      "description": "All five judges held that the documents contain nothing subversive that is an offence under these regulations.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 51,
+        "evidence_text": "This Bench has unanimously agreed that the documents relied on by the respondents to justify the arrest and detention"
+      },
+      "predicate": {
+        "raw_predicate": "DOCUMENTS_NOT_SUBVERSIVE",
+        "description": "Documents not subversive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E17",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E26",
+          "raw_role": "Documents",
+          "role_description": "Documents"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E31",
+          "raw_role": "Offence not shown",
+          "role_description": "Offence not shown"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E32",
+          "raw_role": "Offence not shown",
+          "role_description": "Offence not shown"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F21",
+      "fact_type": "DECISION",
+      "description": "Strong criticism of the Government cannot be punished unless it is meant to harm security or public order or to cause an offence.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "criticism of government, however unpalatable it be, cannot be restricted or penalised unless it is intended or has a tendency to undermine the security of the State"
+      },
+      "predicate": {
+        "raw_predicate": "CRITICISM_OF_GOVERNMENT_PROTECTED",
+        "description": "Criticism of government protected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E37",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F22",
+      "fact_type": "DECISION",
+      "description": "A system of prior permission is unconstitutional if it gives an official a free discretion without clear standards.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "without narrow objective and definite standards to guide the official is unconstitutional"
+      },
+      "predicate": {
+        "raw_predicate": "PRIOR_CENSORSHIP_NEEDS_STANDARDS",
+        "description": "Prior censorship needs standards"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E37",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F23",
+      "fact_type": "DECISION",
+      "description": "All five judges held that Regulation 28 is invalid, because it gives the Police an uncontrolled power and violates equality and freedom of expression.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "Hence that Regulation is invalid and cannot form the basis of an offence in law"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATION_28_INVALID",
+        "description": "Regulation 28 invalid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E28",
+          "raw_role": "Invalid regulation",
+          "role_description": "Invalid regulation"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E38",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E37",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F24",
+      "fact_type": "DECISION",
+      "description": "An arrest needs only a reasonable suspicion or a reasonable complaint, not clear proof, judged by an objective test.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The power of arrest does not depend on the requirement that there must be clear and sufficient proof of the commission of the offence alleged"
+      },
+      "predicate": {
+        "raw_predicate": "REASONABLE_SUSPICION_IS_ENOUGH",
+        "description": "Reasonable suspicion is enough"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E29",
+          "raw_role": "Power interpreted",
+          "role_description": "Power interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F25",
+      "fact_type": "DECISION",
+      "description": "By a majority the Court held that the arrest was lawful, because of the complaints, the emergency and the need to act quickly.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 40,
+        "evidence_text": "I would hold that the arrest was legal and does not constitute a violation of the petitioners' fundamental right"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_LAWFUL",
+        "description": "Arrest lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E7",
+          "raw_role": "Officer cleared",
+          "role_description": "Officer cleared"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E39",
+          "raw_role": "Right not violated by the arrest",
+          "role_description": "Right not violated by the arrest"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F26",
+      "fact_type": "DECISION",
+      "description": "By a majority the Court held that the detention after 15 July 1986 was unlawful, because the investigation was over.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 48,
+        "evidence_text": "Their detention from 15.7.86 until they were released on bail on 7.8.86 is therefore unjustified and unlawful"
+      },
+      "predicate": {
+        "raw_predicate": "LATER_DETENTION_UNLAWFUL",
+        "description": "Later detention unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E17",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E16",
+          "raw_role": "Judge agreeing that long detention was unlawful",
+          "role_description": "Judge agreeing that long detention was unlawful"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E30",
+          "raw_role": "Rule on detention",
+          "role_description": "Rule on detention"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F27",
+      "fact_type": "STATE",
+      "description": "By a majority the Court held that the Police acted in good faith and that the result depended on a legal issue.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 42,
+        "evidence_text": "The Police action was bonafide and within the scope of their functions, and the outcome of the case has depended on a legal issue"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_ACTED_IN_GOOD_FAITH",
+        "description": "Police acted in good faith"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E7",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F28",
+      "fact_type": "DECISION",
+      "description": "By a majority the Court ordered the State to pay each petitioner Rs. 10,000 as compensation and Rs. 3,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 42,
+        "evidence_text": "the ends of justice met if all the petitioners are awarded a sum of Rs. 10,000/- each"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E20",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F29",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Wanasundera, J. held that Regulation 28 is also invalid because it leaves the most important part to a police officer's discretion.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 41,
+        "evidence_text": "An incomplete regulation omitting the most essential component and requiring that it be supplemented by the discretion of an administrative officer cannot be regarded as a \"law”"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_INCOMPLETE_REGULATION_IS_NOT_LAW",
+        "description": "Separate incomplete regulation is not law"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E28",
+          "raw_role": "Invalid regulation",
+          "role_description": "Invalid regulation"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E36",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F30",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, L. H. de Alwis, J. accepted that the petitioners were told the reason, and held that they were caught in the act and would have known it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 46,
+        "evidence_text": "In any event the petitioners have been informed of the reason for their arrest"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_REASON_WAS_GIVEN",
+        "description": "Separate reason was given"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E17",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E7",
+          "raw_role": "Officer believed",
+          "role_description": "Officer believed"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F31",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, L. H. de Alwis, J. held that the later detention was still executive action, because the Magistrate had no real discretion on bail.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 49,
+        "evidence_text": "the unlawful detention of the petitioners has been made by executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_REMAND_WAS_EXECUTIVE",
+        "description": "Separate remand was executive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E17",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E12",
+          "raw_role": "Court without discretion",
+          "role_description": "Court without discretion"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E40",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F32",
+      "fact_type": "STATE",
+      "description": "In dissent, Sharvananda, C.J. held that the threatening letter played no part in the arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "This letter appears to be a red herring"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_THREAT_LETTER_IRRELEVANT",
+        "description": "Dissent threat letter irrelevant"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E14",
+          "raw_role": "Judge dissenting",
+          "role_description": "Judge dissenting"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E9",
+          "raw_role": "Person who received the letter",
+          "role_description": "Person who received the letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F33",
+      "fact_type": "DECISION",
+      "description": "In dissent, Sharvananda, C.J., with Atukorale, J., held that the arrest and the whole detention from 26 June to 7 August 1986 were unlawful.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 33,
+        "evidence_text": "The petitioners have been held in unlawful detention from 26.6.86 till 7.8.86"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_ARREST_UNLAWFUL",
+        "description": "Dissent arrest unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E14",
+          "raw_role": "Judge dissenting",
+          "role_description": "Judge dissenting"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E15",
+          "raw_role": "Judge dissenting",
+          "role_description": "Judge dissenting"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E39",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E37",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E27",
+          "raw_role": "Unlawful order",
+          "role_description": "Unlawful order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1992-V1-027_F34",
+      "fact_type": "DECISION",
+      "description": "In dissent, Sharvananda, C.J., with Atukorale, J., would have ordered the State to pay each petitioner Rs. 25,000.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 33,
+        "evidence_text": "a sum of Rs. 25,000/as damages, on account of the violations complained of"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_HIGHER_COMPENSATION",
+        "description": "Dissent higher compensation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1992-V1-027_E14",
+          "raw_role": "Judge dissenting",
+          "role_description": "Judge dissenting"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E15",
+          "raw_role": "Judge dissenting",
+          "role_description": "Judge dissenting"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E20",
+          "raw_role": "Body that would pay",
+          "role_description": "Body that would pay"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E2",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1992-V1-027_E3",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F1",
+      "target_fact_id": "SLLR-1992-V1-027_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LETTER_THEN_ADVERTISEMENT",
+      "description": "The letter came before the leaflets.",
+      "evidence_text": "The letter had been received by the Principal on the 23rd of June"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F2",
+      "target_fact_id": "SLLR-1992-V1-027_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "LEAFLET_TO_COMPLAINT",
+      "description": "The Principal complained after seeing the leaflet.",
+      "evidence_text": "when one of the members of his staff produced before him a leaflet printed in red"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F1",
+      "target_fact_id": "SLLR-1992-V1-027_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "LETTER_TO_COMPLAINT",
+      "description": "The Principal connected the letter with the meeting.",
+      "evidence_text": "the Principal coupled this threat with the proposed meeting"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F3",
+      "target_fact_id": "SLLR-1992-V1-027_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "COMPLAINT_TO_ARREST",
+      "description": "The Police went to the hall because of the complaints.",
+      "evidence_text": "he along with a Police party proceeded at 2.30 p.m. on that day to Luxmi Hall, to investigate the said complaints"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F4",
+      "target_fact_id": "SLLR-1992-V1-027_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ARREST_TO_DETENTION_ORDER",
+      "description": "The order was made after the arrest.",
+      "evidence_text": "it was necessary to detain the petitioners pending the completion of investigations"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F5",
+      "target_fact_id": "SLLR-1992-V1-027_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DETENTION_THEN_REMAND",
+      "description": "The petitioners were remanded after the police detention.",
+      "evidence_text": "were produced before the Magistrate of Chilaw on 15.7.86"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F6",
+      "target_fact_id": "SLLR-1992-V1-027_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMAND_THEN_APPLICATION",
+      "description": "The applications were filed during the remand.",
+      "evidence_text": "on 25th July 1986, while they were still under detention"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F7",
+      "target_fact_id": "SLLR-1992-V1-027_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_BAIL",
+      "description": "Bail came after the applications.",
+      "evidence_text": "Subsequently they were enlarged on bail by the Magistrate"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F11",
+      "target_fact_id": "SLLR-1992-V1-027_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "HATRED_CLAIM_REJECTED",
+      "description": "The Court found nothing objectionable in the documents.",
+      "evidence_text": "The Impugned writings do not contain anything objectionable"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F13",
+      "target_fact_id": "SLLR-1992-V1-027_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LEAFLET_ARGUMENT_REJECTED",
+      "description": "The Chief Justice rejected this reading of the leaflet.",
+      "evidence_text": "I cannot agree with this far-fetched construction"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F21",
+      "target_fact_id": "SLLR-1992-V1-027_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CRITICISM_RULE_APPLIED",
+      "description": "The leaflet was only strong criticism.",
+      "evidence_text": "It certainly contains expressions of dissent and criticism against Government"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F10",
+      "target_fact_id": "SLLR-1992-V1-027_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INVALIDITY_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted the petitioners' argument.",
+      "evidence_text": "There is no rational or proximate nexus between the restriction imposed by Regulation 28 and national security/public order"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F14",
+      "target_fact_id": "SLLR-1992-V1-027_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PERMISSION_ARGUMENT_REJECTED",
+      "description": "An invalid regulation cannot create an offence.",
+      "evidence_text": "cannot form the basis of an offence in law"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F16",
+      "target_fact_id": "SLLR-1992-V1-027_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RESTRICTION_RULE_APPLIED",
+      "description": "The regulation has no close link to public order.",
+      "evidence_text": "There is no rational or proximate nexus between the restriction imposed by Regulation 28"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F17",
+      "target_fact_id": "SLLR-1992-V1-027_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMITED_POWER_APPLIED",
+      "description": "The regulation goes beyond the President's power.",
+      "evidence_text": "It is unconstitutionally overbroad"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F18",
+      "target_fact_id": "SLLR-1992-V1-027_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REVIEW_POWER_USED",
+      "description": "The Court has the power to declare it invalid.",
+      "evidence_text": "the court is not barred from declaring such regulation void"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F22",
+      "target_fact_id": "SLLR-1992-V1-027_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CENSORSHIP_RULE_APPLIED",
+      "description": "The regulation gives no standards for refusing permission.",
+      "evidence_text": "There is no mention in the regulation of the' reasons for which an application for permission may be refused"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F29",
+      "target_fact_id": "SLLR-1992-V1-027_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_EXTRA_GROUND",
+      "description": "This is one more ground against the regulation.",
+      "evidence_text": "This is an additional ground for nullifying regulation 28(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F24",
+      "target_fact_id": "SLLR-1992-V1-027_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SUSPICION_RULE_APPLIED",
+      "description": "The majority applied this rule to the arrest.",
+      "evidence_text": "I am of the view that the latter requirement was fulfilled in this case"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F3",
+      "target_fact_id": "SLLR-1992-V1-027_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COMPLAINTS_JUSTIFY_ARREST",
+      "description": "The complaints gave a reasonable suspicion.",
+      "evidence_text": "ignore the complaint made by two responsible officers of two responsible institutions"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F27",
+      "target_fact_id": "SLLR-1992-V1-027_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GOOD_FAITH_TO_LAWFUL_ARREST",
+      "description": "The good faith supports the view of the majority.",
+      "evidence_text": "there was a reasonable basis for the initial action of the arrest"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F20",
+      "target_fact_id": "SLLR-1992-V1-027_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_OFFENCE_TO_UNLAWFUL_DETENTION",
+      "description": "The documents showed no offence, so release was due.",
+      "evidence_text": "no offence under the Emergency Regulations could have been disclosed and the petitioners were entitled to be released from detention"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F23",
+      "target_fact_id": "SLLR-1992-V1-027_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INVALID_RULE_TO_UNLAWFUL_DETENTION",
+      "description": "The invalid regulation cannot justify the detention.",
+      "evidence_text": "the detention of the petitioners on the basis of an offence committed under this regulation is unjustified"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F31",
+      "target_fact_id": "SLLR-1992-V1-027_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_EXECUTIVE_ACTION_TO_LIABILITY",
+      "description": "The remand did not take the detention outside the Court's power.",
+      "evidence_text": "it was not in the exercise of his judicial discretion"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F26",
+      "target_fact_id": "SLLR-1992-V1-027_F28",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "UNLAWFUL_DETENTION_TO_COMPENSATION",
+      "description": "Compensation was ordered for the unlawful detention.",
+      "evidence_text": "on account of the violation of their fundamental rights during the period of their unlawful detention"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F9",
+      "target_fact_id": "SLLR-1992-V1-027_F30",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SEPARATE_NO_REASON_CLAIM_REJECTED",
+      "description": "L. H. de Alwis, J. rejected this claim.",
+      "evidence_text": "he explained the charge against the petitioners before taking them into custody and I accept it"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F19",
+      "target_fact_id": "SLLR-1992-V1-027_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISSENT_BURDEN_NOT_MET",
+      "description": "The Chief Justice held that the respondents did not justify the arrest.",
+      "evidence_text": "there was no legal justification for such arrest and detention"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F20",
+      "target_fact_id": "SLLR-1992-V1-027_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISSENT_NO_BASIS_FOR_ARREST",
+      "description": "The Chief Justice held that the documents gave no reason to arrest.",
+      "evidence_text": "the view of the Police is untenable and hence the arrest and detention of the petitioners are not authorised in law"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F33",
+      "target_fact_id": "SLLR-1992-V1-027_F25",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "DISSENT_AGAINST_MAJORITY",
+      "description": "The dissenting judges held that the arrest was unlawful.",
+      "evidence_text": "I respectfully disagree with His Lordship the Chief Justice as regards the finding (a) above"
+    },
+    {
+      "source_fact_id": "SLLR-1992-V1-027_F33",
+      "target_fact_id": "SLLR-1992-V1-027_F34",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISSENT_SERIOUS_VIOLATION_TO_HIGHER_SUM",
+      "description": "The Chief Justice saw the violations as serious.",
+      "evidence_text": "The infringements in question constitute serious violations of a citizen’s fundamental rights"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "US-302-319",
+      "cited_case_title": "Palks v. Connecticut (1937) 302 US 319",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "the indispensable condition of nearly every other freedom” Palks v. Connecticut"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Yasapala v. Wickremasinghe FRD 143, 159, 160",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "must, of course be rational or proximate.” Yasapala v. Wickramasinghe"
+    },
+    {
+      "cited_case_id": "AC-1931-662",
+      "cited_case_title": "Eshugbayi Eleko v. Govt. of Nigeria (1931) AC 662, 670",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Lord Atkin said “In accordance with British jurisprudence"
+    },
+    {
+      "cited_case_id": "AIR-1982-SC-902",
+      "cited_case_title": "Satchanandan v. Union of India AIR 1982 SC 902",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Satchanandan v. Union of"
+    },
+    {
+      "cited_case_id": "US-381-479",
+      "cited_case_title": "Griswald v. Connecticut (1965) 28 US 479",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "per Douglas, J., in Griswald v. Connecticut"
+    },
+    {
+      "cited_case_id": "US-310-88",
+      "cited_case_title": "Thornhill v. State of Alabama 310 US 88",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Thornhill v. State of Alabama"
+    },
+    {
+      "cited_case_id": "US-319-624",
+      "cited_case_title": "West Virginia State Board v. Barnette (1942) 319 US 624, 641",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "West Virginia State Board v. Barnette"
+    },
+    {
+      "cited_case_id": "US-250-616",
+      "cited_case_title": "Abrams v. US (1919) 250 US 616",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Per Justice Holmes in Abrams v. U.S"
+    },
+    {
+      "cited_case_id": "US-337-1",
+      "cited_case_title": "Terminiells v. Chicago (1949) 337 US 1",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Terminiells v. Chicago"
+    },
+    {
+      "cited_case_id": "AIR-1960-SC-633",
+      "cited_case_title": "Superintendent Central Prisons v. Lohia AIR 1960 SC 633",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Superintendent Central Prison v. Lohia"
+    },
+    {
+      "cited_case_id": "ALLER-1973-2-251",
+      "cited_case_title": "Francis v. Chief of Police (1973) 2 ALL ER 251, 259",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Per Lord Pearson, delivering the judgment of the Privy Council in Francis v. Chief of Police"
+    },
+    {
+      "cited_case_id": "US-364-479",
+      "cited_case_title": "Shelton v. Tucker (1960) 364 US 479, 488",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "when the end can be more narrowly achieved.” Shelton v. Tucker"
+    },
+    {
+      "cited_case_id": "US-96-277",
+      "cited_case_title": "Exparte Jackson (1877) 96 US 277",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "indeed without the circulation the publication would be of little value. Exparte Jackson"
+    },
+    {
+      "cited_case_id": "US-303-444",
+      "cited_case_title": "Lovell v. City of Griffin (1938) 303 US 444",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Per Chief Justice Hughes in Lovell v. City of Griffin"
+    },
+    {
+      "cited_case_id": "US-403-713",
+      "cited_case_title": "New York Times v. US (1971) 403 US 713",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "It was said in New York Times v. U.S"
+    },
+    {
+      "cited_case_id": "US-372-58",
+      "cited_case_title": "Bantan Books v. Sullivan 372 US 58 - 70",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Bantan Books v. Sullivan"
+    },
+    {
+      "cited_case_id": "US-402-415",
+      "cited_case_title": "Organisation for a Better Austin v. Kiefe (1971) 402 US 415",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Organisation for a Better Austin v. Kiefe"
+    },
+    {
+      "cited_case_id": "US-355-313",
+      "cited_case_title": "Stant v. Banter (1958) 355 US 313",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "prior restraint upon the enjoyment of those freedoms - Stant v. Banter"
+    },
+    {
+      "cited_case_id": "US-394-147",
+      "cited_case_title": "Shuttleworth v. City of Birmingham (1919) 394 US 147",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Shuttleworth v. City of Birmingham"
+    },
+    {
+      "cited_case_id": "US-118-356",
+      "cited_case_title": "Yick Wo v. Hopkins (1886) 118 US 356",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "arbitrary powers enabling him to discriminate - Yick Wo v. Hopkins"
+    },
+    {
+      "cited_case_id": "NLR-75-246",
+      "cited_case_title": "Gunasekera v. de Fonseka 75 NLR 246, 247, 250",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "while agreeing with the decisions in the cases cited by him"
+    },
+    {
+      "cited_case_id": "NLR-52-324",
+      "cited_case_title": "Muttusamy v. Kannangara 52 NLR 324, 327",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "and Muttusamy v. Kannangara"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Baba Appu v. Adan Hamy 1900 1 34",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "a suspicion is proved to be reasonable if the facts disclose that it was founded on matters within the police officer's own knowledge"
+    },
+    {
+      "cited_case_id": "ALLER-1944-1-326",
+      "cited_case_title": "Dumbell v. Roberts (1944) 1 ALL ER 326",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In Dumbell v. Roberts"
+    },
+    {
+      "cited_case_id": "ALLER-1969-3-1626",
+      "cited_case_title": "Hussien v. Chog Fook Kam (1969) 3 ALL ER 1626",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In Hussien v. Chog Fook Kam"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "McArdle v. Egan (1933) 150 LT 412",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "in the judgment of Lord Wright in McArdle v. Egan"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V2-038",
+      "cited_case_title": "Nanayakkara v. Henry Perera and Others (1985) 2 Sri LR 375, 385",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Hence detention for further investigation is lawful, Nanayakkara v. Henry Perera"
+    }
+  ]
+}

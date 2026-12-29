@@ -1,0 +1,842 @@
+{
+  "case_id": "SLLR-1991-V2-018",
+  "case_title": "CANNOSA INVESTMENTS LIMITED V. EARNEST PERERA AND OHTERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1990-10-10",
+    "case_number": "S. C. APPLICATION 12/90"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1991-V2-018_E1",
+      "name": "Cannosa Investments Limited",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The petitioner, a company registered in Hong Kong that claimed the right to run a casino."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E2",
+      "name": "Earnest Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E3",
+      "name": "Fourth and fifth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The police officers who took part in the entry to the casino."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E4",
+      "name": "Le Casino",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The casino on the roof top floor of the Galadari Meridien Hotel."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E5",
+      "name": "Leisure World",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "A business rival of the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E6",
+      "name": "Magistrate",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who issued the search warrant."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E8",
+      "name": "H. A. G. de Silva, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who read the judgment of the Court."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E9",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E10",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E11",
+      "name": "H. L. de Silva, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E12",
+      "name": "Faiz Mustapha, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the fourth and fifth respondents."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E13",
+      "name": "Search warrant",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The warrant used by the Police to enter the casino."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E14",
+      "name": "Section 5(1) of the Gaming Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The conditions that a Magistrate must follow before issuing a search warrant."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E15",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power over violations by executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-018_E16",
+      "name": "Article 17 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to apply to the Supreme Court for such violations."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1991-V2-018_F1",
+      "fact_type": "EVENT",
+      "description": "The Magistrate issued a search warrant for the premises.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the Police had obtained a search warrant for the purpose of entering the premises"
+      },
+      "predicate": {
+        "raw_predicate": "WARRANT_ISSUED",
+        "description": "Warrant issued"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E6",
+          "raw_role": "Person who issued it",
+          "role_description": "Person who issued it"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E13",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E4",
+          "raw_role": "Premises",
+          "role_description": "Premises"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that on 6 April 1990 the Police entered the casino and took persons, equipment, furniture and money.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "entered the said casino and took into custody several persons, equipment, furniture and money which were in the premises"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_ENTERED_CASINO",
+        "description": "Police entered casino"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E3",
+          "raw_role": "Officers in the party",
+          "role_description": "Officers in the party"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E4",
+          "raw_role": "Casino",
+          "role_description": "Casino"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F3",
+      "fact_type": "ACTION",
+      "description": "The Magistrate informed the Court that the warrant was issued by mistake, without following section 5(1) of the Gaming Ordinance.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "she had issued the search warrant inadvertently without compliance with Section 5(1) of the Gaming Ordinance"
+      },
+      "predicate": {
+        "raw_predicate": "MAGISTRATE_ADMITTED_MISTAKE",
+        "description": "Magistrate admitted mistake"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E6",
+          "raw_role": "Person who issued the warrant",
+          "role_description": "Person who issued the warrant"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E13",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E14",
+          "raw_role": "Provision not followed",
+          "role_description": "Provision not followed"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E7",
+          "raw_role": "Court informed",
+          "role_description": "Court informed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F4",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied to the Supreme Court for relief under Article 126.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "This is an application by the petitioner for relief under Article 126 of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E3",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E15",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F5",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner claimed that the officers acted in bad faith together with a business rival, to help the rival's business and not to enforce the law.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "had acted mala fide for a collateral ' purpose in collusion with a business rival of the petitioner company by the name of Leisure World"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_ACTED_FOR_RIVAL",
+        "description": "Police acted for rival"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E1",
+          "raw_role": "Party making the claim",
+          "role_description": "Party making the claim"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E3",
+          "raw_role": "Officers accused",
+          "role_description": "Officers accused"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E5",
+          "raw_role": "Business rival",
+          "role_description": "Business rival"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F6",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner claimed that the officers hid the casino's location from the Magistrate and falsely called it a social club.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "had obtained the search warrant by falsely describing it as a social club"
+      },
+      "predicate": {
+        "raw_predicate": "FACTS_HIDDEN_FROM_MAGISTRATE",
+        "description": "Facts hidden from magistrate"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E1",
+          "raw_role": "Party making the claim",
+          "role_description": "Party making the claim"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E3",
+          "raw_role": "Officers accused",
+          "role_description": "Officers accused"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E6",
+          "raw_role": "Person misled",
+          "role_description": "Person misled"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E13",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F7",
+      "fact_type": "CONTENTION",
+      "description": "Counsel accepted that issuing the warrant was a judicial act, but argued that using it in bad faith was executive action.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it had been secured and executed mala fide and therefore constituted “executive action” within the meaning of Article 126"
+      },
+      "predicate": {
+        "raw_predicate": "BAD_FAITH_USE_IS_EXECUTIVE_ACTION",
+        "description": "Bad faith use is executive action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E3",
+          "raw_role": "Officers accused",
+          "role_description": "Officers accused"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E13",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E15",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that police officers who follow a judicial order are protected only if they act in good faith and do not know that the order is invalid.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "only if they acted in good faith, not knowing the Magistrate’s order to be invalid"
+      },
+      "predicate": {
+        "raw_predicate": "PROTECTION_ONLY_IN_GOOD_FAITH",
+        "description": "Protection only in good faith"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E3",
+          "raw_role": "Officers accused",
+          "role_description": "Officers accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F9",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the respondents argued that entering under the Magistrate's warrant is not executive or administrative action, and that bad faith is irrelevant.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "such action being in pursuance of judicial process did not constitute ‘‘executive or administrative” action within the meaning of Article 126"
+      },
+      "predicate": {
+        "raw_predicate": "ACTION_UNDER_JUDICIAL_ORDER",
+        "description": "Action under judicial order"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E3",
+          "raw_role": "Officers defended",
+          "role_description": "Officers defended"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E13",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E15",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F10",
+      "fact_type": "DECISION",
+      "description": "A violation that follows from a judge's wrong decision, even one based on false material given with malice, does not fall under Article 126.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "even on false material furnished to a Judge maliciously, such action will not attract the provisions of Article 126"
+      },
+      "predicate": {
+        "raw_predicate": "JUDICIAL_ORDER_OUTSIDE_ARTICLE_126",
+        "description": "Judicial order outside article 126"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E15",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E16",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F11",
+      "fact_type": "STATE",
+      "description": "The Court noted that its earlier cases did not separate the liability of the officers from the judicial order.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "has not severed the liability of Ministerial officers as distinct from the judicial order to which the act complained of was referrable"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICERS_NOT_TREATED_SEPARATELY",
+        "description": "Officers not treated separately"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F12",
+      "fact_type": "STATE",
+      "description": "The Court held that Ranasinghe, J.'s remarks in an earlier case on officers who act in bad faith are not binding, but merit consideration by a fuller bench.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "The obiter dicta of Ranasinghe, J. would merit consideration by a Fuller Bench"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_REMARK_NOT_BINDING",
+        "description": "Earlier remark not binding"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the earlier case on the State's liability for a prison officer raised a different question.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "We are confronted with a different issue in this case"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_LIABILITY_CASE_IS_DIFFERENT",
+        "description": "State liability case is different"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F14",
+      "fact_type": "DECISION",
+      "description": "The Court held that malice is irrelevant and so did not comment on the facts about it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the question of malice is irrelevant"
+      },
+      "predicate": {
+        "raw_predicate": "MALICE_IS_IRRELEVANT",
+        "description": "Malice is irrelevant"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E3",
+          "raw_role": "Officers accused",
+          "role_description": "Officers accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F15",
+      "fact_type": "STATE",
+      "description": "The Court said that Magistrates and police officers must carefully follow the legal conditions for such warrants.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "should pay scrupulous attention to the observance of the statutory pre- condition for the issue of process"
+      },
+      "predicate": {
+        "raw_predicate": "CARE_NEEDED_WITH_WARRANTS",
+        "description": "Care needed with warrants"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-018_F16",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application and made no order for costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "For the above reasons we dismiss the application. We make no order for Costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-018_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-018_E3",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F1",
+      "target_fact_id": "SLLR-1991-V2-018_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "WARRANT_THEN_ENTRY",
+      "description": "The Police got the warrant to enter the premises.",
+      "evidence_text": "had obtained a search warrant for the purpose of entering the premises"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F2",
+      "target_fact_id": "SLLR-1991-V2-018_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ENTRY_TO_APPLICATION",
+      "description": "The application is about the entry.",
+      "evidence_text": "whether the entry by the 4th and 5th respondents upon the casino constitutes"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F4",
+      "target_fact_id": "SLLR-1991-V2-018_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_INFORMATION",
+      "description": "The Magistrate gave this information to the Court later.",
+      "evidence_text": "However the Magistrate has since informed this Court"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F6",
+      "target_fact_id": "SLLR-1991-V2-018_F5",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HIDDEN_FACTS_TO_BAD_FAITH_CLAIM",
+      "description": "The petitioner used this claim to show bad faith.",
+      "evidence_text": "It was submitted that these respondents had concealed from the Magistrate the fact"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F5",
+      "target_fact_id": "SLLR-1991-V2-018_F7",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BAD_FAITH_CLAIM_TO_ARGUMENT",
+      "description": "The argument depends on the claim of bad faith.",
+      "evidence_text": "inasmuch as it had been secured and executed mala fide"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F8",
+      "target_fact_id": "SLLR-1991-V2-018_F7",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GOOD_FAITH_RULE_TO_ARGUMENT",
+      "description": "Counsel used this rule for the argument.",
+      "evidence_text": "such acts would not be outside the reach of Article 126"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F7",
+      "target_fact_id": "SLLR-1991-V2-018_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "BAD_FAITH_ARGUMENT_REJECTED",
+      "description": "The Court held that the violation is still a result of a judicial order.",
+      "evidence_text": "a violation arising in consequence of a judicial order even if maliciously obtained, would not attract liability"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F8",
+      "target_fact_id": "SLLR-1991-V2-018_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "GOOD_FAITH_RULE_NOT_FOLLOWED",
+      "description": "The Court did not follow the remark that counsel relied on.",
+      "evidence_text": "We therefore prefer to rest our decision on, the view hithertofore expressed by this Court"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F9",
+      "target_fact_id": "SLLR-1991-V2-018_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JUDICIAL_ORDER_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted the respondents' argument.",
+      "evidence_text": "We therefore prefer to rest our decision on, the view hithertofore expressed by this Court"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F11",
+      "target_fact_id": "SLLR-1991-V2-018_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EARLIER_CASES_TO_RULE",
+      "description": "The earlier cases support the rule.",
+      "evidence_text": "On a consideration of the above cases it would appear to be well established"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F13",
+      "target_fact_id": "SLLR-1991-V2-018_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DIFFERENT_CASE_TO_RULE",
+      "description": "The other case gives no reason to change the rule.",
+      "evidence_text": "there is no reason to depart from the view hitherto taken by this Court on this issue"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F10",
+      "target_fact_id": "SLLR-1991-V2-018_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RULE_TO_MALICE_IRRELEVANT",
+      "description": "The rule applies even if there was malice.",
+      "evidence_text": "In view of the opinion we have already formed"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F10",
+      "target_fact_id": "SLLR-1991-V2-018_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "RULE_TO_DISMISSAL",
+      "description": "The application was dismissed under this rule.",
+      "evidence_text": "For the above reasons we dismiss the application"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-018_F14",
+      "target_fact_id": "SLLR-1991-V2-018_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MALICE_IRRELEVANT_TO_DISMISSAL",
+      "description": "The claim of malice could not save the application.",
+      "evidence_text": "For the above reasons we dismiss the application"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1985-V2-037",
+      "cited_case_title": "Leo Fernando v. Attorney-General [1985] 2 Sri LR 341",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Finally, we shall examine the decision in the case of Leo Fernando vs. Attorney-General"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Kumarasinghe v. Attorney-General SC Minutes of 06.09.1982",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "had been settled by the decisions of this Court, in Kumarasinghe v. Attorney-General"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-009",
+      "cited_case_title": "Dayananda v. Weerasinghe 2 FRD 292",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Dayananda v. Weerasinghe (3), and Dharmatilleke v. Abeyanayake and Others"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Dharmatillake v. Abeyanayake and Others SC 156/86",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Dayananda v. Weerasinghe (3), and Dharmatilleke v. Abeyanayake and Others"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V1-038",
+      "cited_case_title": "Velmurugu v. Attorney-General 1 FRD 180",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "referred to the interpretation given by this Court to the-term ‘executive or administrative’ action in the cases of"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "Perera v. U.G.C. 1 FRD 103",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Perera vs. U.G.C. (6) and Wijetunga v. Insurance Corporation"
+    },
+    {
+      "cited_case_id": "SLLR-1982-V1-001",
+      "cited_case_title": "Wijetunga v. Insurance Corporation [1982] 1 Sri LR 374",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Perera vs. U.G.C. (6) and Wijetunga v. Insurance Corporation"
+    },
+    {
+      "cited_case_id": "SLLR-1989-V1-001",
+      "cited_case_title": "Saman v. Leeladasa and Another [1989] 1 Sri LR 1",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "Hence, it would appear that the question which arose in that case did not relate to the distinction between executive or administrative action and a judicial act"
+    }
+  ]
+}

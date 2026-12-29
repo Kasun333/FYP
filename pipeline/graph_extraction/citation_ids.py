@@ -212,9 +212,12 @@ def identify(source_case_id: str, title: str) -> tuple[str | None, str]:
     owners, reviewed = catalogue()
     keys = set(citation_keys(re.sub(r"\bpage\b", "p", title, flags=re.IGNORECASE)))
     name = case_name(title)
-    checked = only(row["cited_case_id"] for row in confirmed()
-                   if row["source_case_id"] in (source_case_id, "ANY") and name_score(row["case_name"], name) >= SAME_NAME
-                   and same_docket(title, row.get("confirmed_reference", "")))
+    rows = [row for row in confirmed()
+            if row["source_case_id"] in (source_case_id, "ANY") and name_score(row["case_name"], name) >= SAME_NAME
+            and same_docket(title, row.get("confirmed_reference", ""))]
+    # A row with exactly this name wins, so "Leo Fernando" and "Fernando" can both be confirmed for one judgment.
+    exact = [row for row in rows if row["case_name"].casefold() == name.casefold()]
+    checked = only(row["cited_case_id"] for row in exact or rows)
     if checked:
         return checked, ""
     same_name = [row for row in reviewed[source_case_id] if name_score(row["case_name"], name) >= SAME_NAME]

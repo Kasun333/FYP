@@ -1,0 +1,989 @@
+{
+  "case_id": "SLLR-1994-V2-031",
+  "case_title": "ABEYRATNE V. GUNATILAKE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1992-10-26",
+    "case_number": "S.C. APPLICATION NO. 270/92."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1994-V2-031_E1",
+      "name": "H. B. Abeyratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who claimed to be the DUNF secretary and organizer for the Kurunegala District."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E2",
+      "name": "Gunatilake, Superintendent of Police, Mahawa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, who refused the loudspeaker permit."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E3",
+      "name": "Officer-in-Charge of the Polpithigama Police Station",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E4",
+      "name": "D. M. Thilakaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Provincial Council member who was said to have applied for a permit for the same day."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E5",
+      "name": "J. M. Dhanapala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The landowner said to have allowed Thilakaratne's meeting."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E6",
+      "name": "Dassanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A trader who gave affidavits for both sides about police inquiries."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E7",
+      "name": "Jayatillake Banda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A trader who gave an affidavit for the first respondent."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E8",
+      "name": "Gunaratne Banda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The landowner who allowed the petitioner's meeting."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E9",
+      "name": "Deputy Inspector-General of Police, North Western Province",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer to whom the petitioner complained."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E10",
+      "name": "Deputy Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E11",
+      "name": "DUNF",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "A recognised political party, for which the petitioner planned the meeting."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E12",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E13",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E14",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E15",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E16",
+      "name": "Polpithigama",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The town where the meeting was planned."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E17",
+      "name": "Petitioner's application P1",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The application of 10 April 1992 for a loudspeaker permit."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E18",
+      "name": "Letter of refusal P5",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The letter of 6 May 1992 refusing the permit."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E19",
+      "name": "Thilakaratne's application X",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The other application, whose existence at that time the Court doubted."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E20",
+      "name": "Section 80 of the Police Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on loudspeaker permits."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E21",
+      "name": "Article 14(1)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of speech and expression."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-031_E22",
+      "name": "Article 14(1)(b) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of peaceful assembly."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1994-V2-031_F1",
+      "fact_type": "ACTION",
+      "description": "On 10 April 1992 the petitioner applied for a permit to use loudspeakers for a public meeting on 9 May 1992 and to advertise it.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner applied for a permit (obviously in terms of section 80 of the Police Ordinance) by letter dated 10.4.92"
+      },
+      "predicate": {
+        "raw_predicate": "PERMIT_REQUESTED",
+        "description": "Permit requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E2",
+          "raw_role": "Officer addressed",
+          "role_description": "Officer addressed"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E3",
+          "raw_role": "Officer through whom it was sent",
+          "role_description": "Officer through whom it was sent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E11",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E17",
+          "raw_role": "Application",
+          "role_description": "Application"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E20",
+          "raw_role": "Law on permits",
+          "role_description": "Law on permits"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E16",
+          "raw_role": "Place of the meeting",
+          "role_description": "Place of the meeting"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F2",
+      "fact_type": "ACTION",
+      "description": "The petitioner got no answer and sent reminders on 24 and 27 April 1992.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Since the petitioner received no response to his application, he sent a written reminder P3 dated 24.4.92"
+      },
+      "predicate": {
+        "raw_predicate": "REMINDERS_SENT",
+        "description": "Reminders sent"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E1",
+          "raw_role": "Sender",
+          "role_description": "Sender"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E2",
+          "raw_role": "Officer addressed",
+          "role_description": "Officer addressed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F3",
+      "fact_type": "EVENT",
+      "description": "On 25 April 1992 the second respondent asked traders whether the DUNF meeting would disturb their business, and they said that it would.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the holding of such a meeting would cause obstruction to their businesses"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_ASKED_TRADERS",
+        "description": "Police asked traders"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E3",
+          "raw_role": "Officer who asked",
+          "role_description": "Officer who asked"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E6",
+          "raw_role": "Trader",
+          "role_description": "Trader"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E7",
+          "raw_role": "Trader",
+          "role_description": "Trader"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E11",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E8",
+          "raw_role": "Owner of the land",
+          "role_description": "Owner of the land"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F4",
+      "fact_type": "ACTION",
+      "description": "By a letter of 6 May 1992 the first respondent refused the permit, saying that another political meeting on the same day could lead to a breach of the peace.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the petitioner’s request for a permit was refused as there was likely to be a breach of the peace"
+      },
+      "predicate": {
+        "raw_predicate": "PERMIT_REFUSED",
+        "description": "Permit refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E2",
+          "raw_role": "Officer who refused",
+          "role_description": "Officer who refused"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E18",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F5",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the letter came only on 8 May 1992, the day before the meeting, and that nobody had told the petitioner of the other meeting.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner denies that he was either summoned to the police station or informed in any manner until he received P5"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSAL_RECEIVED_DAY_BEFORE",
+        "description": "Refusal received day before"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E18",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E2",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F6",
+      "fact_type": "ACTION",
+      "description": "On 12 May 1992 the petitioner complained of abuse of power to the Deputy Inspector-General of Police.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "by letter P6 dated 12.5.92 the petitioner made a complaint to the Deputy Inspector-General of Police North Western Province"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINT_TO_DIG",
+        "description": "Complaint to dig"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E1",
+          "raw_role": "Person complaining",
+          "role_description": "Person complaining"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E9",
+          "raw_role": "Officer addressed",
+          "role_description": "Officer addressed"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E2",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained to the Supreme Court that the refusal violated the freedom of speech.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "complained to this court that his fundamental right of the freedom of speech was violated"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINT_TO_SUPREME_COURT",
+        "description": "Complaint to supreme court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F8",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent said that Thilakaratne's application for a meeting on the same day arrived on the same day as the petitioner's.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "on the same day a similar application was received from D. M. Thilakaratne"
+      },
+      "predicate": {
+        "raw_predicate": "RIVAL_APPLICATION_SAME_DAY",
+        "description": "Rival application same day"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E2",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E4",
+          "raw_role": "Other applicant",
+          "role_description": "Other applicant"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E19",
+          "raw_role": "Other application",
+          "role_description": "Other application"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F9",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent said that both sides were called and asked to change the date or place, but refused.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "I summoned both parties and explained matters to them and requested them to change either the date or the venue of the meeting"
+      },
+      "predicate": {
+        "raw_predicate": "BOTH_ASKED_TO_CHANGE",
+        "description": "Both asked to change"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E1",
+          "raw_role": "Person said to be called",
+          "role_description": "Person said to be called"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E4",
+          "raw_role": "Person said to be called",
+          "role_description": "Person said to be called"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F10",
+      "fact_type": "DECISION",
+      "description": "The freedoms of speech and assembly can lose their meaning if permission for loudspeakers is refused without good reason.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "could be rendered meaningless if permission for the use of amplifying mechanical devices in furtherance of free speech is unreasonably withheld"
+      },
+      "predicate": {
+        "raw_predicate": "LOUDSPEAKERS_PART_OF_FREE_SPEECH",
+        "description": "Loudspeakers part of free speech"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E21",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E22",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F11",
+      "fact_type": "STATE",
+      "description": "The Court noted that the respondents gave no details of when and how both sides were called.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "We are starved of those details necessary for us to test the veracity of the respondent version"
+      },
+      "predicate": {
+        "raw_predicate": "NO_DETAILS_OF_SUMMONS",
+        "description": "No details of summons"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E3",
+          "raw_role": "Person who gave no details",
+          "role_description": "Person who gave no details"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E4",
+          "raw_role": "Person whose affidavit was silent on this",
+          "role_description": "Person whose affidavit was silent on this"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F12",
+      "fact_type": "STATE",
+      "description": "The Court found it hard to understand why the first respondent did not answer the reminders if this account were true.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "I find it difficult to understand the conduct of the 1st respondent if his position is true"
+      },
+      "predicate": {
+        "raw_predicate": "SILENCE_ON_REMINDERS_STRANGE",
+        "description": "Silence on reminders strange"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E2",
+          "raw_role": "Officer criticised",
+          "role_description": "Officer criticised"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E10",
+          "raw_role": "Advocate who offered an excuse",
+          "role_description": "Advocate who offered an excuse"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that Thilakaratne's application was probably not with the police on 25 April 1992, as they asked only about the DUNF meeting.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "demonstrate the probability of Thilakaratne’s application not being there with the police as at 25.4.92"
+      },
+      "predicate": {
+        "raw_predicate": "RIVAL_APPLICATION_NOT_THERE_IN_APRIL",
+        "description": "Rival application not there in april"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E19",
+          "raw_role": "Application doubted",
+          "role_description": "Application doubted"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E4",
+          "raw_role": "Person said to have applied",
+          "role_description": "Person said to have applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F14",
+      "fact_type": "STATE",
+      "description": "The Court found the documents strange: the landowner's letter is dated after the application that it was said to come with, and the petitioner's own application was lost.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "it is strange that Dhanapala’s letter was dated 11.4.92"
+      },
+      "predicate": {
+        "raw_predicate": "DOCUMENTS_SUSPICIOUS",
+        "description": "Documents suspicious"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E5",
+          "raw_role": "Writer of the letter",
+          "role_description": "Writer of the letter"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E17",
+          "raw_role": "Lost application",
+          "role_description": "Lost application"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E19",
+          "raw_role": "Application doubted",
+          "role_description": "Application doubted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F15",
+      "fact_type": "STATE",
+      "description": "The Court concluded that both respondents used the other application to mislead.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "was a red herring drawn jointly by the 1st and 2nd respondents across the path of justice"
+      },
+      "predicate": {
+        "raw_predicate": "RIVAL_APPLICATION_A_PRETEXT",
+        "description": "Rival application a pretext"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E2",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E3",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E19",
+          "raw_role": "Application used to mislead",
+          "role_description": "Application used to mislead"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F16",
+      "fact_type": "DECISION",
+      "description": "The Court held that the first and second respondents violated the petitioner's freedom of speech under Article 14(1)(a) and (b) by refusing the permit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the 1st and 2nd respondents have violated the petitioner’s fundamental right of the freedom of speech"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_14_VIOLATED",
+        "description": "Article 14 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E2",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E21",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E22",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-031_F17",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the first and second respondents to pay the petitioner Rs. 2,500 each as compensation and Rs. 1,000 each as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "to pay the petitioner a sum of Rs. 2500 each as compensation and a further sum of Rs. 1000 each as costs"
+      },
+      "predicate": {
+        "raw_predicate": "RESPONDENTS_TO_PAY",
+        "description": "Respondents to pay"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-031_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E2",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E3",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-031_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F1",
+      "target_fact_id": "SLLR-1994-V2-031_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_REMINDERS",
+      "description": "The reminders came two weeks later.",
+      "evidence_text": "This was followed by another written reminder P4"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F2",
+      "target_fact_id": "SLLR-1994-V2-031_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMINDERS_THEN_REFUSAL",
+      "description": "The refusal came after the reminders.",
+      "evidence_text": "The petitioner thereafter received letter P5 dated 6.5.92"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F4",
+      "target_fact_id": "SLLR-1994-V2-031_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_COMPLAINT",
+      "description": "The petitioner complained about the refusal.",
+      "evidence_text": "alleging abuse of power"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F6",
+      "target_fact_id": "SLLR-1994-V2-031_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "COMPLAINT_THEN_COURT",
+      "description": "The petitioner then went to the Supreme Court.",
+      "evidence_text": "on account of their failure to issue him a loudspeaker permit to hold a public meeting"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F9",
+      "target_fact_id": "SLLR-1994-V2-031_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SUMMONS_CLAIM_DOUBTED",
+      "description": "The claim could not be tested.",
+      "evidence_text": "When and how were they summoned"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F8",
+      "target_fact_id": "SLLR-1994-V2-031_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SAME_DAY_CLAIM_REJECTED",
+      "description": "The police inquiries do not fit this claim.",
+      "evidence_text": "no similar inquiries have been made regarding the proposed meeting organized by Thilakaratne"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F3",
+      "target_fact_id": "SLLR-1994-V2-031_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INQUIRY_SHOWS_ONE_APPLICATION",
+      "description": "The inquiry was only about the DUNF meeting.",
+      "evidence_text": "it was hardly necessary for the 1st respondent to embark on an inquiry on 25.4.92"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F2",
+      "target_fact_id": "SLLR-1994-V2-031_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REMINDERS_NOT_ANSWERED",
+      "description": "An officer with a real problem would have answered.",
+      "evidence_text": "in not replying the petitioner’s earnest and eager reminders regarding his application"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F5",
+      "target_fact_id": "SLLR-1994-V2-031_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LATE_NOTICE_TO_PRETEXT",
+      "description": "The Court accepted that the petitioner was not told in time.",
+      "evidence_text": "Having taken the totality of the evidence coming from the affidavits and the documents"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F11",
+      "target_fact_id": "SLLR-1994-V2-031_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_DETAILS_TO_PRETEXT",
+      "description": "The missing details weaken the respondents' account.",
+      "evidence_text": "This affidavit is significantly silent on the question of his being summoned to the police"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F12",
+      "target_fact_id": "SLLR-1994-V2-031_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SILENCE_TO_PRETEXT",
+      "description": "The silence does not fit a real problem.",
+      "evidence_text": "Why did the 1st respondent not have the courtesy to write to the petitioner promptly"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F13",
+      "target_fact_id": "SLLR-1994-V2-031_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LATE_APPLICATION_TO_PRETEXT",
+      "description": "The other application was probably made later.",
+      "evidence_text": "the alleged application of Thilakaratne"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F14",
+      "target_fact_id": "SLLR-1994-V2-031_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DOCUMENTS_TO_PRETEXT",
+      "description": "The documents do not support the respondents.",
+      "evidence_text": "cannot be traced, as the same has been lost or misplaced"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F10",
+      "target_fact_id": "SLLR-1994-V2-031_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LOUDSPEAKER_RULE_APPLIED",
+      "description": "The permit was refused without a good reason.",
+      "evidence_text": "By denying the petitioner a permit for loudspeakers to enable him to hold a public meeting"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F15",
+      "target_fact_id": "SLLR-1994-V2-031_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRETEXT_TO_VIOLATION",
+      "description": "The reason given was not real.",
+      "evidence_text": "have conducted themselves in callous disregard of those sacred rights"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-031_F16",
+      "target_fact_id": "SLLR-1994-V2-031_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The respondents must pay for the violation.",
+      "evidence_text": "I direct the 1st and 2nd respondents to pay the petitioner"
+    }
+  ],
+  "citations": []
+}

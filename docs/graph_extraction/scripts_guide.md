@@ -195,6 +195,22 @@ pipeline/graph_extraction/.venv/Scripts/python.exe pipeline/graph_extraction/cop
 
 Do not edit the copies by hand: the next run replaces them with the originals.
 
+### Send all cases to Neo4j: `knowledge_graph/run_all_cases.py`
+
+For each file in `knowledge_graph/extracted_cases` it validates the case, makes the embeddings and writes the case to Neo4j. Then it marks the case in `extracted_cases/import_progress.csv` and starts the next one. The Neo4j settings come from `knowledge_graph/.env`.
+
+```powershell
+knowledge_graph/.venv/Scripts/python.exe knowledge_graph/run_all_cases.py --check
+knowledge_graph/.venv/Scripts/python.exe knowledge_graph/run_all_cases.py --limit 1
+knowledge_graph/.venv/Scripts/python.exe knowledge_graph/run_all_cases.py
+```
+
+- `--check` only validates the files. `--limit 1` imports one case. No option imports all remaining cases.
+- Finished cases are skipped. Failed, new and changed cases are done again on the next run.
+- If the connection is lost, the run stops. Run it again to continue.
+- A changed case is written over the old one. Facts or links that were removed from the file stay in Neo4j.
+- Close the CSV in Excel before a run.
+
 ### Cited case IDs: `citation_ids.py`
 
 Full-case results get a `cited_case_id` from fixed rules, not from the model:

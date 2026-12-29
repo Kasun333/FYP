@@ -1,0 +1,1407 @@
+{
+  "case_id": "SLLR-1994-V2-005",
+  "case_title": "JAYASINGHE V. THE ATTORNEY GENERAL AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1994-11-04",
+    "case_number": "S.C. APPLICATION NO. 86/94"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1994-V2-005_E1",
+      "name": "Jayasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a storekeeper who was suspended from work without pay."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E2",
+      "name": "Attorney General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E3",
+      "name": "Colombo South Co-operative Society",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The second respondent and the petitioner's employer."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E4",
+      "name": "Co-operative Employees' Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The third respondent, which oversees discipline of co-operative employees."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E5",
+      "name": "Co-operative Employees' Commission of the Western Province",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The fourth respondent."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E6",
+      "name": "Registrar of Co-operative Societies",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who dismissed the petitioner's appeal against the award."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E7",
+      "name": "Magistrate's Court of Colombo",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court where two criminal cases were started and withdrawn."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E8",
+      "name": "Court of Appeal",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court where the petitioner's application against the award is pending."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E9",
+      "name": "Labour Tribunal",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The tribunal to which the petitioner could not go before 1992."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E10",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E11",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E12",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E13",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E14",
+      "name": "P. K. E. Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyer who agreed to help the petitioner at the Court's request."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E15",
+      "name": "Tudor Dharmadasa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the second respondent."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E16",
+      "name": "Arbitrator's award of 16 December 1981",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The award holding the petitioner responsible for shortages of Rs. 121,691.89."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E17",
+      "name": "Co-operative Employees' Commission Act, No. 12 of 1972",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law on employees of co-operative societies."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E18",
+      "name": "Co-operative Employees' Commission (General) Regulations, 1972",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The regulations on disciplinary inquiries."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E19",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E20",
+      "name": "Article 12(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule against discrimination, including on political opinion."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-005_E21",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power over violations by executive or administrative action."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1994-V2-005_F1",
+      "fact_type": "ACTION",
+      "description": "On 14 October 1977 the Society suspended the petitioner without pay and without giving a reason.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "He was interdicted by letter dated 14.10.1977 without a stated reason, and without pay"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPENDED_WITHOUT_PAY",
+        "description": "Suspended without pay"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Person suspended",
+          "role_description": "Person suspended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F2",
+      "fact_type": "STATE",
+      "description": "The petitioner was said to be responsible for shortages at four places of work between 1974 and 1977.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "he is alleged to have been responsible for shortages at four places where he had worked"
+      },
+      "predicate": {
+        "raw_predicate": "SHORTAGES_ALLEGED",
+        "description": "Shortages alleged"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F3",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "Two criminal cases against the petitioner were withdrawn in December 1981 and February 1982.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "these were withdrawn in December 1981 and in February 1982"
+      },
+      "predicate": {
+        "raw_predicate": "CRIMINAL_CASES_WITHDRAWN",
+        "description": "Criminal cases withdrawn"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F4",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "An arbitrator held the petitioner responsible for the shortages in December 1981; the Registrar dismissed the appeal in August 1992, and an application to the Court of Appeal is pending.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "holding the Petitioner responsible for shortages to the value of Rs. 121,691.89"
+      },
+      "predicate": {
+        "raw_predicate": "ARBITRATION_AWARD",
+        "description": "Arbitration award"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E16",
+          "raw_role": "Award",
+          "role_description": "Award"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Person held responsible",
+          "role_description": "Person held responsible"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Other party",
+          "role_description": "Other party"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E6",
+          "raw_role": "Officer who dismissed the appeal",
+          "role_description": "Officer who dismissed the appeal"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E8",
+          "raw_role": "Court with the pending application",
+          "role_description": "Court with the pending application"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F5",
+      "fact_type": "ACTION",
+      "description": "The petitioner complained of the delay in 1983, 1991 and 1993 to several authorities.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "by which he complained of the delay in regard to the disciplinary inquiry"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_COMPLAINED_OF_DELAY",
+        "description": "Petitioner complained of delay"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Person complaining",
+          "role_description": "Person complaining"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E4",
+          "raw_role": "Body addressed",
+          "role_description": "Body addressed"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E5",
+          "raw_role": "Body addressed",
+          "role_description": "Body addressed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F6",
+      "fact_type": "ACTION",
+      "description": "On 6 December 1991 the Commission told the Society to finish the inquiry by 15 March 1992.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the 3rd Respondent directed the 2nd Respondent to complete the proceedings by 15.3.92"
+      },
+      "predicate": {
+        "raw_predicate": "COMMISSION_SET_TIME_LIMIT",
+        "description": "Commission set time limit"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E4",
+          "raw_role": "Body that gave the direction",
+          "role_description": "Body that gave the direction"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Society",
+          "role_description": "Society"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F7",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The petitioner got no charge sheet for over 14 years, until 1 January 1992.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "No charge sheet was served on him for over 14 years, until 1.1.92"
+      },
+      "predicate": {
+        "raw_predicate": "CHARGE_SHEET_AFTER_14_YEARS",
+        "description": "Charge sheet after 14 years"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Person charged",
+          "role_description": "Person charged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained to the Supreme Court by an affidavit of 29 March 1994, and got leave to proceed on 21 June 1994.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "He made his complaint in an affidavit dated 29.3.94 to this Court"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINT_TO_SUPREME_COURT",
+        "description": "Complaint to supreme court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E14",
+          "raw_role": "Lawyer who helped",
+          "role_description": "Lawyer who helped"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F9",
+      "fact_type": "EVENT",
+      "description": "After the inquiry ended in August 1994 the Society ended the petitioner's services with effect from 14 October 1977.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "his services had been terminated with effect from 14.10.77"
+      },
+      "predicate": {
+        "raw_predicate": "SERVICES_TERMINATED",
+        "description": "Services terminated"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Person dismissed",
+          "role_description": "Person dismissed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F10",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the suspension was political victimization, contrary to Article 12(2).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "his interdiction was motivated by political victimization, contrary to Article 12 (2)"
+      },
+      "predicate": {
+        "raw_predicate": "POLITICAL_REVENGE",
+        "description": "Political revenge"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Employer accused",
+          "role_description": "Employer accused"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E20",
+          "raw_role": "Right relied on",
+          "role_description": "Right relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F11",
+      "fact_type": "DECISION",
+      "description": "The Court held that Articles 12(2) and 126 do not apply to acts before the 1978 Constitution, and made no finding on political victimization.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "do not apply retrospectively to acts done before the 1978 Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REMEDY_FOR_1977_ACT",
+        "description": "No remedy for 1977 act"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E20",
+          "raw_role": "Right not applicable",
+          "role_description": "Right not applicable"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E21",
+          "raw_role": "Provision not applicable",
+          "role_description": "Provision not applicable"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F12",
+      "fact_type": "CONTENTION",
+      "description": "The Society argued that the application was filed out of time.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "The objection that, the application was out of time had been taken"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_TOO_LATE",
+        "description": "Application too late"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F13",
+      "fact_type": "DECISION",
+      "description": "The Court did not allow this objection, as it was raised late and the violation may have been a continuing one.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "we did not permit the objection to be taken"
+      },
+      "predicate": {
+        "raw_predicate": "TIME_OBJECTION_NOT_ALLOWED",
+        "description": "Time objection not allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Unsuccessful party on this point",
+          "role_description": "Unsuccessful party on this point"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F14",
+      "fact_type": "CONTENTION",
+      "description": "The Society argued that its disciplinary proceedings are not executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "was outside the scope of Article 126 because the disciplinary proceedings taken (or omitted) by the 2nd Respondent did not constitute"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_ADMINISTRATIVE_ACTION",
+        "description": "Not administrative action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E21",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F15",
+      "fact_type": "DECISION",
+      "description": "Disciplinary action by a co-operative society is administrative action under Article 126, because statute and the Commission control it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Disciplinary action is governed by statutory provisions rather than by contract"
+      },
+      "predicate": {
+        "raw_predicate": "DISCIPLINE_IS_ADMINISTRATIVE_ACTION",
+        "description": "Discipline is administrative action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Society",
+          "role_description": "Society"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E4",
+          "raw_role": "Body with control",
+          "role_description": "Body with control"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E17",
+          "raw_role": "Law relied on",
+          "role_description": "Law relied on"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F16",
+      "fact_type": "STATE",
+      "description": "The Court held that delays in the criminal cases and the arbitration are judicial and cannot be complained of here.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "those delays too cannot be the subject of complaint in proceedings under Article 126"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_DELAYS_EXCLUDED",
+        "description": "Court delays excluded"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F17",
+      "fact_type": "DECISION",
+      "description": "Article 12(1) protects livelihood as well as liberty.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "I hold that it extends to the protection of livelihood"
+      },
+      "predicate": {
+        "raw_predicate": "PROTECTION_COVERS_LIVELIHOOD",
+        "description": "Protection covers livelihood"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E19",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F18",
+      "fact_type": "DECISION",
+      "description": "Too long a delay takes away the real protection of the law, even if all the forms are followed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "protection delayed is protection denied"
+      },
+      "predicate": {
+        "raw_predicate": "PROTECTION_DELAYED_IS_DENIED",
+        "description": "Protection delayed is denied"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E19",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F19",
+      "fact_type": "DECISION",
+      "description": "The Act and Regulations show that disciplinary inquiries should take months and not years, and need not wait for criminal cases.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "must be reckoned in months and not years"
+      },
+      "predicate": {
+        "raw_predicate": "INQUIRY_SHOULD_TAKE_MONTHS",
+        "description": "Inquiry should take months"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E17",
+          "raw_role": "Law interpreted",
+          "role_description": "Law interpreted"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E18",
+          "raw_role": "Regulations interpreted",
+          "role_description": "Regulations interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F20",
+      "fact_type": "STATE",
+      "description": "The Court held that the Society gave no satisfactory explanation for the delay and had no excuse for not framing charges in 1982.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "the 2nd Respondent has no excuse for not framing charges in 1982"
+      },
+      "predicate": {
+        "raw_predicate": "DELAY_NOT_EXPLAINED",
+        "description": "Delay not explained"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F21",
+      "fact_type": "STATE",
+      "description": "The Court held that the delay of 16 years was clearly excessive and took half of the petitioner's working life.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the delay of 16 years which had occurred when the Petitioner came into Court was manifestly excessive"
+      },
+      "predicate": {
+        "raw_predicate": "DELAY_MANIFESTLY_EXCESSIVE",
+        "description": "Delay manifestly excessive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Person harmed",
+          "role_description": "Person harmed"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F22",
+      "fact_type": "STATE",
+      "description": "The Court noted that the petitioner could not go to a Labour Tribunal until the law was changed in 1992.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the Petitioner had no remedy in a Labour Tribunal"
+      },
+      "predicate": {
+        "raw_predicate": "NO_LABOUR_TRIBUNAL_REMEDY",
+        "description": "No labour tribunal remedy"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E9",
+          "raw_role": "Tribunal",
+          "role_description": "Tribunal"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E17",
+          "raw_role": "Law that excluded the remedy",
+          "role_description": "Law that excluded the remedy"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F23",
+      "fact_type": "CONTENTION",
+      "description": "The Society argued that the petitioner did not prove unequal treatment, as no evidence of similar cases was given.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "the Petitioner has failed to prove this essential ingredient"
+      },
+      "predicate": {
+        "raw_predicate": "NO_PROOF_OF_SIMILAR_CASES",
+        "description": "No proof of similar cases"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Party said to have failed",
+          "role_description": "Party said to have failed"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E19",
+          "raw_role": "Right concerned",
+          "role_description": "Right concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F24",
+      "fact_type": "DECISION",
+      "description": "Evidence of similar cases is not always needed; the Court may accept as known that such delays are not normal.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "it does not take over ten years for a charge sheet to be served, and over fifteen years for a disciplinary inquiry to be completed"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_MAY_KNOW_WHAT_IS_NORMAL",
+        "description": "Court may know what is normal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E19",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F25",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the Society violated the petitioner's right to equal protection of the law under Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the Petitioner’s fundamental right to the equal protection of the law has been infringed"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E19",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F26",
+      "fact_type": "STATE",
+      "description": "The Court held that liability for the shortages and the justification of the dismissal are for other proceedings.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "are questions to be decided in other proceedings in other courts and tribunals"
+      },
+      "predicate": {
+        "raw_predicate": "OTHER_CASES_INDEPENDENT",
+        "description": "Other cases independent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Society",
+          "role_description": "Society"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F27",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Society to pay the petitioner Rs. 100,000 as compensation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "direct the 2nd Respondent to pay the Petitioner a sum of Rs. 100,000 as compensation"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-005_F28",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Society to pay Rs. 5,000 as costs, half of it for Counsel's fees.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "a sum of Rs. 2,500 as Counsel's fees and Rs. 2,500 for other expenses"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_ORDERED",
+        "description": "Costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-005_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E3",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-005_E14",
+          "raw_role": "Counsel",
+          "role_description": "Counsel"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F2",
+      "target_fact_id": "SLLR-1994-V2-005_F1",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SHORTAGES_TO_SUSPENSION",
+      "description": "The shortages are the known reason for the suspension.",
+      "evidence_text": "But it is known that he is alleged to have been responsible for shortages"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F2",
+      "target_fact_id": "SLLR-1994-V2-005_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SHORTAGES_TO_CRIMINAL_CASES",
+      "description": "The criminal cases were about breach of trust.",
+      "evidence_text": "two prosecutions for criminal breach of trust were launched"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F2",
+      "target_fact_id": "SLLR-1994-V2-005_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SHORTAGES_TO_ARBITRATION",
+      "description": "The dispute was also sent to arbitration.",
+      "evidence_text": "was referred to arbitration under section 58 of the Co-operative Societies Law"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F5",
+      "target_fact_id": "SLLR-1994-V2-005_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "COMPLAINT_TO_TIME_LIMIT",
+      "description": "The Commission acted after a complaint reached it.",
+      "evidence_text": "the Presidential Secretariat sent it a copy of a letter dated 8.4.91"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F6",
+      "target_fact_id": "SLLR-1994-V2-005_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "TIME_LIMIT_THEN_CHARGES",
+      "description": "The charge sheet came within a month of the direction.",
+      "evidence_text": "A charge sheet was first issued only on 1.1.92"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F7",
+      "target_fact_id": "SLLR-1994-V2-005_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CHARGES_THEN_COMPLAINT",
+      "description": "The inquiry was still not finished in 1994.",
+      "evidence_text": "was not concluded - despite complaints to the President and to Parliament - even by 29.3.94"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F8",
+      "target_fact_id": "SLLR-1994-V2-005_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "COMPLAINT_THEN_DISMISSAL",
+      "description": "The inquiry ended after leave was given.",
+      "evidence_text": "the disciplinary proceedings were concluded only in August 1994, after this Court had granted leave to proceed"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F10",
+      "target_fact_id": "SLLR-1994-V2-005_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "POLITICAL_CLAIM_NOT_OPEN",
+      "description": "The Court could not consider this claim.",
+      "evidence_text": "the Petitioner cannot complain of that for many reasons"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F12",
+      "target_fact_id": "SLLR-1994-V2-005_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "TIME_OBJECTION_REJECTED",
+      "description": "The Court did not allow the objection.",
+      "evidence_text": "It was by no means obvious that the application was time-barred"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F14",
+      "target_fact_id": "SLLR-1994-V2-005_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ADMINISTRATIVE_ACTION_ARGUMENT_REJECTED",
+      "description": "The Court held the opposite.",
+      "evidence_text": "the disciplinary proceedings stand on a different footing"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F17",
+      "target_fact_id": "SLLR-1994-V2-005_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIVELIHOOD_TO_REAL_PROTECTION",
+      "description": "The protection of livelihood must be real.",
+      "evidence_text": "the substance of the protection of the law will be lacking"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F19",
+      "target_fact_id": "SLLR-1994-V2-005_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MONTHS_RULE_APPLIED",
+      "description": "Sixteen years is far beyond this.",
+      "evidence_text": "the Regulations could not have considered a delay of 14 years to be"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F7",
+      "target_fact_id": "SLLR-1994-V2-005_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LATE_CHARGES_TO_EXCESSIVE_DELAY",
+      "description": "The late charge sheet is the main complaint.",
+      "evidence_text": "It is that delay which is his principal ground of complaint"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F20",
+      "target_fact_id": "SLLR-1994-V2-005_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_REASON_TO_EXCESSIVE_DELAY",
+      "description": "Nothing explains the delay.",
+      "evidence_text": "The 2nd Respondent has not given any reason for the delay"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F23",
+      "target_fact_id": "SLLR-1994-V2-005_F24",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PROOF_ARGUMENT_REJECTED",
+      "description": "The Court did not need such evidence here.",
+      "evidence_text": "I doubt whether that decision must be regarded as laying down an inflexible principle of universal application"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F15",
+      "target_fact_id": "SLLR-1994-V2-005_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ADMINISTRATIVE_ACTION_TO_VIOLATION",
+      "description": "The Court can therefore act under Article 126.",
+      "evidence_text": "is \"administrative” action within the meaning of Article 126"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F18",
+      "target_fact_id": "SLLR-1994-V2-005_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DELAY_RULE_APPLIED",
+      "description": "The delay took away the protection of the law.",
+      "evidence_text": "there has been a denial of one important protection which the law provided for the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F21",
+      "target_fact_id": "SLLR-1994-V2-005_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXCESSIVE_DELAY_TO_VIOLATION",
+      "description": "The delay is the violation.",
+      "evidence_text": "should have been completed without inordinate delay"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F24",
+      "target_fact_id": "SLLR-1994-V2-005_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNUSUAL_DELAY_TO_VIOLATION",
+      "description": "The petitioner was treated worse than others.",
+      "evidence_text": "he was treated less favourably than others similarly situated"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F25",
+      "target_fact_id": "SLLR-1994-V2-005_F27",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "The payment is for the violation.",
+      "evidence_text": "for that he is entitled to relief, independent of his prospects of success in other proceedings"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F20",
+      "target_fact_id": "SLLR-1994-V2-005_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TEN_YEARS_LOST_TO_COMPENSATION",
+      "description": "At least 10 years of delay could have been avoided.",
+      "evidence_text": "This would have eliminated 10 years delay"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F25",
+      "target_fact_id": "SLLR-1994-V2-005_F28",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "VIOLATION_TO_COSTS",
+      "description": "Costs were given to the successful petitioner.",
+      "evidence_text": "the Petitioner's costs should be paid by the 2nd Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-005_F26",
+      "target_fact_id": "SLLR-1994-V2-005_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VIOLATION_STANDS_ALONE",
+      "description": "The violation does not depend on the other cases.",
+      "evidence_text": "The Petitioner has already been denied the equal protection of the law"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1990-V1-040",
+      "cited_case_title": "Sebastian Fernando v. Katana MPCS [1990] 1 Sri LR 342",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "as to the validity of which I expressed serious doubts in Sebastian Fernando v. Katana MPCS"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V2-033",
+      "cited_case_title": "Hakmana MPCS v. Fernando [1985] 1 Sri LR 272",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "there a charge sheet was issued within six months"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V1-P0285",
+      "cited_case_title": "Perera v. Jayawickreme [1985] 1 Sri LR 285",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "I doubt whether that decision must be regarded as laying down an inflexible principle of universal application"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V1-027",
+      "cited_case_title": "Weligama MPCS v. Daluwatte [1984] 1 Sri LR 195",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "a charge sheet, though delayed, was issued in eight years"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "S.C. References Nos. 1-17/91",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "The arbitration proceedings were also judicial in nature"
+    }
+  ]
+}

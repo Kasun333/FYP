@@ -1,0 +1,736 @@
+{
+  "case_id": "SLLR-1993-V1-037",
+  "case_title": "LIYANAPATHIRANA AND ANOTHER v. PEOPLES BANK AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1993-04-01",
+    "case_number": "S.C. APPLICATION NO. 143/91."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1993-V1-037_E1",
+      "name": "Liyanapathirana",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the petitioners in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E2",
+      "name": "Petitioners",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Two clerical employees of the People's Bank."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E3",
+      "name": "People's Bank",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent and the petitioners' employer."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E4",
+      "name": "Twenty-nine employees",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "17 Tamil and 12 Muslim employees who were promoted on ethnic ratios."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E5",
+      "name": "Other 466 employees",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Employees, including the petitioners, who would have been promoted if only marks had been used."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E6",
+      "name": "Commissioner for the Elimination of Discrimination and Monitoring of Human Rights",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer to whom the Court sent the dispute for settlement."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E8",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E9",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E10",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E11",
+      "name": "Staff Circular No. 216/88",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Bank's circular for 228 promotions to Grade III class 3."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E12",
+      "name": "Public Administration Circular No. 15/90",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The government circular that provided for promotions on ethnic ratios."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E13",
+      "name": "Circular No. 4005/91",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Bank's circular for 280 promotions to Grade III class 2."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E14",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-037_E15",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power in fundamental rights cases."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1993-V1-037_F1",
+      "fact_type": "EVENT",
+      "description": "In 1988 the Bank held an examination for promotions to Grade III class 3 under Staff Circular No. 216/88.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "On 22.5.88 that written examination was held, and the results were released on 31.1.89"
+      },
+      "predicate": {
+        "raw_predicate": "EXAMINATION_FOR_PROMOTION",
+        "description": "Examination for promotion"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E2",
+          "raw_role": "Employees",
+          "role_description": "Employees"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E11",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F2",
+      "fact_type": "ACTION",
+      "description": "The first 160 in order of marks were promoted by letters of 23 February 1990, and the petitioners do not question this.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "letters of appointment dated 23.2.90 were issued to the first 160 in order of merit"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_160_PROMOTED",
+        "description": "First 160 promoted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E11",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E2",
+          "raw_role": "Employees who do not question this",
+          "role_description": "Employees who do not question this"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F3",
+      "fact_type": "ACTION",
+      "description": "On 21 May 1990 the Bank promoted 29 more employees on ethnic ratios under Circular No. 15/90.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "letters of appointment dated 21.5.90 were issued to 29 others (17 Tamil and 12 Muslim employees)"
+      },
+      "predicate": {
+        "raw_predicate": "TWENTY_NINE_PROMOTED_ON_ETHNIC_RATIO",
+        "description": "Twenty nine promoted on ethnic ratio"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E4",
+          "raw_role": "Employees promoted",
+          "role_description": "Employees promoted"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E12",
+          "raw_role": "Circular used",
+          "role_description": "Circular used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F4",
+      "fact_type": "STATE",
+      "description": "If only marks had been used, another 466 employees, including the petitioners, should also have been promoted.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "another 466 employees (including the two Petitioners) should also have been promoted"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_HAD_BETTER_MARKS",
+        "description": "Others had better marks"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E5",
+          "raw_role": "Employees not promoted",
+          "role_description": "Employees not promoted"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E2",
+          "raw_role": "Employees not promoted",
+          "role_description": "Employees not promoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F5",
+      "fact_type": "EVENT",
+      "description": "Nobody challenged the 29 promotions, even after the Supreme Court held in 1991 that such ratios violate Article 12.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "these 29 promotions were not challenged by the Petitioners or anyone else"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTIONS_NOT_CHALLENGED",
+        "description": "Promotions not challenged"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E2",
+          "raw_role": "Persons who did not challenge",
+          "role_description": "Persons who did not challenge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E4",
+          "raw_role": "Employees promoted",
+          "role_description": "Employees promoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F6",
+      "fact_type": "ACTION",
+      "description": "On 5 September 1991 the Bank called applications for Grade III class 2 from officers with one year of confirmed service in class 3.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "candidates should have completed one year of service after confirmation in Grade III class 3"
+      },
+      "predicate": {
+        "raw_predicate": "NEW_PROMOTIONS_CALLED",
+        "description": "New promotions called"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E13",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E2",
+          "raw_role": "Employees who did not qualify",
+          "role_description": "Employees who did not qualify"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 4 October 1991 the petitioners applied to the Supreme Court for an order that they are eligible for promotion to class 2.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The Petitioners then made this application under Article 126 on 4.10.91"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E1",
+          "raw_role": "First-named petitioner",
+          "role_description": "First-named petitioner"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E2",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E15",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E14",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F8",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "After the argument on 9 September 1992 the Court sent the case for mediation, but the parties did not settle.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the parties were unable to arrive at a settlement"
+      },
+      "predicate": {
+        "raw_predicate": "SETTLEMENT_FAILED",
+        "description": "Settlement failed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E6",
+          "raw_role": "Mediator",
+          "role_description": "Mediator"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E2",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E3",
+          "raw_role": "Party",
+          "role_description": "Party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F9",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners argued that they and the 29 employees were one class, so their lack of service in class 3 is itself the result of discrimination.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "constituted one class together with the aforesaid 466 employees who should have been treated equally and promoted at the same time"
+      },
+      "predicate": {
+        "raw_predicate": "ONE_CLASS_WITH_PROMOTED_EMPLOYEES",
+        "description": "One class with promoted employees"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E2",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E4",
+          "raw_role": "Employees compared",
+          "role_description": "Employees compared"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E5",
+          "raw_role": "Employees in the same position",
+          "role_description": "Employees in the same position"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E14",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F10",
+      "fact_type": "STATE",
+      "description": "The Court said that the Bank should have done what it could to correct the injustice of the ethnic promotions.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "ought to have taken whatever action was possible to remedy the injustices caused by the unconstitutional promotion of 29 employees"
+      },
+      "predicate": {
+        "raw_predicate": "BANK_SHOULD_HAVE_CORRECTED_INJUSTICE",
+        "description": "Bank should have corrected injustice"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E3",
+          "raw_role": "Body criticised",
+          "role_description": "Body criticised"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E4",
+          "raw_role": "Employees promoted",
+          "role_description": "Employees promoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F11",
+      "fact_type": "STATE",
+      "description": "The Court held that since May 1990 the petitioners were no longer in the same class as the 29 employees, because they did not use their legal remedy in time.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "had ceased to be in the same class as these 29 employees"
+      },
+      "predicate": {
+        "raw_predicate": "NO_LONGER_SAME_CLASS",
+        "description": "No longer same class"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E2",
+          "raw_role": "Employees in one class",
+          "role_description": "Employees in one class"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E4",
+          "raw_role": "Employees in another class",
+          "role_description": "Employees in another class"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F12",
+      "fact_type": "DECISION",
+      "description": "The Court held that different treatment by class and service is rational.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "was neither irrational nor unintelligible"
+      },
+      "predicate": {
+        "raw_predicate": "DIFFERENCE_IS_RATIONAL",
+        "description": "Difference is rational"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E13",
+          "raw_role": "Circular considered",
+          "role_description": "Circular considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F13",
+      "fact_type": "DECISION",
+      "description": "The Court held that Article 12(1) was not violated.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "There has been no violation of Article 12 (1)"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_NOT_VIOLATED",
+        "description": "Article 12 1 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E2",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E3",
+          "raw_role": "Body cleared",
+          "role_description": "Body cleared"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E14",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-037_F14",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The Petitioners' application has therefore to be dismissed, but, in all the circumstances, without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-037_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E2",
+          "raw_role": "Unsuccessful parties",
+          "role_description": "Unsuccessful parties"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-037_E3",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1993-V1-037_F1",
+      "target_fact_id": "SLLR-1993-V1-037_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "EXAM_TO_PROMOTIONS",
+      "description": "The promotions were made on the examination marks.",
+      "evidence_text": "according to the marks obtained"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-037_F2",
+      "target_fact_id": "SLLR-1993-V1-037_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "MERIT_THEN_ETHNIC_PROMOTIONS",
+      "description": "The ethnic promotions came three months later.",
+      "evidence_text": "was then issued, providing for promotions on ethnic ratios"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-037_F3",
+      "target_fact_id": "SLLR-1993-V1-037_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PROMOTIONS_THEN_NO_CHALLENGE",
+      "description": "Nobody challenged them at the time or later.",
+      "evidence_text": "either immediately or in early 1991"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-037_F5",
+      "target_fact_id": "SLLR-1993-V1-037_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "NO_CHALLENGE_THEN_NEW_CIRCULAR",
+      "description": "The new circular came more than a year later.",
+      "evidence_text": "when Circular No. 4005/91 was issued more than one year later"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-037_F6",
+      "target_fact_id": "SLLR-1993-V1-037_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NEW_CIRCULAR_TO_APPLICATION",
+      "description": "The petitioners applied because they did not qualify.",
+      "evidence_text": "their exclusion from the category of persons eligible to apply for promotion in terms of Circular No. 4005/91"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-037_F7",
+      "target_fact_id": "SLLR-1993-V1-037_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_MEDIATION",
+      "description": "The mediation came after the application.",
+      "evidence_text": "After this matter was argued on 9.9.92"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-037_F9",
+      "target_fact_id": "SLLR-1993-V1-037_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ONE_CLASS_ARGUMENT_REJECTED",
+      "description": "The Court held that there were two classes.",
+      "evidence_text": "there were two distinct classes, and not one class"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-037_F5",
+      "target_fact_id": "SLLR-1993-V1-037_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_CHALLENGE_TO_TWO_CLASSES",
+      "description": "The petitioners did not use their remedy.",
+      "evidence_text": "the Petitioners themselves did not have recourse to their legal remedy to vindicate their fundamental right"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-037_F11",
+      "target_fact_id": "SLLR-1993-V1-037_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TWO_CLASSES_TO_RATIONAL",
+      "description": "The two classes had different service.",
+      "evidence_text": "Differentiation by reference to the classes to which they belonged, and service therein"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-037_F12",
+      "target_fact_id": "SLLR-1993-V1-037_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RATIONAL_TO_NO_VIOLATION",
+      "description": "A rational difference does not violate equality.",
+      "evidence_text": "There has been no violation of Article 12 (1)"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-037_F13",
+      "target_fact_id": "SLLR-1993-V1-037_F14",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_VIOLATION_TO_DISMISSAL",
+      "description": "The application was dismissed for this reason.",
+      "evidence_text": "The Petitioners' application has therefore to be dismissed"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-037_F4",
+      "target_fact_id": "SLLR-1993-V1-037_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BETTER_MARKS_TO_INJUSTICE",
+      "description": "The ethnic promotions were unfair to the others.",
+      "evidence_text": "by reference to ethnic quotas"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1991-V1-002",
+      "cited_case_title": "Ramupillai v. Minister of Public Administration [1991] 1 Sri LR 11",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "which held that promotions on ethnic ratios were contrary to Article 12 (1) and (2)"
+    }
+  ]
+}

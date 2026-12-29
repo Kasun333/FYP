@@ -1,0 +1,810 @@
+{
+  "case_id": "SLLR-1997-V1-007",
+  "case_title": "JIFFRY v. NIMALASIRI AND FIVE OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1997-01-24",
+    "case_number": "S.C. NO.507/95"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1997-V1-007_E1",
+      "name": "Jiffry",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a businessman."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E2",
+      "name": "Nimalasiri",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who told the second respondent to keep the petitioner in a cell."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Kohuwela police officer who arrested the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E5",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Pettah police officer who took charge of the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E6",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who asked for a written promise."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E7",
+      "name": "Mustapha Mohamed Sahabdeen",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who complained to the police about the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E8",
+      "name": "Wife of the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who gave an affidavit for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E9",
+      "name": "Kohuwela Police Station",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The station that arrested the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E10",
+      "name": "Pettah Police Station",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The station that wanted the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E11",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E12",
+      "name": "Shirani A. Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E13",
+      "name": "G.P.S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E14",
+      "name": "Anandacoomaraswamy, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E15",
+      "name": "Information Book of the Kohuwela Police",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The police record (2R1) saying that the reason was explained."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E16",
+      "name": "Section 23(1) of the Code of Criminal Procedure Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on how to arrest and to give the reason."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E17",
+      "name": "Section 32(1)(b) of the Code of Criminal Procedure Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on arrest without a warrant."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-007_E18",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to be arrested except by legal procedure and to know the reason."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1997-V1-007_F1",
+      "fact_type": "ACTION",
+      "description": "On 24 July 1995 Sahabdeen complained that the petitioner came to the office and made threats about money.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "made a complaint (4R1) at the Pettah Police Station"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINT_TO_PETTAH_POLICE",
+        "description": "Complaint to pettah police"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E7",
+          "raw_role": "Person who complained",
+          "role_description": "Person who complained"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E10",
+          "raw_role": "Police station",
+          "role_description": "Police station"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F2",
+      "fact_type": "ACTION",
+      "description": "On 8 August 1995 the petitioner complained to the Kohuwela Police that an unknown person had made threats at the house, and explained the events of 24 July.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "In that complaint he explained the incident which took place on the 24th of July, 1995"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONERS_OWN_COMPLAINT",
+        "description": "Petitioners own complaint"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Person who complained",
+          "role_description": "Person who complained"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E9",
+          "raw_role": "Police station",
+          "role_description": "Police station"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E8",
+          "raw_role": "Person threatened",
+          "role_description": "Person threatened"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F3",
+      "fact_type": "ACTION",
+      "description": "On 9 August 1995 the Pettah Police told the Kohuwela Police by radio that the petitioner was wanted for criminal trespass and criminal intimidation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner is needed at the Pettah Police Station as he is a suspect in an allegation of Criminal Trespass and Criminal Intimidation"
+      },
+      "predicate": {
+        "raw_predicate": "PETTAH_ASKED_FOR_PETITIONER",
+        "description": "Pettah asked for petitioner"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E10",
+          "raw_role": "Station that asked",
+          "role_description": "Station that asked"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E9",
+          "raw_role": "Station asked",
+          "role_description": "Station asked"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Suspect",
+          "role_description": "Suspect"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F4",
+      "fact_type": "EVENT",
+      "description": "That night the second respondent arrested the petitioner without a warrant and took the petitioner to the Kohuwela Police Station.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he was taken by the 2nd respondent around 10.30 p.m. on the 9th August, 1995 to the Kohuwela Police Station"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ARRESTED",
+        "description": "Petitioner arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E4",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E9",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E3",
+          "raw_role": "Officer who gave directions",
+          "role_description": "Officer who gave directions"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F5",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that there was a stay in a cell at Pettah on 10 August, a demand to promise not to trouble Sahabdeen, and a release on bail that night.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "A bail bond was signed and he was released on the 10th August, around 10.30 p.m."
+      },
+      "predicate": {
+        "raw_predicate": "HELD_AT_PETTAH_AND_RELEASED",
+        "description": "Held at pettah and released"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Person held",
+          "role_description": "Person held"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E5",
+          "raw_role": "Officer who took charge",
+          "role_description": "Officer who took charge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E6",
+          "raw_role": "Officer who asked for the promise",
+          "role_description": "Officer who asked for the promise"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E7",
+          "raw_role": "Person protected by the promise",
+          "role_description": "Person protected by the promise"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E10",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F6",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 23 August 1995 a plaint for criminal trespass and criminal intimidation was filed in the Magistrate's Court.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The plaint submitted to the Magistrate's Court, Colombo on the 23rd August, 1995"
+      },
+      "predicate": {
+        "raw_predicate": "CHARGES_FILED",
+        "description": "Charges filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Person charged",
+          "role_description": "Person charged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner claimed that the first to fifth respondents violated Article 13(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "He claims that 1st to the 5th respondents have infringed his rights under Article 13(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E6",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E18",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F8",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that the arrest was unlawful because there was no warrant.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the police officers who arrested the petitioner had no warrant for his arrest"
+      },
+      "predicate": {
+        "raw_predicate": "NO_WARRANT",
+        "description": "No warrant"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Person making the argument",
+          "role_description": "Person making the argument"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E4",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F9",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that no reason was given for the arrest, and an affidavit of the petitioner's wife said the same.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the 2nd respondent did not inform the petitioner the nature of the charge or the allegation"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_NOT_GIVEN",
+        "description": "Reason not given"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E8",
+          "raw_role": "Person who supported it",
+          "role_description": "Person who supported it"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E4",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E16",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F10",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent said that the purpose and the complaint were explained at the arrest, and the Information Book records this.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "when he took the petitioner into custody he explained the purpose of the visit and informed him of the complaint against him"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_WAS_EXPLAINED",
+        "description": "Reason was explained"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E4",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E15",
+          "raw_role": "Record",
+          "role_description": "Record"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F11",
+      "fact_type": "DECISION",
+      "description": "The Court held that the arrest without a warrant was lawful, because criminal trespass allows it, although criminal intimidation does not.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "when the police took him into custody without a warrant, they had acted lawfully and with authority on reasonable grounds"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_WITHOUT_WARRANT_LAWFUL",
+        "description": "Arrest without warrant lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E4",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E17",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F12",
+      "fact_type": "STATE",
+      "description": "The Court held that, after the events of 24 July, the petitioner would have known that the police would come at some time.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "he would have known that some time or other the police would contact him"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_EXPECTED_POLICE",
+        "description": "Petitioner expected police"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Person who would have known",
+          "role_description": "Person who would have known"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F13",
+      "fact_type": "STATE",
+      "description": "The Court doubted the affidavit of the petitioner's wife, as it was made seven months after the arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "which leaves us in doubt as to the veracity of it"
+      },
+      "predicate": {
+        "raw_predicate": "AFFIDAVIT_DOUBTED",
+        "description": "Affidavit doubted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E8",
+          "raw_role": "Person not fully believed",
+          "role_description": "Person not fully believed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that it is one word against another, and that the petitioner, who must prove the case, did not do so.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The burden of proof lies clearly on the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_DID_NOT_PROVE",
+        "description": "Petitioner did not prove"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Person who must prove",
+          "role_description": "Person who must prove"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E18",
+          "raw_role": "Right not proved violated",
+          "role_description": "Right not proved violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-007_F15",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The application fails and is accordingly dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-007_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-007_E1",
+          "raw_role": "Person who lost",
+          "role_description": "Person who lost"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F1",
+      "target_fact_id": "SLLR-1997-V1-007_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "TWO_COMPLAINTS",
+      "description": "The petitioner's complaint came later.",
+      "evidence_text": "The petitioner too has made a complaint"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F1",
+      "target_fact_id": "SLLR-1997-V1-007_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "COMPLAINT_TO_RADIO_MESSAGE",
+      "description": "The petitioner was a suspect because of the complaint.",
+      "evidence_text": "A complaint was made against the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F3",
+      "target_fact_id": "SLLR-1997-V1-007_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "MESSAGE_TO_ARREST",
+      "description": "The arrest followed the message.",
+      "evidence_text": "the Pettah Police wanted him arrested"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F4",
+      "target_fact_id": "SLLR-1997-V1-007_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_PETTAH",
+      "description": "The petitioner was handed over the next day.",
+      "evidence_text": "took charge of the petitioner from the Kohuwela Police Station"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F5",
+      "target_fact_id": "SLLR-1997-V1-007_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RELEASE_THEN_CHARGES",
+      "description": "The charges came about two weeks later.",
+      "evidence_text": "states that the petitioner is to be charged"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F4",
+      "target_fact_id": "SLLR-1997-V1-007_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ARREST_TO_APPLICATION",
+      "description": "The application is about the arrest.",
+      "evidence_text": "The petitioner alleges that his arrest was not according to the provisions of the Code of Criminal Procedure Act"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F8",
+      "target_fact_id": "SLLR-1997-V1-007_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "WARRANT_ARGUMENT_REJECTED",
+      "description": "No warrant was needed for trespass.",
+      "evidence_text": "a person who is suspected of Criminal Trespass may be arrested without a warrant"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F10",
+      "target_fact_id": "SLLR-1997-V1-007_F9",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "TWO_ACCOUNTS_OF_REASON",
+      "description": "The two sides differ on whether a reason was given.",
+      "evidence_text": "the case resolves itself to one of ‘word against word\""
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F2",
+      "target_fact_id": "SLLR-1997-V1-007_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OWN_COMPLAINT_SHOWS_KNOWLEDGE",
+      "description": "The petitioner knew of the dispute.",
+      "evidence_text": "The petitioner was aware of the dispute between Sahabdeen and himself"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F12",
+      "target_fact_id": "SLLR-1997-V1-007_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "KNOWLEDGE_TO_NOT_PROVED",
+      "description": "The petitioner could guess the reason.",
+      "evidence_text": "The events that took place on the 24th July, 1995"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F13",
+      "target_fact_id": "SLLR-1997-V1-007_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DOUBT_TO_NOT_PROVED",
+      "description": "The only other evidence is weak.",
+      "evidence_text": "the affidavit by the petitioner’s wife which was affirmed to after a lapse of 7 months"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F11",
+      "target_fact_id": "SLLR-1997-V1-007_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAWFUL_ARREST_TO_DISMISSAL",
+      "description": "The first argument failed.",
+      "evidence_text": "The application fails"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-007_F14",
+      "target_fact_id": "SLLR-1997-V1-007_F15",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NOT_PROVED_TO_DISMISSAL",
+      "description": "The second argument failed.",
+      "evidence_text": "the petitioner has failed to establish the infringement of Article 13(1)"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1991-V2-010",
+      "cited_case_title": "Sirisena and Others v. Earnest Perera 1991 2 SLR 97 at 108",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the petitioner has relied on Sirisena and Others"
+    },
+    {
+      "cited_case_id": "SLLR-1994-V1-001",
+      "cited_case_title": "Channa Peiris and Others v. Attorney-General and Others 1994 1 SLR 2",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "The petitioner also relied on Channa Peiris and Others"
+    },
+    {
+      "cited_case_id": "SLLR-1988-V1-012",
+      "cited_case_title": "Piyasiri and Others v. Nimal Fernando, A.S.P. and Others 1988 1 SLR 173 at 183",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "the facts and circumstances of that case are quite different from the present case"
+    }
+  ]
+}
