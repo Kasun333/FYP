@@ -1,0 +1,848 @@
+{
+  "case_id": "SLLR-1987-V1-020",
+  "case_title": "CHANDRA JAYASINGHE v. MAHENDRAN AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1986-11-27",
+    "case_number": "S.C. APPLICATION No. 86/86."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1987-V1-020_E1",
+      "name": "Chandra Jayasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who was detained at the State House of Detention."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E2",
+      "name": "Mahendran",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The respondent who prepared the Probation Report."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Officer-in-Charge of the House of Detention."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E5",
+      "name": "Magistrate of Mount Lavinia",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who issued the Warrant of Detention."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E6",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that dismissed the application."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E7",
+      "name": "Magistrate's Court of Mount Lavinia",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court of case No. 32646."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E8",
+      "name": "H. A. G. de Silva, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E9",
+      "name": "Sharvananda, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E10",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E11",
+      "name": "Nimal Senanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "President's Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E12",
+      "name": "State House of Detention, Gangodawila",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the petitioner was detained."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E13",
+      "name": "Warrant of Detention 2R1",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Magistrate's warrant, which did not state the period of detention."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E14",
+      "name": "Probation Report 1R2",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The report on the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E15",
+      "name": "Section 3(1) of the Vagrants Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The offence of being an idle and disorderly person."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E16",
+      "name": "Section 4(a) of the Vagrants Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The higher punishment for a second conviction."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E17",
+      "name": "Section 8 of the Vagrants Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to commit a female offender to a house of detention."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E18",
+      "name": "Section 4(1) of the Houses of Detention Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to detain a vagrant in a house of detention."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E19",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision under which the application was made."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-020_E20",
+      "name": "Bambalapitiya",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the police took the petitioner into custody."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1987-V1-020_F1",
+      "fact_type": "EVENT",
+      "description": "On 24 January 1986 the police arrested the petitioner at Bambalapitiya and charged them with loitering at night on a highway without giving an account.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "was apprehended by the Police at Bambalapitiya on 24.1.1986 and charged"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_CHARGED",
+        "description": "Petitioner charged"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Person charged",
+          "role_description": "Person charged"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E20",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E15",
+          "raw_role": "Offence",
+          "role_description": "Offence"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F2",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 5 February 1986 the petitioner pleaded guilty, and the Magistrate remanded them and called for a Probation Report.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "she pleaded guilty to the said charge"
+      },
+      "predicate": {
+        "raw_predicate": "PLEADED_GUILTY",
+        "description": "Pleaded guilty"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Accused",
+          "role_description": "Accused"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E5",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E15",
+          "raw_role": "Offence",
+          "role_description": "Offence"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F3",
+      "fact_type": "STATE",
+      "description": "The Probation Report showed that the petitioner had pleaded guilty to a similar offence before and was fined Rs. 5.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "had on a previous occasion pleaded guilty to a charge for a similar offence"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_CONVICTION",
+        "description": "Earlier conviction"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Person convicted",
+          "role_description": "Person convicted"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E14",
+          "raw_role": "Report",
+          "role_description": "Report"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F4",
+      "fact_type": "ACTION",
+      "description": "The first respondent recommended detention, because the petitioner could not be rehabilitated in the place where they lived.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "recommended that the petitioner be detained at the State House of Detention, Gangodawila"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_RECOMMENDED",
+        "description": "Detention recommended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E3",
+          "raw_role": "Person recommending",
+          "role_description": "Person recommending"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E12",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E14",
+          "raw_role": "Report",
+          "role_description": "Report"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The Magistrate ordered the detention at Gangodawila and issued Warrant of Detention 2R1.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "ordered that the petitioner be detained at the State House of Detention at Gangodawila"
+      },
+      "predicate": {
+        "raw_predicate": "WARRANT_ISSUED",
+        "description": "Warrant issued"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E5",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E12",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E13",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied under Article 126 for release and compensation of Rs. 100,000.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "an order releasing the petitioner from detention"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E2",
+          "raw_role": "Respondent named in the title",
+          "role_description": "Respondent named in the title"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E3",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E4",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E19",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F7",
+      "fact_type": "DECISION",
+      "description": "At the end of the hearing the Supreme Court directed the Magistrate to discharge the petitioner, who is no longer in detention.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "this Court made order directing the Magistrate of Mt. Lavinia to discharge the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "DISCHARGE_DIRECTED",
+        "description": "Discharge directed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E5",
+          "raw_role": "Magistrate directed",
+          "role_description": "Magistrate directed"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Person discharged",
+          "role_description": "Person discharged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F8",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent stated that the recommendation was made in good faith and that the Court was not bound by it.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the Court was not bound to accept this report"
+      },
+      "predicate": {
+        "raw_predicate": "RECOMMENDATION_IN_GOOD_FAITH",
+        "description": "Recommendation in good faith"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E3",
+          "raw_role": "Person stating",
+          "role_description": "Person stating"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E14",
+          "raw_role": "Report",
+          "role_description": "Report"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F9",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the detention was illegal, because the warrant is invalid and does not state the period.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "since the Warrant of Detention 2R1 does not specify the period for which she is to be detained, the warrant is invalid"
+      },
+      "predicate": {
+        "raw_predicate": "WARRANT_INVALID",
+        "description": "Warrant invalid"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E13",
+          "raw_role": "Warrant challenged",
+          "role_description": "Warrant challenged"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E4",
+          "raw_role": "Officer who detained",
+          "role_description": "Officer who detained"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F10",
+      "fact_type": "STATE",
+      "description": "The petitioner is not a vagrant as the Houses of Detention Ordinance defines it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it is quite evident that the petitioner does not fall within this definition"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_A_VAGRANT",
+        "description": "Not a vagrant"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E18",
+          "raw_role": "Provision considered",
+          "role_description": "Provision considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F11",
+      "fact_type": "DECISION",
+      "description": "After a second conviction the petitioner is liable to one month's imprisonment or a fine of up to twenty rupees.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "she is liable to the enhanced punishment under section 4(a)"
+      },
+      "predicate": {
+        "raw_predicate": "HIGHER_PUNISHMENT_APPLIES",
+        "description": "Higher punishment applies"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Person convicted",
+          "role_description": "Person convicted"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E16",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F12",
+      "fact_type": "DECISION",
+      "description": "Under section 8 the Magistrate can commit the petitioner to a House of Detention for up to one month only.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "until the expiration of her sentence, i.e. up to one month only"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_UP_TO_ONE_MONTH",
+        "description": "Detention up to one month"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E5",
+          "raw_role": "Magistrate with the power",
+          "role_description": "Magistrate with the power"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E17",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F13",
+      "fact_type": "DECISION",
+      "description": "The missing period is an irregularity, but it does not make the warrant invalid.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "this irregularity does not however invalidate the warrant"
+      },
+      "predicate": {
+        "raw_predicate": "IRREGULARITY_NOT_INVALIDITY",
+        "description": "Irregularity not invalidity"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E13",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F14",
+      "fact_type": "DECISION",
+      "description": "The second respondent acted lawfully in detaining the petitioner under the warrant.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the 2nd respondent acted lawfully in detaining the petitioner in terms of the warrant"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICER_ACTED_LAWFULLY",
+        "description": "Officer acted lawfully"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E4",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E13",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F15",
+      "fact_type": "STATE",
+      "description": "Magistrates should make sure that warrants are complete, and those who receive an incomplete warrant should tell the Magistrate.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the warrants are complete in every necessary detail"
+      },
+      "predicate": {
+        "raw_predicate": "WARRANTS_MUST_BE_COMPLETE",
+        "description": "Warrants must be complete"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E5",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F16",
+      "fact_type": "DECISION",
+      "description": "The warrant is a judicial order that could be challenged in other proceedings, so there is no relief under Article 126.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "This is a judicial order and could have been canvassed in appropriate proceedings"
+      },
+      "predicate": {
+        "raw_predicate": "JUDICIAL_ORDER",
+        "description": "Judicial order"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E13",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E19",
+          "raw_role": "Provision considered",
+          "role_description": "Provision considered"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Person without relief",
+          "role_description": "Person without relief"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-020_F17",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "I therefore dismiss this application"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-020_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E8",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E9",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-020_E10",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1987-V1-020_F1",
+      "target_fact_id": "SLLR-1987-V1-020_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CHARGE_THEN_PLEA",
+      "description": "The plea followed the charge.",
+      "evidence_text": "On 5.02.86 she pleaded guilty"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-020_F2",
+      "target_fact_id": "SLLR-1987-V1-020_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CALL_THEN_REPORT",
+      "description": "The report was prepared after the Magistrate called for it.",
+      "evidence_text": "called for a Probation Report"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-020_F4",
+      "target_fact_id": "SLLR-1987-V1-020_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REPORT_THEN_WARRANT",
+      "description": "The warrant was issued on receipt of the report.",
+      "evidence_text": "on receipt of the Probation Report"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-020_F5",
+      "target_fact_id": "SLLR-1987-V1-020_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "WARRANT_TO_APPLICATION",
+      "description": "The application challenges the detention.",
+      "evidence_text": "submitted that the detention of the petitioner by the 2nd respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-020_F6",
+      "target_fact_id": "SLLR-1987-V1-020_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "HEARING_THEN_DISCHARGE",
+      "description": "The discharge was ordered after the hearing.",
+      "evidence_text": "At the conclusion of the hearing of this application"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-020_F3",
+      "target_fact_id": "SLLR-1987-V1-020_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EARLIER_CONVICTION_TO_PUNISHMENT",
+      "description": "This was the second conviction.",
+      "evidence_text": "has been convicted of an offence under this Ordinance for the second time"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-020_F11",
+      "target_fact_id": "SLLR-1987-V1-020_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SENTENCE_TO_PERIOD",
+      "description": "The detention can last only as long as the sentence.",
+      "evidence_text": "commit her to any House of Detention established"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-020_F9",
+      "target_fact_id": "SLLR-1987-V1-020_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "INVALID_WARRANT_REJECTED",
+      "description": "The Court rejected the argument that the warrant is invalid.",
+      "evidence_text": "There appears to be certainly an"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-020_F13",
+      "target_fact_id": "SLLR-1987-V1-020_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VALID_WARRANT_TO_LAWFUL_DETENTION",
+      "description": "The warrant remained valid, so the detention was lawful.",
+      "evidence_text": "hence the 2nd respondent acted lawfully"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-020_F13",
+      "target_fact_id": "SLLR-1987-V1-020_F15",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FINDING_THEN_ADVICE",
+      "description": "The advice to Magistrates follows the finding of an irregularity.",
+      "evidence_text": "I must observe that Magistrates who issue such warrants"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-020_F14",
+      "target_fact_id": "SLLR-1987-V1-020_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAWFUL_DETENTION_TO_DISMISSAL",
+      "description": "The detention was under the authority of the warrant.",
+      "evidence_text": "in compliance with and under the authority of the Warrant of Detention"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-020_F16",
+      "target_fact_id": "SLLR-1987-V1-020_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "JUDICIAL_ORDER_TO_DISMISSAL",
+      "description": "There is no relief under Article 126 for this order.",
+      "evidence_text": "I do not think that in the circumstances of this case the petitioner is entitled to relief"
+    }
+  ],
+  "citations": []
+}

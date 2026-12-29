@@ -1,0 +1,2110 @@
+{
+  "case_id": "SLLR-1978-V1-011",
+  "case_title": "WIJESINGHE v. ATTORNEY GENERAL AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1979-04-30",
+    "case_number": "S.C. NO. 13 OF 1979"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1978-V1-011_E1",
+      "name": "Nimala Wijesinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, former sub-postmistress of Ellagawa."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E2",
+      "name": "Attorney-General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "1st respondent."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E3",
+      "name": "Postmaster General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "2nd respondent, who gave notice of termination."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E4",
+      "name": "Indra Ranjini",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "3rd added respondent, appointed in the petitioner's place."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E5",
+      "name": "Supreme Court",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "Court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E6",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge who wrote the first opinion."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E7",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge who wrote an agreeing opinion."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E8",
+      "name": "Sharvananda, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge who wrote a separate opinion with the same result."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E9",
+      "name": "LA. T. Williams",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E10",
+      "name": "Sanath Jayatilleke",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E11",
+      "name": "G.P.S. da Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Deputy Solicitor-General, for the 1st and 2nd respondents."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E12",
+      "name": "S. Ratnapala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "State Counsel for the 1st and 2nd respondents."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E13",
+      "name": "G. Marapona",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the 3rd added respondent."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E14",
+      "name": "Cabinet of Ministers",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "Body with power to appoint and dismiss public officers."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E15",
+      "name": "Political Victimization Committee",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "One-man committee set up to look into political victimization."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E16",
+      "name": "G.P. Thambiah",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Retired Permanent Secretary who was the sole member of the Committee."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E17",
+      "name": "Vasudeva Nanayakkara",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Then Member of Parliament for the area."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E18",
+      "name": "Wijetunga",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Superintendent of Post Offices who gave evidence to the Committee."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E19",
+      "name": "Lanka Sama Samaja Party",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "Party of the petitioner and the then Member of Parliament."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E20",
+      "name": "United National Party",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "Party of Indra Ranjini."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E21",
+      "name": "Ellagawa Sub-Post Office",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "Sub-post office where the disputed post was."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E22",
+      "name": "Interview Board",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Board that selected the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E23",
+      "name": "Constitution of the Democratic Socialist Republic of Sri Lanka (1978)",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The Constitution."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E24",
+      "name": "Article 12(1)",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Equality before the law and equal protection."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E25",
+      "name": "Article 12(2)",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Protection from discrimination, including on political opinion."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E26",
+      "name": "Article 126",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Jurisdiction over infringement of fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E27",
+      "name": "Article 55",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Vests appointment and dismissal of public officers in the Cabinet; officers hold office at pleasure."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E28",
+      "name": "Article 158",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "A person who delegates a power may still exercise it."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E29",
+      "name": "Clause 11 of the contract of employment",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Allows termination on one month's notice."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E30",
+      "name": "Document P4, Conditions of Service of Sub-Postmasters",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "Terms on which the petitioner was appointed."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E31",
+      "name": "Document 2RI",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "Proceedings and findings of the Committee."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E32",
+      "name": "Document 2RIA",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "Letter of the Member of Parliament dated 6 October 1974."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-011_E33",
+      "name": "Document 2R3",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "Cabinet document on implementing the Committee's recommendations."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1978-V1-011_F1",
+      "fact_type": "STATE",
+      "description": "The post of sub-postmaster is a non-pensionable public office that the State can end on one month's notice.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The post is terminable on one month's notice by the State"
+      },
+      "predicate": {
+        "raw_predicate": "NATURE_OF_POST",
+        "description": "Nature of post"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E21",
+          "raw_role": "place of the post",
+          "role_description": "place of the post"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E3",
+          "raw_role": "authority over the post",
+          "role_description": "authority over the post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F2",
+      "fact_type": "EVENT",
+      "description": "From 20 June 1974, when the previous sub-postmaster left, Indra Ranjini acted in the post until the vacancy was filled.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "acted in this post and performed all the functions pending the filling of the vacancy which was advertised"
+      },
+      "predicate": {
+        "raw_predicate": "RANJINI_ACTED_IN_POST",
+        "description": "Ranjini acted in post"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E4",
+          "raw_role": "acting sub-postmistress",
+          "role_description": "acting sub-postmistress"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E21",
+          "raw_role": "place of the post",
+          "role_description": "place of the post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F3",
+      "fact_type": "ACTION",
+      "description": "The petitioner and Indra Ranjini both applied for the advertised post.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The Petitioner and Mrs Indra Ranjini applied for this post, presumably along with others."
+      },
+      "predicate": {
+        "raw_predicate": "BOTH_APPLIED",
+        "description": "Both applied"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "applicant",
+          "role_description": "applicant"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E4",
+          "raw_role": "applicant",
+          "role_description": "applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F4",
+      "fact_type": "STATE",
+      "description": "It is common ground that the petitioner met the eligibility requirements for the post.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "It is common ground that the petitioner satisfied the eligibility requirements for that post."
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ELIGIBLE",
+        "description": "Petitioner eligible"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "eligible applicant",
+          "role_description": "eligible applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F5",
+      "fact_type": "EVENT",
+      "description": "The petitioner was interviewed on 12 December 1974 and was told by letter dated 16 December 1974 that she was selected.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "The petitioner was interviewed along with other applicants on 12.12.74 and was, by letter dated 16.12.74, informed that she was selected"
+      },
+      "predicate": {
+        "raw_predicate": "SELECTED",
+        "description": "Selected"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "person selected",
+          "role_description": "person selected"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E22",
+          "raw_role": "selecting board",
+          "role_description": "selecting board"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F6",
+      "fact_type": "EVENT",
+      "description": "The petitioner took up duties as sub-postmistress of Ellagawa on 1 April 1975, subject to the conditions of service in document P4.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "placed in control of the Sub-Post Office at Ellagawa as its Sub-Postmistress on 01.04.75"
+      },
+      "predicate": {
+        "raw_predicate": "TOOK_UP_POST",
+        "description": "Took up post"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "office holder",
+          "role_description": "office holder"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E21",
+          "raw_role": "place of work",
+          "role_description": "place of work"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E30",
+          "raw_role": "conditions of service",
+          "role_description": "conditions of service"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F7",
+      "fact_type": "CONTENTION",
+      "description": "The respondents submitted that the Board chose the petitioner, a member of the Lanka Sama Samaja Party, because of pressure from the Member of Parliament of the same party.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "was chosen by the Board due to pressure brought to bear on it by the Member of Parliament for the electorate, who also belonged to the same party"
+      },
+      "predicate": {
+        "raw_predicate": "CHOSEN_BY_POLITICAL_PRESSURE",
+        "description": "Chosen by political pressure"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "person chosen",
+          "role_description": "person chosen"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E22",
+          "raw_role": "board said to be pressured",
+          "role_description": "board said to be pressured"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E17",
+          "raw_role": "person said to have applied pressure",
+          "role_description": "person said to have applied pressure"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E19",
+          "raw_role": "shared party",
+          "role_description": "shared party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E32",
+          "raw_role": "document relied on",
+          "role_description": "document relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F8",
+      "fact_type": "EVENT",
+      "description": "After coming to power the present Government set up a Political Victimization Committee by a Cabinet decision to look into the grievances of people who claimed to have suffered for their political views.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "set up a Political Victimization Committee to go into the grievances of all persons who claimed to have suffered for their political views"
+      },
+      "predicate": {
+        "raw_predicate": "COMMITTEE_SET_UP",
+        "description": "Committee set up"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E14",
+          "raw_role": "body that decided",
+          "role_description": "body that decided"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E15",
+          "raw_role": "committee",
+          "role_description": "committee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F9",
+      "fact_type": "ACTION",
+      "description": "Indra Ranjini complained to the Committee that the petitioner got the post because she and her family belonged to the Lanka Sama Samaja Party and the Member of Parliament had intervened.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "made representations to the aforesaid Committee alleging that the petitioner had obtained the aforesaid appointment of Sub-Postmistress by reason of the fact that she and her family were members of the Lanka Sama Samaja Party"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINED_TO_COMMITTEE",
+        "description": "Complained to committee"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E4",
+          "raw_role": "complainant",
+          "role_description": "complainant"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E15",
+          "raw_role": "committee",
+          "role_description": "committee"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "person complained of",
+          "role_description": "person complained of"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E17",
+          "raw_role": "person said to have intervened",
+          "role_description": "person said to have intervened"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E19",
+          "raw_role": "party named",
+          "role_description": "party named"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F10",
+      "fact_type": "EVENT",
+      "description": "Wijetunga told the Committee that the Board had selected the petitioner and that the Member of Parliament had intervened.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "stated that the interview Board had selected the petitioner and that the M.P. had intervened"
+      },
+      "predicate": {
+        "raw_predicate": "EVIDENCE_TO_COMMITTEE",
+        "description": "Evidence to committee"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E18",
+          "raw_role": "witness",
+          "role_description": "witness"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E15",
+          "raw_role": "committee",
+          "role_description": "committee"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E22",
+          "raw_role": "selecting board",
+          "role_description": "selecting board"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E17",
+          "raw_role": "person said to have intervened",
+          "role_description": "person said to have intervened"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F11",
+      "fact_type": "DECISION",
+      "description": "G.P. Thambiah recommended that the petitioner's appointment be cancelled and the post given to Indra Ranjini.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "He has recommended that the petitioner's appointment be cancelled and the post be given to Mrs Indra Ranjini (2RI)."
+      },
+      "predicate": {
+        "raw_predicate": "RECOMMENDED_CANCELLATION",
+        "description": "Recommended cancellation"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E16",
+          "raw_role": "person recommending",
+          "role_description": "person recommending"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E15",
+          "raw_role": "committee",
+          "role_description": "committee"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "person affected",
+          "role_description": "person affected"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E4",
+          "raw_role": "person favoured",
+          "role_description": "person favoured"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E31",
+          "raw_role": "record of the recommendation",
+          "role_description": "record of the recommendation"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F12",
+      "fact_type": "STATE",
+      "description": "It is common ground that the Committee never gave the petitioner notice or asked her to answer the charge.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "was not at any stage noticed at all by the Victimization Committee"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_NOT_HEARD",
+        "description": "Petitioner not heard"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "person not heard",
+          "role_description": "person not heard"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E15",
+          "raw_role": "committee",
+          "role_description": "committee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F13",
+      "fact_type": "DECISION",
+      "description": "The Cabinet considered the matter and approved the proposed action.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "show that the matter had been later considered by the Cabinet, which had approved the action that was proposed"
+      },
+      "predicate": {
+        "raw_predicate": "CABINET_APPROVED",
+        "description": "Cabinet approved"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E14",
+          "raw_role": "deciding body",
+          "role_description": "deciding body"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E33",
+          "raw_role": "evidence of the decision",
+          "role_description": "evidence of the decision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F14",
+      "fact_type": "ACTION",
+      "description": "After the Cabinet decision the State, through the Postmaster General, used clause 11 of the contract to give the petitioner one month's notice.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "has availed itself of clause 11 of the contract of employment to give the petitioner one month's notice of the termination of her employment"
+      },
+      "predicate": {
+        "raw_predicate": "NOTICE_OF_TERMINATION",
+        "description": "Notice of termination"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E3",
+          "raw_role": "officer giving notice",
+          "role_description": "officer giving notice"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "person given notice",
+          "role_description": "person given notice"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E29",
+          "raw_role": "clause used",
+          "role_description": "clause used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F15",
+      "fact_type": "EVENT",
+      "description": "The notice was extended twice and the petitioner left the post on 31 January 1979.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "extended twice and the petitioner vacated her post on 31 st January 1979"
+      },
+      "predicate": {
+        "raw_predicate": "VACATED_POST",
+        "description": "Vacated post"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "person leaving office",
+          "role_description": "person leaving office"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F16",
+      "fact_type": "EVENT",
+      "description": "Indra Ranjini was given the appointment and is now sub-postmistress at Ellagawa.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Mrs Indra Ranjini has been given the appointment and is at present the sub-postmistress at Ellagawa."
+      },
+      "predicate": {
+        "raw_predicate": "RANJINI_APPOINTED",
+        "description": "Ranjini appointed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E4",
+          "raw_role": "person appointed",
+          "role_description": "person appointed"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E21",
+          "raw_role": "place of work",
+          "role_description": "place of work"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F17",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied under Article 126, claiming denial of equality and political discrimination, and asked to be restored to her office.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "She prays that she be restored to the office of Sub- Postmistress of the Sub-Post Office at Ellagawa."
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_UNDER_ARTICLE_126",
+        "description": "Applied under article 126"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E26",
+          "raw_role": "provision relied on",
+          "role_description": "provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E2",
+          "raw_role": "respondent",
+          "role_description": "respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E3",
+          "raw_role": "respondent",
+          "role_description": "respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F18",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "Indra Ranjini was added as a respondent with the consent of her counsel, who complained of too little time to file papers.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Mr Marapona who appeared for her consented to her addition as a party"
+      },
+      "predicate": {
+        "raw_predicate": "RANJINI_ADDED",
+        "description": "Ranjini added"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E4",
+          "raw_role": "party added",
+          "role_description": "party added"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E13",
+          "raw_role": "her counsel",
+          "role_description": "her counsel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F19",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that her summary removal without any hearing showed unequal treatment and discrimination on political grounds.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the summary removal of the petitioner, without any hearing at any stage, clearly indicated unequal treatment and discrimination on political grounds"
+      },
+      "predicate": {
+        "raw_predicate": "REMOVED_WITHOUT_HEARING",
+        "description": "Removed without hearing"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E9",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "party represented",
+          "role_description": "party represented"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E24",
+          "raw_role": "guarantee relied on",
+          "role_description": "guarantee relied on"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E25",
+          "raw_role": "guarantee relied on",
+          "role_description": "guarantee relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F20",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that the Government, in granting relief for political victimization, had victimized the petitioner in the same way.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "had -in its turn subjected the petitioner herself to similar victimization"
+      },
+      "predicate": {
+        "raw_predicate": "VICTIMIZED_IN_TURN",
+        "description": "Victimized in turn"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E9",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "person said to be victimized",
+          "role_description": "person said to be victimized"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F21",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that the petitioner was not discriminated against for her political opinions, though there may have been a preference for Indra Ranjini.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "there was no discrimination against her for her political opinions as such, though the evidence may indicate a preference towards Mrs Indra Ranjini"
+      },
+      "predicate": {
+        "raw_predicate": "NO_POLITICAL_DISCRIMINATION",
+        "description": "No political discrimination"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E11",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E4",
+          "raw_role": "person preferred",
+          "role_description": "person preferred"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F22",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that only the breach of a fundamental right, not of an ordinary right, calls for the Court's intervention.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "it is only a breach of a fundamental right that calls for our intervention"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_FUNDAMENTAL_RIGHTS",
+        "description": "Only fundamental rights"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E26",
+          "raw_role": "jurisdiction described",
+          "role_description": "jurisdiction described"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F23",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that not every wrong decision or breach of the law attracts the constitutional remedies for fundamental rights.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "Every wrong decision or breach of the law does not attract the constitutional remedies relating to fundamental rights."
+      },
+      "predicate": {
+        "raw_predicate": "ERROR_IS_NOT_VIOLATION",
+        "description": "Error is not violation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F24",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that the Cabinet was entitled to inquire into cases of political victimization.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "entitled to inquire into cases of political victimization"
+      },
+      "predicate": {
+        "raw_predicate": "CABINET_COULD_INQUIRE",
+        "description": "Cabinet could inquire"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E14",
+          "raw_role": "body with the power",
+          "role_description": "body with the power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F25",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that termination under clause 11 was open to the Cabinet and prima facie lawful.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "was a course of action available to the Cabinet and it was prima facie lawful"
+      },
+      "predicate": {
+        "raw_predicate": "TERMINATION_PRIMA_FACIE_LAWFUL",
+        "description": "Termination prima facie lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E14",
+          "raw_role": "deciding body",
+          "role_description": "deciding body"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E29",
+          "raw_role": "clause used",
+          "role_description": "clause used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F26",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that the Committee's proceedings were collateral, so its mistake in not hearing the petitioner did not undermine the Cabinet decision.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "The mistake of the Committee, however serious, cannot, in my view, have the effect of undermining the Cabinet decision"
+      },
+      "predicate": {
+        "raw_predicate": "COMMITTEE_ERROR_COLLATERAL",
+        "description": "Committee error collateral"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E15",
+          "raw_role": "body that made the mistake",
+          "role_description": "body that made the mistake"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E14",
+          "raw_role": "deciding body",
+          "role_description": "deciding body"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F27",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. was unable to describe the Government's action as purposeful or hostile discrimination, as it was meant to help victims of political victimization.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "I am unable to say that the government action would be described as an instance of purposeful or hostile discrimination"
+      },
+      "predicate": {
+        "raw_predicate": "NO_HOSTILE_DISCRIMINATION",
+        "description": "No hostile discrimination"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E14",
+          "raw_role": "body whose action was judged",
+          "role_description": "body whose action was judged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F28",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. rejected the view that action on political victimization was itself victimization, calling it a non sequitur.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "because the Government action related to political victimization, such action itself constituted an act of victimization. This is a non sequitur"
+      },
+      "predicate": {
+        "raw_predicate": "COUNSEL_NON_SEQUITUR",
+        "description": "Counsel non sequitur"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E9",
+          "raw_role": "counsel whose argument was rejected",
+          "role_description": "counsel whose argument was rejected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F29",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. found no way to give relief and said that any remedy for a violated right lies elsewhere.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "If some right of hers has been violated, the remedy lies elsewhere."
+      },
+      "predicate": {
+        "raw_predicate": "NO_RELIEF_AVAILABLE",
+        "description": "No relief available"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F30",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. found that letter 2RIA proves the allegation of political interference by the Member of Parliament in the appointment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the allegation of political interference in the appointment to this post by the Member of Parliament in question is substantiated"
+      },
+      "predicate": {
+        "raw_predicate": "POLITICAL_INTERFERENCE_PROVED",
+        "description": "Political interference proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E17",
+          "raw_role": "person who interfered",
+          "role_description": "person who interfered"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E32",
+          "raw_role": "evidence",
+          "role_description": "evidence"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F31",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. found that Indra Ranjini had better educational qualifications than the petitioner and had acted in the post for nine months.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "as between the two of them Ranjini has had better educational qualifications and in addition had acted in that post for nine months"
+      },
+      "predicate": {
+        "raw_predicate": "RANJINI_BETTER_QUALIFIED",
+        "description": "Ranjini better qualified"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E4",
+          "raw_role": "better qualified candidate",
+          "role_description": "better qualified candidate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "other candidate",
+          "role_description": "other candidate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F32",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. held that the petitioner would have had no status to give evidence, because the inquiry was about why Indra Ranjini was not appointed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "Nimala Wijesinghe would have had no status to appear to lead evidence before Mr Thambiah"
+      },
+      "predicate": {
+        "raw_predicate": "NO_STATUS_BEFORE_COMMITTEE",
+        "description": "No status before committee"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "person without status",
+          "role_description": "person without status"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E16",
+          "raw_role": "inquirer",
+          "role_description": "inquirer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F33",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that the Cabinet decision was void because her case was not within paragraphs 1 and 2 of document 2R3.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "since the case of the petitioner does not come within paragraphs (1) and (2) of 2R3, the Cabinet decision regarding the dismissal of the petitioner is null and void"
+      },
+      "predicate": {
+        "raw_predicate": "OUTSIDE_CLASSES_IN_2R3",
+        "description": "Outside classes in 2r3"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "party represented",
+          "role_description": "party represented"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E9",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E33",
+          "raw_role": "document relied on",
+          "role_description": "document relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F34",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. held that paragraphs 1 and 2 of 2R3 do not list every class of person covered by the Committee's report.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "paragraphs 1 and 2 are not exhaustive of the classes of persons in respect of whom the Political Victimization Committee had reported on"
+      },
+      "predicate": {
+        "raw_predicate": "CLASSES_NOT_EXHAUSTIVE",
+        "description": "Classes not exhaustive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E33",
+          "raw_role": "document interpreted",
+          "role_description": "document interpreted"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E15",
+          "raw_role": "reporting committee",
+          "role_description": "reporting committee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F35",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. agreed that the application does not come within Article 126 and must be dismissed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "the application of the petitioner in this case is not one that comes within the ambit of Article 126 and therefore must be dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_WITHIN_ARTICLE_126",
+        "description": "Not within article 126"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E26",
+          "raw_role": "provision applied",
+          "role_description": "provision applied"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F36",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. held that the Cabinet could draw its own conclusions, independently of the Committee's recommendations.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "they were entitled to draw their own conclusions independently of the Commissioner's recommendations"
+      },
+      "predicate": {
+        "raw_predicate": "CABINET_FREE_TO_CONCLUDE",
+        "description": "Cabinet free to conclude"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E14",
+          "raw_role": "body entitled to conclude",
+          "role_description": "body entitled to conclude"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E28",
+          "raw_role": "provision quoted",
+          "role_description": "provision quoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F37",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that the Committee's proceedings and recommendations were a nullity because the principles of natural justice were not observed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "the proceedings and recommendations of the Commissioner are a nullity"
+      },
+      "predicate": {
+        "raw_predicate": "COMMITTEE_PROCEEDINGS_NULL",
+        "description": "Committee proceedings null"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E16",
+          "raw_role": "person who failed to observe natural justice",
+          "role_description": "person who failed to observe natural justice"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E15",
+          "raw_role": "committee",
+          "role_description": "committee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F38",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that the Member of Parliament's recommendation does not show that he used undue influence.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "The fact that the M.P. had recommended the petitioner cannot be construed to mean that he had brought to bear undue influence"
+      },
+      "predicate": {
+        "raw_predicate": "RECOMMENDATION_NOT_UNDUE_INFLUENCE",
+        "description": "Recommendation not undue influence"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E17",
+          "raw_role": "person who recommended",
+          "role_description": "person who recommended"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "person recommended",
+          "role_description": "person recommended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F39",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that the termination was not based on any good ground, because the Cabinet decision rested on the Committee's recommendation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "the termination of the petitioner's services is not based on any good ground"
+      },
+      "predicate": {
+        "raw_predicate": "NO_GOOD_GROUND",
+        "description": "No good ground"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E14",
+          "raw_role": "deciding body",
+          "role_description": "deciding body"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "person dismissed",
+          "role_description": "person dismissed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F40",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that the one month's notice term ceased to operate when the Constitution came into force, as Article 55 makes public officers hold office at pleasure.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "The one month's notice stipulated in P4 cannot therefore survive the aforesaid provision of the Constitution."
+      },
+      "predicate": {
+        "raw_predicate": "NOTICE_CLAUSE_INOPERATIVE",
+        "description": "Notice clause inoperative"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E30",
+          "raw_role": "document with the notice term",
+          "role_description": "document with the notice term"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E27",
+          "raw_role": "provision applied",
+          "role_description": "provision applied"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E23",
+          "raw_role": "Constitution",
+          "role_description": "Constitution"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F41",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that the petitioner held office at pleasure, so the Cabinet validly ended her services, and the Court cannot examine its motives unless a fundamental right is involved.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "in terms of Article 55(1), the petitioner held office at pleasure and that the Cabinet, in the exercise of its powers under that Article, had validly terminated her services"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICE_HELD_AT_PLEASURE",
+        "description": "Office held at pleasure"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E11",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E27",
+          "raw_role": "provision relied on",
+          "role_description": "provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E14",
+          "raw_role": "body with the power",
+          "role_description": "body with the power"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F42",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that if Article 126(1) does not apply, Article 55(5) denies her every other remedy.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "if the petitioner cannot bring her case under Article 126(1), she is denied all other remedy by Article 55(5)"
+      },
+      "predicate": {
+        "raw_predicate": "LEFT_WITHOUT_REMEDY",
+        "description": "Left without remedy"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E9",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "party represented",
+          "role_description": "party represented"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E26",
+          "raw_role": "provision relied on",
+          "role_description": "provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E27",
+          "raw_role": "provision that bars other remedies",
+          "role_description": "provision that bars other remedies"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F43",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that a mere violation of a law by the Executive does not violate equal protection.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "Mere violation of a law, by the Executive does not amount to violation of equal protection."
+      },
+      "predicate": {
+        "raw_predicate": "BREACH_OF_LAW_NOT_UNEQUAL",
+        "description": "Breach of law not unequal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E24",
+          "raw_role": "guarantee interpreted",
+          "role_description": "guarantee interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F44",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that the petitioner had suffered a miscarriage of justice, but that the Court could give no relief because its jurisdiction covers only infringement of fundamental rights.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "though the petitioner has suffered a miscarriage of justice, yet this Court is helpless in affording any relief"
+      },
+      "predicate": {
+        "raw_predicate": "INJUSTICE_BUT_NO_JURISDICTION",
+        "description": "Injustice but no jurisdiction"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "person wronged",
+          "role_description": "person wronged"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E26",
+          "raw_role": "limit of jurisdiction",
+          "role_description": "limit of jurisdiction"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F45",
+      "fact_type": "DECISION",
+      "description": "The application was dismissed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "it is with regret that I have to dismiss the petitioner's application"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E1",
+          "raw_role": "unsuccessful petitioner",
+          "role_description": "unsuccessful petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F46",
+      "fact_type": "DECISION",
+      "description": "No order for costs was made.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "The respondents, however, will not be entitled to any costs."
+      },
+      "predicate": {
+        "raw_predicate": "NO_COSTS",
+        "description": "No costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E2",
+          "raw_role": "respondent",
+          "role_description": "respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E3",
+          "raw_role": "respondent",
+          "role_description": "respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F47",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "LA. T. Williams and Sanath Jayatilleke appeared for the petitioner, G.P.S. da Silva and S. Ratnapala for the 1st and 2nd respondents, and G. Marapona for the 3rd added respondent.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "LA. T. Williams with Sanath Jayatilleke for petitioner."
+      },
+      "predicate": {
+        "raw_predicate": "COUNSEL_APPEARED",
+        "description": "Counsel appeared"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E9",
+          "raw_role": "petitioner's counsel",
+          "role_description": "petitioner's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E10",
+          "raw_role": "petitioner's counsel",
+          "role_description": "petitioner's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E11",
+          "raw_role": "respondents' counsel",
+          "role_description": "respondents' counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E12",
+          "raw_role": "respondents' counsel",
+          "role_description": "respondents' counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E13",
+          "raw_role": "added respondent's counsel",
+          "role_description": "added respondent's counsel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-011_F48",
+      "fact_type": "STATE",
+      "description": "Indra Ranjini told the Committee that she and her people belong to the United National Party.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "She and her people belong to the United National Party."
+      },
+      "predicate": {
+        "raw_predicate": "RANJINI_PARTY",
+        "description": "Ranjini party"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-011_E4",
+          "raw_role": "supporter",
+          "role_description": "supporter"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-011_E20",
+          "raw_role": "party",
+          "role_description": "party"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F2",
+      "target_fact_id": "SLLR-1978-V1-011_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ACTING_THEN_APPLYING",
+      "description": "Indra Ranjini acted in the post before the vacancy was filled.",
+      "evidence_text": "pending the filling of the vacancy which was advertised"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F3",
+      "target_fact_id": "SLLR-1978-V1-011_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLIED_THEN_SELECTED",
+      "description": "The interview and selection followed the applications.",
+      "evidence_text": "The petitioner was interviewed along with other applicants"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F5",
+      "target_fact_id": "SLLR-1978-V1-011_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SELECTED_THEN_APPOINTED",
+      "description": "Selection led to the appointment.",
+      "evidence_text": "petitioner came to be selected and took up duties on 1st April 1975"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F8",
+      "target_fact_id": "SLLR-1978-V1-011_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "COMPLAINT_TO_COMMITTEE",
+      "description": "The Committee was set up to hear complaints of this kind.",
+      "evidence_text": "Mrs Indra Ranjini's complaint was inquired into by the Committee"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F10",
+      "target_fact_id": "SLLR-1978-V1-011_F11",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EVIDENCE_THEN_RECOMMENDATION",
+      "description": "The recommendation followed the evidence.",
+      "evidence_text": "the Commission made the following recommendation"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F9",
+      "target_fact_id": "SLLR-1978-V1-011_F11",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "COMPLAINT_LED_TO_RECOMMENDATION",
+      "description": "The recommendation was made on Indra Ranjini's evidence.",
+      "evidence_text": "On the ex - parte evidence of the said Indra Ranjini, the Commission made the following recommendation"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F11",
+      "target_fact_id": "SLLR-1978-V1-011_F13",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "RECOMMENDATION_WENT_TO_CABINET",
+      "description": "The recommendation led to the Cabinet's approval.",
+      "evidence_text": "granting approval to implement the recommendations of the Political Victimization Committee"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F13",
+      "target_fact_id": "SLLR-1978-V1-011_F14",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "CONSEQUENT_TO_CABINET_DECISION",
+      "description": "The notice followed from the Cabinet decision.",
+      "evidence_text": "Consequent to the Cabinet decision, the State, through the Postmaster General"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F14",
+      "target_fact_id": "SLLR-1978-V1-011_F15",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NOTICE_THEN_DEPARTURE",
+      "description": "The petitioner left when the notice ended.",
+      "evidence_text": "having in effect 3 month's notice"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F13",
+      "target_fact_id": "SLLR-1978-V1-011_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "APPOINTED_IN_HER_PLACE",
+      "description": "The Cabinet decision resulted in Indra Ranjini's appointment.",
+      "evidence_text": "the petitioner was removed from office and Indra Ranjini was appointed in her place"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F1",
+      "target_fact_id": "SLLR-1978-V1-011_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOTICE_TERM",
+      "description": "The one month's notice term is the basis of the notice given.",
+      "evidence_text": "subject to termination on a month's notice"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F12",
+      "target_fact_id": "SLLR-1978-V1-011_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_HEARING",
+      "description": "The lack of a hearing supports the argument of unequal treatment.",
+      "evidence_text": "This was the absence of a hearing before the Tambiah Committee"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F15",
+      "target_fact_id": "SLLR-1978-V1-011_F17",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMOVAL_THEN_APPLICATION",
+      "description": "The application complains of the removal.",
+      "evidence_text": "she had been unjustly removed from office"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F21",
+      "target_fact_id": "SLLR-1978-V1-011_F19",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "OPPOSING_ARGUMENTS",
+      "description": "The two sides disagreed on political discrimination.",
+      "evidence_text": "there was no discrimination against her for her political opinions as such"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F20",
+      "target_fact_id": "SLLR-1978-V1-011_F28",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARGUMENT_REJECTED",
+      "description": "Wanasundera, J. rejected the argument that the relief was itself victimization.",
+      "evidence_text": "This is a non sequitur"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F19",
+      "target_fact_id": "SLLR-1978-V1-011_F27",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARGUMENT_REJECTED",
+      "description": "Wanasundera, J. did not find discrimination.",
+      "evidence_text": "I am unable to say that the government action would be described as an instance of purposeful or hostile discrimination"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F23",
+      "target_fact_id": "SLLR-1978-V1-011_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "That mere errors are not violations supports the limit on intervention.",
+      "evidence_text": "We have to take cognizance of the distinction between ordinary rights and fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F24",
+      "target_fact_id": "SLLR-1978-V1-011_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "The Cabinet's wide powers support the lawfulness of its action.",
+      "evidence_text": "no limitation however on its powers can be lightly assumed"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F26",
+      "target_fact_id": "SLLR-1978-V1-011_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "As the Committee's mistake was collateral, the Cabinet decision stands.",
+      "evidence_text": "is entitled to an independent existence"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F27",
+      "target_fact_id": "SLLR-1978-V1-011_F29",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NO_DISCRIMINATION_NO_RELIEF",
+      "description": "Without discrimination there was no way to give relief.",
+      "evidence_text": "In this state of affairs, I can find no way of giving relief to the petitioner."
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F22",
+      "target_fact_id": "SLLR-1978-V1-011_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "The limit on intervention supports refusing relief.",
+      "evidence_text": "I can find no way of giving relief to the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F30",
+      "target_fact_id": "SLLR-1978-V1-011_F7",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LETTER_PROVES_PRESSURE",
+      "description": "Ismail, J.'s finding supports the respondents' submission.",
+      "evidence_text": "on a reading of this document 2RIA the allegation of political interference"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F38",
+      "target_fact_id": "SLLR-1978-V1-011_F30",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "JUDGES_DIFFER",
+      "description": "Sharvananda, J. did not treat the recommendation as undue influence, while Ismail, J. found political interference.",
+      "evidence_text": "cannot be construed to mean that he had brought to bear undue influence"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F33",
+      "target_fact_id": "SLLR-1978-V1-011_F34",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARGUMENT_REJECTED",
+      "description": "Ismail, J. rejected the argument based on 2R3.",
+      "evidence_text": "appears to be without any substance"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F12",
+      "target_fact_id": "SLLR-1978-V1-011_F37",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NATURAL_JUSTICE",
+      "description": "The failure to hear the petitioner is why the proceedings are a nullity.",
+      "evidence_text": "The entire proceeding is vitiated by the fact that the petitioner, who was the person most concerned, was not even noticed"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F37",
+      "target_fact_id": "SLLR-1978-V1-011_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "A void recommendation cannot be a good ground for dismissal.",
+      "evidence_text": "Such a recommendation can never form the basis for termination of services on good ground."
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F26",
+      "target_fact_id": "SLLR-1978-V1-011_F39",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "JUDGES_DIFFER",
+      "description": "The judges differed on whether the Committee's failure affected the Cabinet decision.",
+      "evidence_text": "Since the Cabinet decision to discontinue the petitioner is grounded on such a recommendation"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F32",
+      "target_fact_id": "SLLR-1978-V1-011_F37",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "JUDGES_DIFFER",
+      "description": "The judges differed on whether the petitioner should have been heard by the Committee.",
+      "evidence_text": "would have had no status to appear to lead evidence"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F25",
+      "target_fact_id": "SLLR-1978-V1-011_F40",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "JUDGES_DIFFER",
+      "description": "The judges differed on whether the notice term could still be used.",
+      "evidence_text": "has, in my view, ceased to be operative after the coming into operation of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F43",
+      "target_fact_id": "SLLR-1978-V1-011_F44",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "That a breach of law is not unequal treatment supports the lack of jurisdiction.",
+      "evidence_text": "Her grievance cannot be said to be the consequence of the infringement of the fundamental right of equal protection"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F42",
+      "target_fact_id": "SLLR-1978-V1-011_F44",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARGUMENT_REJECTED",
+      "description": "The Court could not act on sympathy without jurisdiction.",
+      "evidence_text": "sympathy cannot found jurisdiction when the law has failed to do so"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F29",
+      "target_fact_id": "SLLR-1978-V1-011_F45",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DISMISSED",
+      "description": "Finding no relief led to dismissal.",
+      "evidence_text": "the ultimate order of the dismissal of the application"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F35",
+      "target_fact_id": "SLLR-1978-V1-011_F45",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DISMISSED",
+      "description": "Being outside Article 126 led to dismissal.",
+      "evidence_text": "and therefore must be dismissed"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-011_F44",
+      "target_fact_id": "SLLR-1978-V1-011_F45",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DISMISSED",
+      "description": "Lack of jurisdiction led to dismissal.",
+      "evidence_text": "In the circumstances, it is with regret that I have to dismiss the petitioner's application."
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AIR-1967-MYSORE-67",
+      "cited_case_title": "Siddappa v. State of Mysore & another AIR 1967 (Mysore) 67",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "I think, the principles enunciated above can find application when we consider the action of the Cabinet in this case."
+    },
+    {
+      "cited_case_id": "AIR-1955-SC-191",
+      "cited_case_title": "Budhan Chowdhary v. State of Bihar AIR 1955 (SC) 191",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "I think, the principles enunciated above can find application when we consider the action of the Cabinet in this case."
+    },
+    {
+      "cited_case_id": "US-321-1",
+      "cited_case_title": "Snowden v. Hughes (1944) 321 US 1, 88 L. ed. 497",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "in the language of Frankfurter J., in Snowden v. Hughes (3)"
+    },
+    {
+      "cited_case_id": "AIR-1961-SC-1301",
+      "cited_case_title": "The State of Jammu & Kashmir v. Ghulam Rasool, AIR 1961 (SC) 1301",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "That case cannot be distinguished. And I will respectfully apply that decision to the facts of the present case."
+    },
+    {
+      "cited_case_id": "NLR-78-123",
+      "cited_case_title": "Fernando v. Jayaratna (1974) 78 NLR 123",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "should be heard before a finding is reached against him” (Fernando v. Jaya ratna (5)). A duty was cast on the Commissioner to act fairly"
+    },
+    {
+      "cited_case_id": "ALLER-1967-1-226",
+      "cited_case_title": "R v. H.K. (Infant) (1967) 1 All ER 226",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "(R, v. H.K. (Infant, (6)). In this case, the Commissioner should have acted fairly"
+    }
+  ]
+}

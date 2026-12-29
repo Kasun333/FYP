@@ -1,0 +1,1364 @@
+{
+  "case_id": "SLLR-1989-V1-007",
+  "case_title": "NANDASIRI v. G. M. S. de SILVA CHAIRMAL U. C. AMBALANGODA ANOTHER",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1988-12-02",
+    "case_number": "S.C. APPLICATION NO.-161 OF 1987."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1989-V1-007_E1",
+      "name": "Nandasiri",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who ran a grinding mill in Ambalangoda."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E2",
+      "name": "G. M. S. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, Chairman of the Urban Council of Ambalangoda."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E3",
+      "name": "Urban Council of Ambalangoda",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The council that supplied electricity and dealt with licences."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E4",
+      "name": "Urban Development Authority",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The authority that asked the council to consider giving permission."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E5",
+      "name": "Central Environmental Authority",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The authority that inspected the mill and recommended conditions."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E6",
+      "name": "Ranjit Vithana",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A major and immediate neighbour of the petitioner who complained about the mill."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E8",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E9",
+      "name": "Seneviratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E10",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E11",
+      "name": "No. 370, Main Street, Ambalangoda",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The premises of the grinding mill."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E12",
+      "name": "United National Party",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The political party that the petitioner supported and that expelled the first respondent."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E13",
+      "name": "Document of 9 April 1987",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "A document signed by the petitioner with a condition against grinding chillies."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E14",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equal treatment."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E15",
+      "name": "Article 12(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to suffer discrimination, for example because of political opinion."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E16",
+      "name": "Article 14(1)(g) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to engage in a lawful occupation or business."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E17",
+      "name": "Article 15(7) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that allows limits on rights in the interests of public health and the rights of others."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E18",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision under which the application was made."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E19",
+      "name": "Magistrate's Court",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court where the Police began proceedings about the mill."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E20",
+      "name": "Police",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that began proceedings against the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E21",
+      "name": "Electricity Act",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law on conditions for the supply of electricity."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E22",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyer who argued for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-007_E23",
+      "name": "Counsel for the first respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyer who argued for the first respondent."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1989-V1-007_F1",
+      "fact_type": "ACTION",
+      "description": "In October 1986 the petitioner leased the premises and asked the council for electricity for a grinding mill.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "applied to the Council for a 3-phase supply of electricity.for business purposes, specified as a grinding mill"
+      },
+      "predicate": {
+        "raw_predicate": "ELECTRICITY_REQUESTED",
+        "description": "Electricity requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Person applying",
+          "role_description": "Person applying"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E3",
+          "raw_role": "Council",
+          "role_description": "Council"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E11",
+          "raw_role": "Premises",
+          "role_description": "Premises"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F2",
+      "fact_type": "ACTION",
+      "description": "Some residents petitioned against the grinding of chillies, and officials reported that approval should not be given.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Some residents petitioned against'the business of grinding’ chillies being carried on-in these premises"
+      },
+      "predicate": {
+        "raw_predicate": "RESIDENTS_OBJECTED",
+        "description": "Residents objected"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Business owner",
+          "role_description": "Business owner"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E11",
+          "raw_role": "Premises",
+          "role_description": "Premises"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F3",
+      "fact_type": "ACTION",
+      "description": "On 29 November 1986 the first respondent refused permission for the grinding mill.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "informed the Petitioner of the refusal of permission for the proposed grinding mill"
+      },
+      "predicate": {
+        "raw_predicate": "PERMISSION_REFUSED",
+        "description": "Permission refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Person refusing",
+          "role_description": "Person refusing"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Person refused",
+          "role_description": "Person refused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F4",
+      "fact_type": "ACTION",
+      "description": "In March 1987 the Urban Development Authority asked the first respondent to consider giving permission with conditions.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "requested the 1 st .Respondent to consider the grant of permission subject to such conditions"
+      },
+      "predicate": {
+        "raw_predicate": "AUTHORITY_ASKED_FOR_PERMISSION",
+        "description": "Authority asked for permission"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E4",
+          "raw_role": "Authority asking",
+          "role_description": "Authority asking"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Person asked",
+          "role_description": "Person asked"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E5",
+          "raw_role": "Authority to recommend conditions",
+          "role_description": "Authority to recommend conditions"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F5",
+      "fact_type": "ACTION",
+      "description": "The Central Environmental Authority inspected the mill and recommended conditions on ventilation, a chimney, noise and working hours.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "that Authority recommended conditions as to an-exhaust ventilation system"
+      },
+      "predicate": {
+        "raw_predicate": "CONDITIONS_RECOMMENDED",
+        "description": "Conditions recommended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E5",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Business owner",
+          "role_description": "Business owner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F6",
+      "fact_type": "ACTION",
+      "description": "About 12 April 1987 electricity was supplied and the petitioner began the mill business, but no formal licence was issued.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the electricity, supply was'given, and the Petitioner was permitted to carry on. and did commence, the business of a grinding mill"
+      },
+      "predicate": {
+        "raw_predicate": "ELECTRICITY_SUPPLIED",
+        "description": "Electricity supplied"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E3",
+          "raw_role": "Supplier",
+          "role_description": "Supplier"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Business owner",
+          "role_description": "Business owner"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E11",
+          "raw_role": "Premises",
+          "role_description": "Premises"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the petitioner gave the first respondent signed blank papers for use in getting the licence.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "to the 1st Respondent some-blank papers, signed'by him. to be used for the purpose of obtaining the licence"
+      },
+      "predicate": {
+        "raw_predicate": "SIGNED_BLANK_PAPERS",
+        "description": "Signed blank papers"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Person who received the papers",
+          "role_description": "Person who received the papers"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E13",
+          "raw_role": "Disputed document",
+          "role_description": "Disputed document"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F8",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent said that the petitioner gave the document for the electricity supply, with a condition against grinding chillies.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "asserting that this document was tendered by the Petitioner in connection with the electricity supply"
+      },
+      "predicate": {
+        "raw_predicate": "DOCUMENT_GIVEN_BY_PETITIONER",
+        "description": "Document given by petitioner"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Person said to have given it",
+          "role_description": "Person said to have given it"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E13",
+          "raw_role": "Disputed document",
+          "role_description": "Disputed document"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F9",
+      "fact_type": "STATE",
+      "description": "The Court found it more likely that the petitioner agreed, without wanting to, not to grind chillies.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he reluctantly agreed to a condition excluding the grinding of chillies"
+      },
+      "predicate": {
+        "raw_predicate": "CONDITION_ACCEPTED_BY_PETITIONER",
+        "description": "Condition accepted by petitioner"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Person who agreed",
+          "role_description": "Person who agreed"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E13",
+          "raw_role": "Document",
+          "role_description": "Document"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F10",
+      "fact_type": "EVENT",
+      "description": "In June 1987 the first respondent stood for election with an independent group and was expelled from the United National Party.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was thereupon expelled from the U.N..P."
+      },
+      "predicate": {
+        "raw_predicate": "RESPONDENT_EXPELLED_FROM_PARTY",
+        "description": "Respondent expelled from party"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Person expelled",
+          "role_description": "Person expelled"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E12",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Active supporter of the party",
+          "role_description": "Active supporter of the party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F11",
+      "fact_type": "ACTION",
+      "description": "The petitioner ground chillies at the mill although permission had been refused.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "During this period, the Petitioner was grinding chillies at his grinding mill"
+      },
+      "predicate": {
+        "raw_predicate": "CHILLIES_GROUND_WITHOUT_PERMISSION",
+        "description": "Chillies ground without permission"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Person grinding chillies",
+          "role_description": "Person grinding chillies"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E11",
+          "raw_role": "Premises",
+          "role_description": "Premises"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F12",
+      "fact_type": "ACTION",
+      "description": "A neighbour complained about pollution, noise and injury to health.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "immediate.neighbour, in regard to pollution, noise and injury to health"
+      },
+      "predicate": {
+        "raw_predicate": "NEIGHBOUR_COMPLAINED",
+        "description": "Neighbour complained"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E6",
+          "raw_role": "Person complaining",
+          "role_description": "Person complaining"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Person complained about",
+          "role_description": "Person complained about"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F13",
+      "fact_type": "ACTION",
+      "description": "The first respondent warned the petitioner not to grind chillies, and the Police began a case in the Magistrate's Court.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the Police instituted' proceedings (still pending) in-the Magistrate's Court"
+      },
+      "predicate": {
+        "raw_predicate": "WARNING_AND_POLICE_CASE",
+        "description": "Warning and police case"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Person giving the warning",
+          "role_description": "Person giving the warning"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Person warned",
+          "role_description": "Person warned"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E20",
+          "raw_role": "Police",
+          "role_description": "Police"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E19",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F14",
+      "fact_type": "ACTION",
+      "description": "On 24 September 1987 the Central Environmental Authority reported that chillies were being ground, causing air and noise pollution.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "it was found that chillies were being ground,, causing air and-noise pollution"
+      },
+      "predicate": {
+        "raw_predicate": "POLLUTION_REPORTED",
+        "description": "Pollution reported"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E5",
+          "raw_role": "Authority reporting",
+          "role_description": "Authority reporting"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E4",
+          "raw_role": "Authority informed",
+          "role_description": "Authority informed"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E11",
+          "raw_role": "Premises",
+          "role_description": "Premises"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F15",
+      "fact_type": "ACTION",
+      "description": "On 14 October 1987 the first respondent ordered the petitioner's electricity to be cut off.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "1st Respondent directed the disconnection of the Petitioner's electricity supply"
+      },
+      "predicate": {
+        "raw_predicate": "ELECTRICITY_DISCONNECTED",
+        "description": "Electricity disconnected"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Person giving the order",
+          "role_description": "Person giving the order"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Person affected",
+          "role_description": "Person affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F16",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the grinding of chillies had stopped long before the electricity was cut off.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "long before thab date he had.ceased to grind chillies"
+      },
+      "predicate": {
+        "raw_predicate": "STOPPED_GRINDING_EARLIER",
+        "description": "Stopped grinding earlier"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F17",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied to the Supreme Court, claiming violations of Articles 12(1), 12(2) and 14(1)(g).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "This application is in respect of the alleged infringement of the Petitioner'sfundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E14",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E15",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E18",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F18",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that no law or contract allowed the disconnection, and that the condition against grinding chillies was not valid.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "there was no statutory provision or contractual right of disconnection"
+      },
+      "predicate": {
+        "raw_predicate": "NO_POWER_TO_DISCONNECT",
+        "description": "No power to disconnect"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E22",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Person who disconnected",
+          "role_description": "Person who disconnected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F19",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that other similar businesses on Main Street were not treated in the same way.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The Petitioner's allegation that others were carrying on businesses of-a similar nature at Main Street was denied"
+      },
+      "predicate": {
+        "raw_predicate": "SIMILAR_BUSINESSES_TREATED_BETTER",
+        "description": "Similar businesses treated better"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Person denying it",
+          "role_description": "Person denying it"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E14",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F20",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the first respondent acted because of political opinion.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "discriminated against on account of political opinion"
+      },
+      "predicate": {
+        "raw_predicate": "POLITICAL_MOTIVE",
+        "description": "Political motive"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E15",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F21",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the petitioner's right to a lawful business was violated.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "right to engage in a lawful occupation or business has been infringed"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHT_TO_BUSINESS_VIOLATED",
+        "description": "Right to business violated"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E22",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Party represented",
+          "role_description": "Party represented"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F22",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that pollution and nuisance were an improper use of electricity that allowed disconnection.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "subjecting residents in the. vicinity to environmental pollution.and causing a nuisance amounted to such Obstruction"
+      },
+      "predicate": {
+        "raw_predicate": "IMPROPER_USE_OF_ELECTRICITY",
+        "description": "Improper use of electricity"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E23",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Party represented",
+          "role_description": "Party represented"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F23",
+      "fact_type": "DECISION",
+      "description": "The Court held that the condition is about how electricity itself is used, and not about a bad result of its proper use.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "and-not to an improper result produced by a proper use’of • electricity"
+      },
+      "predicate": {
+        "raw_predicate": "IMPROPER_USE_ARGUMENT_FAILS",
+        "description": "Improper use argument fails"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F24",
+      "fact_type": "STATE",
+      "description": "The Court went on the assumption that the disconnection was unlawful, because the condition was not authorised.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "I have therefore to proceed on the assumption that the disconnection was unlawful"
+      },
+      "predicate": {
+        "raw_predicate": "DISCONNECTION_ASSUMED_UNLAWFUL",
+        "description": "Disconnection assumed unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Person who disconnected",
+          "role_description": "Person who disconnected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F25",
+      "fact_type": "DECISION",
+      "description": "The Court held that there was no violation of Article 12(1), because the other businesses were not proved to be similar.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "totally inadequate to establish that the other businesses were in fact similar"
+      },
+      "predicate": {
+        "raw_predicate": "NO_UNEQUAL_TREATMENT",
+        "description": "No unequal treatment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E14",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F26",
+      "fact_type": "DECISION",
+      "description": "The Court held that there was no violation of Article 12(2), because the first respondent acted from concern about pollution and nuisance.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "he was motivated by other factors, relating to environmental pollution and nuisance"
+      },
+      "predicate": {
+        "raw_predicate": "NO_POLITICAL_DISCRIMINATION",
+        "description": "No political discrimination"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E15",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F27",
+      "fact_type": "DECISION",
+      "description": "Licence rules for dangerous trades or trades that cause a nuisance are justified under Article 15(7).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "are clearly justifiable under Article 15 (7)"
+      },
+      "predicate": {
+        "raw_predicate": "LICENCE_RULES_JUSTIFIED",
+        "description": "Licence rules justified"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E17",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F28",
+      "fact_type": "DECISION",
+      "description": "The business had no licence, so it was not lawful and Article 14(1)(g) did not protect it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "In the' absence of a licence, the Petitioner's occupation or business was not \" lawful \""
+      },
+      "predicate": {
+        "raw_predicate": "BUSINESS_NOT_LAWFUL",
+        "description": "Business not lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E16",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F29",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner chose the wrong remedy by applying under Article 126.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "In making this application under Article. 126 the Petitioner has misconceived hi's remedy"
+      },
+      "predicate": {
+        "raw_predicate": "WRONG_REMEDY_CHOSEN",
+        "description": "Wrong remedy chosen"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E18",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-007_F30",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application and ordered the petitioner to pay Rs. 750 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "I dismiss the Petitioner's application with costs fixed in a. sum of Rs. 750"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E2",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-007_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F1",
+      "target_fact_id": "SLLR-1989-V1-007_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REQUEST_THEN_OBJECTIONS",
+      "description": "Residents objected after the request.",
+      "evidence_text": "this wa.s ‘referred for inquiry to certain officials"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F2",
+      "target_fact_id": "SLLR-1989-V1-007_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "OBJECTIONS_THEN_REFUSAL",
+      "description": "Permission was refused after the objections and the report.",
+      "evidence_text": "that approval should, not be granted for such business"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F3",
+      "target_fact_id": "SLLR-1989-V1-007_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REFUSAL_THEN_REQUEST_BY_AUTHORITY",
+      "description": "The petitioner went on trying after the refusal.",
+      "evidence_text": "The Petitioner pursued his efforts to obtain permission for the grinding mill"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F4",
+      "target_fact_id": "SLLR-1989-V1-007_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_CONDITIONS",
+      "description": "The Central Environmental Authority recommended the conditions.",
+      "evidence_text": "as may be recommended by the Central Environmental Authority"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F5",
+      "target_fact_id": "SLLR-1989-V1-007_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CONDITIONS_THEN_SUPPLY",
+      "description": "Electricity was supplied after the conditions were recommended.",
+      "evidence_text": "On or about 1 2.4.87 the electricity, supply was'given"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F7",
+      "target_fact_id": "SLLR-1989-V1-007_F9",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "BLANK_PAPERS_REJECTED",
+      "description": "The Court did not accept that the paper was signed blank.",
+      "evidence_text": "the contents of this document were not inserted after it was signed"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F8",
+      "target_fact_id": "SLLR-1989-V1-007_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RESPONDENT_VERSION_ACCEPTED",
+      "description": "The Court accepted that the condition was in the document.",
+      "evidence_text": "this contains conditions, specified by the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F11",
+      "target_fact_id": "SLLR-1989-V1-007_F12",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "GRINDING_TO_COMPLAINTS",
+      "description": "The neighbour complained about the mill.",
+      "evidence_text": "Complaints were irriade by Major Ranjit Vithana"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F12",
+      "target_fact_id": "SLLR-1989-V1-007_F13",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "COMPLAINTS_TO_WARNING",
+      "description": "The first respondent acted on the complaints.",
+      "evidence_text": "Acting,on these complaints, the 1st Respondent warned the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F13",
+      "target_fact_id": "SLLR-1989-V1-007_F14",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "WARNING_THEN_REPORT",
+      "description": "The authority reported pollution after the warning.",
+      "evidence_text": "by letter dated 24.9.87 informed the U.D.A."
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F14",
+      "target_fact_id": "SLLR-1989-V1-007_F15",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REPORT_THEN_DISCONNECTION",
+      "description": "The electricity was cut off after the report.",
+      "evidence_text": "1st Respondent directed the disconnection of the Petitioner's electricity supply"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F15",
+      "target_fact_id": "SLLR-1989-V1-007_F17",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DISCONNECTION_TO_APPLICATION",
+      "description": "The petitioner complained to the Court about the disconnection.",
+      "evidence_text": "who directed the disconnection of the supply of electricity"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F18",
+      "target_fact_id": "SLLR-1989-V1-007_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_POWER_ASSUMED",
+      "description": "The Court assumed that the petitioner was right on this point.",
+      "evidence_text": "as the condition, relied on was not \" authorised \""
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F22",
+      "target_fact_id": "SLLR-1989-V1-007_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "IMPROPER_USE_REJECTED",
+      "description": "The Court rejected the argument on improper use.",
+      "evidence_text": "This submission also fails"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F23",
+      "target_fact_id": "SLLR-1989-V1-007_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAILED_ARGUMENT_TO_ASSUMPTION",
+      "description": "The first respondent showed no valid ground for disconnection.",
+      "evidence_text": "for that reason alone a violation has not been established"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F19",
+      "target_fact_id": "SLLR-1989-V1-007_F25",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SIMILAR_BUSINESSES_NOT_PROVED",
+      "description": "The petitioner did not prove that the businesses were similar.",
+      "evidence_text": "We do not know, whether they were causing comparable pollution and nuisance"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F20",
+      "target_fact_id": "SLLR-1989-V1-007_F26",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "POLITICAL_MOTIVE_REJECTED",
+      "description": "The Court rejected the claim of a political motive.",
+      "evidence_text": "therefore not attributable to political bias"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F10",
+      "target_fact_id": "SLLR-1989-V1-007_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LATE_POLITICAL_DISPUTE",
+      "description": "The political differences came only after the refusals.",
+      "evidence_text": "differences of political opinion occurred only in June 1 987"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F21",
+      "target_fact_id": "SLLR-1989-V1-007_F28",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "RIGHT_TO_BUSINESS_REJECTED",
+      "description": "The Court held that the right was not violated.",
+      "evidence_text": "thus not within the scope of Article 14 (1) (g)"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F27",
+      "target_fact_id": "SLLR-1989-V1-007_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LICENCE_RULE_TO_UNLAWFUL_BUSINESS",
+      "description": "A valid licence rule made the business unlawful without a licence.",
+      "evidence_text": "a licence was required for the business in question, and had not been obtained"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F25",
+      "target_fact_id": "SLLR-1989-V1-007_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_INEQUALITY_TO_DISMISSAL",
+      "description": "The first claim failed.",
+      "evidence_text": "it would not amount to a violation of Article 12(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F26",
+      "target_fact_id": "SLLR-1989-V1-007_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_POLITICAL_BIAS_TO_DISMISSAL",
+      "description": "The second claim failed.",
+      "evidence_text": "of-Article 1 2 (2) has been established"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F28",
+      "target_fact_id": "SLLR-1989-V1-007_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNLAWFUL_BUSINESS_TO_DISMISSAL",
+      "description": "The third claim failed.",
+      "evidence_text": "thus not within the scope of Article 14 (1) (g)"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-007_F29",
+      "target_fact_id": "SLLR-1989-V1-007_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WRONG_REMEDY_TO_DISMISSAL",
+      "description": "The petitioner should have used another remedy.",
+      "evidence_text": "In the circumstances, I dismiss the Petitioner's application"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "NLR-63-512",
+      "cited_case_title": "Negombo M.C. v. Fernando 63 NLR 512",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "He relied on Negombo M.C. v. Fernando"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V2-024",
+      "cited_case_title": "M.C. Badulla v. Ratnayake [1978-79] 2 Sri LR 141",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "This decision was followed in M.C. Badulla v. Ratnayake"
+    },
+    {
+      "cited_case_id": "NLR-77-18",
+      "cited_case_title": "David v. Abdul Cader 11 NLR 18",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "see also David v. Abdul Cader"
+    },
+    {
+      "cited_case_id": "NLR-62-60",
+      "cited_case_title": "Corea v. U.C. Kotte 62 NLR 253",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Corea v. U.C. Kotte"
+    }
+  ]
+}

@@ -7,6 +7,8 @@ What each Python script does, and which one to run for each job. All of them are
 | --- | --- | --- | --- |
 | Extract one case with **one local LLM** | `run_case.py` | Qwen Q4 through Ollama | No |
 | Extract one case with **all my models**, in chunks | `run_all_models.py` | Every API with a key, then the local LLMs | `extraction_scores.csv` |
+| Extract one case with **API models only**, in chunks | `run_api_chunks.py` | Every API with a key | `extraction_scores.csv` |
+| Extract **many full cases**, and continue later | `run_full_batch.py` | API models only | `full_case_scores.csv` and `full_case_progress.csv` |
 | Extract one **full case** without chunks | `run_full_case.py` | API models only | `full_case_scores.csv` |
 | See how **chunk size** changes the result | `run_all_models.py --chunk-tokens 600 1250 2500` | Same as above | `extraction_scores.csv` |
 | Score a result against a trusted JSON | `compare_case.py` | None | No, it writes a report |
@@ -87,6 +89,15 @@ flowchart TD
 - An API without a key is skipped. Change the local models in `LOCAL_MODELS` in the script.
 - There is no local-only option. If `.env` has a key, that API runs too.
 
+### API models only: `run_api_chunks.py`
+
+The same run without the local models. It takes the same options, such as `--case`, `--chunk-tokens` and `--dry-run`.
+
+```powershell
+pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\run_api_chunks.py --dry-run
+pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\run_api_chunks.py
+```
+
 ### Chunk size experiment
 
 ```powershell
@@ -140,6 +151,73 @@ flowchart TD
 
 - Usually one run per prompt and case is enough. Running it again reuses the saved answer.
 - For a new prompt, save `prompt_2.txt` in `prompts/full_case/` and add `--prompt prompt_2`.
+
+### Many full cases: `run_full_batch.py`
+
+Runs the full-case method over the cleaned judgments in order and records each result in
+`full_case_progress.csv`. Run it again to continue.
+
+```powershell
+pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\run_full_batch.py --dry-run
+pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\run_full_batch.py --limit 10
+```
+
+- `PROVIDERS` at the top is Gemini only. `--providers gemini claude` picks others.
+- `LIMIT` at the top of the script is 5 cases per run. `--limit 0` runs them all.
+- `success` and `too_long` are not run again. `failed` is tried again next time.
+- A model is left out for the rest of a run after a billing or quota error, or 3 failures in a row.
+
+### Full cases extracted in Claude Code: `save_extraction.py`
+
+For these, Claude reads the full judgment in a Claude Code chat, with no API call,
+and writes an answer file in
+`dataset/fundamental_rights/graph_extraction/manual/answers/<CASE_ID>.txt`.
+The script checks that answer, saves the graph and marks the case in
+`full_case_progress.csv`.
+
+```powershell
+pipeline/graph_extraction/.venv/Scripts/python.exe pipeline/graph_extraction/save_extraction.py --next 5
+pipeline/graph_extraction/.venv/Scripts/python.exe pipeline/graph_extraction/save_extraction.py SLLR-1978-V1-014
+```
+
+`--next 5` lists the next cases that are not done. The results use the model name
+`claude-opus-5-6-claude-code`, so they are not mixed up with API results.
+`success` means that the quotes, labels and structure passed the checks. It does
+not mean that an expert has agreed with the content.
+
+### Copy cases for the knowledge graph: `copy_cases.py`
+
+Copies each saved Claude Code case to `knowledge_graph/extracted_cases/<CASE_ID>.json`. Run it after extracting more cases:
+
+```powershell
+pipeline/graph_extraction/.venv/Scripts/python.exe pipeline/graph_extraction/copy_cases.py
+```
+
+Do not edit the copies by hand: the next run replaces them with the originals.
+
+### Cited case IDs: `citation_ids.py`
+
+Full-case results get a `cited_case_id` from fixed rules, not from the model:
+
+| Printed reference | ID |
+|---|---|
+| `(1978-79-80) 1 Sri L.R. 128` | `SLLR-1978-V1-014` (our own case) |
+| `S.C. 57/80, S.C. Minutes of 4.8.1980` | `SLLR-1978-V1-014` (our own case) |
+| `A.I.R. 1952 (SC) 235` | `AIR-1952-SC-235` |
+| `(1974) 78 NLR 123` | `NLR-78-123` |
+
+Sri Lankan cases use the matched and reviewed links in `dataset/fundamental_rights/citation_resolution/`.
+A court case number is used only when a cited party is also named at the start of that judgment.
+A citation without a usable reference keeps `null` and is listed in the case report under `citations_to_check`.
+An ID follows the printed reference, so a misprint in the judgment gives a wrong ID.
+`confirmed_citations.csv` corrects this. It lists citations checked on the internet or in our own dataset, with the source
+of each check. It applies only to the judgment and case name in the row, and it is used before the other rules.
+The saved title keeps the reference from the judgment.
+
+Run `citation_ids.py` to write `citation_review.csv`. It lists citations without an ID, one ID with different names,
+and one name with different IDs. Some rows are correct, such as a High Court decision and its appeal.
+Results saved before this step keep `null` until their script is run again. Saved answers are reused.
+The chunk pipeline does not use these rules yet.
 
 ## 4. Score against a trusted JSON: `compare_case.py`
 

@@ -1,0 +1,2108 @@
+{
+  "case_id": "SLLR-1984-V2-010",
+  "case_title": "VISUVALINGAM AND OTHERS V. LIYANAGE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1984-06-14",
+    "case_number": "S.C. APPLICATIONS No. 85/83 AND No. 6/84."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1984-V2-010_E1",
+      "name": "Petitioners in Applications No. 85/83 and No. 6/84",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Regular readers of the Saturday Review, led by Visuvalingam."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E2",
+      "name": "5th Petitioner in Application No. 85/83",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A regular paid contributor to a column in the Saturday Review."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E3",
+      "name": "Competent Authority",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, Liyanage, who made the orders that banned the newspaper."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E4",
+      "name": "Inspector General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E5",
+      "name": "Attorney General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E6",
+      "name": "Saturday Review",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "An English weekly newspaper published in Jaffna."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E7",
+      "name": "New Era Publications Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The company that published the Saturday Review."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that decided the applications."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E9",
+      "name": "Wimalaratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the main judgment."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E10",
+      "name": "Colin-Thome, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E11",
+      "name": "Ranasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E12",
+      "name": "Abdul Cader, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E13",
+      "name": "Rodrigo, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who reached the same result in a separate opinion but disagreed on the right to apply."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E14",
+      "name": "S. Nadesan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E15",
+      "name": "Sarath N. Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Deputy Solicitor General, counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E16",
+      "name": "President of Sri Lanka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who made the emergency regulations."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E17",
+      "name": "Tamil Eelam Liberation Front",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The organisation that called a hartal in Jaffna, also written T.E.L.F."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E18",
+      "name": "T.U.L.F.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The party that was in dialogue with the Government."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E19",
+      "name": "Jaffna",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the newspaper was published."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E20",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E21",
+      "name": "Article 14(1)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of speech and expression including publication."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E22",
+      "name": "Article 15(7) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that allows limits on fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E23",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision under which the applications were made."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E24",
+      "name": "Public Security Ordinance",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law under which the emergency was declared and regulations were made."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E25",
+      "name": "Section 8 of the Public Security Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that emergency orders may not be questioned in court."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E26",
+      "name": "Emergency (Miscellaneous Provisions and Powers) Regulations, No. 1 of 1983",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The emergency regulations made by the President."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E27",
+      "name": "Regulation 14(3)",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The regulation under which the newspaper was banned."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E28",
+      "name": "Regulation 14(1)",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The regulation that allows censorship."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E29",
+      "name": "Covenant on Civil and Political Rights",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The international covenant that Sri Lanka signed in 1980."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E30",
+      "name": "Issues of the Saturday Review of May and June 1983",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The issues that the Competent Authority relied on."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E31",
+      "name": "Article 4(d) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The duty of organs of government to respect fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E32",
+      "name": "Kantharmadam",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place in Jaffna where election day violence took place."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-010_E33",
+      "name": "Corporal Jayawardena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A soldier who was killed at the polling station."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1984-V2-010_F1",
+      "fact_type": "STATE",
+      "description": "The Saturday Review is an English weekly newspaper published in Jaffna by New Era Publications Ltd.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "is an English weekly newspaper published in Jaffna by the New Era Publications Ltd"
+      },
+      "predicate": {
+        "raw_predicate": "NEWSPAPER_PUBLISHED_IN_JAFFNA",
+        "description": "Newspaper published in jaffna"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E7",
+          "raw_role": "Publisher",
+          "role_description": "Publisher"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E19",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F2",
+      "fact_type": "STATE",
+      "description": "The petitioners state that they have been regular readers since January 1982 and that one of them is a paid contributor.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "claim to be and to have been regular readers of this newspaper"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONERS_ARE_READERS",
+        "description": "Petitioners are readers"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Readers",
+          "role_description": "Readers"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E2",
+          "raw_role": "Contributor",
+          "role_description": "Contributor"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F3",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 18 May 1983 a state of emergency was declared under the Public Security Ordinance.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "On 18.5.83 the Government declared a state of emergency"
+      },
+      "predicate": {
+        "raw_predicate": "EMERGENCY_DECLARED",
+        "description": "Emergency declared"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E24",
+          "raw_role": "Law used",
+          "role_description": "Law used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F4",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The President made emergency regulations under section 5, and they were renewed each month.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the President made certain Emergency Regulations"
+      },
+      "predicate": {
+        "raw_predicate": "EMERGENCY_REGULATIONS_MADE",
+        "description": "Emergency regulations made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E16",
+          "raw_role": "Maker",
+          "role_description": "Maker"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E24",
+          "raw_role": "Parent law",
+          "role_description": "Parent law"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E26",
+          "raw_role": "Regulations",
+          "role_description": "Regulations"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F5",
+      "fact_type": "EVENT",
+      "description": "On 18 May 1983 militant youth were said to have killed a corporal, and security forces were said to have burnt houses and vehicles in return.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "some militant youth had fired at the security forces killing Corporal Jayawardena"
+      },
+      "predicate": {
+        "raw_predicate": "ELECTION_DAY_VIOLENCE",
+        "description": "Election day violence"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E32",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E33",
+          "raw_role": "Person killed",
+          "role_description": "Person killed"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E19",
+          "raw_role": "District",
+          "role_description": "District"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F6",
+      "fact_type": "EVENT",
+      "description": "A hartal was organised by the T.E.L.F. in Jaffna for a date before 1 July 1983.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "was organised by the T.E.L.F to be staged in Jaffna"
+      },
+      "predicate": {
+        "raw_predicate": "HARTAL_ORGANISED",
+        "description": "Hartal organised"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E17",
+          "raw_role": "Organiser",
+          "role_description": "Organiser"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E19",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 1 July 1983 the Competent Authority banned the printing, publication and distribution of the Saturday Review for one month and closed its press.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "no person shall print, publish or distribute or in any way be concerned in the printing, publication or distribution"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_BAN_ORDER",
+        "description": "First ban order"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E3",
+          "raw_role": "Maker of the order",
+          "role_description": "Maker of the order"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper banned",
+          "role_description": "Newspaper banned"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E27",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The ban was renewed, including by the orders of 18 November and 18 December 1983 that are challenged here.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "subsequent orders dated 18.11.83 and 18.12.83"
+      },
+      "predicate": {
+        "raw_predicate": "LATER_BAN_ORDERS",
+        "description": "Later ban orders"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E3",
+          "raw_role": "Maker of the orders",
+          "role_description": "Maker of the orders"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper banned",
+          "role_description": "Newspaper banned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioners asked for a declaration that the orders are void, and for damages and costs.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "They pray for a declaration that the orders of the Competent Authority are null and void"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_FILED",
+        "description": "Applications filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E2",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E3",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E4",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E5",
+          "raw_role": "Third respondent",
+          "role_description": "Third respondent"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E23",
+          "raw_role": "Jurisdiction",
+          "role_description": "Jurisdiction"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F10",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners stated that the newspaper never published matter that harms national security or public order.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "at no time has there been publication of matter calculated to be prejudicial to the interests of national security"
+      },
+      "predicate": {
+        "raw_predicate": "NO_HARMFUL_MATTER",
+        "description": "No harmful matter"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Persons claiming",
+          "role_description": "Persons claiming"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F11",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners argued that the Competent Authority could not have formed the opinion that the regulation requires, so the ban is void.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "could not therefore have formed the opinion which he says he had"
+      },
+      "predicate": {
+        "raw_predicate": "OPINION_COULD_NOT_BE_FORMED",
+        "description": "Opinion could not be formed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Persons arguing",
+          "role_description": "Persons arguing"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E3",
+          "raw_role": "Officer criticised",
+          "role_description": "Officer criticised"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E27",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F12",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners argued that a total ban on this newspaper, when others were only censored, discriminated against its readers and contributors.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "Thereby there has been discrimination between readers of and contributors to the Saturday Review"
+      },
+      "predicate": {
+        "raw_predicate": "DISCRIMINATION_AGAINST_READERS",
+        "description": "Discrimination against readers"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Persons arguing",
+          "role_description": "Persons arguing"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E28",
+          "raw_role": "Power used for other newspapers",
+          "role_description": "Power used for other newspapers"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F13",
+      "fact_type": "CONTENTION",
+      "description": "The Competent Authority stated that the newspaper advocated dividing the country and creating a separate state.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "advocating the cause of dividing the country"
+      },
+      "predicate": {
+        "raw_predicate": "NEWSPAPER_PROMOTED_SEPARATE_STATE",
+        "description": "Newspaper promoted separate state"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E3",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F14",
+      "fact_type": "CONTENTION",
+      "description": "The Competent Authority stated that the newspaper encouraged force and terrorism, praised terrorist movements and aroused communal feelings.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "openly encourage the adoption of force and terrorism as the only means"
+      },
+      "predicate": {
+        "raw_predicate": "NEWSPAPER_ENCOURAGED_FORCE",
+        "description": "Newspaper encouraged force"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E3",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E17",
+          "raw_role": "Movement publicised",
+          "role_description": "Movement publicised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F15",
+      "fact_type": "CONTENTION",
+      "description": "The Competent Authority stated that the ban was needed to prevent more violence and was made in good faith.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "was a measure which was necessary to prevent further escalation of violence"
+      },
+      "predicate": {
+        "raw_predicate": "BAN_NEEDED_TO_STOP_VIOLENCE",
+        "description": "Ban needed to stop violence"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E3",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F16",
+      "fact_type": "CONTENTION",
+      "description": "The orders are directed only at printers, publishers and distributors, so readers and contributors have no right to apply.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the petitioners have no locus standi to make these applications"
+      },
+      "predicate": {
+        "raw_predicate": "READERS_HAVE_NO_STANDING",
+        "description": "Readers have no standing"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Persons without standing",
+          "role_description": "Persons without standing"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E23",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F17",
+      "fact_type": "CONTENTION",
+      "description": "The right to read comes from publication, so there is no right to read what was not published.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "The right to read flowed from publication"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHT_TO_READ_NEEDS_PUBLICATION",
+        "description": "Right to read needs publication"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F18",
+      "fact_type": "CONTENTION",
+      "description": "The freedom of speech and expression includes the freedom of the person who receives information.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "is included the freedom of the recipient of information"
+      },
+      "predicate": {
+        "raw_predicate": "FREEDOM_INCLUDES_RECIPIENT",
+        "description": "Freedom includes recipient"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E29",
+          "raw_role": "Instrument relied on",
+          "role_description": "Instrument relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F19",
+      "fact_type": "DECISION",
+      "description": "The freedom of speech and expression includes the freedom of the recipient.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the fundamental right to the freedom of speech and expression includes the freedom of the recipient"
+      },
+      "predicate": {
+        "raw_predicate": "RECIPIENT_PROTECTED",
+        "description": "Recipient protected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F20",
+      "fact_type": "DECISION",
+      "description": "The petitioners have a right to seek relief under Article 126.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "Accordingly the Petitioners have a locus standi to seek relief under Article 126"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONERS_HAVE_STANDING",
+        "description": "Petitioners have standing"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Persons with standing",
+          "role_description": "Persons with standing"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E23",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F21",
+      "fact_type": "DECISION",
+      "description": "The rights of recipients are subject to the same limits as other fundamental rights under Article 15(7).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the fundamental rights of the recipients of information are subject to the very same restrictions"
+      },
+      "predicate": {
+        "raw_predicate": "RECIPIENT_RIGHT_LIMITED",
+        "description": "Recipient right limited"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E22",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F22",
+      "fact_type": "DECISION",
+      "description": "Section 8 of the Public Security Ordinance does not prevent relief if rights were violated outside the limits in Article 15(7).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "does not in my view prevent the petitioners from obtaining relief"
+      },
+      "predicate": {
+        "raw_predicate": "SECTION_8_NO_BAR",
+        "description": "Section 8 no bar"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E25",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E22",
+          "raw_role": "Limits",
+          "role_description": "Limits"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F23",
+      "fact_type": "DECISION",
+      "description": "When it reviews a discretion, the Court must not replace the decision with its own opinion if the decision is within the bounds of reasonableness.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the Court must not substitute its own opinion for that of the Competent Authority"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_MUST_NOT_SUBSTITUTE_OPINION",
+        "description": "Court must not substitute opinion"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E27",
+          "raw_role": "Source of the discretion",
+          "role_description": "Source of the discretion"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F24",
+      "fact_type": "STATE",
+      "description": "Limits on freedoms are greater in an emergency, and the Court will not interfere if the officer honestly believed that the action was necessary.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "will necessarily be greater during a period of emergency"
+      },
+      "predicate": {
+        "raw_predicate": "EMERGENCY_ALLOWS_GREATER_LIMITS",
+        "description": "Emergency allows greater limits"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F25",
+      "fact_type": "CONTENTION",
+      "description": "The articles were calculated to incite Tamil youth to violence, and they ridiculed non-violence and the elected leaders.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "were calculated to instigate and incite the Tamil Youth to violence"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLES_INCITED_VIOLENCE",
+        "description": "Articles incited violence"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E30",
+          "raw_role": "Evidence",
+          "role_description": "Evidence"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E18",
+          "raw_role": "Party ridiculed",
+          "role_description": "Party ridiculed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F26",
+      "fact_type": "CONTENTION",
+      "description": "The newspaper had advocated non-violence, and its articles were meant to inform and to make people think.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "where the paper had advocated non-violence"
+      },
+      "predicate": {
+        "raw_predicate": "NEWSPAPER_SUPPORTED_NON_VIOLENCE",
+        "description": "Newspaper supported non violence"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F27",
+      "fact_type": "CONTENTION",
+      "description": "Support for separatism by peaceful means was not illegal before the Sixth Amendment of August 1983.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "there was nothing illegal in espousing the cause of separatism by peaceful means"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATISM_WAS_LEGAL",
+        "description": "Separatism was legal"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F28",
+      "fact_type": "CONTENTION",
+      "description": "The reports about the armed forces were correct news, and publicity let the authorities act against wrongdoing.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "this is a correct account of what happened on polling day"
+      },
+      "predicate": {
+        "raw_predicate": "ARMY_REPORTS_WERE_CORRECT",
+        "description": "Army reports were correct"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E32",
+          "raw_role": "Place reported on",
+          "role_description": "Place reported on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F29",
+      "fact_type": "STATE",
+      "description": "The newspaper tried to be objective, but it also carried material that would attract the attention of the authorities in unsettled times.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "there has also crept into this publication material that must necessarily attract the attention of the authorities"
+      },
+      "predicate": {
+        "raw_predicate": "MATERIAL_ATTRACTED_ATTENTION",
+        "description": "Material attracted attention"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F30",
+      "fact_type": "DECISION",
+      "description": "In view of the issues of May and June 1983, it is not possible to say that the Competent Authority was unreasonable.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "It is not possible for me to say that the Competent Authority was unreasonable"
+      },
+      "predicate": {
+        "raw_predicate": "AUTHORITY_NOT_UNREASONABLE",
+        "description": "Authority not unreasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E30",
+          "raw_role": "Evidence",
+          "role_description": "Evidence"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F31",
+      "fact_type": "DECISION",
+      "description": "The right of the publishers, and so of the readers and contributors, was lawfully restricted, and the claim under Article 14(1)(a) fails.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "The Petitioner's claim under Article 14(1) (a) thus fails"
+      },
+      "predicate": {
+        "raw_predicate": "EXPRESSION_LAWFULLY_RESTRICTED",
+        "description": "Expression lawfully restricted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E2",
+          "raw_role": "Contributor",
+          "role_description": "Contributor"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E21",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E7",
+          "raw_role": "Publisher",
+          "role_description": "Publisher"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F32",
+      "fact_type": "DECISION",
+      "description": "Article 12 does not forbid reasonable classification, and there is no violation where unequals are treated differently.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "must be discrimination between equals"
+      },
+      "predicate": {
+        "raw_predicate": "REASONABLE_CLASSIFICATION_ALLOWED",
+        "description": "Reasonable classification allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E20",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F33",
+      "fact_type": "STATE",
+      "description": "The executive may recognise degrees of harm and limit its restrictions to the clearest cases.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "is free to recognise degrees of harm"
+      },
+      "predicate": {
+        "raw_predicate": "DEGREES_OF_HARM_ALLOWED",
+        "description": "Degrees of harm allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F34",
+      "fact_type": "CONTENTION",
+      "description": "The Competent Authority gave no reason for the total ban, so the Court should infer that there was no proper basis for the difference.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "there is no intelligible differentia on which the orders of the Competent Authority are based"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASONS_FOR_DIFFERENCE",
+        "description": "No reasons for difference"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E3",
+          "raw_role": "Officer criticised",
+          "role_description": "Officer criticised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F35",
+      "fact_type": "CONTENTION",
+      "description": "Indian decisions on the burden of proof may not suit Sri Lanka, because India has no provision like Article 4(d).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "is not incorporated in the Indian Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "INDIAN_BURDEN_RULE_NOT_SUITABLE",
+        "description": "Indian burden rule not suitable"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E31",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F36",
+      "fact_type": "DECISION",
+      "description": "A person who complains of a violation of equality under Article 126 has the burden of proving discrimination.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the burden is on him to establish the discrimination by executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "BURDEN_ON_PETITIONER",
+        "description": "Burden on petitioner"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E23",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E20",
+          "raw_role": "Right concerned",
+          "role_description": "Right concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F37",
+      "fact_type": "DECISION",
+      "description": "The petitioners did not prove discrimination.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The petitioners have not discharged the burden which was on them to establish discrimination"
+      },
+      "predicate": {
+        "raw_predicate": "DISCRIMINATION_NOT_PROVED",
+        "description": "Discrimination not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E20",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F38",
+      "fact_type": "STATE",
+      "description": "Publications in Jaffna were not in a similar position to those elsewhere, because of the disorder and the threat to national security there.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "where there was considerable disorder, and where there was a threat to national security"
+      },
+      "predicate": {
+        "raw_predicate": "JAFFNA_WAS_DIFFERENT",
+        "description": "Jaffna was different"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E19",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E6",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F39",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed both applications without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "these Applications are dismissed, but without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_DISMISSED",
+        "description": "Applications dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E9",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E10",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E11",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E12",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E13",
+          "raw_role": "Judge who agreed in the result",
+          "role_description": "Judge who agreed in the result"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F40",
+      "fact_type": "DECISION",
+      "description": "In a separate opinion, Rodrigo, J. disagreed on standing and held that readers cannot apply when the publisher, a company that is not a citizen, has no such right.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "If it cannot complain against the ban as it has no fundamental right how can a reader raise a cry on its behalf"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_READERS_NO_STANDING",
+        "description": "Separate readers no standing"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E7",
+          "raw_role": "Company without the right",
+          "role_description": "Company without the right"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Readers",
+          "role_description": "Readers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F41",
+      "fact_type": "STATE",
+      "description": "In a separate opinion, Rodrigo, J. noted that most petitioners in No. 85/83 had failed in the earlier Application No. 47/83 as shareholders.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "are the self same petitioners in application No. 47/83 that was dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_SAME_PETITIONERS",
+        "description": "Separate same petitioners"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F42",
+      "fact_type": "STATE",
+      "description": "In a separate opinion, Rodrigo, J. found it unnecessary to decide whether there is a right to receive information.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "I do not think it necessary to reach a conclusion on this alleged right"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NO_VIEW_ON_RECEIVING",
+        "description": "Separate no view on receiving"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E21",
+          "raw_role": "Provision considered",
+          "role_description": "Provision considered"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E29",
+          "raw_role": "Instrument considered",
+          "role_description": "Instrument considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F43",
+      "fact_type": "DECISION",
+      "description": "In a separate opinion, Rodrigo, J. held that a court has only a narrow power to review emergency orders.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "the opening allowed to a Court to look at a Competent Authority's order is narrow"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NARROW_REVIEW",
+        "description": "Separate narrow review"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F44",
+      "fact_type": "DECISION",
+      "description": "In a separate opinion, Rodrigo, J. considered the material again and saw no reason to reach a different conclusion from the earlier cases.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "I see no reason to reach a different conclusion"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NO_REASON_TO_DIFFER",
+        "description": "Separate no reason to differ"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E30",
+          "raw_role": "Evidence",
+          "role_description": "Evidence"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F45",
+      "fact_type": "DECISION",
+      "description": "In a separate opinion, Rodrigo, J. held that a ban on one newspaper and censorship of another, based on the degree of harm, is not discrimination.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "One paper may be banned altogether and another only censored"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NO_DISCRIMINATION",
+        "description": "Separate no discrimination"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E20",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-010_F46",
+      "fact_type": "DECISION",
+      "description": "In a separate opinion, Rodrigo, J. held that the petitioners had the burden of proof and proved nothing more than a claim of different treatment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "The petitioners have proved nothing beyond making a plea of differential treatment"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_BURDEN_NOT_MET",
+        "description": "Separate burden not met"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-010_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-010_E1",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F3",
+      "target_fact_id": "SLLR-1984-V2-010_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EMERGENCY_THEN_REGULATIONS",
+      "description": "The regulations were made under the declared emergency.",
+      "evidence_text": "With the extension of the state of emergency from month to month these regulations were also renewed"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F5",
+      "target_fact_id": "SLLR-1984-V2-010_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "VIOLENCE_THEN_HARTAL",
+      "description": "The election day events came before the hartal.",
+      "evidence_text": "to be staged in Jaffna on some date before the"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F6",
+      "target_fact_id": "SLLR-1984-V2-010_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "HARTAL_THEN_BAN",
+      "description": "The Competent Authority decided on the ban after the hartal was organised.",
+      "evidence_text": "had thereupon decided to ban the publication of this newspaper"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F7",
+      "target_fact_id": "SLLR-1984-V2-010_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "BAN_THEN_RENEWALS",
+      "description": "The first order was later renewed.",
+      "evidence_text": "This order has been renewed from time to time"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F8",
+      "target_fact_id": "SLLR-1984-V2-010_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "RENEWALS_TO_APPLICATIONS",
+      "description": "The applications challenge the later orders.",
+      "evidence_text": "The present applications relate to the banning"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F10",
+      "target_fact_id": "SLLR-1984-V2-010_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_HARM_TO_NO_OPINION",
+      "description": "The claim that no harmful matter was published supports the claim about the opinion.",
+      "evidence_text": "could not therefore have formed the opinion"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F11",
+      "target_fact_id": "SLLR-1984-V2-010_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VOID_BAN_BEHIND_APPLICATIONS",
+      "description": "The claim that the ban is void is a ground of the applications.",
+      "evidence_text": "was void and consequently the fundamental rights of the petitioners"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F12",
+      "target_fact_id": "SLLR-1984-V2-010_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCRIMINATION_BEHIND_APPLICATIONS",
+      "description": "The claim of discrimination is a ground of the applications.",
+      "evidence_text": "thus violating the fundamental rights of the petitioners guaranteed under Article 12(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F10",
+      "target_fact_id": "SLLR-1984-V2-010_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "HARMFUL_MATTER_DISPUTED",
+      "description": "The Competent Authority disagreed about what the newspaper published.",
+      "evidence_text": "they contained matter which was prejudicial to the interests of national security"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F14",
+      "target_fact_id": "SLLR-1984-V2-010_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTENT_TO_NEED_FOR_BAN",
+      "description": "The content of the newspaper is given as the reason for the ban.",
+      "evidence_text": "on being satisfied that, upon a consideration of the contents"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F18",
+      "target_fact_id": "SLLR-1984-V2-010_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RECIPIENT_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted the argument about the recipient.",
+      "evidence_text": "Otherwise the freedom of speech and expression will loose much of its value"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F19",
+      "target_fact_id": "SLLR-1984-V2-010_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RECIPIENT_RIGHT_TO_STANDING",
+      "description": "The petitioners may apply because recipients are protected.",
+      "evidence_text": "Accordingly the Petitioners have a locus standi"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F16",
+      "target_fact_id": "SLLR-1984-V2-010_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "STANDING_OBJECTION_REJECTED",
+      "description": "The Court rejected the objection to the petitioners' right to apply.",
+      "evidence_text": "Accordingly the Petitioners have a locus standi"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F17",
+      "target_fact_id": "SLLR-1984-V2-010_F19",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "READING_ARGUMENT_REJECTED",
+      "description": "The Court rejected the argument that there is no separate right to read.",
+      "evidence_text": "the recognition, respect and advancement, by all organs of government, of the right of the person who is the recipient of information"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F23",
+      "target_fact_id": "SLLR-1984-V2-010_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REVIEW_LIMIT_APPLIED",
+      "description": "The Court asked only whether the decision was unreasonable.",
+      "evidence_text": "All that the law permits the Court to decide is whether the Competent Authority can possibly be labelled as unreasonable"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F24",
+      "target_fact_id": "SLLR-1984-V2-010_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EMERGENCY_CONSIDERED",
+      "description": "The Court took the emergency into account when it judged reasonableness.",
+      "evidence_text": "the Court has to bear in mind that they have been made during a period of Emergency"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F29",
+      "target_fact_id": "SLLR-1984-V2-010_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MATERIAL_TO_REASONABLENESS",
+      "description": "The material in the newspaper supports the finding that the decision was not unreasonable.",
+      "evidence_text": "having regard to the material contained in the issues of May and June 1983"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F25",
+      "target_fact_id": "SLLR-1984-V2-010_F26",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "MEANING_OF_ARTICLES_DISPUTED",
+      "description": "The two sides disagreed about the purpose of the articles.",
+      "evidence_text": "who could not have been incited by such articles"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F11",
+      "target_fact_id": "SLLR-1984-V2-010_F30",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OPINION_ARGUMENT_REJECTED",
+      "description": "The Court rejected the argument that the opinion could not have been formed.",
+      "evidence_text": "It is not possible for me to say that the Competent Authority was unreasonable"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F30",
+      "target_fact_id": "SLLR-1984-V2-010_F31",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "REASONABLE_BAN_TO_LAWFUL_LIMIT",
+      "description": "The restriction was lawful because the decision was not unreasonable.",
+      "evidence_text": "I am therefore of the view that the fundamental right of the publishers"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F21",
+      "target_fact_id": "SLLR-1984-V2-010_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SAME_LIMITS_FOR_READERS",
+      "description": "The readers' right was limited in the same way as the publishers' right.",
+      "evidence_text": "accordingly the fundamental right of the Petitioners as readers and contributors have also been lawfully restricted"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F32",
+      "target_fact_id": "SLLR-1984-V2-010_F37",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CLASSIFICATION_RULE_APPLIED",
+      "description": "Different treatment of unequals is not a violation.",
+      "evidence_text": "There can be no infringement of this Article where unequals are treated differently"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F33",
+      "target_fact_id": "SLLR-1984-V2-010_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DEGREES_OF_HARM_TO_CLASSIFICATION",
+      "description": "The freedom to recognise degrees of harm supports the rule on classification.",
+      "evidence_text": "may confine its restrictions to those cases where the need is deemed to be the clearest"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F36",
+      "target_fact_id": "SLLR-1984-V2-010_F37",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BURDEN_APPLIED",
+      "description": "The claim of discrimination failed because the burden was not met.",
+      "evidence_text": "have not discharged the burden which was on them"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F34",
+      "target_fact_id": "SLLR-1984-V2-010_F37",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "INFERENCE_ARGUMENT_REJECTED",
+      "description": "The Court did not infer discrimination from the missing reasons.",
+      "evidence_text": "have not discharged the burden which was on them"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F35",
+      "target_fact_id": "SLLR-1984-V2-010_F36",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "BURDEN_ARGUMENT_REJECTED",
+      "description": "The Court followed the Indian rule on the burden of proof.",
+      "evidence_text": "The principle finds support from the decision in Probhudas Morarjee v. Union of India"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F38",
+      "target_fact_id": "SLLR-1984-V2-010_F37",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JAFFNA_NOT_SIMILAR",
+      "description": "The claim of discrimination also failed because Jaffna was in a different position.",
+      "evidence_text": "could not therefore be said to be 'similarly circumscribed'"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F12",
+      "target_fact_id": "SLLR-1984-V2-010_F37",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DISCRIMINATION_CLAIM_REJECTED",
+      "description": "The Court rejected the claim of discrimination.",
+      "evidence_text": "Their claim that their fundamental right to equality has been violated must also fail"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F31",
+      "target_fact_id": "SLLR-1984-V2-010_F39",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "EXPRESSION_CLAIM_TO_DISMISSAL",
+      "description": "The applications failed on freedom of expression.",
+      "evidence_text": "For these reasons these Applications are dismissed"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F37",
+      "target_fact_id": "SLLR-1984-V2-010_F39",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "EQUALITY_CLAIM_TO_DISMISSAL",
+      "description": "The applications failed on equality.",
+      "evidence_text": "For these reasons these Applications are dismissed"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F40",
+      "target_fact_id": "SLLR-1984-V2-010_F20",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "SEPARATE_OPINION_ON_STANDING",
+      "description": "Rodrigo, J. disagreed that readers have a right to apply.",
+      "evidence_text": "The subterfuge is all too transparent"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F41",
+      "target_fact_id": "SLLR-1984-V2-010_F40",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_SAME_PETITIONERS_TO_STANDING",
+      "description": "Rodrigo, J. saw the applications as another attempt by the publishers.",
+      "evidence_text": "To legally shut the front door to the publishers"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F43",
+      "target_fact_id": "SLLR-1984-V2-010_F44",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_NARROW_REVIEW_TO_RESULT",
+      "description": "The narrow power of review supports the refusal to set aside the ban.",
+      "evidence_text": "it must be, in the nature of things, on the rarest of occasions that we may set aside an Emergency order"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F44",
+      "target_fact_id": "SLLR-1984-V2-010_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_RESULT_ON_BAN",
+      "description": "Rodrigo, J. agreed in the result on the ban.",
+      "evidence_text": "I have come to the same conclusion"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F45",
+      "target_fact_id": "SLLR-1984-V2-010_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_RESULT_ON_EQUALITY",
+      "description": "Rodrigo, J. agreed in the result on equality.",
+      "evidence_text": "I have come to the same conclusion"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-010_F46",
+      "target_fact_id": "SLLR-1984-V2-010_F45",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_BURDEN_TO_EQUALITY",
+      "description": "The missing proof supports the finding of no discrimination.",
+      "evidence_text": "the burden is on the petitioners to establish discrimination"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "US-297-233",
+      "cited_case_title": "Grosjean v. American Press Co. 297 U.S. 233 (1936)",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Justice Sutherland in Grosjean v. American Press Co"
+    },
+    {
+      "cited_case_id": "AIR-1950-SC-124",
+      "cited_case_title": "Romesh Thapar's case AIR 1950 S.C. 124",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Soon after in the decision in Romesh Thapar's Case"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-018",
+      "cited_case_title": "B. A. Siriwardena and Others v. D. J. F. Liyanage and Others (Aththa case), S.C. Application No. 120/82, S.C. Minutes of 27.1.83",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "These were the principles which influenced this Court in its determination in the Aththa Case"
+    },
+    {
+      "cited_case_id": "AC-1942-206",
+      "cited_case_title": "Liversidge v. Anderson (1942) A.C. 206",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In Liversidge v. Anderson"
+    },
+    {
+      "cited_case_id": "AC-1971-682",
+      "cited_case_title": "In Re W. (An infant) [1971] A.C. 682",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In Re W. (An infant)"
+    },
+    {
+      "cited_case_id": "AC-1977-1014",
+      "cited_case_title": "Secretary of State for Education & Science v. Tameside Metropolitan Borough Council [1977] A.C. 1014",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In Secretary of State for Education & Science v. Tameside Metropolitan Borough Council"
+    },
+    {
+      "cited_case_id": "AIR-1958-SC-538",
+      "cited_case_title": "Shri Ram Krishna Dalmaia et al v. Justice S. R. Tendolkar et al AIR 1958 S.C. 538",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Shri Ram Krishna Dalmaia et al v. Justice S. R. Tendolkar"
+    },
+    {
+      "cited_case_id": "AC-1931-662",
+      "cited_case_title": "Eleko v. Officer Administering the Government of Nigeria (1931) AC 662",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "But we are in the arena of fundamental rights, and I think different principles are applicable"
+    },
+    {
+      "cited_case_id": "ALLER-1969-2-347",
+      "cited_case_title": "R. v. Brixton Prison Governor [1969] 2 All E.R. 347",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "But we are in the arena of fundamental rights, and I think different principles are applicable"
+    },
+    {
+      "cited_case_id": "AIR-1966-SC-1044",
+      "cited_case_title": "Probhudas Morarjee v. Union of India AIR 1966 S.C. 1044",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "The principle finds support from the decision in Probhudas Morarjee v. Union of India"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "Dr. N. R. W. Perera v. The University Grants Commission, S.C. Application No. 57/80, S.C. Minutes of 4.8.80",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "This principle was affirmed by the Court in the case of Dr. N. R. W. Perera v. The University Grants Commission"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-020",
+      "cited_case_title": "Dr. Neville Fernando and Others v. Liyanage and Others, S.C. Nos. 116/82 and 134/82, S.C. Minutes of 14.12.82 and 7.2.83",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "See Dr. Neville Fernando and Others v. Liyanage and Others"
+    },
+    {
+      "cited_case_id": "US-394-557",
+      "cited_case_title": "Stanley v. Georgia 394 U.S. 557 (1969)",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "The decision in Stanley v. Georgia"
+    },
+    {
+      "cited_case_id": "QB-1972-2-455",
+      "cited_case_title": "Secretary of State for Employment v. ASLEF (No. 2) [1972] 2 QB 455",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "in Secretary of State for Employment v. ASLEF"
+    },
+    {
+      "cited_case_id": "ALLER-1980-1-80",
+      "cited_case_title": "I.R.C. v. Rossminister [1980] 1 All E.R. 80",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "then I think following Lord Diplock's view"
+    },
+    {
+      "cited_case_id": "ALLER-1979-3-129",
+      "cited_case_title": "A.G. of St. Christopher v. Reynolds [1979] 3 All E.R. 129",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "St. Christopher v. Reynolds"
+    },
+    {
+      "cited_case_id": "NLR-51-457",
+      "cited_case_title": "Nakkuda Ali v. Jayaratne (1950) 51 NLR 457",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "v. Anderson. (4) Nakkuda"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "K. Narayana v. The State AIR 1973 Kerala (FB) 97",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "The decision in K. Narayana v. State"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-030",
+      "cited_case_title": "Visuvalingam and Others v. Liyanage and Others, S.C. Application No. 47/83",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "as it did appear to Wanasundera, J. who observed in his judgment in S.C. Application No. 47/83"
+    }
+  ]
+}

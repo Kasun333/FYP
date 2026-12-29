@@ -1,0 +1,619 @@
+{
+  "case_id": "SLLR-1982-V1-002",
+  "case_title": "CHANDRASENA AND TWO OTHERS v. NATIONAL PAPER CORPORATION AND TWO OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1982-11-29",
+    "case_number": "S.C. APPLICATION No 88/82"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1982-V1-002_E1",
+      "name": "Chandrasena and two others",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The petitioners, employees of the Embilipitiya Factory and members of the union."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E2",
+      "name": "National Paper Corporation",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, a public corporation that employed the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E3",
+      "name": "All Ceylon Corporation Employees Union",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The trade union to which the petitioners belonged."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E4",
+      "name": "Jatika Sevaka Sangamaya",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "A rival union affiliated to the U.N.P."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E5",
+      "name": "Janatha Vimukthi Peramuna",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The political party that most union members were said to support."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E6",
+      "name": "Embilipitiya Factory",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The Corporation's factory where the petitioners worked."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that upheld the preliminary objection."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E8",
+      "name": "Sharvananda, A.C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E9",
+      "name": "Colin-Thome, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E10",
+      "name": "Soza, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E11",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision under which the petitioners applied."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E12",
+      "name": "Article 12(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee that the petitioners said was infringed."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E13",
+      "name": "State Industrial Corporations Act No. 49 of 1957",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The Act under which the Corporation was incorporated."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-002_E14",
+      "name": "Insurance Corporation of Sri Lanka",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The respondent in the similar application No. 87/82."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1982-V1-002_F1",
+      "fact_type": "STATE",
+      "description": "The National Paper Corporation is a public corporation incorporated under the State Industrial Corporations Act No. 49 of 1957.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The 1st respondent is a public corporation duly incorporated under the provisions of the State Industrial Corporations Act No. 49 of 1957"
+      },
+      "predicate": {
+        "raw_predicate": "IS_PUBLIC_CORPORATION",
+        "description": "Is public corporation"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E2",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E13",
+          "raw_role": "Governing Act",
+          "role_description": "Governing Act"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F2",
+      "fact_type": "STATE",
+      "description": "The petitioners are employees of the Corporation's Embilipitiya Factory.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The petitioners are employees of the Embilipitiya Factory of the respondent corporation"
+      },
+      "predicate": {
+        "raw_predicate": "EMPLOYED_AT_FACTORY",
+        "description": "Employed at factory"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E1",
+          "raw_role": "Employees",
+          "role_description": "Employees"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E6",
+          "raw_role": "Workplace",
+          "role_description": "Workplace"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F3",
+      "fact_type": "STATE",
+      "description": "The petitioners are members of the All Ceylon Corporation Employees Union.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The petitioners are members of a trade union called All Ceylon Corporation Employees Union"
+      },
+      "predicate": {
+        "raw_predicate": "UNION_MEMBERS",
+        "description": "Union members"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E1",
+          "raw_role": "Members",
+          "role_description": "Members"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E3",
+          "raw_role": "Trade union",
+          "role_description": "Trade union"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F4",
+      "fact_type": "ACTION",
+      "description": "Until July 1982 the members' union fees were remitted to the Treasurer of the petitioners' union.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "till July 1982, union membership fees of the-said members were remitted to the Treasurer of the petitioners' union"
+      },
+      "predicate": {
+        "raw_predicate": "FEES_REMITTED",
+        "description": "Fees remitted"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E3",
+          "raw_role": "Union receiving fees",
+          "role_description": "Union receiving fees"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F5",
+      "fact_type": "ACTION",
+      "description": "From August 1982 the Corporation deliberately stopped deducting and forwarding the fees to obstruct the union's lawful activities.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "for the purpose of obstructing the lawful activities of the union deliberately omitted to make deductions from August .1982"
+      },
+      "predicate": {
+        "raw_predicate": "DEDUCTIONS_STOPPED",
+        "description": "Deductions stopped"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E3",
+          "raw_role": "Union affected",
+          "role_description": "Union affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F6",
+      "fact_type": "CONTENTION",
+      "description": "The Corporation acted with members of a rival union to destroy the strength of the petitioners' union.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the Corporation was acting in concert with the members of the Jatika Sevaka Sangamaya"
+      },
+      "predicate": {
+        "raw_predicate": "ACTED_WITH_RIVAL_UNION",
+        "description": "Acted with rival union"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E4",
+          "raw_role": "Rival union",
+          "role_description": "Rival union"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E3",
+          "raw_role": "Union affected",
+          "role_description": "Union affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F7",
+      "fact_type": "STATE",
+      "description": "Most members of the petitioners' union were members or sympathisers of the Janatha Vimukthi Peramuna.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the majority of the members of their union are members of the political sympathisers of Janatha Vimukthi Peramuna"
+      },
+      "predicate": {
+        "raw_predicate": "POLITICAL_SUPPORT",
+        "description": "Political support"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E3",
+          "raw_role": "Union",
+          "role_description": "Union"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E5",
+          "raw_role": "Political party",
+          "role_description": "Political party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F8",
+      "fact_type": "CONTENTION",
+      "description": "The Corporation discriminated against the petitioners purely on their political opinion.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the 1st respondent had discriminated against the petitioners purely on their political opinion"
+      },
+      "predicate": {
+        "raw_predicate": "POLITICAL_DISCRIMINATION",
+        "description": "Political discrimination"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E1",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E2",
+          "raw_role": "Alleged infringer",
+          "role_description": "Alleged infringer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioners applied to the Supreme Court under Article 126 for infringement of their rights under Article 12(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "in respect of the alleged infringement of their fundamental rights as set out in Article 12(2) of the Constitution and have applied for relief"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_TO_COURT",
+        "description": "Applied to court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E1",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E11",
+          "raw_role": "Provision invoked",
+          "role_description": "Provision invoked"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E12",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F10",
+      "fact_type": "CONTENTION",
+      "description": "The Corporation denied discrimination and any infringement of fundamental rights.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "While denying discrimination and alleged infringement of their fundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "DENIED_DISCRIMINATION",
+        "description": "Denied discrimination"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E2",
+          "raw_role": "Party denying",
+          "role_description": "Party denying"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E1",
+          "raw_role": "Accusers",
+          "role_description": "Accusers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F11",
+      "fact_type": "CONTENTION",
+      "description": "The Corporation objected that the Court had no jurisdiction because the matter was not executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "this court has no jurisdiction to entertain the petition as the matter referred to in the petition did not amount to executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "NO_JURISDICTION",
+        "description": "No jurisdiction"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E2",
+          "raw_role": "Objecting party",
+          "role_description": "Objecting party"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F12",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The application was heard with a similar application against the Insurance Corporation, No. 87/82.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "in case No. 87/82, both applications were heard together"
+      },
+      "predicate": {
+        "raw_predicate": "HEARD_TOGETHER",
+        "description": "Heard together"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E14",
+          "raw_role": "Respondent in the other application",
+          "role_description": "Respondent in the other application"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F13",
+      "fact_type": "DECISION",
+      "description": "The Court upheld the preliminary objection for the reasons given in No. 87/82.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "For reasons set out in my judgment in 87/82, the preliminary objection raised by the 1st respondent is upheld"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTION_UPHELD",
+        "description": "Objection upheld"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E8",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E2",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-002_F14",
+      "fact_type": "DECISION",
+      "description": "The application was refused without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "this application is refused without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_REFUSED",
+        "description": "Application refused"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-002_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E8",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E9",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-002_E10",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1982-V1-002_F4",
+      "target_fact_id": "SLLR-1982-V1-002_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMITTANCE_THEN_STOPPAGE",
+      "description": "The remittances until July 1982 came before the alleged stoppage.",
+      "evidence_text": "but 1st respondent had for the purpose of obstructing the lawful activities of the union deliberately omitted to make deductions"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-002_F5",
+      "target_fact_id": "SLLR-1982-V1-002_F8",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STOPPAGE_AS_DISCRIMINATION",
+      "description": "The petitioners rely on the failure to deduct fees as political discrimination.",
+      "evidence_text": "constitute political discrimination against the said union"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-002_F8",
+      "target_fact_id": "SLLR-1982-V1-002_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CLAIM_TO_APPLICATION",
+      "description": "The alleged discrimination was the reason for the application.",
+      "evidence_text": "The petitioners have applied to this court invoking the jurisdiction of this court"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-002_F8",
+      "target_fact_id": "SLLR-1982-V1-002_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DISCRIMINATION_DENIED",
+      "description": "The Corporation denied the alleged discrimination.",
+      "evidence_text": "While denying discrimination and alleged infringement of their fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-002_F11",
+      "target_fact_id": "SLLR-1982-V1-002_F12",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SAME_OBJECTION",
+      "description": "The applications were heard together because the objections were alike.",
+      "evidence_text": "Since the preliminary objection raised in this case was of the same tenor"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-002_F11",
+      "target_fact_id": "SLLR-1982-V1-002_F13",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OBJECTION_SUCCEEDS",
+      "description": "The Corporation's objection was upheld.",
+      "evidence_text": "the preliminary objection raised by the 1st respondent is upheld"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-002_F13",
+      "target_fact_id": "SLLR-1982-V1-002_F14",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "OBJECTION_TO_REFUSAL",
+      "description": "Upholding the objection resulted in refusal of the application.",
+      "evidence_text": "the preliminary objection raised by the 1st respondent is upheld and this application is refused without costs"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1982-V1-001",
+      "cited_case_title": "Wijetunga v. Insurance Corporation (1984) 1 S.L.R. 1",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "For reasons set out in my judgment in 87/82"
+    }
+  ]
+}

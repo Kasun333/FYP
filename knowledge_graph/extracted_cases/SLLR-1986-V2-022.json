@@ -1,0 +1,1521 @@
+{
+  "case_id": "SLLR-1986-V2-022",
+  "case_title": "DISSANAYAKE v. UNIVERSITY OF SRI JAYAWARDENAPURA AND TWO OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1986-06-23",
+    "case_number": "S.C. APPLICATION No. 120/85"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1986-V2-022_E1",
+      "name": "Dissanayake Mudiyanselage Muthubanda Dissanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a third year student of the University."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E2",
+      "name": "University of Sri Jayawardenapura",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E3",
+      "name": "Karunasena Kodituwakku",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, Vice-Chancellor of the University."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E4",
+      "name": "J. R. Jayewardene",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The President, who was also the Minister in charge of higher education."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E5",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that refused the application."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E6",
+      "name": "Sharvananda, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E7",
+      "name": "Atukorale, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E8",
+      "name": "H. A. G. de Silva, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E9",
+      "name": "Security officials of the University",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Officials said to have attacked students."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E10",
+      "name": "Memorandum P2",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The petitioner's memorandum of 7 October 1985 to the President."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E11",
+      "name": "Charge sheet P3",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Vice-Chancellor's charge sheet of 10 October 1985."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E12",
+      "name": "Letter P4",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The letter of 15 October 1985 that kept the petitioner out of the University premises."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E13",
+      "name": "Divayina and Dinakara",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "Two newspapers that received the memorandum."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E14",
+      "name": "University Grants Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The Commission whose Chairman received a copy of the memorandum."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E15",
+      "name": "Bandaranaike Hall",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The hall where examinations were held."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E16",
+      "name": "Rule 16:11 of the University handbook",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on publications by students, in booklet R17."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E17",
+      "name": "Section 34 of the Universities Act No. 16 of 1978",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on the Vice-Chancellor's appointment, removal and duty of discipline."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E18",
+      "name": "Article 14(1)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of speech and expression including publication."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E19",
+      "name": "Article 14(1)(c) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of association."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E20",
+      "name": "Article 14(1)(h) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of movement."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E21",
+      "name": "Article 15 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on restrictions of fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E22",
+      "name": "Teaching staff of the University",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Staff who received copies of the memorandum."
+    },
+    {
+      "entity_id": "SLLR-1986-V2-022_E23",
+      "name": "R. K. W. Gunasekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1986-V2-022_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner stated that on 20 September 1985 outsiders attacked a student with a sword on the University premises.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "an internal student was assaulted and cut by a sword by some outside persons"
+      },
+      "predicate": {
+        "raw_predicate": "STUDENT_ATTACKED",
+        "description": "Student attacked"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Person stating",
+          "role_description": "Person stating"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E2",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner stated that armed security officials attacked the petitioner and others who asked why they had not prevented this.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "were then set upon by the Security Officials"
+      },
+      "predicate": {
+        "raw_predicate": "SECURITY_ATTACKED_STUDENTS",
+        "description": "Security attacked students"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Person attacked",
+          "role_description": "Person attacked"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E9",
+          "raw_role": "Persons accused",
+          "role_description": "Persons accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner stated that the University was closed indefinitely, examinations were postponed and students had to leave the hostels.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the University had been closed indefinitely and the examinations were postponed"
+      },
+      "predicate": {
+        "raw_predicate": "UNIVERSITY_CLOSED",
+        "description": "University closed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E2",
+          "raw_role": "University closed",
+          "role_description": "University closed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F4",
+      "fact_type": "EVENT",
+      "description": "The petitioner stated that on 24 September 1985 the hostels were broken open and the students' belongings were burnt.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "belongings of the students including their books and notes were burnt and destroyed"
+      },
+      "predicate": {
+        "raw_predicate": "BELONGINGS_BURNT",
+        "description": "Belongings burnt"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E2",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F5",
+      "fact_type": "DECISION",
+      "description": "The petitioner stated that the Vice-Chancellor fixed an examination from 11 October 1985 and refused a request to postpone it.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "refused to accede to the request and indicated that the examination would be held as notified"
+      },
+      "predicate": {
+        "raw_predicate": "EXAMINATION_NOT_POSTPONED",
+        "description": "Examination not postponed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Person asking",
+          "role_description": "Person asking"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F6",
+      "fact_type": "ACTION",
+      "description": "On 7 October 1985 the petitioner sent a memorandum to the President on behalf of the students, which criticised the Vice-Chancellor and asked for the Vice-Chancellor's removal.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "purporting to act on behalf of the students of the University sent the following memorandum"
+      },
+      "predicate": {
+        "raw_predicate": "MEMORANDUM_SENT_TO_PRESIDENT",
+        "description": "Memorandum sent to president"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Sender",
+          "role_description": "Sender"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E4",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Person criticised",
+          "role_description": "Person criticised"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E10",
+          "raw_role": "Memorandum",
+          "role_description": "Memorandum"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F7",
+      "fact_type": "ACTION",
+      "description": "The petitioner also sent copies to the Chairman of the University Grants Commission, other persons, the staff and two newspapers.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "sent copies of it to the persons set out in P2 and to the staff of the University and to the papers"
+      },
+      "predicate": {
+        "raw_predicate": "MEMORANDUM_PUBLISHED_TO_OTHERS",
+        "description": "Memorandum published to others"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Sender",
+          "role_description": "Sender"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E14",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E22",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E13",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E10",
+          "raw_role": "Memorandum",
+          "role_description": "Memorandum"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "By a charge sheet of 10 October 1985 the Vice-Chancellor charged the petitioner with publishing the leaflet without permission, with untruths in it and with disrupting examinations.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "you have violated university rules by resorting to the following acts of indiscipline"
+      },
+      "predicate": {
+        "raw_predicate": "CHARGE_SHEET_ISSUED",
+        "description": "Charge sheet issued"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Person charging",
+          "role_description": "Person charging"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Person charged",
+          "role_description": "Person charged"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E11",
+          "raw_role": "Charge sheet",
+          "role_description": "Charge sheet"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E10",
+          "raw_role": "Leaflet",
+          "role_description": "Leaflet"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E15",
+          "raw_role": "Place of the examinations",
+          "role_description": "Place of the examinations"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F9",
+      "fact_type": "DECISION",
+      "description": "On 15 October 1985 the Vice-Chancellor kept the petitioner out of the University premises until the disciplinary board decides.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the University premises are made out of bounds for you with immediate effect"
+      },
+      "predicate": {
+        "raw_predicate": "PREMISES_OUT_OF_BOUNDS",
+        "description": "Premises out of bounds"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Student excluded",
+          "role_description": "Student excluded"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E12",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E2",
+          "raw_role": "Premises",
+          "role_description": "Premises"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F10",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained to the Supreme Court that P3 and P4 violate the freedoms of speech, association and movement.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "constitutes an infringement of his fundamental right of freedom of movement"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_MADE",
+        "description": "Application made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E18",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E11",
+          "raw_role": "Document challenged",
+          "role_description": "Document challenged"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E12",
+          "raw_role": "Document challenged",
+          "role_description": "Document challenged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F11",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner stated that as a student leader they had earned the Vice-Chancellor's displeasure.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "had consequently earned the displeasure"
+      },
+      "predicate": {
+        "raw_predicate": "STUDENT_LEADER_DISLIKED",
+        "description": "Student leader disliked"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Student leader",
+          "role_description": "Student leader"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Person displeased",
+          "role_description": "Person displeased"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F12",
+      "fact_type": "CONTENTION",
+      "description": "The Vice-Chancellor stated that the memorandum was not sent through the normal channel, has false statements and was sent without a right to act for the students.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "contained false statements against him and the University staff"
+      },
+      "predicate": {
+        "raw_predicate": "MEMORANDUM_FALSE_AND_UNAUTHORISED",
+        "description": "Memorandum false and unauthorised"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Person stating",
+          "role_description": "Person stating"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E10",
+          "raw_role": "Memorandum",
+          "role_description": "Memorandum"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E16",
+          "raw_role": "Rule said to be broken",
+          "role_description": "Rule said to be broken"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F13",
+      "fact_type": "CONTENTION",
+      "description": "The Vice-Chancellor stated that the petitioner disrupted examinations on 7 and 14 October 1985, and filed reports in support.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "together with others disrupted the conduct of the examination on 14th October 1985"
+      },
+      "predicate": {
+        "raw_predicate": "EXAMINATIONS_DISRUPTED",
+        "description": "Examinations disrupted"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Person stating",
+          "role_description": "Person stating"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F14",
+      "fact_type": "CONTENTION",
+      "description": "The Vice-Chancellor argued that the suspension was needed for discipline and follows the Universities Act.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "had to be done in the interest of discipline of the University"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPENSION_FOR_DISCIPLINE",
+        "description": "Suspension for discipline"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E17",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F15",
+      "fact_type": "DECISION",
+      "description": "The rights in Article 14 are not absolute and must not violate the rights of others.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "does not give an absolute protection for every utterance"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_NOT_ABSOLUTE",
+        "description": "Rights not absolute"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E18",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F16",
+      "fact_type": "DECISION",
+      "description": "Rules for efficiency, discipline or public order regulate a right and are not a restriction of it, but free speech may not be abridged in the guise of regulation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "Such regulations are not restrictions on the operation of the guaranteed rights"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATION_IS_NOT_RESTRICTION",
+        "description": "Regulation is not restriction"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E18",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E21",
+          "raw_role": "Provision considered",
+          "role_description": "Provision considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F17",
+      "fact_type": "DECISION",
+      "description": "Students keep their fundamental rights at a University, but these are applied in the light of the University environment and its reasonable rules.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "The University is not an enclave immune from the sweep of the Fundamental Rights"
+      },
+      "predicate": {
+        "raw_predicate": "STUDENTS_KEEP_RIGHTS_WITH_LIMITS",
+        "description": "Students keep rights with limits"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E2",
+          "raw_role": "University",
+          "role_description": "University"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F18",
+      "fact_type": "DECISION",
+      "description": "The Vice-Chancellor may not restrict students' rights more than discipline reasonably requires.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "should not restrict these rights beyond what is reasonably required by the imperatives of discipline"
+      },
+      "predicate": {
+        "raw_predicate": "DISCIPLINE_MUST_RESPECT_RIGHTS",
+        "description": "Discipline must respect rights"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Officer with the power",
+          "role_description": "Officer with the power"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E17",
+          "raw_role": "Provision on discipline",
+          "role_description": "Provision on discipline"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F19",
+      "fact_type": "DECISION",
+      "description": "Freedom of speech includes the right to complain to the proper authorities, but a deliberate lie is not protected in the same way.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "The right to air grievances, is included in the concept of freedom of speech"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHT_TO_AIR_GRIEVANCES",
+        "description": "Right to air grievances"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E18",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F20",
+      "fact_type": "DECISION",
+      "description": "A complaint must be read as a whole, in a fair spirit and by the standard of a reasonable person.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the standard to be employed must be of a reasonable person"
+      },
+      "predicate": {
+        "raw_predicate": "WRITING_READ_AS_WHOLE",
+        "description": "Writing read as whole"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E10",
+          "raw_role": "Memorandum considered",
+          "role_description": "Memorandum considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F21",
+      "fact_type": "STATE",
+      "description": "The President is responsible for University education and appoints and can remove a Vice-Chancellor.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "may be removed from office by the President, after consultation with the Commission"
+      },
+      "predicate": {
+        "raw_predicate": "PRESIDENT_IS_PROPER_AUTHORITY",
+        "description": "President is proper authority"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E4",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E17",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F22",
+      "fact_type": "DECISION",
+      "description": "A University student has a fundamental right to approach the President with grievances, and the Vice-Chancellor cannot prevent this in the name of discipline.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "His right of unimpaired access to the President cannot, in the name of discipline, be inhibited by the Vice-Chancellor"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHT_OF_ACCESS_TO_PRESIDENT",
+        "description": "Right of access to president"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E4",
+          "raw_role": "Authority approached",
+          "role_description": "Authority approached"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E18",
+          "raw_role": "Right applied",
+          "role_description": "Right applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F23",
+      "fact_type": "DECISION",
+      "description": "Rule 16:11 is invalid to the extent that it limits a student's access to the President.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "it infringes the student's fundamental right of speech and expression and is invalid"
+      },
+      "predicate": {
+        "raw_predicate": "RULE_PARTLY_INVALID",
+        "description": "Rule partly invalid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E16",
+          "raw_role": "Rule partly invalid",
+          "role_description": "Rule partly invalid"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E18",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E4",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F24",
+      "fact_type": "DECISION",
+      "description": "To question the sending of the memorandum to the President interferes with the petitioner's right of speech.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "impinges on the petitioner's fundamental right of speech and expression"
+      },
+      "predicate": {
+        "raw_predicate": "QUESTIONING_PRESIDENT_MEMORANDUM_WRONG",
+        "description": "Questioning president memorandum wrong"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Person with the right",
+          "role_description": "Person with the right"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Person who questioned",
+          "role_description": "Person who questioned"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E10",
+          "raw_role": "Memorandum",
+          "role_description": "Memorandum"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F25",
+      "fact_type": "STATE",
+      "description": "The truth of the claims in the memorandum does not decide whether the right to send it to the President exists.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "is not relevant for determining whether that right"
+      },
+      "predicate": {
+        "raw_predicate": "TRUTH_NOT_RELEVANT_TO_RIGHT",
+        "description": "Truth not relevant to right"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E10",
+          "raw_role": "Memorandum",
+          "role_description": "Memorandum"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F26",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that freedom of speech means freedom from prior restraint.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "It was submitted by counsel for petitioner that"
+      },
+      "predicate": {
+        "raw_predicate": "PRIOR_RESTRAINT_ARGUMENT",
+        "description": "Prior restraint argument"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E23",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E18",
+          "raw_role": "Right relied on",
+          "role_description": "Right relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F27",
+      "fact_type": "DECISION",
+      "description": "Prior restraint is not always unconstitutional, and a University may use it to protect itself and its staff from serious interference or defamation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "previous restraint is not necessarily unconstitutional under all circumstances"
+      },
+      "predicate": {
+        "raw_predicate": "PRIOR_RESTRAINT_SOMETIMES_ALLOWED",
+        "description": "Prior restraint sometimes allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E2",
+          "raw_role": "University",
+          "role_description": "University"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F28",
+      "fact_type": "DECISION",
+      "description": "In other respects Rule 16:11 does not place unreasonable restrictions on the petitioner's freedoms.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "cannot be said to impose unreasonable restrictions on the petitioner's freedoms"
+      },
+      "predicate": {
+        "raw_predicate": "RULE_IS_REASONABLE",
+        "description": "Rule is reasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E16",
+          "raw_role": "Rule upheld",
+          "role_description": "Rule upheld"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Student",
+          "role_description": "Student"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F29",
+      "fact_type": "DECISION",
+      "description": "There is no legal justification for giving newspapers a memorandum with disparaging or defamatory statements about the Vice-Chancellor and staff.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "which contained disparaging or defamatory statements about the Vice-Chancellor"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RIGHT_TO_PUBLISH_IN_NEWSPAPERS",
+        "description": "No right to publish in newspapers"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E13",
+          "raw_role": "Newspapers",
+          "role_description": "Newspapers"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Person criticised",
+          "role_description": "Person criticised"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E10",
+          "raw_role": "Memorandum",
+          "role_description": "Memorandum"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F30",
+      "fact_type": "DECISION",
+      "description": "The Vice-Chancellor may take proceedings for breach of Rule 16:11, and this does not violate the freedom of speech.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "such action does not infringe the petitioner's freedom"
+      },
+      "predicate": {
+        "raw_predicate": "PROCEEDINGS_FOR_BREACH_ALLOWED",
+        "description": "Proceedings for breach allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Student",
+          "role_description": "Student"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E16",
+          "raw_role": "Rule",
+          "role_description": "Rule"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F31",
+      "fact_type": "DECISION",
+      "description": "If the petitioner disrupted examinations, the suspension and the exclusion from the premises do not violate any right.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "there is no question of violation of his rights of free speech or any other right"
+      },
+      "predicate": {
+        "raw_predicate": "EXCLUSION_FOR_DISRUPTION_ALLOWED",
+        "description": "Exclusion for disruption allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Student",
+          "role_description": "Student"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E12",
+          "raw_role": "Letter considered",
+          "role_description": "Letter considered"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E2",
+          "raw_role": "University",
+          "role_description": "University"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F32",
+      "fact_type": "STATE",
+      "description": "The case does not restrict academic freedom, because the University did not act against the views themselves.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "no question of restriction of academic freedom arises in this case"
+      },
+      "predicate": {
+        "raw_predicate": "ACADEMIC_FREEDOM_NOT_AFFECTED",
+        "description": "Academic freedom not affected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E2",
+          "raw_role": "University",
+          "role_description": "University"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1986-V2-022_F33",
+      "fact_type": "DECISION",
+      "description": "The Court refused the application, ended its interim order and made no order for costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "I refuse the petitioner's application and vacate the interim order made by this Court"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_REFUSED",
+        "description": "Application refused"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1986-V2-022_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E6",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E7",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E8",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E18",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E19",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        },
+        {
+          "entity_id": "SLLR-1986-V2-022_E20",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F1",
+      "target_fact_id": "SLLR-1986-V2-022_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ATTACK_THEN_QUESTIONS",
+      "description": "The students questioned the officials after the attack.",
+      "evidence_text": "as to why they failed to prevent the occurrence of such events"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F2",
+      "target_fact_id": "SLLR-1986-V2-022_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "VIOLENCE_THEN_CLOSURE",
+      "description": "The University was closed after the violence.",
+      "evidence_text": "The University authorities then announced"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F3",
+      "target_fact_id": "SLLR-1986-V2-022_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CLOSURE_THEN_BURNING",
+      "description": "The belongings were burnt after the students left.",
+      "evidence_text": "left most of their belongings in the halls of residence"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F4",
+      "target_fact_id": "SLLR-1986-V2-022_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "BURNING_THEN_REQUEST",
+      "description": "The request to postpone came after the disturbances.",
+      "evidence_text": "in view of the recent disturbances at the campus"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F5",
+      "target_fact_id": "SLLR-1986-V2-022_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REFUSAL_THEN_MEMORANDUM",
+      "description": "The memorandum was sent after the refusal.",
+      "evidence_text": "On 7th October 1985, the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F7",
+      "target_fact_id": "SLLR-1986-V2-022_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "PUBLICATION_TO_CHARGES",
+      "description": "The publication of the leaflet is one of the charges.",
+      "evidence_text": "Issuing and publishing on"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F8",
+      "target_fact_id": "SLLR-1986-V2-022_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CHARGES_THEN_EXCLUSION",
+      "description": "The exclusion followed the charge sheet.",
+      "evidence_text": "Further to the charge sheet dated 10.10.1985"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F9",
+      "target_fact_id": "SLLR-1986-V2-022_F10",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "EXCLUSION_TO_APPLICATION",
+      "description": "The application challenges the exclusion.",
+      "evidence_text": "the prohibition of his, entry into the University campus by the Vice-Chancellor"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F13",
+      "target_fact_id": "SLLR-1986-V2-022_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISRUPTION_TO_DISCIPLINE",
+      "description": "The disruption is the reason given for the suspension.",
+      "evidence_text": "after suspension of the offending students"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F15",
+      "target_fact_id": "SLLR-1986-V2-022_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMITS_TO_REGULATION",
+      "description": "Rights that are not absolute can be regulated.",
+      "evidence_text": "no rights however absolute, can be free from regulation"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F19",
+      "target_fact_id": "SLLR-1986-V2-022_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GRIEVANCES_TO_ACCESS",
+      "description": "The right to complain includes complaints to the President.",
+      "evidence_text": "It is the constitutional right of every citizen to petition the authorities"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F21",
+      "target_fact_id": "SLLR-1986-V2-022_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRESIDENT_ROLE_TO_ACCESS",
+      "description": "The President has authority over Vice-Chancellors.",
+      "evidence_text": "responsible for the general direction of University education"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F22",
+      "target_fact_id": "SLLR-1986-V2-022_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ACCESS_TO_INVALID_RULE",
+      "description": "The right of access makes this part of the rule invalid.",
+      "evidence_text": "permission which he could, in his absolute discretion give or withhold"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F22",
+      "target_fact_id": "SLLR-1986-V2-022_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ACCESS_TO_FINDING",
+      "description": "The right of access covers the petitioner's memorandum.",
+      "evidence_text": "I hold that the questioning of the propriety"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F12",
+      "target_fact_id": "SLLR-1986-V2-022_F24",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CHANNEL_ARGUMENT_REJECTED",
+      "description": "The Court rejected the objections to the memorandum to the President.",
+      "evidence_text": "It is not necessary that the petitioner should be a member of any union"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F26",
+      "target_fact_id": "SLLR-1986-V2-022_F27",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PRIOR_RESTRAINT_ARGUMENT_REJECTED",
+      "description": "The Court held that prior restraint is sometimes allowed.",
+      "evidence_text": "The protection as to previous restraint is not absolutely unlimited"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F27",
+      "target_fact_id": "SLLR-1986-V2-022_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RESTRAINT_TO_REASONABLE_RULE",
+      "description": "The University's interest makes the rule reasonable.",
+      "evidence_text": "Compelling University interest is the justification"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F17",
+      "target_fact_id": "SLLR-1986-V2-022_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ENVIRONMENT_TO_REASONABLE_RULE",
+      "description": "The University environment supports the rule.",
+      "evidence_text": "must always be viewed in the perspective of the special characteristics"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F28",
+      "target_fact_id": "SLLR-1986-V2-022_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VALID_RULE_TO_PROCEEDINGS",
+      "description": "The valid rule allows proceedings for its breach.",
+      "evidence_text": "entitled-to take proceedings against the petitioner for breach of Rule"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F29",
+      "target_fact_id": "SLLR-1986-V2-022_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NEWSPAPERS_TO_PROCEEDINGS",
+      "description": "The publication to newspapers justifies proceedings.",
+      "evidence_text": "would seriously undermine his authority in the University"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F14",
+      "target_fact_id": "SLLR-1986-V2-022_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCIPLINE_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted that the University may prevent disruption.",
+      "evidence_text": "The University has legitimate interest"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F30",
+      "target_fact_id": "SLLR-1986-V2-022_F33",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "PROCEEDINGS_TO_REFUSAL",
+      "description": "The challenge to the charge sheet failed.",
+      "evidence_text": "that the letters P3 and P4 are in violation of his rights"
+    },
+    {
+      "source_fact_id": "SLLR-1986-V2-022_F31",
+      "target_fact_id": "SLLR-1986-V2-022_F33",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "EXCLUSION_TO_REFUSAL",
+      "description": "The challenge to the exclusion failed.",
+      "evidence_text": "that the letters P3 and P4 are in violation of his rights"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "US-261-525",
+      "cited_case_title": "Adkins v. Children's Hospital 261 U.S. 525",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Adkins v. Children's Hospital"
+    },
+    {
+      "cited_case_id": "US-390-727",
+      "cited_case_title": "Amand v. Thompson (1968) 390 U.S. 727",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Amand v. Thompson"
+    },
+    {
+      "cited_case_id": "US-322-665",
+      "cited_case_title": "Baumquartner v. U.S. (1944) 323 U.S. 665",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Baumquartner v. U.S."
+    },
+    {
+      "cited_case_id": "US-283-697",
+      "cited_case_title": "Near v. State of Minnesota (1931) 283 U.S. 697",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Vide Near v. State of Minnesota"
+    },
+    {
+      "cited_case_id": "US-315-568",
+      "cited_case_title": "Chaplinsky v. State of New Hampshire (1942) 315 U.S. 568",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Chaplinsky v. State of New Hampshire"
+    }
+  ]
+}

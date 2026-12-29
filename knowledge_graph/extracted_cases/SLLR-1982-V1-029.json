@@ -1,0 +1,1440 @@
+{
+  "case_id": "SLLR-1982-V1-029",
+  "case_title": "G Jeganathan V Attorney General and Others",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1982-04-08",
+    "case_number": "S.C. Appeal No. 12182 — Fundamental Rights"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1982-V1-029_E1",
+      "name": "G. Jeganathan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a detainee at the Panagoda Army cantonment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E2",
+      "name": "Minister of Defence",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who made the detention order."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E3",
+      "name": "Commander of the Sri Lanka Army",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent, who filed an affidavit about the inquiries made."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E4",
+      "name": "Corporal Gunasekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourth respondent, a soldier accused of torture."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E5",
+      "name": "Corporal Ratnayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fifth respondent, a soldier accused of torture."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E6",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that refused the application."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E7",
+      "name": "Weeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E8",
+      "name": "Victor Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E9",
+      "name": "Soza, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E10",
+      "name": "Mr. Pullenayagam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E11",
+      "name": "Mr. Sarath Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Deputy Solicitor General, counsel for the first to third respondents."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E12",
+      "name": "Mr. Choksy",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the fourth and fifth respondents."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E13",
+      "name": "T. Pakianathan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner's attorney, who met the petitioner on 6 February 1982."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E14",
+      "name": "Lieutenant Dharmaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Commandant of the Detention Barracks."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E15",
+      "name": "Sergeant Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Duty Sergeant who held the keys of the iron door."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E16",
+      "name": "Sergeant Weerasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The sergeant who gave affidavit 3R1."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E17",
+      "name": "Panagoda Army Cantonment",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The army camp where the petitioner was detained."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E18",
+      "name": "Prevention of Terrorism (Temporary Provisions) Act No. 48 of 1979",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The Act under which the petitioner was detained."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E19",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that gives the Supreme Court jurisdiction over fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E20",
+      "name": "Article 127(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision cited on the power to call for evidence in an appeal."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E21",
+      "name": "Rule 65 of the Supreme Court Rules",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that sets the procedure for applications under Article 126."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E22",
+      "name": "Court of Appeal",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court in which a motion for a medical examination was filed."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E23",
+      "name": "Judicial Medical Officer",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor by whom the petitioner asked to be examined."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E24",
+      "name": "Other lawyers who met the petitioner",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The four lawyers who accompanied Mr. Pakianathan."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E25",
+      "name": "Handwritten petition X4",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The petitioner's handwritten petition dated 6 February."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-029_E26",
+      "name": "Detained witnesses",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The proposed eye witnesses, who were held at the same cantonment."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1982-V1-029_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner was detained in the Army Prison at Panagoda under an order made under the Prevention of Terrorism Act.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "presently detained in the Army Prison"
+      },
+      "predicate": {
+        "raw_predicate": "DETAINED",
+        "description": "Detained"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Detainee",
+          "role_description": "Detainee"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E2",
+          "raw_role": "Authority that made the order",
+          "role_description": "Authority that made the order"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E17",
+          "raw_role": "Place of detention",
+          "role_description": "Place of detention"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E18",
+          "raw_role": "Act used",
+          "role_description": "Act used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F2",
+      "fact_type": "CONTENTION",
+      "description": "On 6 February 1982 an unnamed army officer ordered the petitioner to clean the detainees' bathroom, and he did so.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "to wash and clean the bathroom of the detainees"
+      },
+      "predicate": {
+        "raw_predicate": "CLEANED_BATHROOM",
+        "description": "Cleaned bathroom"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Person ordered",
+          "role_description": "Person ordered"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E17",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F3",
+      "fact_type": "CONTENTION",
+      "description": "The two corporals ordered the petitioner to clean the Army Officers' toilets, and he refused.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "ordered him to wash and clean out the Army Officers"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSED_TO_CLEAN_TOILETS",
+        "description": "Refused to clean toilets"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E4",
+          "raw_role": "Person giving order",
+          "role_description": "Person giving order"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E5",
+          "raw_role": "Person giving order",
+          "role_description": "Person giving order"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Person refusing",
+          "role_description": "Person refusing"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F4",
+      "fact_type": "CONTENTION",
+      "description": "The two corporals assaulted the petitioner with fists and steel handcuffs, tried to strangle him and handcuffed him with his arms raised.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "them at a height which required him to stand on his toes, for about an hour"
+      },
+      "predicate": {
+        "raw_predicate": "TORTURED",
+        "description": "Tortured"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E4",
+          "raw_role": "Alleged torturer",
+          "role_description": "Alleged torturer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E5",
+          "raw_role": "Alleged torturer",
+          "role_description": "Alleged torturer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E25",
+          "raw_role": "Source",
+          "role_description": "Source"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied to the Supreme Court under Article 126 on 10 March 1982, alleging torture and cruel, inhuman and degrading treatment.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "This is an application of the 10th March 1982 under Article 126 of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_TO_COURT",
+        "description": "Applied to court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E19",
+          "raw_role": "Provision invoked",
+          "role_description": "Provision invoked"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner asked the Court to hear oral evidence from witnesses about the alleged acts.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "hears and takes oral evidence of witnesses on oath in regard to the alleged acts"
+      },
+      "predicate": {
+        "raw_predicate": "ORAL_EVIDENCE_REQUESTED",
+        "description": "Oral evidence requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E26",
+          "raw_role": "Proposed witnesses",
+          "role_description": "Proposed witnesses"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F7",
+      "fact_type": "CONTENTION",
+      "description": "The Court has original jurisdiction under Article 126 to hear evidence because of the words \"hear and determine\".",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "consequently has original jurisdiction to hear evidence"
+      },
+      "predicate": {
+        "raw_predicate": "JURISDICTION_TO_HEAR_EVIDENCE",
+        "description": "Jurisdiction to hear evidence"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F8",
+      "fact_type": "CONTENTION",
+      "description": "Under Article 127(2) the Supreme Court can call for and admit evidence in an appeal.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the Supreme Court has power in an appeal to call for and admit evidence"
+      },
+      "predicate": {
+        "raw_predicate": "POWER_TO_CALL_EVIDENCE",
+        "description": "Power to call evidence"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E20",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F9",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner did not name any witnesses to the attorney at the earliest opportunity.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "there were no names of any witnesses given by the petitioner to his Attorney-at-Law at the earliest opportunity"
+      },
+      "predicate": {
+        "raw_predicate": "WITNESSES_NOT_NAMED",
+        "description": "Witnesses not named"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E13",
+          "raw_role": "Attorney",
+          "role_description": "Attorney"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F10",
+      "fact_type": "CONTENTION",
+      "description": "The relevant Articles of the Constitution refer only to affidavits and not to giving evidence.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "there was only a reference to affidavits"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_AFFIDAVITS_MENTIONED",
+        "description": "Only affidavits mentioned"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F11",
+      "fact_type": "CONTENTION",
+      "description": "The Court could permit oral evidence in very exceptional circumstances, but the petitioner had shown no special reasons.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner has not made out any special reasons for his application"
+      },
+      "predicate": {
+        "raw_predicate": "EXCEPTIONAL_CASES_ONLY",
+        "description": "Exceptional cases only"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F12",
+      "fact_type": "CONTENTION",
+      "description": "The Court would not take oral evidence unless the petitioner could not place the material before it by affidavit.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "unless the petitioner finds it impossible to place such material before Court by way of affidavit"
+      },
+      "predicate": {
+        "raw_predicate": "AFFIDAVIT_MUST_BE_IMPOSSIBLE",
+        "description": "Affidavit must be impossible"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E21",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F13",
+      "fact_type": "CONTENTION",
+      "description": "Affidavits of eye witnesses could not be filed promptly because it was hard to find a Justice of the Peace for the Panagoda Camp area.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "they encountered difficulty in obtaining a Justice of the Peace"
+      },
+      "predicate": {
+        "raw_predicate": "NO_JUSTICE_OF_THE_PEACE",
+        "description": "No justice of the peace"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E26",
+          "raw_role": "Witnesses",
+          "role_description": "Witnesses"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E17",
+          "raw_role": "Area",
+          "role_description": "Area"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F14",
+      "fact_type": "DECISION",
+      "description": "The petitioner should have applied to the Court to obtain the witnesses' affidavits, as was done for the petitioner's own affidavit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "an application should have been made to this Court to obtain his affidavit in the same way"
+      },
+      "predicate": {
+        "raw_predicate": "SHOULD_HAVE_APPLIED_FOR_AFFIDAVIT",
+        "description": "Should have applied for affidavit"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E26",
+          "raw_role": "Witnesses",
+          "role_description": "Witnesses"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F15",
+      "fact_type": "DECISION",
+      "description": "The Court decides whether to hear oral evidence and must be satisfied that there is adequate reason.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "It is for this Court to decide the question of hearing oral evidence"
+      },
+      "predicate": {
+        "raw_predicate": "ADEQUATE_REASON_NEEDED",
+        "description": "Adequate reason needed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F16",
+      "fact_type": "DECISION",
+      "description": "The Court refused the application to lead oral evidence.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "we refused the application made on behalf of the petitioner to lead the oral evidence of witnesses"
+      },
+      "predicate": {
+        "raw_predicate": "ORAL_EVIDENCE_REFUSED",
+        "description": "Oral evidence refused"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Unsuccessful applicant",
+          "role_description": "Unsuccessful applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F17",
+      "fact_type": "CONTENTION",
+      "description": "The fourth and fifth respondents completely denied the allegations.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "deny the allegations made against them by the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "CORPORALS_DENY",
+        "description": "Corporals deny"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E4",
+          "raw_role": "Party denying",
+          "role_description": "Party denying"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E5",
+          "raw_role": "Party denying",
+          "role_description": "Party denying"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Accuser",
+          "role_description": "Accuser"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F18",
+      "fact_type": "CONTENTION",
+      "description": "The fourth respondent stated that he could not take detainees out of their cells without directions from his superiors.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "except on the directions of his superiors"
+      },
+      "predicate": {
+        "raw_predicate": "NO_AUTHORITY_TO_REMOVE_DETAINEES",
+        "description": "No authority to remove detainees"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E4",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F19",
+      "fact_type": "CONTENTION",
+      "description": "The Commandant stated that he received no complaint of torture and that the petitioner's clothes were not torn on the morning of the 6th.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "He received no complaint from him or anyone else regarding acts of torture or degrading treatment"
+      },
+      "predicate": {
+        "raw_predicate": "NO_COMPLAINT_TO_COMMANDANT",
+        "description": "No complaint to commandant"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E14",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Detainee",
+          "role_description": "Detainee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F20",
+      "fact_type": "CONTENTION",
+      "description": "The Duty Sergeant stated that the petitioner was not taken out of the building or past the iron door.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the petitioner was not taken out of the buildings holding them, or past the iron door"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_TAKEN_PAST_DOOR",
+        "description": "Not taken past door"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E15",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Detainee",
+          "role_description": "Detainee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F21",
+      "fact_type": "STATE",
+      "description": "The Army Commander stated that he had inquiries made and that the corporals would face military law if the acts were proved.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "they would be dealt with according to military law"
+      },
+      "predicate": {
+        "raw_predicate": "COMMANDER_INQUIRED",
+        "description": "Commander inquired"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E3",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E4",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E5",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F22",
+      "fact_type": "CONTENTION",
+      "description": "The respondents filed no affidavit from the persons who cleaned the toilets.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "there is no affidavit from the persons"
+      },
+      "predicate": {
+        "raw_predicate": "NO_CLEANER_AFFIDAVIT",
+        "description": "No cleaner affidavit"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F23",
+      "fact_type": "DECISION",
+      "description": "The Court found the suggestion of an affidavit from the toilet cleaners unpractical.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "an unpractical suggestion in a complex like the Army Cantonment at Panagoda"
+      },
+      "predicate": {
+        "raw_predicate": "CLEANER_AFFIDAVIT_UNPRACTICAL",
+        "description": "Cleaner affidavit unpractical"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E17",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F24",
+      "fact_type": "DECISION",
+      "description": "The affidavits of the fourth and fifth respondents were strongly supported by those of the sergeants and the Army Commander.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "respondents affidavits are strongly supported by"
+      },
+      "predicate": {
+        "raw_predicate": "RESPONDENTS_SUPPORTED",
+        "description": "Respondents supported"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E4",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E5",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E16",
+          "raw_role": "Supporting deponent",
+          "role_description": "Supporting deponent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E15",
+          "raw_role": "Supporting deponent",
+          "role_description": "Supporting deponent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E3",
+          "raw_role": "Supporting deponent",
+          "role_description": "Supporting deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F25",
+      "fact_type": "EVENT",
+      "description": "Five lawyers had access to the petitioner on 6 February 1982.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "had access to the petitioner on the 6th of February 1982"
+      },
+      "predicate": {
+        "raw_predicate": "LAWYERS_MET_PETITIONER",
+        "description": "Lawyers met petitioner"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E13",
+          "raw_role": "Lawyer",
+          "role_description": "Lawyer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E24",
+          "raw_role": "Lawyers",
+          "role_description": "Lawyers"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Client",
+          "role_description": "Client"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F26",
+      "fact_type": "STATE",
+      "description": "Mr. Pakianathan's affidavit did not say that he saw any injury, and the other lawyers gave no affidavits to that effect.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "he observed or was shown any injury by the petitioner when he met him on the 6th February"
+      },
+      "predicate": {
+        "raw_predicate": "NO_INJURY_REPORTED",
+        "description": "No injury reported"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E13",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E24",
+          "raw_role": "Lawyers without affidavits",
+          "role_description": "Lawyers without affidavits"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F27",
+      "fact_type": "STATE",
+      "description": "Injuries from an assault with steel manacles should have been apparent to the lawyers.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "The injuries should have been apparent if there was an assault with steel manacles"
+      },
+      "predicate": {
+        "raw_predicate": "INJURIES_WOULD_BE_VISIBLE",
+        "description": "Injuries would be visible"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E13",
+          "raw_role": "Lawyer",
+          "role_description": "Lawyer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F28",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner filed a motion in the Court of Appeal on 11 December 1981 for an examination by the Judicial Medical Officer.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "in the Court of Appeal initially on 11.12.81 in order to get the petitioner examined"
+      },
+      "predicate": {
+        "raw_predicate": "MEDICAL_MOTION_FILED",
+        "description": "Medical motion filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E22",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E23",
+          "raw_role": "Doctor requested",
+          "role_description": "Doctor requested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F29",
+      "fact_type": "STATE",
+      "description": "The motion for a medical examination had not been supported by the date of the judgment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "has not been supported to this date"
+      },
+      "predicate": {
+        "raw_predicate": "MEDICAL_MOTION_NOT_SUPPORTED",
+        "description": "Medical motion not supported"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E22",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F30",
+      "fact_type": "DECISION",
+      "description": "The Court could not accept the petitioner's complaint as true.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "militate strongly against our being able to accept the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINT_NOT_ACCEPTED",
+        "description": "Complaint not accepted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Petitioner disbelieved",
+          "role_description": "Petitioner disbelieved"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F31",
+      "fact_type": "DECISION",
+      "description": "Because the allegations were very serious, they had to be strictly proved.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "They must therefore be strictly proved"
+      },
+      "predicate": {
+        "raw_predicate": "STRICT_PROOF_REQUIRED",
+        "description": "Strict proof required"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Party with burden",
+          "role_description": "Party with burden"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E4",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E5",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F32",
+      "fact_type": "DECISION",
+      "description": "The required degree of cogency was seriously lacking.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "This degree of cogency is seriously lacking in these proceedings"
+      },
+      "predicate": {
+        "raw_predicate": "PROOF_LACKING",
+        "description": "Proof lacking"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Party with burden",
+          "role_description": "Party with burden"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-029_F33",
+      "fact_type": "DECISION",
+      "description": "The Court refused the petitioner's application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "Application refused"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_REFUSED",
+        "description": "Application refused"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-029_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E7",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E8",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-029_E9",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F2",
+      "target_fact_id": "SLLR-1982-V1-029_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FIRST_ORDER_THEN_SECOND",
+      "description": "The order about the officers' toilets came a few minutes after the first order.",
+      "evidence_text": "A few minutes later Corporal"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F3",
+      "target_fact_id": "SLLR-1982-V1-029_F4",
+      "relationship_type": "CAUSES",
+      "raw_relationship": "REFUSAL_TO_TORTURE",
+      "description": "The petitioner says he was tortured because he refused to clean the toilets.",
+      "evidence_text": "he was subjected to the alleged torture referred to in paragraph 8"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F4",
+      "target_fact_id": "SLLR-1982-V1-029_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "TORTURE_THEN_APPLICATION",
+      "description": "The alleged torture came before the application.",
+      "evidence_text": "alleges that he was subjected to torture and cruel inhuman and degrading treatment"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F7",
+      "target_fact_id": "SLLR-1982-V1-029_F6",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JURISDICTION_FOR_REQUEST",
+      "description": "Counsel relied on the Court's jurisdiction to support the request for oral evidence.",
+      "evidence_text": "having regard to the ordinary meaning of the words"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F8",
+      "target_fact_id": "SLLR-1982-V1-029_F6",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "APPEAL_POWER_FOR_REQUEST",
+      "description": "Counsel relied on the power in Article 127(2) to support the request.",
+      "evidence_text": "Counsel further submitted that under Article 127(2)"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F7",
+      "target_fact_id": "SLLR-1982-V1-029_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EVIDENCE_POWER_DISPUTED",
+      "description": "The Deputy Solicitor General answered that the Articles mention only affidavits.",
+      "evidence_text": "there was no reference to the giving of evidence anywhere in the relevant Articles of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F13",
+      "target_fact_id": "SLLR-1982-V1-029_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EXCUSE_REJECTED",
+      "description": "The Court held that an application could have been made to obtain the affidavits.",
+      "evidence_text": "No such effort was made"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F14",
+      "target_fact_id": "SLLR-1982-V1-029_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_APPLICATION_MADE",
+      "description": "The failure to apply for affidavits supports the refusal of oral evidence.",
+      "evidence_text": "having regard to the submissions made by learned Counsel and the reasons stated above"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F15",
+      "target_fact_id": "SLLR-1982-V1-029_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_ADEQUATE_REASON",
+      "description": "The need for adequate reason supports the refusal of oral evidence.",
+      "evidence_text": "on being satisfied there is adequate reason for so doing"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F4",
+      "target_fact_id": "SLLR-1982-V1-029_F17",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "TORTURE_DENIED",
+      "description": "The two corporals denied the allegations of torture.",
+      "evidence_text": "deny the allegations made against them by the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F3",
+      "target_fact_id": "SLLR-1982-V1-029_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REMOVAL_DENIED",
+      "description": "The Duty Sergeant's affidavit contradicts the claim that the petitioner was taken to the toilets.",
+      "evidence_text": "One has to go from the cells of the detainees through the iron door to get to the toilets of the staff"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F22",
+      "target_fact_id": "SLLR-1982-V1-029_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CLEANER_POINT_REJECTED",
+      "description": "The Court rejected the point about the toilet cleaners.",
+      "evidence_text": "This appears, to say the least, an unpractical suggestion"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F20",
+      "target_fact_id": "SLLR-1982-V1-029_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DUTY_SERGEANT_SUPPORTS",
+      "description": "The Duty Sergeant's affidavit supports those of the two corporals.",
+      "evidence_text": "Duty Sergeant Perera's affidavit"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F26",
+      "target_fact_id": "SLLR-1982-V1-029_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAWYERS_SILENT",
+      "description": "The lawyers' silence on injuries weighed against the complaint.",
+      "evidence_text": "the lack of any affidavits to that effect from the other lawyers"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F27",
+      "target_fact_id": "SLLR-1982-V1-029_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VISIBLE_INJURIES_EXPECTED",
+      "description": "The view that injuries would have been visible weighed against the complaint.",
+      "evidence_text": "The petitioner would not have hesitated to show these lawyers the injuries, if he had any"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F28",
+      "target_fact_id": "SLLR-1982-V1-029_F29",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "MOTION_THEN_INACTION",
+      "description": "The motion was filed but not taken further.",
+      "evidence_text": "has not been supported to this date"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F18",
+      "target_fact_id": "SLLR-1982-V1-029_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_REMOVAL_WITHOUT_ORDERS",
+      "description": "The rule on taking detainees out of their cells supports the statement that the petitioner was not taken out.",
+      "evidence_text": "the petitioner is permitted to be taken out of his cell"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F29",
+      "target_fact_id": "SLLR-1982-V1-029_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MOTION_NOT_PURSUED",
+      "description": "The failure to pursue the medical motion weighed against the complaint.",
+      "evidence_text": "The absence of any such step"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F31",
+      "target_fact_id": "SLLR-1982-V1-029_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STRICT_STANDARD_APPLIED",
+      "description": "The Court applied the strict standard of proof to the evidence.",
+      "evidence_text": "This degree of cogency is seriously lacking"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F30",
+      "target_fact_id": "SLLR-1982-V1-029_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISBELIEF_SUPPORTS_REFUSAL",
+      "description": "The Court's disbelief of the complaint supports the refusal.",
+      "evidence_text": "is for the above reasons refused"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-029_F32",
+      "target_fact_id": "SLLR-1982-V1-029_F33",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "LACK_OF_PROOF_TO_REFUSAL",
+      "description": "The application failed because the proof was lacking.",
+      "evidence_text": "which thus must fail"
+    }
+  ],
+  "citations": []
+}

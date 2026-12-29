@@ -1,4 +1,4 @@
-"""Gemini, ChatGPT and Claude clients for graph extraction."""
+"""Gemini, ChatGPT, Claude and Groq clients for graph extraction."""
 
 from __future__ import annotations
 
@@ -64,7 +64,8 @@ class PatientConnection:
                 return self.connection.open(request, timeout=timeout)
             except HTTPError as exc:
                 detail = error_text(exc)
-                if exc.code in (402, 429) and any(term in detail.casefold() for term in ACCOUNT_ERRORS):
+                # Groq rate limit messages link to its billing page, but waiting does help with those.
+                if exc.code in (402, 429) and "rate_limit_exceeded" not in detail and any(term in detail.casefold() for term in ACCOUNT_ERRORS):
                     exc.close()
                     raise AccountError(f"{self.service_name} HTTP {exc.code}: check the account's credit and billing.") from None
                 if exc.code not in BUSY_STATUSES or wait is None:
@@ -151,6 +152,25 @@ class OpenAIClient(KeyedClient):
             "message": message,
             "prompt_eval_count": usage.get("prompt_tokens"), "eval_count": usage.get("completion_tokens"),
         }
+
+
+class GroqClient(OpenAIClient):
+    """Groq runs open models behind an OpenAI-style API."""
+
+    provider = "groq"
+    service_name = "Groq"
+    raw_subdir = "groq"
+    request_format = "groq-chat-completions-v1"
+
+    def request(self, messages: list[dict], schema: dict, output_budget: int) -> Request:
+        return self.json_request("https://api.groq.com/openai/v1/chat/completions", {
+            "model": self.settings.model,
+            "messages": messages,
+            "max_completion_tokens": min(output_budget + REASONING_TOKENS, 65_536),
+            "response_format": {"type": "json_schema", "json_schema": {
+                "name": "graph_extraction", "strict": True, "schema": portable_schema(schema, keep_minimums=True),
+            }},
+        }, "Authorization", f"Bearer {self._api_key}")
 
 
 class GeminiClient(KeyedClient):

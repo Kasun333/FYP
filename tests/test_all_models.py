@@ -249,10 +249,13 @@ class AllModelsTests(TestCase):
         with patch.dict("os.environ", {"ANTHROPIC_API_KEY": "from-the-shell"}):
             models, skipped = run_all_models.find_api_models(self.env)
         self.assertEqual([m.name for m in models], ["one", "two"])
-        self.assertEqual(len(skipped), 3)
+        self.assertEqual(len(skipped), 4)
         code, output = self.run_main("--dry-run")
         self.assertEqual((code, self.bodies, self.local_runs), (0, {}, []))
         self.assertIn("API models, together: one, two", output)
+        self.env.write_text("GROQ_API_KEY=q\n", encoding="utf-8")
+        groq = run_all_models.find_api_models(self.env)[0][0]
+        self.assertEqual((groq.name, groq.column, groq.family), ("openai/gpt-oss-120b", "gpt-oss-120b", "groq"))
 
     def test_schema_for_each_provider(self):
         def keywords(node):

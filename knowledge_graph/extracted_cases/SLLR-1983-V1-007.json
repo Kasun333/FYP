@@ -1,0 +1,1536 @@
+{
+  "case_id": "SLLR-1983-V1-007",
+  "case_title": "FERNANDO v. ATTORNEY GENERAL AND ANOTHER",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1983-03-16",
+    "case_number": "S.C. APPLICATION NO. 2 OF 1983?., FEBRUARY 24 AND 25, 1983."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1983-V1-007_E1",
+      "name": "Dr. S.N. Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a medical practitioner at the Base Hospital, Vavuniya."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E2",
+      "name": "Superintendent of Police, Vavuniya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E3",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A police officer accused of assaulting the petitioner in the church."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E4",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A police officer accused of assaulting the petitioner in the jeep."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E5",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that dismissed the application."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E6",
+      "name": "Samarakoon, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E7",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E8",
+      "name": "Victor Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E9",
+      "name": "Dr. Rajasunderam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Organising Secretary of the Gandiyan Society and organiser of the fast."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E10",
+      "name": "Rev. Alban Rajasingham",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Parish Priest of St. Anthony's Church, who made statement 3R3."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E11",
+      "name": "Assistant Superintendent of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who wrote report 2R4."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E12",
+      "name": "Headquarters Inspector, Vavuniya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who warned the participants."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E13",
+      "name": "Acting Magistrate",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Magistrate who released the petitioner on bail."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E14",
+      "name": "St. Anthony's Church, Rambaikulam",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The church where the participants gathered."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E15",
+      "name": "Horowpatana Highway",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The road that the procession entered."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E16",
+      "name": "Young Men's Hindu Association of Vavuniya",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "An organiser of the fast, whose premises were the planned destination."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E17",
+      "name": "Participants in the fast",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The people who gathered at the church."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E18",
+      "name": "Detained clergymen and others",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The three clergymen, doctor, university lecturer and lecturer's wife held by the Army."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E19",
+      "name": "Vavuniya Police",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The police who blocked and dispersed the procession."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E20",
+      "name": "Sri Lanka Army",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that held the detainees in its camp."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E21",
+      "name": "Prevention of Terrorism Act",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The Act under which the detainees had been arrested."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E22",
+      "name": "Article 10 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of freedom of thought and conscience."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E23",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee against cruel and degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E24",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantees on arrest and on being told the reasons for it."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E25",
+      "name": "Article 14(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of freedom of peaceful assembly."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E26",
+      "name": "Section 45 of the Referendum Act No. 7 of 1981",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that bans most processions during a Referendum period."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E27",
+      "name": "Section 77 of the Police Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that requires notice of a procession to the police."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E28",
+      "name": "Emergency (Miscellaneous Provisions and Powers) Regulation Part 3 of 1982",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The regulations wrongly used for the charge."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E29",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The advocate who presented the petitioner's case."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E30",
+      "name": "Statement 3R3",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The Parish Priest's statement about the events."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-007_E31",
+      "name": "Report 2R4",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The Assistant Superintendent's report of 16 December 1982."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1983-V1-007_F1",
+      "fact_type": "STATE",
+      "description": "The Army held three Christian clergymen, a doctor, a university lecturer and the lecturer's wife, who had been arrested under the Prevention of Terrorism Act.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "They had been arrested under the provisions of the Prevention of Terrorism Act"
+      },
+      "predicate": {
+        "raw_predicate": "DETAINEES_HELD",
+        "description": "Detainees held"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E20",
+          "raw_role": "Detaining authority",
+          "role_description": "Detaining authority"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E18",
+          "raw_role": "Detainees",
+          "role_description": "Detainees"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E21",
+          "raw_role": "Act used",
+          "role_description": "Act used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F2",
+      "fact_type": "EVENT",
+      "description": "A one-day fast was organised in Vavuniya to protest against the detentions.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "to protest against the continued detention of the priests and the other detainees"
+      },
+      "predicate": {
+        "raw_predicate": "FAST_ORGANISED",
+        "description": "Fast organised"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E9",
+          "raw_role": "Organiser",
+          "role_description": "Organiser"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E16",
+          "raw_role": "Organiser",
+          "role_description": "Organiser"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E18",
+          "raw_role": "Detainees",
+          "role_description": "Detainees"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F3",
+      "fact_type": "STATE",
+      "description": "The participants planned to gather at the church and go in procession to the Young Men's Hindu Association premises.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "thereafter go in procession to the premises of the Young Men's Hindu Association to stage the fast"
+      },
+      "predicate": {
+        "raw_predicate": "PROCESSION_PLANNED",
+        "description": "Procession planned"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E17",
+          "raw_role": "Participants",
+          "role_description": "Participants"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E14",
+          "raw_role": "Starting place",
+          "role_description": "Starting place"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E16",
+          "raw_role": "Destination",
+          "role_description": "Destination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F4",
+      "fact_type": "EVENT",
+      "description": "The Superintendent of Police told Dr. Rajasunderam that the procession would not be permitted.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "had been informed that the proposed procession would not be permitted"
+      },
+      "predicate": {
+        "raw_predicate": "PROCESSION_REFUSED",
+        "description": "Procession refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E2",
+          "raw_role": "Officer refusing",
+          "role_description": "Officer refusing"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E9",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F5",
+      "fact_type": "CONTENTION",
+      "description": "The participants decided to hold the fast at the church and sat there peacefully.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "after discussion it was decided that the fast should be staged at the Church premises"
+      },
+      "predicate": {
+        "raw_predicate": "FAST_MOVED_TO_CHURCH",
+        "description": "Fast moved to church"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E17",
+          "raw_role": "Participants",
+          "role_description": "Participants"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E9",
+          "raw_role": "Person consulted",
+          "role_description": "Person consulted"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E14",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F6",
+      "fact_type": "CONTENTION",
+      "description": "Without warning, the third respondent and other police charged into the church compound and assaulted the participants.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "baton charging, assaulting, kicking and trampling the participants who were peacefully seated in the Church compound"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_ATTACKED_ASSEMBLY",
+        "description": "Police attacked assembly"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E3",
+          "raw_role": "Alleged assailant",
+          "role_description": "Alleged assailant"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Alleged assailants",
+          "role_description": "Alleged assailants"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E17",
+          "raw_role": "Victims",
+          "role_description": "Victims"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E14",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F7",
+      "fact_type": "CONTENTION",
+      "description": "The third respondent abused the petitioner, hit the petitioner with a baton and dragged the petitioner to the police jeep.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "assaulted him with a baton, dragged him to the road and put him into the police jeep"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_AT_ALTAR",
+        "description": "Assaulted at altar"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E3",
+          "raw_role": "Alleged assailant",
+          "role_description": "Alleged assailant"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E14",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F8",
+      "fact_type": "CONTENTION",
+      "description": "The fourth respondent assaulted and abused the petitioner in the jeep, and the petitioner was assaulted again at the Police Station.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "driven to the Police Station where also he was assaulted"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_IN_JEEP",
+        "description": "Assaulted in jeep"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E4",
+          "raw_role": "Alleged assailant",
+          "role_description": "Alleged assailant"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F9",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The petitioner and eight others were produced before the Acting Magistrate and released on bail.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "were produced before the Acting Magistrate and released on bail"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASED_ON_BAIL",
+        "description": "Released on bail"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E13",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F10",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained to the Supreme Court that the second to fourth respondents violated rights under Articles 10, 11, 13(1) and 14(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "complains that the 2nd, 3rd and 4th Respondents have violated his fundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINED_TO_COURT",
+        "description": "Complained to court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E22",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E23",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E24",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E25",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F11",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner was illegally arrested and not told the reason.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "illegally arrested him and did not inform him of the reason for such arrest"
+      },
+      "predicate": {
+        "raw_predicate": "ILLEGAL_ARREST_WITHOUT_REASON",
+        "description": "Illegal arrest without reason"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E24",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F12",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner and others were in an illegal procession, and violence broke out when the police moved to disperse it.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "when action was taken to disperse"
+      },
+      "predicate": {
+        "raw_predicate": "ILLEGAL_PROCESSION_TURNED_VIOLENT",
+        "description": "Illegal procession turned violent"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E1",
+          "raw_role": "Alleged member of procession",
+          "role_description": "Alleged member of procession"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E17",
+          "raw_role": "Processionists",
+          "role_description": "Processionists"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Police",
+          "role_description": "Police"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F13",
+      "fact_type": "CONTENTION",
+      "description": "The gathering in the church compound was a peaceful assembly that the police attacked without any right or power.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "such assembly was attacked by the police for no rhyme or reason and without any right or power to do so"
+      },
+      "predicate": {
+        "raw_predicate": "ASSEMBLY_WAS_PEACEFUL",
+        "description": "Assembly was peaceful"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E29",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E17",
+          "raw_role": "Assembly",
+          "role_description": "Assembly"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Police",
+          "role_description": "Police"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E14",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F14",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner and Dr. Rajasunderam said that no attempt was made to get a procession moving.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "They would have us believe that all intentions to go in procession had been abandoned"
+      },
+      "predicate": {
+        "raw_predicate": "NO_ATTEMPT_TO_PROCEED",
+        "description": "No attempt to proceed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E1",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E9",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F15",
+      "fact_type": "STATE",
+      "description": "The Parish Priest stated that members of the procession tried to go out despite the police warning and then sat on the ground.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "when the Police Officers prevented them in going"
+      },
+      "predicate": {
+        "raw_predicate": "PRIEST_STATEMENT",
+        "description": "Priest statement"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E10",
+          "raw_role": "Maker",
+          "role_description": "Maker"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E30",
+          "raw_role": "Statement",
+          "role_description": "Statement"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E17",
+          "raw_role": "Processionists",
+          "role_description": "Processionists"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Police",
+          "role_description": "Police"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F16",
+      "fact_type": "DECISION",
+      "description": "The Court rejected the version of the petitioner and the petitioner's witnesses and accepted the police version.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "compels me to reject the version of the Petitioner and his witnesses and to accept the version of the Police"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_VERSION_ACCEPTED",
+        "description": "Police version accepted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E1",
+          "raw_role": "Party disbelieved",
+          "role_description": "Party disbelieved"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Party believed",
+          "role_description": "Party believed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F17",
+      "fact_type": "EVENT",
+      "description": "The head of the procession entered the Horowpatana Highway and went some distance before the police blocked it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "proceeded some distance before it was blocked by a posse of policemen"
+      },
+      "predicate": {
+        "raw_predicate": "PROCESSION_ENTERED_HIGHWAY",
+        "description": "Procession entered highway"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E17",
+          "raw_role": "Processionists",
+          "role_description": "Processionists"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E15",
+          "raw_role": "Road entered",
+          "role_description": "Road entered"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Police who blocked",
+          "role_description": "Police who blocked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F18",
+      "fact_type": "EVENT",
+      "description": "At about 11.00 a.m. they tried again to continue the procession despite the Headquarters Inspector's warnings.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "they made another attempt to continue the procession despite warnings from the Headquarters Inspector"
+      },
+      "predicate": {
+        "raw_predicate": "SECOND_ATTEMPT",
+        "description": "Second attempt"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E17",
+          "raw_role": "Processionists",
+          "role_description": "Processionists"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E12",
+          "raw_role": "Officer warning",
+          "role_description": "Officer warning"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F19",
+      "fact_type": "ACTION",
+      "description": "The police used tear gas to disperse the procession.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "Then tear gas was used to disperse"
+      },
+      "predicate": {
+        "raw_predicate": "TEAR_GAS_USED",
+        "description": "Tear gas used"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Police",
+          "role_description": "Police"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E17",
+          "raw_role": "Persons dispersed",
+          "role_description": "Persons dispersed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F20",
+      "fact_type": "ACTION",
+      "description": "The processionists threw stones, injured one policeman and damaged two jeeps.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "caused injury to one policeman and damaged 2 jeeps parked on the highway"
+      },
+      "predicate": {
+        "raw_predicate": "STONES_THROWN",
+        "description": "Stones thrown"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E17",
+          "raw_role": "Persons throwing stones",
+          "role_description": "Persons throwing stones"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Police affected",
+          "role_description": "Police affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F21",
+      "fact_type": "ACTION",
+      "description": "The police then went into the church premises and arrested the petitioner and some others.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "The Police then went into the Church premises and arrested the Petitioner and some others"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_IN_CHURCH",
+        "description": "Arrested in church"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Arresting authority",
+          "role_description": "Arresting authority"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E14",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F22",
+      "fact_type": "STATE",
+      "description": "The Assistant Superintendent's report and the Superintendent's entry corroborate the third and fourth respondents.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "corroborate the version of the 3rd and 4th Respondents"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_RECORDS_CORROBORATE",
+        "description": "Police records corroborate"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E31",
+          "raw_role": "Report",
+          "role_description": "Report"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E11",
+          "raw_role": "Author of report",
+          "role_description": "Author of report"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E2",
+          "raw_role": "Author of entry",
+          "role_description": "Author of entry"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E3",
+          "raw_role": "Respondent supported",
+          "role_description": "Respondent supported"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E4",
+          "raw_role": "Respondent supported",
+          "role_description": "Respondent supported"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F23",
+      "fact_type": "CONTENTION",
+      "description": "The police had no right to enter the church premises and arrest people in a peaceful assembly.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the Police had no right or power to enter the Church premises and arrest persons within such premises"
+      },
+      "predicate": {
+        "raw_predicate": "NO_POWER_TO_ENTER_CHURCH",
+        "description": "No power to enter church"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E29",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Police",
+          "role_description": "Police"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E14",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F24",
+      "fact_type": "DECISION",
+      "description": "Those on the highway and those in the church compound were all part of one procession.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "There is no doubt that they were all part of the procession"
+      },
+      "predicate": {
+        "raw_predicate": "ONE_PROCESSION",
+        "description": "One procession"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E17",
+          "raw_role": "Processionists",
+          "role_description": "Processionists"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E15",
+          "raw_role": "Place of the head",
+          "role_description": "Place of the head"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E14",
+          "raw_role": "Place of the rear",
+          "role_description": "Place of the rear"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F25",
+      "fact_type": "DECISION",
+      "description": "The procession was illegal under section 45 of the Referendum Act, because a Referendum had been declared with polling on 22 December 1982.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "A-Referendum had been declared and polling was to take place on 22-12-1982"
+      },
+      "predicate": {
+        "raw_predicate": "ILLEGAL_UNDER_REFERENDUM_ACT",
+        "description": "Illegal under referendum act"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E26",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E17",
+          "raw_role": "Processionists",
+          "role_description": "Processionists"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F26",
+      "fact_type": "DECISION",
+      "description": "The procession was also illegal because no notice was given to the police under section 77(1) of the Police Ordinance.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "to the Police in terms of section 77(1) of the Police Ordinance"
+      },
+      "predicate": {
+        "raw_predicate": "ILLEGAL_UNDER_POLICE_ORDINANCE",
+        "description": "Illegal under police ordinance"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E27",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F27",
+      "fact_type": "CONTENTION",
+      "description": "The case must be judged only on the basis that the police acted under Emergency Regulations.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "contended that this case must be judged solely on the basis"
+      },
+      "predicate": {
+        "raw_predicate": "JUDGE_ON_EMERGENCY_REGULATIONS",
+        "description": "Judge on emergency regulations"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E29",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E28",
+          "raw_role": "Regulations",
+          "role_description": "Regulations"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Police",
+          "role_description": "Police"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F28",
+      "fact_type": "STATE",
+      "description": "The Emergency Regulations were not in force at the time, so the charge was incorrect to that extent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "were not in force at the time and the charge"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATIONS_NOT_IN_FORCE",
+        "description": "Regulations not in force"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E28",
+          "raw_role": "Regulations",
+          "role_description": "Regulations"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F29",
+      "fact_type": "DECISION",
+      "description": "The police had the power to act as they did, even if they referred to the wrong provisions of law.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "The Police had the power to act in the way they did and it does not matter if they purported to do it in reference to the wrong provisions"
+      },
+      "predicate": {
+        "raw_predicate": "WRONG_PROVISION_DOES_NOT_MATTER",
+        "description": "Wrong provision does not matter"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Police",
+          "role_description": "Police"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F30",
+      "fact_type": "DECISION",
+      "description": "The claims on freedom of thought and conscience and on cruel, inhuman and degrading punishment were not substantiated and not pursued.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "These were not substantiated and not pursued in the course of the argument"
+      },
+      "predicate": {
+        "raw_predicate": "OTHER_CLAIMS_NOT_SUBSTANTIATED",
+        "description": "Other claims not substantiated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E1",
+          "raw_role": "Party with burden",
+          "role_description": "Party with burden"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E22",
+          "raw_role": "Right in issue",
+          "role_description": "Right in issue"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E23",
+          "raw_role": "Right in issue",
+          "role_description": "Right in issue"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F31",
+      "fact_type": "DECISION",
+      "description": "The petitioner was told of being part of an illegal procession, which was a sufficient reason for the arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "was informed that he was part of an illegal procession and that is sufficient reason for the arrest"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_FOR_ARREST_SUFFICIENT",
+        "description": "Reason for arrest sufficient"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E1",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E24",
+          "raw_role": "Right in issue",
+          "role_description": "Right in issue"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F32",
+      "fact_type": "DECISION",
+      "description": "The police do not have to quote the law that applies when they make an arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "The Police do not have to quote chapter and verse from statutes and legal literature to justify the arrest"
+      },
+      "predicate": {
+        "raw_predicate": "NO_DUTY_TO_QUOTE_LAW",
+        "description": "No duty to quote law"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E19",
+          "raw_role": "Police",
+          "role_description": "Police"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-007_F33",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the petition with costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "I dismiss the petition with costs"
+      },
+      "predicate": {
+        "raw_predicate": "PETITION_DISMISSED",
+        "description": "Petition dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-007_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E6",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E7",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-007_E8",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F1",
+      "target_fact_id": "SLLR-1983-V1-007_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DETENTION_THEN_PROTEST",
+      "description": "The detentions led to public protests, including the one at Vavuniya.",
+      "evidence_text": "Such detention led to protests from the public"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F3",
+      "target_fact_id": "SLLR-1983-V1-007_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PLAN_THEN_REFUSAL",
+      "description": "The police refused to permit the planned procession.",
+      "evidence_text": "The Doctor was told this could not be permitted"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F4",
+      "target_fact_id": "SLLR-1983-V1-007_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_THEN_CHANGE",
+      "description": "The petitioner says the plan was changed after the refusal.",
+      "evidence_text": "In view of that ban the Doctor states"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F5",
+      "target_fact_id": "SLLR-1983-V1-007_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FAST_THEN_ATTACK",
+      "description": "The petitioner says the police attacked while the fast was going on.",
+      "evidence_text": "went on peacefully"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F6",
+      "target_fact_id": "SLLR-1983-V1-007_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CHARGE_THEN_ASSAULT",
+      "description": "The petitioner says the assault at the altar followed the charge into the compound.",
+      "evidence_text": "When he was standing by the altar the 3rd Respondent, on seeing him, came running towards him"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F7",
+      "target_fact_id": "SLLR-1983-V1-007_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CHURCH_THEN_JEEP",
+      "description": "The alleged assault in the jeep followed the one in the church.",
+      "evidence_text": "He was assaulted and abused by the 4th Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F6",
+      "target_fact_id": "SLLR-1983-V1-007_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EVENTS_DISPUTED",
+      "description": "The respondents deny the petitioner's allegations and give a different account.",
+      "evidence_text": "The Respondents deny these allegations"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F14",
+      "target_fact_id": "SLLR-1983-V1-007_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PETITIONER_VERSION_REJECTED",
+      "description": "The Court rejected the claim that no attempt was made to go in procession.",
+      "evidence_text": "This gives the lie to the story of the Petitioner and his witnesses"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F15",
+      "target_fact_id": "SLLR-1983-V1-007_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRIEST_STATEMENT_DECISIVE",
+      "description": "The Parish Priest's statement led the Court to accept the police version.",
+      "evidence_text": "This statement of the priest compels me to reject the version of the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F22",
+      "target_fact_id": "SLLR-1983-V1-007_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RECORDS_SUPPORT_POLICE",
+      "description": "The police records support the version that the Court accepted.",
+      "evidence_text": "corroborate the version of the 3rd and 4th Respondents"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F17",
+      "target_fact_id": "SLLR-1983-V1-007_F18",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "BLOCKED_THEN_SECOND_ATTEMPT",
+      "description": "The second attempt came about an hour after the procession was blocked.",
+      "evidence_text": "were so seated for about an hour till about 11.00 a.m"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F18",
+      "target_fact_id": "SLLR-1983-V1-007_F19",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ATTEMPT_THEN_TEAR_GAS",
+      "description": "The police used tear gas after the second attempt.",
+      "evidence_text": "Then tear gas was used to disperse"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F19",
+      "target_fact_id": "SLLR-1983-V1-007_F20",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "TEAR_GAS_THEN_STONES",
+      "description": "The stones were thrown after the tear gas was used.",
+      "evidence_text": "processionists then pelted stones at the Police"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F20",
+      "target_fact_id": "SLLR-1983-V1-007_F21",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "STONES_THEN_ARREST",
+      "description": "The police made the arrests after the stones were thrown.",
+      "evidence_text": "The Police then went into the Church premises"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F23",
+      "target_fact_id": "SLLR-1983-V1-007_F24",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PEACEFUL_ASSEMBLY_REJECTED",
+      "description": "The Court rejected the argument that those in the compound were a separate peaceful assembly.",
+      "evidence_text": "I cannot accept this. There is no doubt that they were all part of the procession"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F25",
+      "target_fact_id": "SLLR-1983-V1-007_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ILLEGALITY_GIVES_POWER",
+      "description": "The illegality of the procession supports the police power to act.",
+      "evidence_text": "It was illegal in terms"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F26",
+      "target_fact_id": "SLLR-1983-V1-007_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_NOTICE_GIVES_POWER",
+      "description": "The lack of notice also made the procession illegal and supports the police power to act.",
+      "evidence_text": "make the procession other than an illegal one"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F27",
+      "target_fact_id": "SLLR-1983-V1-007_F29",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REGULATIONS_ARGUMENT_REJECTED",
+      "description": "The Court held that the reference to the wrong regulations did not matter.",
+      "evidence_text": "But that does not mean that the procession was legal"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F11",
+      "target_fact_id": "SLLR-1983-V1-007_F31",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REASON_CLAIM_REJECTED",
+      "description": "The Court rejected the claim that no proper reason was given.",
+      "evidence_text": "that is sufficient reason for the arrest"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F32",
+      "target_fact_id": "SLLR-1983-V1-007_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAW_NEED_NOT_BE_QUOTED",
+      "description": "Because the police need not quote the law, the reason given was sufficient.",
+      "evidence_text": "There is no obligation on the Police to"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F16",
+      "target_fact_id": "SLLR-1983-V1-007_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VERSION_REJECTED_SO_DISMISSED",
+      "description": "The rejection of the petitioner's version supports the dismissal.",
+      "evidence_text": "I am unable to accept the version of the Petitioner and his witnesses"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F29",
+      "target_fact_id": "SLLR-1983-V1-007_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POWER_SUPPORTS_DISMISSAL",
+      "description": "The finding that the police had power to act supports the dismissal.",
+      "evidence_text": "I dismiss the petition with costs"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F30",
+      "target_fact_id": "SLLR-1983-V1-007_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNPROVED_CLAIMS_SUPPORT_DISMISSAL",
+      "description": "The claims that were not substantiated support the dismissal.",
+      "evidence_text": "These were not substantiated and not pursued"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-007_F31",
+      "target_fact_id": "SLLR-1983-V1-007_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VALID_REASON_SUPPORTS_DISMISSAL",
+      "description": "The finding on the reason for arrest supports the dismissal.",
+      "evidence_text": "I dismiss the petition with costs"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1983-V2-008",
+      "cited_case_title": "Vijaya Kumaranatunga v. G.V.P. Samarasinghe et al, S.C. 121/82, S.C. Minutes of 3.2.1983",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "it does not matter if they purported to do it in reference to the wrong provisions of"
+    }
+  ]
+}

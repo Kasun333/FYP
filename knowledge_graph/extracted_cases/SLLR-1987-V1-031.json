@@ -1,0 +1,995 @@
+{
+  "case_id": "SLLR-1987-V1-031",
+  "case_title": "NALLANAYAGAM v. GUNATILAKE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1985-11-22",
+    "case_number": "S.C. APPLICATION No. 59/85."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1987-V1-031_E1",
+      "name": "Nallanayagam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who was arrested at home in Kalmunai."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E2",
+      "name": "Gunatilake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E3",
+      "name": "H. L. Piyasena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, a Co-ordinating Officer."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E4",
+      "name": "de Crusz",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent, Assistant Superintendent of Police, Kalmunai."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E5",
+      "name": "Kumarasamy Krishnadasan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourth respondent, Headquarters Inspector of the Batticaloa Police Station."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E6",
+      "name": "Petitioner's wife",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A witness who gave an affidavit about the arrest."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E7",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who authorised the detention."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E8",
+      "name": "Seneviratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Assistant Superintendent of Police who brought the petitioner before the Magistrate."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E9",
+      "name": "Criminal Investigation Department",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The department that investigated the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E10",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer to whom the extracts of the investigation were sent."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E11",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that ordered compensation."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E12",
+      "name": "Magistrate, Colombo Fort",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge before whom the petitioner was brought."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E13",
+      "name": "High Court Judge of Colombo",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who granted bail."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E14",
+      "name": "Colin-Thome, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E15",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E16",
+      "name": "Atukorale, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E17",
+      "name": "Nimal Senanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "President's Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E18",
+      "name": "Slave Island Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place of detention in Colombo."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E19",
+      "name": "Batticaloa Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the petitioner was kept on the first night."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E20",
+      "name": "State of Sri Lanka",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The party ordered to pay."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E21",
+      "name": "Regulation 18 of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to arrest without a warrant."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E22",
+      "name": "Regulation 19(1) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that an arrested person must be produced before a Magistrate within thirty days."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E23",
+      "name": "Regulation 19(2) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on detention for up to ninety days."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E24",
+      "name": "Regulation 26 of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The offence stated in the detention order."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E25",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be told the reason for an arrest."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E26",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be brought before a judge."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E27",
+      "name": "Article 13(4) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on detention during investigation or trial."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E28",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision under which the application was made."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-031_E29",
+      "name": "Rule 65(1)(a) of the Supreme Court Rules",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that a petition must state the rights violated."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1987-V1-031_F1",
+      "fact_type": "EVENT",
+      "description": "On 22 May 1985 de Crusz took the petitioner into custody at home in Kalmunai.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he was arrested at his home in Kalmunai by de Crusz"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ARRESTED",
+        "description": "Petitioner arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E4",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F2",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner, supported by the petitioner's wife, stated that de Crusz gave no reason for the arrest.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "de Crusz did not inform him of the reason why he was being taken into custody"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_NOT_GIVEN",
+        "description": "Reason not given"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E4",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E6",
+          "raw_role": "Witness",
+          "role_description": "Witness"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E3",
+          "raw_role": "Officer who wanted the petitioner",
+          "role_description": "Officer who wanted the petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F3",
+      "fact_type": "CONTENTION",
+      "description": "De Crusz stated that the petitioner was told in the vehicle that the arrest was for spreading rumours or false statements.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he was being arrested for communicating or spreading rumours or false statements"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_GIVEN_IN_VEHICLE",
+        "description": "Reason given in vehicle"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E4",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F4",
+      "fact_type": "EVENT",
+      "description": "De Crusz handed the petitioner to Krishnadasan at the Batticaloa Police Station on 22 May.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "handed him over to Krishnadasan to have him detained"
+      },
+      "predicate": {
+        "raw_predicate": "HANDED_OVER_AT_BATTICALOA",
+        "description": "Handed over at batticaloa"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E4",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E5",
+          "raw_role": "Officer who received the petitioner",
+          "role_description": "Officer who received the petitioner"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E19",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 23 May 1985 the Inspector-General of Police authorised detention at Slave Island for offences against Regulation 26.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "who had committed offences in contravention of Regulation 26"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_AUTHORISED",
+        "description": "Detention authorised"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E7",
+          "raw_role": "Officer who authorised",
+          "role_description": "Officer who authorised"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E18",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E23",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E24",
+          "raw_role": "Offence stated",
+          "role_description": "Offence stated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F6",
+      "fact_type": "EVENT",
+      "description": "The petitioner stated that on 24 May the Criminal Investigation Department recorded a statement and explained that the inquiry was about spreading false information.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "an investigation was being made into an allegation that he was spreading false information"
+      },
+      "predicate": {
+        "raw_predicate": "STATEMENT_RECORDED",
+        "description": "Statement recorded"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E9",
+          "raw_role": "Investigating body",
+          "role_description": "Investigating body"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Person questioned",
+          "role_description": "Person questioned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 11 June 1985 the petitioner applied under Article 126 for release, a declaration and Rs. 250,000 as compensation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner filed this application on the 11th June 1985"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E2",
+          "raw_role": "Respondent named in the title",
+          "role_description": "Respondent named in the title"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E3",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E4",
+          "raw_role": "Third respondent",
+          "role_description": "Third respondent"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E5",
+          "raw_role": "Fourth respondent",
+          "role_description": "Fourth respondent"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E28",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F8",
+      "fact_type": "EVENT",
+      "description": "On 25 June 1985 Seneviratne produced the petitioner before the Magistrate, who was told that the investigation was still going on.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the Criminal Investigation Department was making inquiries regarding the suspect"
+      },
+      "predicate": {
+        "raw_predicate": "PRODUCED_BEFORE_MAGISTRATE",
+        "description": "Produced before magistrate"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E8",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Suspect",
+          "role_description": "Suspect"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E12",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E9",
+          "raw_role": "Investigating body",
+          "role_description": "Investigating body"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E10",
+          "raw_role": "Officer who received the extracts",
+          "role_description": "Officer who received the extracts"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F9",
+      "fact_type": "EVENT",
+      "description": "The petitioner was later indicted under the Emergency Regulations and released on bail until the trial.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he has been enlarged on bail by the High Court Judge of Colombo"
+      },
+      "predicate": {
+        "raw_predicate": "INDICTED_AND_BAILED",
+        "description": "Indicted and bailed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Accused",
+          "role_description": "Accused"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E13",
+          "raw_role": "Judge who granted bail",
+          "role_description": "Judge who granted bail"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E10",
+          "raw_role": "Officer who consented",
+          "role_description": "Officer who consented"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F10",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the petitioner was produced three days after the thirty-day limit in Regulation 19(1).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "three days later than thirty days after his arrest"
+      },
+      "predicate": {
+        "raw_predicate": "PRODUCED_TOO_LATE",
+        "description": "Produced too late"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E22",
+          "raw_role": "Rule said to be broken",
+          "role_description": "Rule said to be broken"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F11",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the detention was illegal, because no respondent stated that it was for further investigation.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "none of the affidavits of the respondents aver that the petitioner was being detained pending further investigation"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_NOT_FOR_INVESTIGATION",
+        "description": "Detention not for investigation"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E27",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F12",
+      "fact_type": "STATE",
+      "description": "The affidavits do not allow a finding that the petitioner was not told the reason for the arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it is not possible to come to a positive finding that the petitioner was not informed of the reason for his arrest"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_CLAIM_NOT_PROVED",
+        "description": "Reason claim not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E4",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E25",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F13",
+      "fact_type": "DECISION",
+      "description": "Article 13(2) must be read with the proviso to Regulation 19(1), which sets the procedure established by law.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "incorporates by reference the substance of what is contained in this proviso"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_2_READ_WITH_REGULATION",
+        "description": "Article 13 2 read with regulation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E26",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E22",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E21",
+          "raw_role": "Power of arrest",
+          "role_description": "Power of arrest"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F14",
+      "fact_type": "DECISION",
+      "description": "The production three days late is a violation of Article 13(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The belated production of the petitioner would therefore amount to violation of Article 13(2)"
+      },
+      "predicate": {
+        "raw_predicate": "LATE_PRODUCTION_VIOLATES_RIGHT",
+        "description": "Late production violates right"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E12",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E26",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F15",
+      "fact_type": "STATE",
+      "description": "The petition did not state which rights were violated, which may explain why the affidavits did not mention further investigation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "has failed to particularize in his petition the fundamental rights which he alleges have been violated"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_NOT_STATED_CLEARLY",
+        "description": "Rights not stated clearly"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Party at fault",
+          "role_description": "Party at fault"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E29",
+          "raw_role": "Rule not followed",
+          "role_description": "Rule not followed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F16",
+      "fact_type": "DECISION",
+      "description": "The argument that the detention was not for further investigation fails.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "that the detention of the petitioner was not for further investigation therefore fails"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_WAS_FOR_INVESTIGATION",
+        "description": "Detention was for investigation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E27",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E9",
+          "raw_role": "Investigating body",
+          "role_description": "Investigating body"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F17",
+      "fact_type": "DECISION",
+      "description": "The executive must comply exactly with Article 13(2), and a short delay is not a minor matter.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "must be exactly complied with by the executive"
+      },
+      "predicate": {
+        "raw_predicate": "EXACT_COMPLIANCE_REQUIRED",
+        "description": "Exact compliance required"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E26",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-031_F18",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the petitioner Rs. 5,000 and costs for the violation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "we would direct that the petitioner be paid a sum of Rs. 5,000 for the violation of his constitutional right"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-031_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E20",
+          "raw_role": "Party ordered to pay",
+          "role_description": "Party ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E14",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E15",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-031_E16",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F1",
+      "target_fact_id": "SLLR-1987-V1-031_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_BATTICALOA",
+      "description": "The petitioner was taken to Batticaloa after the arrest.",
+      "evidence_text": "de Crusz brought the petitioner in custody"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F4",
+      "target_fact_id": "SLLR-1987-V1-031_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "BATTICALOA_THEN_ORDER",
+      "description": "The detention order was made on the next day.",
+      "evidence_text": "On the 23rd May 1985 the Inspector-General of Police"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F5",
+      "target_fact_id": "SLLR-1987-V1-031_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DETENTION_THEN_APPLICATION",
+      "description": "The application was filed during the detention.",
+      "evidence_text": "from the date of his arrest to the time of filing his petition"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F7",
+      "target_fact_id": "SLLR-1987-V1-031_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_PRODUCTION",
+      "description": "The petitioner was produced before the Magistrate after the application.",
+      "evidence_text": "on the 25th June, 1985"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F8",
+      "target_fact_id": "SLLR-1987-V1-031_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PRODUCTION_THEN_BAIL",
+      "description": "The indictment and bail came later.",
+      "evidence_text": "An indictment has now been served on the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F2",
+      "target_fact_id": "SLLR-1987-V1-031_F3",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REASON_DISPUTED",
+      "description": "De Crusz stated that the reason was given.",
+      "evidence_text": "He informed the petitioner in the vehicle"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F2",
+      "target_fact_id": "SLLR-1987-V1-031_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REASON_CLAIM_NOT_ACCEPTED",
+      "description": "The Court could not find that no reason was given.",
+      "evidence_text": "On the material placed before this Court by way of affidavit and counter affidavit"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F10",
+      "target_fact_id": "SLLR-1987-V1-031_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LATE_PRODUCTION_ACCEPTED",
+      "description": "The Court accepted the argument on the thirty-day limit.",
+      "evidence_text": "three days after the specified period"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F13",
+      "target_fact_id": "SLLR-1987-V1-031_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "READING_TO_VIOLATION",
+      "description": "The limit in the regulation is part of the right.",
+      "evidence_text": "has to be read with Regulation 19(1) proviso"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F8",
+      "target_fact_id": "SLLR-1987-V1-031_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INQUIRY_TO_INVESTIGATION",
+      "description": "The statement to the Magistrate shows that the investigation was going on.",
+      "evidence_text": "were conducting investigations regarding the suspect"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F11",
+      "target_fact_id": "SLLR-1987-V1-031_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "INVESTIGATION_ARGUMENT_REJECTED",
+      "description": "The Court rejected this argument.",
+      "evidence_text": "The submission of Learned President's Counsel"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F14",
+      "target_fact_id": "SLLR-1987-V1-031_F18",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "The compensation is for the violation of Article 13(2).",
+      "evidence_text": "We direct that this sum be paid by the State"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-031_F17",
+      "target_fact_id": "SLLR-1987-V1-031_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRINCIPLE_TO_COMPENSATION",
+      "description": "The payment protects this principle.",
+      "evidence_text": "To vindicate this principle which is of such significance"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1985-V1-012",
+      "cited_case_title": "Edirisuriya v. Navaratnam [1985] 1 Sri LR 100",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "per Wanasundera, J. in Edirisuriya v. Navaratnam"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V2-038",
+      "cited_case_title": "Yasapalitha Nanayakkara v. Henry Perera and Others, S.C. Application No. 19/85, S.C. Minutes of 9.8.85",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "in Yasapalitha Nanayakkara v. Henry Perera and Others"
+    }
+  ]
+}

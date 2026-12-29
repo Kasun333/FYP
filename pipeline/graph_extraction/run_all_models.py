@@ -24,7 +24,7 @@ from .case_pipeline import CHUNK_TOKENS, OVERLAP_TOKENS, run_loaded_case, sized_
 from .chunking import plan_chunks
 from .common import OUTPUT_ROOT, Case, load_case, merged_graph_path, read_json, read_manifest, write_bytes
 from .compare_case import compare_files, find_reference
-from .model_api.api_clients import ClaudeClient, GeminiClient, OpenAIClient, PatientConnection
+from .model_api.api_clients import ClaudeClient, GeminiClient, GroqClient, OpenAIClient, PatientConnection
 from .model_api.modal_client import ModalClient
 from .model_api.run_case import ENV_PATH, modal_configuration
 from .run_case import CASE_PATH, OLLAMA, RUN_VERSION, VERIFY_CROSS_CHUNK_LINKS
@@ -42,8 +42,10 @@ API_PROVIDERS = (
     ("gemini", "GEMINI_API_KEY", "GEMINI_MODEL", "gemini-helium", GeminiClient),
     ("chatgpt", "OPENAI_API_KEY", "OPENAI_MODEL", "gpt-6.2-sol", OpenAIClient),
     ("claude", "ANTHROPIC_API_KEY", "ANTHROPIC_MODEL", "claude-opus-5-6", ClaudeClient),
+    ("groq", "GROQ_API_KEY", "GROQ_MODEL", "openai/gpt-oss-120b", GroqClient),
 )
-MODEL_NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*")
+# Groq names can start with the maker, as in openai/gpt-oss-120b.
+MODEL_NAME = re.compile(r"(?:[A-Za-z0-9][A-Za-z0-9._-]*/)?[A-Za-z0-9][A-Za-z0-9._-]*")
 
 
 @dataclass(frozen=True)
@@ -54,7 +56,7 @@ class Model:
     client_factory: Callable | None = None  # None means local Ollama.
 
     def result_path(self, case_folder: Path) -> Path:
-        """Group Gemini, ChatGPT and Claude models by provider. Other models go directly in the case folder."""
+        """Group Gemini, ChatGPT, Claude and Groq models by provider. Other models go directly in the case folder."""
         providers = {provider[0] for provider in API_PROVIDERS}
         folder = case_folder / self.family if self.family in providers else case_folder
         return folder / f"{self.column}.json"
@@ -86,8 +88,8 @@ def find_api_models(path: Path) -> tuple[list[Model], list[str]]:
             continue
         names = dict.fromkeys(n.strip() for n in (settings.get(model_name) or default).split(",") if n.strip())
         for name in names:
-            if MODEL_NAME.fullmatch(name):
-                models.append(Model(name, name, family, partial(client, api_key=key)))
+            if MODEL_NAME.fullmatch(name) and ("/" not in name or family == "groq"):
+                models.append(Model(name, name.rsplit("/", 1)[-1], family, partial(client, api_key=key)))
             else:
                 skipped.append(f"{family}: {model_name} contains an invalid model name")
     if is_set(settings.get("MODAL_PROXY_TOKEN_SECRET")):
@@ -262,11 +264,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--chunk-tokens", type=int, nargs="+", metavar="N",
                         help=f"Run once per chunk size, such as 600 {CHUNK_TOKENS} 2500. The normal size is {CHUNK_TOKENS}")
     parser.add_argument("--judgment-date", metavar="YYYY-MM-DD", help="Verified delivery date for the merged graphs")
+    parser.add_argument("--api-only", action="store_true", help="Leave out the local models")
     parser.add_argument("--dry-run", action="store_true", help="List the models that would run, then stop")
     args = parser.parse_args(argv)
     try:
         api_models, skipped = find_api_models(ENV_PATH)
-        local_models = [Model(tag, column, column) for tag, column in LOCAL_MODELS]
+        local_models = [Model(tag, column, column) for tag, column in (() if args.api_only else LOCAL_MODELS)]
         rows = read_manifest()
         case = load_case(args.case, rows)
         columns = [model.column for model in (*api_models, *local_models)]

@@ -24,6 +24,7 @@ from .common import (
     FYP_DIR, OUTPUT_ROOT, Case, case_workspace, digest, fingerprint, load_case, read_json, read_manifest,
     write_bytes, write_json,
 )
+from .citation_ids import add_ids
 from .export_case import find_judgment_date
 from .extract import PassageRecoveryNeeded, cached_stage
 from .model_api.api_clients import PatientConnection
@@ -134,6 +135,7 @@ def build_graph(case: Case, reply: dict, judgment_date: str | None) -> tuple[dic
     for index, row in enumerate(reply["citations"], 1):
         page_of(f"citation {index}", row["evidence_text"])
 
+    citations, citations_to_check = add_ids(case.case_id, reply["citations"])
     metadata = reply["case_metadata"]
     printed = find_judgment_date(case.text)
     graph = {
@@ -145,12 +147,13 @@ def build_graph(case: Case, reply: dict, judgment_date: str | None) -> tuple[dic
         },
         "entities": [{**row, "entity_id": entity_ids[row["entity_id"]]} for row in reply["entities"]],
         "facts": facts, "fact_relationships": links,
-        "citations": [{"cited_case_id": None, **row} for row in reply["citations"]],
+        "citations": citations,
     }
     checked = len(facts) + len(reply["citations"]) + len(links)
     return graph, {
         "judgment_date_from": "command" if judgment_date else "judgment text" if printed else "model",
         "quotes_checked": checked, "quotes_not_found": missing, "dropped_references": dropped,
+        "citations_to_check": citations_to_check,
     }
 
 

@@ -1,0 +1,1762 @@
+{
+  "case_id": "SLLR-1983-V2-010",
+  "case_title": "JANSZ v. AIR LANKA LIMITED AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1983-08-30",
+    "case_number": "SUPREME COURT APPLICATION NO. 45/83"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1983-V2-010_E1",
+      "name": "G.A.L.B. Jansz",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, Chief Flight Engineer of Air Lanka and Secretary of the Flight Engineers' Union."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E2",
+      "name": "Air Lanka Limited",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, a public company mostly owned by the Government."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E3",
+      "name": "Chairman and Managing Director of Air Lanka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who decided on the interdiction."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E4",
+      "name": "Attorney-General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The third respondent."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E5",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that dismissed the application."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E6",
+      "name": "Ratwatte, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E7",
+      "name": "Samarakoon, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E8",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E9",
+      "name": "Ranasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E10",
+      "name": "Abdul Cader, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E11",
+      "name": "Flight Engineers' Union of Sri Lanka",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The trade union of which the petitioner was Secretary."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E12",
+      "name": "Captain Sumerol",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The captain accused of trying to assault the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E13",
+      "name": "Cadet Pilot Senanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A trainee in the cockpit during the incident."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E14",
+      "name": "Flight Officer Vajirapani",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A crew member during the incident."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E15",
+      "name": "Captain Carroll",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The General Manager (Technical) of Air Lanka."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E16",
+      "name": "Captain Pink",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Manager Flight Operations of Air Lanka."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E17",
+      "name": "Captain Baladharan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An Assistant Manager Flight Operations who gave affidavit R14."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E18",
+      "name": "Captain Ratnayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An Assistant Manager Flight Operations who gave affidavit R15."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E19",
+      "name": "S.J.S. Jayasuriya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Deputy Chief Flight Engineer, who gave affidavit R16."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E20",
+      "name": "First Officer Bibile",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Secretary of the pilots' union, who gave affidavit R17."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E21",
+      "name": "Manager Personnel of Air Lanka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who sent the inquiry and interdiction letters."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E22",
+      "name": "S. Nadesan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E23",
+      "name": "Government of Sri Lanka",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The holder of more than 90% of the shares in Air Lanka."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E24",
+      "name": "Airline Pilots Guild of Sri Lanka",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The registered trade union for pilots."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E25",
+      "name": "Article 14(1)(c), (d) and (g) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedoms of association, trade union membership and occupation."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E26",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that gives the Court jurisdiction."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E27",
+      "name": "Circular P9",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The circular of 10 January 1983 on union activities of management staff."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E28",
+      "name": "Charge Sheet P29",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The charge sheet of 29 June 1983 with five charges."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-010_E29",
+      "name": "Disciplinary Rules of Air Lanka",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The rules that counsel said had been flouted."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1983-V2-010_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner was Chief Flight Engineer in Air Lanka and Secretary of the Flight Engineers' Union.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "He is also the Secretary of the Flight Engineers' Union of Sri Lanka"
+      },
+      "predicate": {
+        "raw_predicate": "POSTS_HELD",
+        "description": "Posts held"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Office holder",
+          "role_description": "Office holder"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E11",
+          "raw_role": "Trade union",
+          "role_description": "Trade union"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F2",
+      "fact_type": "STATE",
+      "description": "The Government holds more than 90% of the shares in Air Lanka and may nominate the majority of its Board.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the Government of Sri Lanka holds more than 90% of the shares in the 1st Respondent Company"
+      },
+      "predicate": {
+        "raw_predicate": "GOVERNMENT_OWNERSHIP",
+        "description": "Government ownership"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E23",
+          "raw_role": "Shareholder",
+          "role_description": "Shareholder"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E2",
+          "raw_role": "Company",
+          "role_description": "Company"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F3",
+      "fact_type": "CONTENTION",
+      "description": "On 16 September 1982 Captain Sumerol tried to assault the petitioner in the cockpit during a flight.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "attempted to assault the Petitioner in the cockpit"
+      },
+      "predicate": {
+        "raw_predicate": "ATTEMPTED_ASSAULT",
+        "description": "Attempted assault"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E12",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Alleged victim",
+          "role_description": "Alleged victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F4",
+      "fact_type": "EVENT",
+      "description": "The petitioner spoke up for Cadet Pilot Senanayake because some questions put by Captain Sumerol seemed unfair.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "certain unfair questions were being put to Senanayake"
+      },
+      "predicate": {
+        "raw_predicate": "INTERCEDED_FOR_CADET",
+        "description": "Interceded for cadet"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person interceding",
+          "role_description": "Person interceding"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E13",
+          "raw_role": "Trainee",
+          "role_description": "Trainee"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E12",
+          "raw_role": "Questioner",
+          "role_description": "Questioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F5",
+      "fact_type": "ACTION",
+      "description": "The petitioner and the Union wrote in October 1982 to ask for an inquiry into the incident.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "sent by the Petitioner to the 2 nd Respondent requesting that an inquiry be held"
+      },
+      "predicate": {
+        "raw_predicate": "INQUIRY_REQUESTED",
+        "description": "Inquiry requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Complainant",
+          "role_description": "Complainant"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E11",
+          "raw_role": "Complainant",
+          "role_description": "Complainant"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E15",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F6",
+      "fact_type": "ACTION",
+      "description": "On 9 November 1982 Captain Carroll replied that there was no evidence for action and the matter was closed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "no evidence exists on which any action can be taken and we must consider this matter closed"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINT_CLOSED",
+        "description": "Complaint closed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E15",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E12",
+          "raw_role": "Person interviewed and cleared",
+          "role_description": "Person interviewed and cleared"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E13",
+          "raw_role": "Person interviewed",
+          "role_description": "Person interviewed"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E14",
+          "raw_role": "Person interviewed",
+          "role_description": "Person interviewed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F7",
+      "fact_type": "CONTENTION",
+      "description": "On 3 January 1983 Captain Carroll gave the petitioner an ultimatum to resign from the Union, which the petitioner refused.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "to resign from his union. The Petitioner refused to do so"
+      },
+      "predicate": {
+        "raw_predicate": "ULTIMATUM_TO_RESIGN",
+        "description": "Ultimatum to resign"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E15",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person pressed",
+          "role_description": "Person pressed"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E11",
+          "raw_role": "Trade union",
+          "role_description": "Trade union"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F8",
+      "fact_type": "EVENT",
+      "description": "Circular P9 of 10 January 1983 said that management staff were expected to stop all union activities and give up full membership.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "expects all management staff to cease all union activities during the period of the Management appointment"
+      },
+      "predicate": {
+        "raw_predicate": "CIRCULAR_ISSUED",
+        "description": "Circular issued"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E27",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E15",
+          "raw_role": "Author",
+          "role_description": "Author"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Officer named",
+          "role_description": "Officer named"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E17",
+          "raw_role": "Officer named",
+          "role_description": "Officer named"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E18",
+          "raw_role": "Officer named",
+          "role_description": "Officer named"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E19",
+          "raw_role": "Officer named",
+          "role_description": "Officer named"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F9",
+      "fact_type": "EVENT",
+      "description": "In January 1983 the petitioner was suspended from all duties until Captain Carroll returned.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "to suspend the Petitioner from all duties until Captain Carroll's return"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPENDED_FROM_DUTIES",
+        "description": "Suspended from duties"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person suspended",
+          "role_description": "Person suspended"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E17",
+          "raw_role": "Officer conveying",
+          "role_description": "Officer conveying"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E15",
+          "raw_role": "Officer directing",
+          "role_description": "Officer directing"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F10",
+      "fact_type": "STATE",
+      "description": "Captain Pink said that the suspension was not disciplinary but only a way to keep the petitioner in Colombo.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "it was only a method of ensuring that the Petitioner stayed in Colombo"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPENSION_NOT_DISCIPLINARY",
+        "description": "Suspension not disciplinary"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E16",
+          "raw_role": "Speaker",
+          "role_description": "Speaker"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person suspended",
+          "role_description": "Person suspended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F11",
+      "fact_type": "EVENT",
+      "description": "On 22 February 1983 the petitioner missed an inquiry because the notice arrived after its starting time.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was unable to attend the inquiry because the notice was received late"
+      },
+      "predicate": {
+        "raw_predicate": "LATE_NOTICE_OF_INQUIRY",
+        "description": "Late notice of inquiry"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person notified",
+          "role_description": "Person notified"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E18",
+          "raw_role": "Sender",
+          "role_description": "Sender"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F12",
+      "fact_type": "ACTION",
+      "description": "On 10 March 1983 the petitioner was told that the inquiry into the complaint would also look at two aspects of the petitioner's own conduct.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the inquiry panel will also look in to the following aspects of the Petitioner's conduct"
+      },
+      "predicate": {
+        "raw_predicate": "INQUIRY_INTO_PETITIONER_CONDUCT",
+        "description": "Inquiry into petitioner conduct"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E21",
+          "raw_role": "Sender",
+          "role_description": "Sender"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person under inquiry",
+          "role_description": "Person under inquiry"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E12",
+          "raw_role": "Subject of complaint",
+          "role_description": "Subject of complaint"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E13",
+          "raw_role": "Trainee concerned",
+          "role_description": "Trainee concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F13",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The inquiry was held on 25 March 1983.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The inquiry was held on 2 5 .0 3 .1983"
+      },
+      "predicate": {
+        "raw_predicate": "INQUIRY_HELD",
+        "description": "Inquiry held"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E12",
+          "raw_role": "Subject of complaint",
+          "role_description": "Subject of complaint"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F14",
+      "fact_type": "CONTENTION",
+      "description": "On 4 April 1983 the second respondent summoned the petitioner and tried to persuade the petitioner to withdraw the complaint.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "tried to persuade the Petitioner to withdraw his complaint"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_TO_WITHDRAW_COMPLAINT",
+        "description": "Asked to withdraw complaint"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Complainant",
+          "role_description": "Complainant"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E12",
+          "raw_role": "Subject of complaint",
+          "role_description": "Subject of complaint"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F15",
+      "fact_type": "ACTION",
+      "description": "On 6 June 1983 the Union wrote to the second respondent that Air Lanka was wasting funds on redundant expatriate staff.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "keeping on its payroll several redundant expatriate Captains and Flight Engineers"
+      },
+      "predicate": {
+        "raw_predicate": "EXPATRIATE_STAFF_LETTER",
+        "description": "Expatriate staff letter"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E11",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E2",
+          "raw_role": "Company criticised",
+          "role_description": "Company criticised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F16",
+      "fact_type": "CONTENTION",
+      "description": "Captain Pink told the petitioner that the second respondent wanted the petitioner interdicted because of Union membership.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "wanted the Petitioner to be interdicted because he was a member of the Union"
+      },
+      "predicate": {
+        "raw_predicate": "INTERDICTED_FOR_UNION_MEMBERSHIP",
+        "description": "Interdicted for union membership"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E16",
+          "raw_role": "Speaker",
+          "role_description": "Speaker"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person affected",
+          "role_description": "Person affected"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E11",
+          "raw_role": "Trade union",
+          "role_description": "Trade union"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F17",
+      "fact_type": "EVENT",
+      "description": "The petitioner was interdicted without pay from 14 June 1983.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "he had been interdicted with effect from"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_INTERDICTED",
+        "description": "Petitioner interdicted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person interdicted",
+          "role_description": "Person interdicted"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E21",
+          "raw_role": "Sender of letter",
+          "role_description": "Sender of letter"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F18",
+      "fact_type": "EVENT",
+      "description": "On 19 June 1983 the petitioner was told that pay would continue until the end of the Disciplinary Inquiry.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "he will be entitled to receive his pay pending the outcome of the Disciplinary Inquiry"
+      },
+      "predicate": {
+        "raw_predicate": "PAY_RESTORED",
+        "description": "Pay restored"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E21",
+          "raw_role": "Sender",
+          "role_description": "Sender"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F19",
+      "fact_type": "EVENT",
+      "description": "The petitioner received a charge sheet dated 29 June 1983 with five charges.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "setting out five charges against the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "CHARGE_SHEET_SERVED",
+        "description": "Charge sheet served"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person charged",
+          "role_description": "Person charged"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E28",
+          "raw_role": "Charge sheet",
+          "role_description": "Charge sheet"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F20",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 13 July 1983 the petitioner applied under Article 126 to stop the disciplinary inquiry and withdraw the interdiction, and for compensation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "for an order directing the Respondents not to proceed with the disciplinary inquiry"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E4",
+          "raw_role": "Third respondent",
+          "role_description": "Third respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E25",
+          "raw_role": "Rights claimed",
+          "role_description": "Rights claimed"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E26",
+          "raw_role": "Jurisdiction",
+          "role_description": "Jurisdiction"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F21",
+      "fact_type": "STATE",
+      "description": "The petitioner did not accept an offer from Captain Carroll of pilot training abroad.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "Petitioner did not accept this offer"
+      },
+      "predicate": {
+        "raw_predicate": "PILOT_TRAINING_DECLINED",
+        "description": "Pilot training declined"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person offered",
+          "role_description": "Person offered"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E15",
+          "raw_role": "Person offering",
+          "role_description": "Person offering"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F22",
+      "fact_type": "CONTENTION",
+      "description": "Everything that happened to the petitioner followed from the refusal to resign from the Union.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "everything flowed from the fact that the Petitioner refused to resign from the Union"
+      },
+      "predicate": {
+        "raw_predicate": "VICTIMISED_FOR_NOT_RESIGNING",
+        "description": "Victimised for not resigning"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E22",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person affected",
+          "role_description": "Person affected"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E11",
+          "raw_role": "Trade union",
+          "role_description": "Trade union"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F23",
+      "fact_type": "CONTENTION",
+      "description": "Captain Carroll denied giving an ultimatum.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "denied that he gave an ultimatum to the Petitioner to resign from the union"
+      },
+      "predicate": {
+        "raw_predicate": "ULTIMATUM_DENIED",
+        "description": "Ultimatum denied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E15",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F24",
+      "fact_type": "CONTENTION",
+      "description": "Captain Carroll said that it was normal airline practice to discourage managers from active union membership because of possible conflicts of interest.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "a conflict of interests could arise between such persons holding managerial appointments and the Company"
+      },
+      "predicate": {
+        "raw_predicate": "NORMAL_AIRLINE_PRACTICE",
+        "description": "Normal airline practice"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E15",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E2",
+          "raw_role": "Company",
+          "role_description": "Company"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F25",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent said that Captain Carroll issued the circular and that compliance was not insisted on.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "compliance with it was not insisted upon"
+      },
+      "predicate": {
+        "raw_predicate": "CIRCULAR_NOT_ENFORCED",
+        "description": "Circular not enforced"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E15",
+          "raw_role": "Issuer",
+          "role_description": "Issuer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E27",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F26",
+      "fact_type": "STATE",
+      "description": "Three other officers named in the circular said that they did not resign on receiving it, were promoted and suffered no discrimination.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "that inspite of their membership of the Union they received their respective promotions in due time"
+      },
+      "predicate": {
+        "raw_predicate": "OTHER_OFFICERS_NOT_DISCRIMINATED",
+        "description": "Other officers not discriminated"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E17",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E18",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E19",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E24",
+          "raw_role": "Trade union of two officers",
+          "role_description": "Trade union of two officers"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E11",
+          "raw_role": "Trade union of one officer",
+          "role_description": "Trade union of one officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F27",
+      "fact_type": "STATE",
+      "description": "First Officer Bibile, Secretary of the pilots' union, said that there had never been any victimisation.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "he has never been victimized in any manner whatsoever"
+      },
+      "predicate": {
+        "raw_predicate": "UNION_SECRETARY_NOT_VICTIMISED",
+        "description": "Union secretary not victimised"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E20",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E24",
+          "raw_role": "Trade union",
+          "role_description": "Trade union"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F28",
+      "fact_type": "CONTENTION",
+      "description": "Captain Pink confirmed being told to interdict the petitioner but denied that Union membership was the reason.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "specifically denies that the 2nd Respondent instructed him to do so because the Petitioner was a member of the Union"
+      },
+      "predicate": {
+        "raw_predicate": "UNION_REASON_DENIED_BY_PINK",
+        "description": "Union reason denied by pink"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E16",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Person giving instruction",
+          "role_description": "Person giving instruction"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person interdicted",
+          "role_description": "Person interdicted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F29",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent denied that the petitioner was interdicted because of Union membership.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "The 2nd Respondent denied that the decision to interdict the Petitioner was taken by him because"
+      },
+      "predicate": {
+        "raw_predicate": "UNION_REASON_DENIED_BY_CHAIRMAN",
+        "description": "Union reason denied by chairman"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person interdicted",
+          "role_description": "Person interdicted"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E11",
+          "raw_role": "Trade union",
+          "role_description": "Trade union"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F30",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent decided on the charge sheet and interdiction after learning of the two allegations against the petitioner.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "he decided that a Charge Sheet ought to be served on the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "INTERDICTION_ON_ALLEGATIONS",
+        "description": "Interdiction on allegations"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person charged",
+          "role_description": "Person charged"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E28",
+          "raw_role": "Charge sheet",
+          "role_description": "Charge sheet"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F31",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent denied summoning the petitioner on 4 April 1983 and said that the petitioner asked for the meeting.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "it was the Petitioner who came to his office and sought an interview"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_SOUGHT_INTERVIEW",
+        "description": "Petitioner sought interview"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Visitor",
+          "role_description": "Visitor"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F32",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the management broke its Disciplinary Rules when it started and held the inquiry.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "argued that the rules had been flouted"
+      },
+      "predicate": {
+        "raw_predicate": "DISCIPLINARY_RULES_FLOUTED",
+        "description": "Disciplinary rules flouted"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E22",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E29",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F33",
+      "fact_type": "DECISION",
+      "description": "Irregularities in the inquiry are not a concern in proceedings under Article 126, and the petitioner may have other remedies.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "with the propriety of the steps taken and irregularities if any, in the conduct of the inquiry"
+      },
+      "predicate": {
+        "raw_predicate": "INQUIRY_IRREGULARITIES_NOT_RELEVANT",
+        "description": "Inquiry irregularities not relevant"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E26",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F34",
+      "fact_type": "STATE",
+      "description": "The inquiry against the petitioner had already started before the Union's letter on expatriate staff.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "an inquiry against the Petitioner had already commenced"
+      },
+      "predicate": {
+        "raw_predicate": "INQUIRY_BEGAN_BEFORE_LETTER",
+        "description": "Inquiry began before letter"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Person under inquiry",
+          "role_description": "Person under inquiry"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F35",
+      "fact_type": "STATE",
+      "description": "Captain Carroll and Captain Pink, and not the second respondent, raised the question of Union membership with the petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "who took up with the Petitioner the question of his membership of the Union and not the 2nd Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "MEMBERSHIP_RAISED_BY_OTHERS",
+        "description": "Membership raised by others"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E15",
+          "raw_role": "Person raising question",
+          "role_description": "Person raising question"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E16",
+          "raw_role": "Person raising question",
+          "role_description": "Person raising question"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Person who did not",
+          "role_description": "Person who did not"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F36",
+      "fact_type": "STATE",
+      "description": "Only the second respondent took the allegations about the petitioner's conduct on 16 September 1982 seriously.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "It was the 2nd Respondent who has taken the allegations seriously"
+      },
+      "predicate": {
+        "raw_predicate": "CHAIRMAN_TOOK_ALLEGATIONS_SERIOUSLY",
+        "description": "Chairman took allegations seriously"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E15",
+          "raw_role": "Person who did not",
+          "role_description": "Person who did not"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E16",
+          "raw_role": "Person who did not",
+          "role_description": "Person who did not"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F37",
+      "fact_type": "STATE",
+      "description": "Counsel for the petitioner repeatedly said that no malice was alleged against the second respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "he was not alleging any malice against the 2nd Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "NO_MALICE_ALLEGED",
+        "description": "No malice alleged"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E22",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E3",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F38",
+      "fact_type": "STATE",
+      "description": "Because the respondents and others denied the allegations, only the petitioner's affidavit was left to support them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "there remains only the Petitioner's affidavit"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_PETITIONER_AFFIDAVIT_REMAINS",
+        "description": "Only petitioner affidavit remains"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F39",
+      "fact_type": "DECISION",
+      "description": "The petitioner did not prove victimisation for trade union activities.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the Petitioner has failed to establish that he was being victimized on account of his trade Union activities"
+      },
+      "predicate": {
+        "raw_predicate": "VICTIMISATION_NOT_PROVED",
+        "description": "Victimisation not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Party with burden",
+          "role_description": "Party with burden"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E11",
+          "raw_role": "Trade union",
+          "role_description": "Trade union"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-010_F40",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application with costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "we dismiss the Application with costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-010_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E6",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E7",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E8",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E9",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-010_E10",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F4",
+      "target_fact_id": "SLLR-1983-V2-010_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "QUESTIONS_THEN_INCIDENT",
+      "description": "The incident arose from the questions put to the cadet pilot.",
+      "evidence_text": "the incident arose as a result of certain questions"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F3",
+      "target_fact_id": "SLLR-1983-V2-010_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "INCIDENT_THEN_COMPLAINT",
+      "description": "The petitioner and the Union complained about the incident.",
+      "evidence_text": "also complaining about the same incident and asking for an immediate inquiry"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F5",
+      "target_fact_id": "SLLR-1983-V2-010_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "COMPLAINT_THEN_REPLY",
+      "description": "Captain Carroll replied to the petitioner's complaint.",
+      "evidence_text": "informing him that he held an inquiry in to the Petitioner's complaint"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F7",
+      "target_fact_id": "SLLR-1983-V2-010_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ULTIMATUM_THEN_CIRCULAR",
+      "description": "The petitioner says the circular followed the ultimatum.",
+      "evidence_text": "was followed by the circular P9"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F9",
+      "target_fact_id": "SLLR-1983-V2-010_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SUSPENSION_THEN_EXPLANATION",
+      "description": "The suspension was explained after it ended.",
+      "evidence_text": "Thereafter when the Petitioner met Captain Carroll and Captain Pink regarding the suspension"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F11",
+      "target_fact_id": "SLLR-1983-V2-010_F12",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "MISSED_INQUIRY_THEN_NEW_NOTICE",
+      "description": "The March notice came after the missed inquiry in February.",
+      "evidence_text": "the Manager Personnel informed the Petitioner that an inquiry would be held"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F12",
+      "target_fact_id": "SLLR-1983-V2-010_F13",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NOTICE_THEN_INQUIRY",
+      "description": "The inquiry took place after the notice.",
+      "evidence_text": "The inquiry was held on"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F13",
+      "target_fact_id": "SLLR-1983-V2-010_F14",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "INQUIRY_THEN_MEETING",
+      "description": "The meeting with the second respondent came after the first day of the inquiry.",
+      "evidence_text": "Further inquiry was fixed for"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F17",
+      "target_fact_id": "SLLR-1983-V2-010_F18",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "INTERDICTION_THEN_PAY",
+      "description": "The decision on pay came after the interdiction.",
+      "evidence_text": "he will be entitled to receive his pay"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F17",
+      "target_fact_id": "SLLR-1983-V2-010_F19",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "INTERDICTION_THEN_CHARGES",
+      "description": "The charge sheet came after the interdiction.",
+      "evidence_text": "The Petitioner thereafter received the Charge Sheet P29"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F19",
+      "target_fact_id": "SLLR-1983-V2-010_F20",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CHARGES_THEN_APPLICATION",
+      "description": "The application was filed after the charge sheet and the petitioner's reply.",
+      "evidence_text": "Three days later the Petitioner filed this application"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F7",
+      "target_fact_id": "SLLR-1983-V2-010_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ULTIMATUM_BEHIND_ARGUMENT",
+      "description": "The claimed ultimatum is the basis of the victimisation argument.",
+      "evidence_text": "the first time that the question of his membership of the union was raised"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F16",
+      "target_fact_id": "SLLR-1983-V2-010_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON_BEHIND_ARGUMENT",
+      "description": "The claimed reason for the interdiction supports the victimisation argument.",
+      "evidence_text": "whether the Petitioner was victimized on account of his union activities"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F7",
+      "target_fact_id": "SLLR-1983-V2-010_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ULTIMATUM_DISPUTED",
+      "description": "Captain Carroll denied the ultimatum.",
+      "evidence_text": "Captain Carroll denied that he gave an ultimatum"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F16",
+      "target_fact_id": "SLLR-1983-V2-010_F28",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REASON_DISPUTED_BY_PINK",
+      "description": "Captain Pink denied making the statement.",
+      "evidence_text": "He further denies that he conveyed to the Petitioner any such statement"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F16",
+      "target_fact_id": "SLLR-1983-V2-010_F29",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REASON_DISPUTED_BY_CHAIRMAN",
+      "description": "The second respondent denied that this was the reason.",
+      "evidence_text": "that he told anyone that that was the reason for the Petitioner's interdiction"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F14",
+      "target_fact_id": "SLLR-1983-V2-010_F31",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MEETING_DISPUTED",
+      "description": "The second respondent gave a different account of the meeting.",
+      "evidence_text": "denies that he summoned the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F24",
+      "target_fact_id": "SLLR-1983-V2-010_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRACTICE_EXPLAINS_CIRCULAR",
+      "description": "The respondents explained the circular as normal airline practice.",
+      "evidence_text": "the circular was consistent with normal airline practice"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F30",
+      "target_fact_id": "SLLR-1983-V2-010_F17",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DECISION_THEN_INTERDICTION",
+      "description": "The second respondent's decision led to the interdiction.",
+      "evidence_text": "He accordingly issued instructions to the Manager Personnel"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F32",
+      "target_fact_id": "SLLR-1983-V2-010_F33",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "RULES_ARGUMENT_REJECTED",
+      "description": "The Court held that the irregularities were outside these proceedings.",
+      "evidence_text": "Even assuming that the rules have been flouted"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F22",
+      "target_fact_id": "SLLR-1983-V2-010_F39",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "VICTIMISATION_ARGUMENT_REJECTED",
+      "description": "The Court rejected the victimisation argument.",
+      "evidence_text": "the Petitioner has failed to establish that he was being victimized"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F23",
+      "target_fact_id": "SLLR-1983-V2-010_F38",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CARROLL_DENIAL_COUNTS",
+      "description": "Captain Carroll's denial is one reason only the petitioner's affidavit remains.",
+      "evidence_text": "In view of the denial of the Petitioner's allegations"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F28",
+      "target_fact_id": "SLLR-1983-V2-010_F38",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PINK_DENIAL_COUNTS",
+      "description": "Captain Pink's denial is one reason only the petitioner's affidavit remains.",
+      "evidence_text": "In view of the denial of the Petitioner's allegations"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F29",
+      "target_fact_id": "SLLR-1983-V2-010_F38",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CHAIRMAN_DENIAL_COUNTS",
+      "description": "The second respondent's denial is one reason only the petitioner's affidavit remains.",
+      "evidence_text": "In view of the denial of the Petitioner's allegations by the 2nd Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F38",
+      "target_fact_id": "SLLR-1983-V2-010_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EVIDENCE_TOO_WEAK",
+      "description": "The petitioner's affidavit alone did not prove victimisation.",
+      "evidence_text": "On the material available before us"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-010_F39",
+      "target_fact_id": "SLLR-1983-V2-010_F40",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NOT_PROVED_TO_DISMISSAL",
+      "description": "The application was dismissed because victimisation was not proved.",
+      "evidence_text": "For these reasons we dismiss the Application"
+    }
+  ],
+  "citations": []
+}

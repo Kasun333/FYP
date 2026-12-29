@@ -1,0 +1,676 @@
+{
+  "case_id": "SLLR-1983-V2-031",
+  "case_title": "KUMARASINGHE v. RATNAKUMARA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1983-11-29",
+    "case_number": "S.C. APPLICATION 57/83"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1983-V2-031_E1",
+      "name": "Kumarasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who says that the police assaulted them."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E2",
+      "name": "Ratnakumara and others",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The respondents."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E3",
+      "name": "Rajasinghe Bandara",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner's brother, who gave an affidavit."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E4",
+      "name": "Manoli Dharmadasa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner's mother, who gave an affidavit."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E5",
+      "name": "Additional Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "S.W.B. Wadugodapitiya, counsel for the fifth to seventh respondents, who raised the objection."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E6",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that overruled the objection."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E7",
+      "name": "Sharvananda, A.C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the decision."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E8",
+      "name": "Colin-Thome, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E9",
+      "name": "Abdul Cader, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E10",
+      "name": "Rule 65(1) of the Supreme Court Rules 1978",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that a petition must be supported by an affidavit."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E11",
+      "name": "Article 126(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on petitions about fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E12",
+      "name": "Section 179 of the Civil Procedure Code",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that allows facts to be proved by affidavit."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E13",
+      "name": "Section 181 of the Civil Procedure Code",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on what an affidavit may contain."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E14",
+      "name": "Vavuniya Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place of the second alleged assault."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E15",
+      "name": "Vavuniya Hospital",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The hospital where the petitioner was kept under police guard."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-031_E16",
+      "name": "Police guard at the hospital",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Two armed policemen posted at the petitioner's bed."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1983-V2-031_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner was assaulted on 21 August 1983, and the brother and mother say that they saw it.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "state they are eye-witnesses to the assault on the 21st August 1983"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULT_21_AUGUST",
+        "description": "Assault 21 august"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E1",
+          "raw_role": "Person assaulted",
+          "role_description": "Person assaulted"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E3",
+          "raw_role": "Eyewitness",
+          "role_description": "Eyewitness"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E4",
+          "raw_role": "Eyewitness",
+          "role_description": "Eyewitness"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner was assaulted at the Vavuniya Police Station on 26 August 1983.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the alleged assault on the petitioner at the Vavuniya Police Station on the 26th August, 1983"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULT_26_AUGUST",
+        "description": "Assault 26 august"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E1",
+          "raw_role": "Person assaulted",
+          "role_description": "Person assaulted"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E14",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F3",
+      "fact_type": "STATE",
+      "description": "On 27 August 1983 the brother and mother saw the petitioner in hospital, unconscious and with a swollen face.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "unconscious and in a critical condition, his face was swollen beyond recognition"
+      },
+      "predicate": {
+        "raw_predicate": "INJURIES_SEEN",
+        "description": "Injuries seen"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E1",
+          "raw_role": "Injured person",
+          "role_description": "Injured person"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E3",
+          "raw_role": "Witness",
+          "role_description": "Witness"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E4",
+          "raw_role": "Witness",
+          "role_description": "Witness"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F4",
+      "fact_type": "EVENT",
+      "description": "The police guard refused a request to let a Justice of the Peace see the petitioner to sign an affidavit.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "for the purpose of signing an affidavit, but was refused"
+      },
+      "predicate": {
+        "raw_predicate": "AFFIDAVIT_PREVENTED",
+        "description": "Affidavit prevented"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E1",
+          "raw_role": "Person making request",
+          "role_description": "Person making request"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E16",
+          "raw_role": "Persons who refused",
+          "role_description": "Persons who refused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner filed a petition with affidavits from the brother and the mother, but without the petitioner's own affidavit.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the petitioner has failed to file his own affidavit verifying the facts"
+      },
+      "predicate": {
+        "raw_predicate": "PETITION_FILED",
+        "description": "Petition filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E2",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E3",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E4",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F6",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Additional Solicitor-General objected at the start of the hearing that the application does not follow Rule 65(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "a preliminary objection was raised by the Addl. Solicitor-General"
+      },
+      "predicate": {
+        "raw_predicate": "PRELIMINARY_OBJECTION",
+        "description": "Preliminary objection"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E5",
+          "raw_role": "Person objecting",
+          "role_description": "Person objecting"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E10",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F7",
+      "fact_type": "CONTENTION",
+      "description": "The rule requires a petitioner to support the petition with the petitioner's own affidavit, or the application must be rejected.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "that the petitioner should support his petition with his own affidavit"
+      },
+      "predicate": {
+        "raw_predicate": "OWN_AFFIDAVIT_REQUIRED",
+        "description": "Own affidavit required"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E5",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E10",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F8",
+      "fact_type": "DECISION",
+      "description": "An affidavit supporting the application serves as proof of the facts in it and has the same standing as oral evidence.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "Affidavit evidence carries equal sanctity as oral evidence"
+      },
+      "predicate": {
+        "raw_predicate": "AFFIDAVIT_IS_PROOF",
+        "description": "Affidavit is proof"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F9",
+      "fact_type": "STATE",
+      "description": "An affidavit that does not meet the requirements of section 181 does not give the necessary proof.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "does not furnish the necessary proof"
+      },
+      "predicate": {
+        "raw_predicate": "AFFIDAVIT_LIMITS",
+        "description": "Affidavit limits"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E13",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F10",
+      "fact_type": "STATE",
+      "description": "Section 179 lets a court order that facts be proved by affidavit instead of oral testimony.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "that the court may at any time for sufficient reasons order that any particular fact or facts may be proved by affidavit"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_MAY_ALLOW_AFFIDAVIT",
+        "description": "Court may allow affidavit"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E12",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F11",
+      "fact_type": "DECISION",
+      "description": "A stranger cannot make the affidavit, but any person who is personally aware of the facts may do so.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "may be made by any person who is personally aware of the facts"
+      },
+      "predicate": {
+        "raw_predicate": "ANY_PERSON_AWARE_OF_FACTS",
+        "description": "Any person aware of facts"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F12",
+      "fact_type": "DECISION",
+      "description": "The Court would be extremely reluctant to grant relief if a petitioner who personally knows the facts does not file an affidavit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "then the court would be extremely reluctant to grant relief"
+      },
+      "predicate": {
+        "raw_predicate": "RELUCTANT_WITHOUT_OWN_AFFIDAVIT",
+        "description": "Reluctant without own affidavit"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F13",
+      "fact_type": "DECISION",
+      "description": "A petitioner may be excused from filing an affidavit if unable to do so for a good reason.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the petitioner may be excused from filing an affidavit"
+      },
+      "predicate": {
+        "raw_predicate": "GOOD_REASON_EXCUSES",
+        "description": "Good reason excuses"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F14",
+      "fact_type": "DECISION",
+      "description": "The rule does not say that the person who swears the affidavit must be the petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "It does not predicate that the person swearing the affidavit must be the petitioner himself"
+      },
+      "predicate": {
+        "raw_predicate": "RULE_DOES_NOT_REQUIRE_PETITIONER",
+        "description": "Rule does not require petitioner"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E10",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-031_F15",
+      "fact_type": "DECISION",
+      "description": "The Court overruled the preliminary objection that an application under Article 126(2) always needs the petitioner's own affidavit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "cannot be sustained and hence we overrule the preliminary objection"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTION_OVERRULED",
+        "description": "Objection overruled"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-031_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E5",
+          "raw_role": "Person objecting",
+          "role_description": "Person objecting"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E11",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E7",
+          "raw_role": "Author of decision",
+          "role_description": "Author of decision"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E8",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-031_E9",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1983-V2-031_F1",
+      "target_fact_id": "SLLR-1983-V2-031_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FIRST_ASSAULT_THEN_SECOND",
+      "description": "The second alleged assault came after the first.",
+      "evidence_text": "assaulted on the 21st August 1983 and on 26th August 1 983"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-031_F2",
+      "target_fact_id": "SLLR-1983-V2-031_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ASSAULT_THEN_HOSPITAL",
+      "description": "The family saw the petitioner in hospital the day after the second alleged assault.",
+      "evidence_text": "they visited the petitioner at the Vavuniya Hospital on the 27th August 1983"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-031_F5",
+      "target_fact_id": "SLLR-1983-V2-031_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PETITION_THEN_OBJECTION",
+      "description": "The objection was made about the petition as filed.",
+      "evidence_text": "in that, the petition of the petitioner has not been supported by the affidavit of the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-031_F7",
+      "target_fact_id": "SLLR-1983-V2-031_F6",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARGUMENT_FOR_OBJECTION",
+      "description": "The reading of the rule is the ground of the objection.",
+      "evidence_text": "He has contended that it is an imperative requirement of the Rule"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-031_F7",
+      "target_fact_id": "SLLR-1983-V2-031_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OWN_AFFIDAVIT_ARGUMENT_REJECTED",
+      "description": "The Court held that the argument reads words into the rule that are not there.",
+      "evidence_text": "postulates our reading into rule 65(1) (a) words which are not there"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-031_F11",
+      "target_fact_id": "SLLR-1983-V2-031_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OTHER_WITNESSES_ALLOWED",
+      "description": "Affidavits from others who know the facts are allowed.",
+      "evidence_text": "there is no bar to their filing affidavits in support of the petition"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-031_F14",
+      "target_fact_id": "SLLR-1983-V2-031_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RULE_READING_TO_ORDER",
+      "description": "The objection failed because the rule does not require the petitioner's own affidavit.",
+      "evidence_text": "failure to file such an affidavit entails the consequence of the application being rejected cannot be sustained"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Samarawickrema v. The Attorney-General (1983) Srikantha Law Reports 47",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the judgment in Samarawickrema v. The Attorney-General"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V2-003",
+      "cited_case_title": "Rasheed Ali v. Mohamed Ali (1981) 2 Sri LR 29",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "which held that the Supreme Court rules are mandatory in nature"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V2-001",
+      "cited_case_title": "Nicholas v. O.L.M. Macan Markar Ltd. (1981) 2 Sri LR 1",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "which held that the Supreme Court rules are mandatory in nature"
+    },
+    {
+      "cited_case_id": "ALLER-1950-2-36",
+      "cited_case_title": "Re Cohen (1950) 2 All ER 36",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "As relevantly stated by Evershed M.R., In Re. Cohen"
+    },
+    {
+      "cited_case_id": "NLR-47-512",
+      "cited_case_title": "Simeon Fernando v. Gunasekera 47 NLR 512",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "vide Simeon Fernando v. Gunasekera"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "In re Young Manufacturing Co. Ltd. (1980) 2 Ch. 753",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In Re. Young Manufacturing Co. Ltd"
+    }
+  ]
+}

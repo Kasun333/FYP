@@ -1,0 +1,2442 @@
+{
+  "case_id": "SLLR-1978-V1-010",
+  "case_title": "PALIHAWADANA v. ATTORNEY-GENERAL AND TWO OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1979-04-27",
+    "case_number": "S.C. NO. 12 of 1979"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1978-V1-010_E1",
+      "name": "Palihawadana",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, an unemployed resident and voter of Hewaheta aged 24."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E2",
+      "name": "Attorney-General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "Respondent named in the title."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E3",
+      "name": "Secretary, Ministry of Plan Implementation (Dr Wickrema Weerasooriya)",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The 2nd respondent."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E4",
+      "name": "Assistant Government Agent, Ratha Hewaheta, and Chairman, Job Placement Committee",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The 3rd respondent."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E5",
+      "name": "Supreme Court",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "Court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E6",
+      "name": "Sharvananda, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge who wrote the first opinion."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E7",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge who wrote the second opinion."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E8",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge who wrote the third opinion."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E9",
+      "name": "Dr Colvin R. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Lead counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E10",
+      "name": "(Mrs) M. Muttettuwegama",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E11",
+      "name": "Jayantha Wickremaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E12",
+      "name": "G.P.S. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Deputy Solicitor-General, for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E13",
+      "name": "S. Ratnapala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "State Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E14",
+      "name": "T.G. Gooneratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "State Attorney who instructed counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E15",
+      "name": "Anura Daniel",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Member of Parliament for Hewaheta."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E16",
+      "name": "Members of Parliament",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Persons who nominate job applicants under the scheme."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E17",
+      "name": "Cabinet",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "Body whose decisions created the scheme."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E18",
+      "name": "Lanka Sama Samaja Party",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The petitioner's party."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E19",
+      "name": "United National Party",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "Anura Daniel's party."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E20",
+      "name": "Sri Lanka Freedom Party Members of Parliament",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Eight Members of Parliament who were not given forms."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E21",
+      "name": "Job Bank Scheme",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "Scheme for placing unemployed persons in State and public sector institutions."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E22",
+      "name": "Circular Letter 2R1 dated 12 January 1978",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "Letter to Members of Parliament that sets out the scheme and its criteria."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E23",
+      "name": "Sub-paragraph (c) of 2R1",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Criterion on family employment and low income."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E24",
+      "name": "Constitution of the Democratic Socialist Republic of Sri Lanka (1978)",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The Constitution, in force from 7 September 1978."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E25",
+      "name": "Article 12",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Guarantee of equality and non-discrimination."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E26",
+      "name": "Article 126",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Jurisdiction over infringement of fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E27",
+      "name": "Article 27(6)",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Directive principle on equality of opportunity."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E28",
+      "name": "Article 14 of the Indian Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Indian equality provision, equivalent to Article 12."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E29",
+      "name": "Article 16 of the Indian Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Indian provision on equality of opportunity in public employment."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E30",
+      "name": "Article 172",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Provision on when the Constitution comes into force."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E31",
+      "name": "Siripala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Grama Sevaka who gave an affidavit on the petitioner's family."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E32",
+      "name": "Petitioner's parents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "A retired headmaster and an assistant teacher."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E33",
+      "name": "Godamunne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Lanka Sama Samaja Party member who was refused a form."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E34",
+      "name": "Maitripala Senanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Chief Whip of the Sri Lanka Freedom Party, who gave an affidavit."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E35",
+      "name": "Hewaheta electorate",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The petitioner's electorate."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E36",
+      "name": "Job Bank application form",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Form needed to register for State employment."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-010_E37",
+      "name": "Unemployed persons who satisfy the eligibility criteria",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Class from which one thousand are nominated in each electorate."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1978-V1-010_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner is a 24-year-old resident and voter of Hewaheta and an active member of the Lanka Sama Samaja Party.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "he is also an active member of the Lanka Sama Samaja Party"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_BACKGROUND",
+        "description": "Petitioner background"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "person described",
+          "role_description": "person described"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E18",
+          "raw_role": "party",
+          "role_description": "party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E35",
+          "raw_role": "electorate",
+          "role_description": "electorate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F2",
+      "fact_type": "EVENT",
+      "description": "The Job Bank Scheme came from Cabinet decisions made before the Constitution, and its basis is Circular Letter 2R1 of 12 January 1978.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "The scheme had apparently originated in a series of Cabinet decisions prior to the adoption of the present Constitution."
+      },
+      "predicate": {
+        "raw_predicate": "SCHEME_STARTED",
+        "description": "Scheme started"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E17",
+          "raw_role": "body that decided",
+          "role_description": "body that decided"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E22",
+          "raw_role": "basis of the scheme",
+          "role_description": "basis of the scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F3",
+      "fact_type": "STATE",
+      "description": "Under the scheme each Member of Parliament nominates one thousand unemployed persons from the electorate.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "The Scheme envisages the nomination of one thousand unemployed persons by the Member of Parliament from his electorate."
+      },
+      "predicate": {
+        "raw_predicate": "MP_NOMINATES_THOUSAND",
+        "description": "Mp nominates thousand"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E16",
+          "raw_role": "nominator",
+          "role_description": "nominator"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E37",
+          "raw_role": "persons nominated",
+          "role_description": "persons nominated"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F4",
+      "fact_type": "STATE",
+      "description": "A nominee's family should have no income earner, or an income too low to sustain the unemployed person and the other members.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "In the family of the person nominated, there should be no income-earner, or the income must be so low that it is inadequate to sustain the unemployed person and other members in his family."
+      },
+      "predicate": {
+        "raw_predicate": "INCOME_CRITERION",
+        "description": "Income criterion"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E23",
+          "raw_role": "criterion",
+          "role_description": "criterion"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E37",
+          "raw_role": "persons covered",
+          "role_description": "persons covered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F5",
+      "fact_type": "DECISION",
+      "description": "The Cabinet decided that all non-staff grade vacancies in State institutions should be filled only through the Job Bank.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "should be filled only through the Job Bank and that all recruitment should only be through the Job Bank"
+      },
+      "predicate": {
+        "raw_predicate": "JOB_BANK_ONLY_ROUTE",
+        "description": "Job bank only route"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E17",
+          "raw_role": "body that decided",
+          "role_description": "body that decided"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "only route to recruitment",
+          "role_description": "only route to recruitment"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F6",
+      "fact_type": "STATE",
+      "description": "Application forms are issued only to Members of Parliament, for distribution to the one thousand persons they select.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the application forms are issued only to a Member of Parliament for distribution to the one thousand selected unemployed persons"
+      },
+      "predicate": {
+        "raw_predicate": "FORMS_ONLY_THROUGH_MP",
+        "description": "Forms only through mp"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E16",
+          "raw_role": "distributor",
+          "role_description": "distributor"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E36",
+          "raw_role": "form",
+          "role_description": "form"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F7",
+      "fact_type": "STATE",
+      "description": "The petitioner states that he first learned of the scheme from newspapers in December 1978.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "in December 1978 he became aware for the first time, through certain articles appearing in the daily papers"
+      },
+      "predicate": {
+        "raw_predicate": "LEARNED_OF_SCHEME_LATE",
+        "description": "Learned of scheme late"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "person who learned",
+          "role_description": "person who learned"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F8",
+      "fact_type": "ACTION",
+      "description": "On 1 January 1979 the petitioner wrote to the 3rd respondent for a form, and got no reply although receipt was admitted.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "on the 1st January 1979, the petitioner wrote to the 3rd respondent asking for an official form to enable him to apply for registration in the Job Bank"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_THIRD_RESPONDENT",
+        "description": "Asked third respondent"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "person asking",
+          "role_description": "person asking"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E4",
+          "raw_role": "person asked",
+          "role_description": "person asked"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E36",
+          "raw_role": "form",
+          "role_description": "form"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F9",
+      "fact_type": "ACTION",
+      "description": "On 23 January 1979 the petitioner wrote to the Member of Parliament for Hewaheta for a form.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "on the 23rd of January 1979, he wrote to the Member of Parliament, Hewaheta asking for an application form"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_MP",
+        "description": "Asked mp"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "person asking",
+          "role_description": "person asking"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E15",
+          "raw_role": "person asked",
+          "role_description": "person asked"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E36",
+          "raw_role": "form",
+          "role_description": "form"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F10",
+      "fact_type": "ACTION",
+      "description": "The petitioner wrote to the 2nd respondent on 31 January 1979 for a form, and was told in a reply of 9 February 1979 that the request could not be granted.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "he received X9 of 9.2.79 in which he stated he could not accede to his request"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_SECOND_RESPONDENT",
+        "description": "Asked second respondent"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "person asking",
+          "role_description": "person asking"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E3",
+          "raw_role": "person who refused",
+          "role_description": "person who refused"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E36",
+          "raw_role": "form",
+          "role_description": "form"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F11",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied under Article 126, claiming infringement of Article 12(1) and 12(2), and asked that the 2nd respondent be ordered to issue the form.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "has asked for a direction from this Court to order the 2nd respondent to issue to the petitioner an application form for registration at the Job Bank"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_TO_COURT",
+        "description": "Applied to court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E3",
+          "raw_role": "respondent",
+          "role_description": "respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E4",
+          "raw_role": "respondent",
+          "role_description": "respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E2",
+          "raw_role": "respondent",
+          "role_description": "respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E25",
+          "raw_role": "rights relied on",
+          "role_description": "rights relied on"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E26",
+          "raw_role": "source of jurisdiction",
+          "role_description": "source of jurisdiction"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F12",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner states that the Member of Parliament did not nominate him because he belongs to the Lanka Sama Samaja Party, which is opposed to the United National Party.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "for the reason that he belongs to the Lanka Sama Samaja Party, a political party opposed to the United National Party"
+      },
+      "predicate": {
+        "raw_predicate": "EXCLUDED_FOR_PARTY",
+        "description": "Excluded for party"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "person excluded",
+          "role_description": "person excluded"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E15",
+          "raw_role": "person accused",
+          "role_description": "person accused"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E18",
+          "raw_role": "petitioner's party",
+          "role_description": "petitioner's party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E19",
+          "raw_role": "Member of Parliament's party",
+          "role_description": "Member of Parliament's party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F13",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that the scheme is discriminatory because it gives a Member of Parliament a naked, uncontrolled and unguided power of selection.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "it vests naked and arbitrary power of selection in the M.P. and that his discretion is absolute, uncontrolled and unguided"
+      },
+      "predicate": {
+        "raw_predicate": "ARBITRARY_POWER",
+        "description": "Arbitrary power"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E9",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E16",
+          "raw_role": "holders of the power",
+          "role_description": "holders of the power"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme attacked",
+          "role_description": "scheme attacked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F14",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that the discretion is not arbitrary, because the Member of Parliament must follow the eligibility criteria.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "is required to conform to the eligibility criteria prescribed by the scheme and hence his discretion is not arbitrary"
+      },
+      "predicate": {
+        "raw_predicate": "DISCRETION_GUIDED",
+        "description": "Discretion guided"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E12",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E16",
+          "raw_role": "holders of the discretion",
+          "role_description": "holders of the discretion"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme defended",
+          "role_description": "scheme defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F15",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that the low income criterion can be abused on a large scale, because the Member of Parliament's own satisfaction decides it.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "is susceptible of large scale abuse in its application, as the subjective satisfaction of the M.P. is the deciding factor"
+      },
+      "predicate": {
+        "raw_predicate": "LOW_INCOME_CRITERION_OPEN_TO_ABUSE",
+        "description": "Low income criterion open to abuse"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E9",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E23",
+          "raw_role": "criterion attacked",
+          "role_description": "criterion attacked"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E16",
+          "raw_role": "decision makers",
+          "role_description": "decision makers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F16",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that every unemployed person has the right to apply for a job and that the Government could not lay down criteria that shut a person out.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "the Government had no right to lay down criteria which would shut him out or act as a hurdle to his aspirations"
+      },
+      "predicate": {
+        "raw_predicate": "NO_CRITERIA_ALLOWED",
+        "description": "No criteria allowed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E9",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E22",
+          "raw_role": "criteria attacked",
+          "role_description": "criteria attacked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F17",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General objected that the petitioner has no locus standi to make the application.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "The Deputy Solicitor-General raised the objection that the petitioner has no focus stand i to make this application"
+      },
+      "predicate": {
+        "raw_predicate": "NO_LOCUS_STANDI",
+        "description": "No locus standi"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E12",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "person objected to",
+          "role_description": "person objected to"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E26",
+          "raw_role": "provision relied on by the petitioner",
+          "role_description": "provision relied on by the petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F18",
+      "fact_type": "CONTENTION",
+      "description": "Anura Daniel stated that he had finished distributing the forms by 3 August 1978, before the petitioner's request, and denied discrimination.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "he had finished distributing the forms sent to him in terms of the Job Bank criteria as early as the 3rd of August 1978"
+      },
+      "predicate": {
+        "raw_predicate": "FORMS_ALREADY_DISTRIBUTED",
+        "description": "Forms already distributed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E15",
+          "raw_role": "deponent",
+          "role_description": "deponent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E36",
+          "raw_role": "forms",
+          "role_description": "forms"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "person asking later",
+          "role_description": "person asking later"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F19",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that the violation complained of took place before 7 September 1978 and that the Constitution applies only prospectively.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 36,
+        "evidence_text": "violation of the provisions of the Constitution must be viewed prospectively and not retrospectively"
+      },
+      "predicate": {
+        "raw_predicate": "VIOLATION_BEFORE_CONSTITUTION",
+        "description": "Violation before constitution"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E12",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E24",
+          "raw_role": "Constitution",
+          "role_description": "Constitution"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E30",
+          "raw_role": "provision relied on",
+          "role_description": "provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F20",
+      "fact_type": "STATE",
+      "description": "By the Grama Sevaka's affidavit, which the petitioner did not deny, the petitioner's father is a retired headmaster eligible for a pension, the mother is a teacher earning over Rs. 700 a month, and the parents own land and a house.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 35,
+        "evidence_text": "The facts stated in the affidavit have not been controverted or denied by the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "FAMILY_MEANS",
+        "description": "Family means"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E31",
+          "raw_role": "deponent",
+          "role_description": "deponent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E32",
+          "raw_role": "persons described",
+          "role_description": "persons described"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "person who did not deny",
+          "role_description": "person who did not deny"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F21",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner averred that Anura Daniel gave the forms to a party organization and sent applicants to it, and supported this with Godamunne's affidavit.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "had entrusted the application forms he had received to his party organization and any person who applied for a form from him was referred to that organization"
+      },
+      "predicate": {
+        "raw_predicate": "FORMS_THROUGH_PARTY",
+        "description": "Forms through party"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "person making the allegation",
+          "role_description": "person making the allegation"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E15",
+          "raw_role": "person accused",
+          "role_description": "person accused"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E33",
+          "raw_role": "supporting deponent",
+          "role_description": "supporting deponent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E36",
+          "raw_role": "forms",
+          "role_description": "forms"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F22",
+      "fact_type": "CONTENTION",
+      "description": "Anura Daniel denied that forms were distributed through party branches.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "Mr Anura Daniel has however denied the allegation that forms were distributed through the party branches."
+      },
+      "predicate": {
+        "raw_predicate": "PARTY_DISTRIBUTION_DENIED",
+        "description": "Party distribution denied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E15",
+          "raw_role": "person denying",
+          "role_description": "person denying"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E36",
+          "raw_role": "forms",
+          "role_description": "forms"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F23",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner listed more than twenty cases in which forms went to persons from families with property and incomes.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "the petitioner enumerates more than twenty cases where the Member of Parliament has sought to apply the second criterion in sub-paragraph (c)"
+      },
+      "predicate": {
+        "raw_predicate": "BETTER_OFF_FAMILIES_CHOSEN",
+        "description": "Better off families chosen"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "deponent",
+          "role_description": "deponent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E15",
+          "raw_role": "person who distributed",
+          "role_description": "person who distributed"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E23",
+          "raw_role": "criterion applied",
+          "role_description": "criterion applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F24",
+      "fact_type": "STATE",
+      "description": "The eight Sri Lanka Freedom Party Members of Parliament were not given forms, which the respondents' counsel did not contest.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 36,
+        "evidence_text": "neither he nor any of the eight members of the Sri Lanka Freedom Party had been issued any of the forms indicated in 2R1"
+      },
+      "predicate": {
+        "raw_predicate": "SLFP_MEMBERS_NOT_GIVEN_FORMS",
+        "description": "Slfp members not given forms"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E20",
+          "raw_role": "persons not given forms",
+          "role_description": "persons not given forms"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E36",
+          "raw_role": "forms",
+          "role_description": "forms"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E34",
+          "raw_role": "deponent",
+          "role_description": "deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F25",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that Article 12 gives no right to State employment, only equality of opportunity to be considered for it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "It only guarantees a right of equality of opportunity for being considered for such employment."
+      },
+      "predicate": {
+        "raw_predicate": "OPPORTUNITY_NOT_EMPLOYMENT",
+        "description": "Opportunity not employment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E25",
+          "raw_role": "provision interpreted",
+          "role_description": "provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F26",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that Article 12 allows reasonable classification, which must rest on a real and substantial distinction reasonably related to its object.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The classification must not be arbitrary but should be based on some real and substantial distinction bearing a just and reasonable relation to the object sought to be attained."
+      },
+      "predicate": {
+        "raw_predicate": "REASONABLE_CLASSIFICATION_ALLOWED",
+        "description": "Reasonable classification allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E25",
+          "raw_role": "provision interpreted",
+          "role_description": "provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E28",
+          "raw_role": "equivalent provision considered",
+          "role_description": "equivalent provision considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F27",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that the part of the scheme letting the Member of Parliament determine the eligible class is valid, because the discretion there is guided and possible abuse does not make it invalid.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "The possibility of large-scale abuse does not render invalid that part of the scheme which provides for the M.P. determining the class of persons"
+      },
+      "predicate": {
+        "raw_predicate": "ELIGIBILITY_POWER_VALID",
+        "description": "Eligibility power valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E16",
+          "raw_role": "holders of the power",
+          "role_description": "holders of the power"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E37",
+          "raw_role": "class determined",
+          "role_description": "class determined"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F28",
+      "fact_type": "STATE",
+      "description": "Sharvananda, J. found that the scheme gives no guidelines for choosing the one thousand from the larger eligible class.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "The scheme does not lay down any guidelines for selection, but leaves it to the M.P.’s uncontrolled and arbitrary discretion to make the selection."
+      },
+      "predicate": {
+        "raw_predicate": "NO_GUIDELINES_FOR_SELECTION",
+        "description": "No guidelines for selection"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E16",
+          "raw_role": "persons with the discretion",
+          "role_description": "persons with the discretion"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E37",
+          "raw_role": "class selected from",
+          "role_description": "class selected from"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F29",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that the part of the scheme empowering a Member of Parliament to select the one thousand violates Article 12 and is unconstitutional.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "that part of the scheme destroys or makes illusory the fundamental right guaranteed by Article 12 and is violative of the Constitution and is unconstitutional"
+      },
+      "predicate": {
+        "raw_predicate": "SELECTION_PART_UNCONSTITUTIONAL",
+        "description": "Selection part unconstitutional"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E25",
+          "raw_role": "right violated",
+          "role_description": "right violated"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E24",
+          "raw_role": "Constitution",
+          "role_description": "Constitution"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F30",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that the petitioner does not satisfy the eligibility criteria and so cannot complain of discrimination on the ground of party membership.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "the petitioner is not a person who satisfies the eligibility criteria stipulated in the Job Bank Scheme"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_NOT_IN_CLASS",
+        "description": "Petitioner not in class"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "person outside the class",
+          "role_description": "person outside the class"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E37",
+          "raw_role": "eligible class",
+          "role_description": "eligible class"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E18",
+          "raw_role": "party of the petitioner",
+          "role_description": "party of the petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F31",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that the invalid part of the scheme can be severed from the valid part.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the invalid part can be severed from the valid part"
+      },
+      "predicate": {
+        "raw_predicate": "INVALID_PART_SEVERABLE",
+        "description": "Invalid part severable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F32",
+      "fact_type": "CONTENTION",
+      "description": "Meeting the objection on status, counsel for the petitioner argued that the whole scheme was bad, so the petitioner could ask for it to be declared unconstitutional.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "was therefore entitled to come to this court praying to have such a scheme declared unconstitutional"
+      },
+      "predicate": {
+        "raw_predicate": "SCHEME_WHOLLY_BAD",
+        "description": "Scheme wholly bad"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E9",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "party represented",
+          "role_description": "party represented"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme attacked",
+          "role_description": "scheme attacked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F33",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that the lack of a provision like Article 16 of the Indian Constitution does not limit the guarantee of equality in Article 12.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "cannot be regarded as in any way limiting the full operation of the guarantee of equality contained in Article 12"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_COVERS_PUBLIC_EMPLOYMENT",
+        "description": "Article 12 covers public employment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E25",
+          "raw_role": "provision interpreted",
+          "role_description": "provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E29",
+          "raw_role": "Indian provision compared",
+          "role_description": "Indian provision compared"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E27",
+          "raw_role": "directive principle relied on",
+          "role_description": "directive principle relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F34",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. rejected the submission that no classification can be permitted.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "submission that no classification can be permitted is not a valid statement of the law, even if the Constitution applies"
+      },
+      "predicate": {
+        "raw_predicate": "CLASSIFICATION_PERMITTED",
+        "description": "Classification permitted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E9",
+          "raw_role": "counsel whose submission was rejected",
+          "role_description": "counsel whose submission was rejected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F35",
+      "fact_type": "STATE",
+      "description": "Wanasundera, J. found that sub-paragraph (c) had been used so arbitrarily that it almost gave an absolute discretion.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "the criterion in sub-paragraph (c) has been availed of in an arbitrary manner to amount almost to the vesting of an absolute discretion"
+      },
+      "predicate": {
+        "raw_predicate": "CRITERION_APPLIED_ARBITRARILY",
+        "description": "Criterion applied arbitrarily"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E23",
+          "raw_role": "criterion",
+          "role_description": "criterion"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E15",
+          "raw_role": "Member of Parliament who applied it",
+          "role_description": "Member of Parliament who applied it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F36",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that the use of Members of Parliament in the scheme is a matter of policy rather than law, provided there are proper safeguards.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "I think that this concerns a matter of policy rather than the law"
+      },
+      "predicate": {
+        "raw_predicate": "USE_OF_MPS_IS_POLICY",
+        "description": "Use of mps is policy"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E16",
+          "raw_role": "persons used in the scheme",
+          "role_description": "persons used in the scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F37",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that the scheme implies a duty on the Member of Parliament to use the powers fairly and rationally.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "there is implicit in this scheme the duty on the Member of Parliament to exercise the powers proposed in him in a fair and rational manner"
+      },
+      "predicate": {
+        "raw_predicate": "DUTY_TO_ACT_FAIRLY",
+        "description": "Duty to act fairly"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E16",
+          "raw_role": "persons under the duty",
+          "role_description": "persons under the duty"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F38",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that the Job Bank Scheme 1978 is valid and in order.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "the Job Bank Scheme 1978, which had been devised to give relief to the unemployed, is valid and in order"
+      },
+      "predicate": {
+        "raw_predicate": "SCHEME_1978_VALID",
+        "description": "Scheme 1978 valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F39",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that the wrong use of criterion (c) took place before the Constitution and so is beyond the reach of its guarantees.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "since this has been done prior to the enactment of the Constitution, such action is beyond the reach of the constitutional guarantees"
+      },
+      "predicate": {
+        "raw_predicate": "MISUSE_BEFORE_CONSTITUTION",
+        "description": "Misuse before constitution"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E23",
+          "raw_role": "criterion misused",
+          "role_description": "criterion misused"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E24",
+          "raw_role": "Constitution",
+          "role_description": "Constitution"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F40",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that acts under this or any future scheme after 7 September 1978 must conform to the equality provisions.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "subsequent to 7th September 1978 will have to conform rigorously to the equal protection and non-discrimination provisions assured to the people"
+      },
+      "predicate": {
+        "raw_predicate": "LATER_ACTS_MUST_CONFORM",
+        "description": "Later acts must conform"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E25",
+          "raw_role": "provisions to be followed",
+          "role_description": "provisions to be followed"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F41",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that the decision to exclude the Sri Lanka Freedom Party electorates appears to violate Article 12.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "This decision to exclude the specified electorates would appear to be discriminatory and violative of Article 12."
+      },
+      "predicate": {
+        "raw_predicate": "EXCLUDING_ELECTORATES_DISCRIMINATORY",
+        "description": "Excluding electorates discriminatory"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E20",
+          "raw_role": "members excluded",
+          "role_description": "members excluded"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E17",
+          "raw_role": "body that decided",
+          "role_description": "body that decided"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E25",
+          "raw_role": "right violated",
+          "role_description": "right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F42",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that this exclusion concerns how the scheme was carried out and has no direct impact on the petitioner's application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "That violation, therefore, has no direct impact on the petitioner's application"
+      },
+      "predicate": {
+        "raw_predicate": "EXCLUSION_NOT_PETITIONERS_CASE",
+        "description": "Exclusion not petitioners case"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F43",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that the petitioner could not qualify under sub-paragraph (c) because of the family's assets.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "he could not seek qualification in terms of sub-paragraph (c) of 2R1"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_CANNOT_USE_CRITERION",
+        "description": "Petitioner cannot use criterion"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "person who does not qualify",
+          "role_description": "person who does not qualify"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E23",
+          "raw_role": "criterion",
+          "role_description": "criterion"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F44",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. held that, with no criteria for selecting the one thousand, Members of Parliament have arbitrary power to choose at whim.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "has been given arbitrary powers to choose out of the unemployed one thousand at his whim and fancy"
+      },
+      "predicate": {
+        "raw_predicate": "MP_CHOOSES_AT_WHIM",
+        "description": "Mp chooses at whim"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E16",
+          "raw_role": "persons with the power",
+          "role_description": "persons with the power"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E22",
+          "raw_role": "document examined",
+          "role_description": "document examined"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F45",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. held that the provision for choosing one thousand must be removed or be given specific criteria.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "must either be done away with, or in the alternative, specific criteria should be laid down as to how this thousand out of the unemployed should be chosen"
+      },
+      "predicate": {
+        "raw_predicate": "REMOVE_OR_ADD_CRITERIA",
+        "description": "Remove or add criteria"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E16",
+          "raw_role": "persons who choose",
+          "role_description": "persons who choose"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F46",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. held that the low income criterion needs definite guidelines or should be deleted.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "in respect of this alternative criteria in paragraph 1(c) definite and tangible guidelines must be laid down"
+      },
+      "predicate": {
+        "raw_predicate": "GUIDELINES_FOR_INCOME_CRITERION",
+        "description": "Guidelines for income criterion"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E23",
+          "raw_role": "criterion",
+          "role_description": "criterion"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F47",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. held that due publicity should have been given from the start, so that all eligible persons had an equal opportunity to apply.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 33,
+        "evidence_text": "due publicity should have been given right along from the inception of this scheme in order to ensure that all eligible persons would have equal opportunity"
+      },
+      "predicate": {
+        "raw_predicate": "PUBLICITY_NEEDED",
+        "description": "Publicity needed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E37",
+          "raw_role": "persons who needed notice",
+          "role_description": "persons who needed notice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F48",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. held that to use Article 126 the petitioner must show that he comes within the criteria in 2R1.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "In order to invoke the provisions of Article 126 the petitioner must necessarily show that he comes within the criteria for nomination indicated in 2R1."
+      },
+      "predicate": {
+        "raw_predicate": "MUST_MEET_CRITERIA_FIRST",
+        "description": "Must meet criteria first"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E26",
+          "raw_role": "provision invoked",
+          "role_description": "provision invoked"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E22",
+          "raw_role": "criteria",
+          "role_description": "criteria"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F49",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. held that no fundamental right of the petitioner was infringed, because the petitioner falls outside the criteria.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 35,
+        "evidence_text": "no fundamental right of the petitioner has been infringed or is in the imminence of being infringed by executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RIGHT_INFRINGED",
+        "description": "No right infringed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F50",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. held that the scheme only began in 1978 and continued afterwards, and rejected the objection that the violation came before the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 37,
+        "evidence_text": "I am of the disposition to reject the objection taken by the Deputy Solicitor-General as being without any merit."
+      },
+      "predicate": {
+        "raw_predicate": "SCHEME_CONTINUES",
+        "description": "Scheme continues"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E12",
+          "raw_role": "counsel whose objection was rejected",
+          "role_description": "counsel whose objection was rejected"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E21",
+          "raw_role": "scheme",
+          "role_description": "scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F51",
+      "fact_type": "DECISION",
+      "description": "The application was dismissed without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 37,
+        "evidence_text": "Application dismissed without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E6",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E7",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E8",
+          "raw_role": "judge",
+          "role_description": "judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E1",
+          "raw_role": "unsuccessful petitioner",
+          "role_description": "unsuccessful petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-010_F52",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "Dr Colvin R. de Silva, (Mrs) M. Muttettuwegama and Jayantha Wickremaratne appeared for the petitioner, and G.P.S. de Silva and S. Ratnapala, instructed by T.G. Gooneratne, for the respondents.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Dr Colvin R. de Silva with (Mrs) M. Muttettuwegama"
+      },
+      "predicate": {
+        "raw_predicate": "COUNSEL_APPEARED",
+        "description": "Counsel appeared"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-010_E9",
+          "raw_role": "petitioner's counsel",
+          "role_description": "petitioner's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E10",
+          "raw_role": "petitioner's counsel",
+          "role_description": "petitioner's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E11",
+          "raw_role": "petitioner's counsel",
+          "role_description": "petitioner's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E12",
+          "raw_role": "respondents' counsel",
+          "role_description": "respondents' counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E13",
+          "raw_role": "respondents' counsel",
+          "role_description": "respondents' counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-010_E14",
+          "raw_role": "instructing attorney",
+          "role_description": "instructing attorney"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F2",
+      "target_fact_id": "SLLR-1978-V1-010_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SCHEME_THEN_KNOWLEDGE",
+      "description": "The scheme began months before the petitioner learned of it.",
+      "evidence_text": "the petitioner states that he was unaware of such action"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F7",
+      "target_fact_id": "SLLR-1978-V1-010_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NEWS_LED_TO_REQUEST",
+      "description": "The newspaper articles led the petitioner to ask for a form.",
+      "evidence_text": "In consequence of this information"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F8",
+      "target_fact_id": "SLLR-1978-V1-010_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "THEN_WROTE_TO_MP",
+      "description": "The petitioner next wrote to the Member of Parliament.",
+      "evidence_text": "The petitioner then came to know that the issue of forms"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F9",
+      "target_fact_id": "SLLR-1978-V1-010_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "THEN_ASKED_SECOND_RESPONDENT",
+      "description": "The petitioner next turned to the 2nd respondent.",
+      "evidence_text": "The petitioner then sought relief from the 2nd respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F10",
+      "target_fact_id": "SLLR-1978-V1-010_F11",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_LED_TO_APPLICATION",
+      "description": "The failure to issue the form is the ground of the application.",
+      "evidence_text": "by the failure to issue the application form for registration at the Job Bank"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F6",
+      "target_fact_id": "SLLR-1978-V1-010_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GATEWAY",
+      "description": "The Member of Parliament's control of the forms is the basis of the attack.",
+      "evidence_text": "The whole thrust of the petitioner's case was directed at this point"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F14",
+      "target_fact_id": "SLLR-1978-V1-010_F13",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "OPPOSING_ARGUMENTS",
+      "description": "The two sides disagreed on whether the discretion is arbitrary.",
+      "evidence_text": "The Deputy Solicitor-General countered by stating"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F18",
+      "target_fact_id": "SLLR-1978-V1-010_F12",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "DISCRIMINATION_DENIED",
+      "description": "Anura Daniel denied discriminating against the petitioner.",
+      "evidence_text": "He denies that he discriminated against the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F22",
+      "target_fact_id": "SLLR-1978-V1-010_F21",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "DENIAL",
+      "description": "Anura Daniel denied distribution through the party.",
+      "evidence_text": "has however denied the allegation"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F15",
+      "target_fact_id": "SLLR-1978-V1-010_F27",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARGUMENT_REJECTED",
+      "description": "Sharvananda, J. rejected the argument against the low income criterion.",
+      "evidence_text": "In my view, a repository of such power is not left unguided as to the exercise of the discretion."
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F3",
+      "target_fact_id": "SLLR-1978-V1-010_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "THOUSAND_FROM_MANY",
+      "description": "The duty to pick one thousand raises the question of how they are chosen.",
+      "evidence_text": "on what basis or ground the selection of the said one thousand should be made"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F28",
+      "target_fact_id": "SLLR-1978-V1-010_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "The lack of guidelines is why that part is unconstitutional.",
+      "evidence_text": "In view of the fact that no directions have been given as to the principles of selection"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F26",
+      "target_fact_id": "SLLR-1978-V1-010_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TEST_APPLIED",
+      "description": "An arbitrary selection is not a reasonable classification.",
+      "evidence_text": "Arbitrary selection of one thousand from the said class cannot be elevated to the rank of reasonable classification."
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F13",
+      "target_fact_id": "SLLR-1978-V1-010_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARGUMENT_ACCEPTED_IN_PART",
+      "description": "Sharvananda, J. accepted the argument for the selection of the one thousand.",
+      "evidence_text": "discrimination is inherent in that part of the scheme"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F20",
+      "target_fact_id": "SLLR-1978-V1-010_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BASIS_OF_OBJECTION",
+      "description": "The family's means are the basis of the objection to standing.",
+      "evidence_text": "having regard to the assets of the petitioner's family"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F20",
+      "target_fact_id": "SLLR-1978-V1-010_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "The family's means put the petitioner outside the class.",
+      "evidence_text": "In view of these facts deposed to by the Grama Sevaka"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F30",
+      "target_fact_id": "SLLR-1978-V1-010_F12",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "COMPLAINT_NOT_OPEN",
+      "description": "The petitioner cannot complain of political discrimination when outside the class.",
+      "evidence_text": "cannot legitimately complain of discrimination against him on the ground that he is a member of the Lanka Sama Samaja Party"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F32",
+      "target_fact_id": "SLLR-1978-V1-010_F31",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NOT_WHOLLY_BAD",
+      "description": "Sharvananda, J. held that only a severable part is invalid.",
+      "evidence_text": "is invalid only in respect of the other half"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F31",
+      "target_fact_id": "SLLR-1978-V1-010_F51",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "Because the invalid part can be severed, the petition fails.",
+      "evidence_text": "the petition will have to be dismissed inspite of the fact that the Job Bank Scheme is unconstitutional"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F30",
+      "target_fact_id": "SLLR-1978-V1-010_F51",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DISMISSED",
+      "description": "Being outside the class led to dismissal.",
+      "evidence_text": "Accordingly the petitioner's application is dismissed"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F16",
+      "target_fact_id": "SLLR-1978-V1-010_F34",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARGUMENT_REJECTED",
+      "description": "Wanasundera, J. rejected the argument against any criteria.",
+      "evidence_text": "is not a valid statement of the law"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F23",
+      "target_fact_id": "SLLR-1978-V1-010_F35",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EVIDENCE",
+      "description": "The listed cases show how the criterion was applied.",
+      "evidence_text": "This material admitted by the State is most revealing"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F35",
+      "target_fact_id": "SLLR-1978-V1-010_F39",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "MISUSE_THEN_ITS_TIMING",
+      "description": "Wanasundera, J. found misuse and then held that it came before the Constitution.",
+      "evidence_text": "criteria (c) in 2R1 appear to have been wrongly interpreted and applied"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F19",
+      "target_fact_id": "SLLR-1978-V1-010_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARGUMENT_ACCEPTED",
+      "description": "Wanasundera, J.'s holding agrees with the argument on timing.",
+      "evidence_text": "fall outside this point of time"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F19",
+      "target_fact_id": "SLLR-1978-V1-010_F50",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARGUMENT_REJECTED",
+      "description": "Ismail, J. rejected the argument on timing.",
+      "evidence_text": "reject the objection taken by the Deputy Solicitor-General"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F39",
+      "target_fact_id": "SLLR-1978-V1-010_F50",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "JUDGES_DIFFER",
+      "description": "The two judges differed on whether timing defeats the complaint.",
+      "evidence_text": "was a continuous scheme to last for several years"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F38",
+      "target_fact_id": "SLLR-1978-V1-010_F29",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "JUDGES_DIFFER",
+      "description": "Wanasundera, J. held the scheme valid, while Sharvananda, J. held part of it unconstitutional.",
+      "evidence_text": "is valid and in order"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F44",
+      "target_fact_id": "SLLR-1978-V1-010_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JUDGES_AGREE",
+      "description": "Ismail, J. also found the power to choose the one thousand arbitrary.",
+      "evidence_text": "since no criteria for such selection has been laid down"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F24",
+      "target_fact_id": "SLLR-1978-V1-010_F41",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "The refusal of forms to these members is the basis of the finding.",
+      "evidence_text": "the discrimination against the SLFP Members of Parliament"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F41",
+      "target_fact_id": "SLLR-1978-V1-010_F42",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "VIOLATION_BUT_NO_IMPACT",
+      "description": "The exclusion was found discriminatory but did not help the petitioner.",
+      "evidence_text": "that violation goes to the implementation of the scheme"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F20",
+      "target_fact_id": "SLLR-1978-V1-010_F43",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "The family's assets disqualify the petitioner.",
+      "evidence_text": "having regard to the disclosure of the assets of his family, which he had not denied"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F43",
+      "target_fact_id": "SLLR-1978-V1-010_F51",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NO_RELIEF",
+      "description": "Not qualifying led to refusal of relief.",
+      "evidence_text": "the petitioner would not be entitled to relief"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F44",
+      "target_fact_id": "SLLR-1978-V1-010_F45",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "THEREFORE_CHANGE_NEEDED",
+      "description": "The arbitrary power is why the provision must change.",
+      "evidence_text": "I am, therefore, of the view that this provision in the scheme"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F15",
+      "target_fact_id": "SLLR-1978-V1-010_F46",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARGUMENT_ACCEPTED",
+      "description": "Ismail, J. accepted the criticism of the low income criterion.",
+      "evidence_text": "I am therefore of the view that in respect of this alternative criteria"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F7",
+      "target_fact_id": "SLLR-1978-V1-010_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LATE_KNOWLEDGE",
+      "description": "The petitioner's late knowledge of the scheme supports the need for publicity.",
+      "evidence_text": "he had been denied the opportunity of submitting his applications for the necessary forms"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F20",
+      "target_fact_id": "SLLR-1978-V1-010_F49",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "The family's means put the petitioner outside the criteria.",
+      "evidence_text": "the petitioner cannot come within the criteria laid down in 2R1"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F48",
+      "target_fact_id": "SLLR-1978-V1-010_F49",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TEST_APPLIED",
+      "description": "The petitioner did not meet the condition for using Article 126.",
+      "evidence_text": "Since he falls outside the criteria"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-010_F49",
+      "target_fact_id": "SLLR-1978-V1-010_F51",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DISMISSED",
+      "description": "With no right infringed, the application was dismissed.",
+      "evidence_text": "he cannot invoke the provisions of the Article 126 of the Constitution and therefore I would dismiss this application"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AIR-1952-SC-75",
+      "cited_case_title": "State of West Bengal v. Anwar Ali Sarkar AIR 1952 (SC) 75",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "\"with nothing to guide or control its action\" ( State of West Bengal v. Anwar AH"
+    },
+    {
+      "cited_case_id": "AIR-1952-SC-235",
+      "cited_case_title": "Ahuja's case AIR 1952 (SC) 235",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Ahuja’s case AIR 1952 (SC) 235"
+    },
+    {
+      "cited_case_id": "LED-28-923",
+      "cited_case_title": "Barbier v. Connolly 1885 US 28 LE 923",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "1885 US 28 LE 923"
+    },
+    {
+      "cited_case_id": "AIR-1951-SC-318",
+      "cited_case_title": "Bombay v. Balsara AIR 1951 (SC) 318",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Bombay v. Balsara AIR 1951 (SC) 318"
+    },
+    {
+      "cited_case_id": "AIR-1955-SC-191",
+      "cited_case_title": "Budhan Chowdhury v. State of Bihar AIR 1955 (SC) 191",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "I would, with all respect, adopt same as equally clarificatory of Article 12 of our Constitution"
+    },
+    {
+      "cited_case_id": "AIR-1958-SC-538",
+      "cited_case_title": "Dalmia's case AIR 1958 (SC) 538",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Dalmia's case AIR 1958 (SC) 538"
+    },
+    {
+      "cited_case_id": "US-100-339",
+      "cited_case_title": "Ex parte Virginia 100 US 339",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Exparte Virginia 100 US 339"
+    },
+    {
+      "cited_case_id": "US-401-214",
+      "cited_case_title": "Griggs v. Duke Power Co. 401 US 214",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Grigge v. Duke Power Co. 401 US 214"
+    },
+    {
+      "cited_case_id": "US-165-150",
+      "cited_case_title": "Gulf Colorado v. Ellis (1987) 165 US 150",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Guff Colorado v. Ellis (1987) 165 US 150"
+    },
+    {
+      "cited_case_id": "AIR-1954-SC-404",
+      "cited_case_title": "Kedar Nath Bajoria's case AIR 1954 (SC) 404",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Kardar Nath Bajoria's case AIR 1954 (SC) 404"
+    },
+    {
+      "cited_case_id": "AIR-1952-SC-123",
+      "cited_case_title": "Kathi Raning Rawat's case AIR 1952 (SC) 123",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "case AIR 1952 (SC) 123"
+    },
+    {
+      "cited_case_id": "AIR-1962-SC-602",
+      "cited_case_title": "Krishnan Chander v. Central Tractor Organisation AIR 1962 (SC) 602",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Krishnan Chander v. Central Tractor Organisation AIR 1962 (SC) 602"
+    },
+    {
+      "cited_case_id": "LED-72-770",
+      "cited_case_title": "Louisville Gas and Electric Co. v. Coleman (1928) 72 US LE 770",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Louisville Gas and Electric Co. v. Coleman (1928)"
+    },
+    {
+      "cited_case_id": "AIR-1953-SC-156",
+      "cited_case_title": "Qasim Razvi's case AIR 1953 (SC) 156",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Qasim Razvi's case AIR 1953 (SC) 156"
+    },
+    {
+      "cited_case_id": "US-249-152",
+      "cited_case_title": "Middleton v. Texas Power & Light Co. (1918) 249 US 152",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Middleton v. Texas Power & Light Co. (1918) 249 US 152"
+    },
+    {
+      "cited_case_id": "US-216-400",
+      "cited_case_title": "Southern Railway Co. v. Greene (1909) 216 U.S. 400",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Southern Railway Co. v. Greane (1909) 216 U.S. 400"
+    },
+    {
+      "cited_case_id": "AIR-1968-SC-349",
+      "cited_case_title": "State of Madras v. Narasinga Rao AIR 1968 (SC) 349",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "it has been held that Article 16 of the Indian Constitution is only a particular application of the general principle of equality contained in Article 14"
+    },
+    {
+      "cited_case_id": "US-239-533",
+      "cited_case_title": "Truax v. Raich 239 US 533; 60 Lawyers Ed. 33",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "supports the proposition that it is open to an employee who had lost his job"
+    },
+    {
+      "cited_case_id": "AIR-1969-MYSORE-187",
+      "cited_case_title": "Venkataiah v. State AIR 1969 (Mysore) 187",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Venkaraiah v. State AIR 1969 (Mysore) 187"
+    },
+    {
+      "cited_case_id": "US-118-356",
+      "cited_case_title": "Yick Wo v. Hopkins (1886) 118 U.S. 356",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In the well known case of Yick wov. Hopkin (21)"
+    },
+    {
+      "cited_case_id": "AIR-1954-MADRAS-1100",
+      "cited_case_title": "Unnamed case reported in 1954 AIR Madras page 1100",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In the case reported in 1954 AIR Madras page 1100"
+    }
+  ]
+}

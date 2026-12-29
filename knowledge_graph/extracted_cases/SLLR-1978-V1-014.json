@@ -1,0 +1,1999 @@
+{
+  "case_id": "SLLR-1978-V1-014",
+  "case_title": "RIENZIE PERERA AND ANOTHER v. UNIVERSITY GRANTS COMMISSION",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1980-08-04",
+    "case_number": "S.C. APPLICATION NO; 57/1980."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1978-V1-014_E1",
+      "name": "2nd petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Student who sat the August 1979 examination and was not selected for Medicine."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E2",
+      "name": "Rienzie Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "1st petitioner named in the title; father and next friend of the 2nd petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E3",
+      "name": "University Grants Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "1st respondent, which selects students for the Universities."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E4",
+      "name": "Attorney-General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "2nd respondent."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E5",
+      "name": "Supreme Court",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "Court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E6",
+      "name": "Sharvananda, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E7",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E8",
+      "name": "Weeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E9",
+      "name": "H.L. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Lead counsel for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E10",
+      "name": "Gomin Dayasiri",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E11",
+      "name": "K.N. Choksy",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Lead counsel for the 1st respondent."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E12",
+      "name": "Henry Jayamaha",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the 1st respondent."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E13",
+      "name": "V.C. Gunatilleke",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Solicitor General, for the Attorney-General."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E14",
+      "name": "S. Ratnapala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "State Counsel for the Attorney-General."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E15",
+      "name": "Ministry of Education",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "Ministry that changed the examinations."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E16",
+      "name": "Department of Education",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "Department that held the examinations."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E17",
+      "name": "Universities Act, No. 16 of 1978",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "Act that established the University Grants Commission."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E18",
+      "name": "Section 15 of the Universities Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Gives the Commission power to select students."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E19",
+      "name": "Sections 19 and 20 of the Universities Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Give the Minister general direction of University education."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E20",
+      "name": "Constitution of Sri Lanka",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The Constitution."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E21",
+      "name": "Article 12",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Guarantee of equality."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E22",
+      "name": "Article 126",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Jurisdiction over infringement by executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E23",
+      "name": "Article 27(2)(h)",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Directive principle on equal access to education."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E24",
+      "name": "April 1979 G.C.E. (A.L.) examination",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "Examination held on the older syllabus."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E25",
+      "name": "August 1979 New G.C.E. (A.L.) examination",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "Examination held on the new syllabus."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E26",
+      "name": "April candidates",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Candidates who qualified at the April examination."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E27",
+      "name": "August candidates",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Candidates who qualified at the August examination."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E28",
+      "name": "Ratio of 7.2 : 2.8",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "Ratio used to divide places between the two examinations."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E29",
+      "name": "Minister in charge of University education",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "Minister responsible for general direction under the Act."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E30",
+      "name": "Parliament",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "Body that votes funds for the Universities."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-014_E31",
+      "name": "Universities of Sri Lanka",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "Universities to which students are admitted."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1978-V1-014_F1",
+      "fact_type": "EVENT",
+      "description": "In December 1975 the petitioner sat the N.C.G.E. examination, and then prepared for the H.N.C.E.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "In December 1975, the petitioner sat the National Certificate of General Education (N.C.G.E.) Examination"
+      },
+      "predicate": {
+        "raw_predicate": "SAT_NCGE",
+        "description": "Sat ncge"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E1",
+          "raw_role": "candidate",
+          "role_description": "candidate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F2",
+      "fact_type": "DECISION",
+      "description": "In 1978 the Ministry of Education decided to abolish the H.N.C.E. and to hold a New G.C.E. (A.L.) examination, while keeping the existing Advanced Level examination.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the Ministry of Education decided to abolish the H.N.C.E. and to hold a New G.C.E. ('A' Level) examination"
+      },
+      "predicate": {
+        "raw_predicate": "REPLACED_HNCE",
+        "description": "Replaced hnce"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E15",
+          "raw_role": "body that decided",
+          "role_description": "body that decided"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E25",
+          "raw_role": "new examination",
+          "role_description": "new examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F3",
+      "fact_type": "EVENT",
+      "description": "In 1979 two Advanced Level examinations were held, one in April and the new one in August.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "in 1979, two Advanced Level examinations were held"
+      },
+      "predicate": {
+        "raw_predicate": "TWO_EXAMINATIONS_HELD",
+        "description": "Two examinations held"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E24",
+          "raw_role": "first examination",
+          "role_description": "first examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E25",
+          "raw_role": "second examination",
+          "role_description": "second examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E16",
+          "raw_role": "body that held the examinations",
+          "role_description": "body that held the examinations"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F4",
+      "fact_type": "DECISION",
+      "description": "The Commission decided that 1980 admissions should be based on the results of both examinations.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "decided that University admissions in respect of the year 1980 should be based on the results of both these examinations"
+      },
+      "predicate": {
+        "raw_predicate": "ADMISSIONS_ON_BOTH",
+        "description": "Admissions on both"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "body that decided",
+          "role_description": "body that decided"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E24",
+          "raw_role": "basis of admission",
+          "role_description": "basis of admission"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E25",
+          "raw_role": "basis of admission",
+          "role_description": "basis of admission"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F5",
+      "fact_type": "EVENT",
+      "description": "The petitioner's August 1979 results, announced in March 1980, were two A grades, one B and one C.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "showed that the petitioner had secured two A-Grade passes in Pure Mathematics and- Chemistry, a B-Grade in Zoology, and a C-Grade in Physics"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_RESULTS",
+        "description": "Petitioner results"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E1",
+          "raw_role": "candidate",
+          "role_description": "candidate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E25",
+          "raw_role": "examination",
+          "role_description": "examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F6",
+      "fact_type": "STATE",
+      "description": "In April 1979, 18,743 students offered Bio-Science subjects and 4,863 (about 26 percent) reached the minimum requirement.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "was 18,743, and of these, 4,863 (approximately 26 percent) attained the minimum requirement for University admission"
+      },
+      "predicate": {
+        "raw_predicate": "APRIL_PASS_RATE",
+        "description": "April pass rate"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E24",
+          "raw_role": "examination",
+          "role_description": "examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E26",
+          "raw_role": "qualified candidates",
+          "role_description": "qualified candidates"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F7",
+      "fact_type": "STATE",
+      "description": "In August 1979, 12,857 students offered Bio-Science subjects and 1,887 (about 15 percent) reached the minimum requirement.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "1,887 students (approximately 15 percent) attained the minimum requirement for University admission"
+      },
+      "predicate": {
+        "raw_predicate": "AUGUST_PASS_RATE",
+        "description": "August pass rate"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E25",
+          "raw_role": "examination",
+          "role_description": "examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E27",
+          "raw_role": "qualified candidates",
+          "role_description": "qualified candidates"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F8",
+      "fact_type": "STATE",
+      "description": "The minimum requirement for both examinations included an aggregate of at least 160 marks.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "should have obtained an aggregate of not less than 160 marks"
+      },
+      "predicate": {
+        "raw_predicate": "SAME_MINIMUM",
+        "description": "Same minimum"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E24",
+          "raw_role": "examination",
+          "role_description": "examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E25",
+          "raw_role": "examination",
+          "role_description": "examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F9",
+      "fact_type": "STATE",
+      "description": "There were only 995 places in the Bio-Science group, of which 400 were set apart for Medicine.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "had only 995 places in the Bio-Science group of courses. Of these, 400 had been set apart for Medicine"
+      },
+      "predicate": {
+        "raw_predicate": "PLACES_AVAILABLE",
+        "description": "Places available"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E31",
+          "raw_role": "provider of places",
+          "role_description": "provider of places"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F10",
+      "fact_type": "DECISION",
+      "description": "The Commission decided to divide the places in each course between the two examinations in the ratio of the numbers who reached the minimum requirement, which was 7.2 : 2.8 for Medicine.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "will, in the first instance, be distributed between the examinations in the ratio"
+      },
+      "predicate": {
+        "raw_predicate": "ADOPTED_RATIO",
+        "description": "Adopted ratio"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "body that decided",
+          "role_description": "body that decided"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E28",
+          "raw_role": "ratio",
+          "role_description": "ratio"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E26",
+          "raw_role": "group given a share",
+          "role_description": "group given a share"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E27",
+          "raw_role": "group given a share",
+          "role_description": "group given a share"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F11",
+      "fact_type": "DECISION",
+      "description": "For each examination, 30 percent of places would be filled by island-wide merit, 55 percent by district and 15 percent for 13 under-privileged districts.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "Thirty percent of the available places in respect of each examination will be filled in the order of merit determined on an island-wide basis"
+      },
+      "predicate": {
+        "raw_predicate": "THREE_QUOTAS",
+        "description": "Three quotas"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "body that decided",
+          "role_description": "body that decided"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F12",
+      "fact_type": "STATE",
+      "description": "With the ratio, 86 of the merit places in Medicine go to April candidates and 34 to August candidates.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "86 places will be allocated to the April candidates and 34 places to the August candidates"
+      },
+      "predicate": {
+        "raw_predicate": "MERIT_PLACES_SPLIT",
+        "description": "Merit places split"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E28",
+          "raw_role": "ratio applied",
+          "role_description": "ratio applied"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E26",
+          "raw_role": "group with 86 places",
+          "role_description": "group with 86 places"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E27",
+          "raw_role": "group with 34 places",
+          "role_description": "group with 34 places"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F13",
+      "fact_type": "STATE",
+      "description": "The Commission accepted that the petitioner would not be among the 34 merit places for August candidates.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the petitioner would not be included within the first 34"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_OUTSIDE_34",
+        "description": "Petitioner outside 34"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E1",
+          "raw_role": "candidate excluded",
+          "role_description": "candidate excluded"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "party accepting this",
+          "role_description": "party accepting this"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F14",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The 2nd petitioner challenged the Commission's rule of selection as infringing the right to equality of opportunity under Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "She challenges the validity of the rule of selection adopted by the 1st Respondent for admission to the University"
+      },
+      "predicate": {
+        "raw_predicate": "FILED_PETITION",
+        "description": "Filed petition"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E2",
+          "raw_role": "next friend",
+          "role_description": "next friend"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "respondent",
+          "role_description": "respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E4",
+          "raw_role": "respondent",
+          "role_description": "respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E21",
+          "raw_role": "right relied on",
+          "role_description": "right relied on"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E22",
+          "raw_role": "source of jurisdiction",
+          "role_description": "source of jurisdiction"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F15",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that merit places should be filled by the aggregate of marks in one integrated list of both examinations.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "such rank order should be ascertained according to the aggregate of marks of the candidates at both the examinations in an integrated list"
+      },
+      "predicate": {
+        "raw_predicate": "MERIT_SHOULD_DECIDE",
+        "description": "Merit should decide"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E1",
+          "raw_role": "party",
+          "role_description": "party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E24",
+          "raw_role": "examination",
+          "role_description": "examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E25",
+          "raw_role": "examination",
+          "role_description": "examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F16",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that the ratio gives an undue advantage to the April batch, many of whom had sat the examination before.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "would have the result of conferring an undue advantage on the April batch"
+      },
+      "predicate": {
+        "raw_predicate": "RATIO_FAVOURS_APRIL",
+        "description": "Ratio favours april"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E1",
+          "raw_role": "party",
+          "role_description": "party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E28",
+          "raw_role": "ratio attacked",
+          "role_description": "ratio attacked"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E26",
+          "raw_role": "group favoured",
+          "role_description": "group favoured"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E27",
+          "raw_role": "group disadvantaged",
+          "role_description": "group disadvantaged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F17",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner submitted that the 55 percent district allocation was also illegal, but did not raise that issue in this case.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "even the allocation of 55 percent of the seats district-wise was illegal, but that it was not necessary for him, in this case, to raise that issue"
+      },
+      "predicate": {
+        "raw_predicate": "DISTRICT_QUOTA_RESERVED",
+        "description": "District quota reserved"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E9",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E1",
+          "raw_role": "party represented",
+          "role_description": "party represented"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F18",
+      "fact_type": "CONTENTION",
+      "description": "The Commission admitted that, under normal circumstances, order of merit by marks should be the sole criterion.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "under normal circumstances, the order of merit determined on the basis of marks should be the sole criterion for selection"
+      },
+      "predicate": {
+        "raw_predicate": "MERIT_IS_NORMAL_RULE",
+        "description": "Merit is normal rule"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "party admitting this",
+          "role_description": "party admitting this"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F19",
+      "fact_type": "CONTENTION",
+      "description": "The Commission pleaded that the two examinations were not of the same standard, so no combined order of merit could rationally be made.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "there is no rational method by which the performance of candidates could be jointly considered or a combined order of merit determined"
+      },
+      "predicate": {
+        "raw_predicate": "EXAMS_NOT_SAME_STANDARD",
+        "description": "Exams not same standard"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "party",
+          "role_description": "party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E24",
+          "raw_role": "examination",
+          "role_description": "examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E25",
+          "raw_role": "examination",
+          "role_description": "examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F20",
+      "fact_type": "CONTENTION",
+      "description": "The Commission argued that the ratio was not unfair or discriminatory, because it rests on the actual number of candidates who reached the minimum requirement.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "it is based upon the actual number of candidates attaining the minimum requirement for admission"
+      },
+      "predicate": {
+        "raw_predicate": "RATIO_IS_FAIR",
+        "description": "Ratio is fair"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "party",
+          "role_description": "party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E28",
+          "raw_role": "ratio defended",
+          "role_description": "ratio defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F21",
+      "fact_type": "CONTENTION",
+      "description": "The Commission argued that the petitioner's exclusion came from a scheme applied to all candidates and not directed at the petitioner, so there was no discrimination.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "it would result from a scheme of admission universally applicable to all the competing candidates"
+      },
+      "predicate": {
+        "raw_predicate": "UNIVERSAL_SCHEME",
+        "description": "Universal scheme"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "party",
+          "role_description": "party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E1",
+          "raw_role": "candidate excluded",
+          "role_description": "candidate excluded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F22",
+      "fact_type": "STATE",
+      "description": "The first student in Bio-Science had an aggregate of 273 in April and 327 in August.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "had only an aggregate of 273, while the student who had come first in the same group at the August examination had an aggregate of 327"
+      },
+      "predicate": {
+        "raw_predicate": "TOP_MARKS_DIFFER",
+        "description": "Top marks differ"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E24",
+          "raw_role": "examination",
+          "role_description": "examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E25",
+          "raw_role": "examination",
+          "role_description": "examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F23",
+      "fact_type": "CONTENTION",
+      "description": "As a preliminary objection, the Commission argued that selecting students was not executive or administrative action under Article 126.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "its act of selection to Universities did not savour of executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_EXECUTIVE_ACTION",
+        "description": "Not executive action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "party",
+          "role_description": "party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E22",
+          "raw_role": "provision relied on",
+          "role_description": "provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F24",
+      "fact_type": "DECISION",
+      "description": "The Court held that Article 12 gives no right to be admitted to a University, only equality of opportunity to be considered.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "It only guarantees a right to equality of opportunity for being considered for selection for admission to a University."
+      },
+      "predicate": {
+        "raw_predicate": "NO_RIGHT_TO_ADMISSION",
+        "description": "No right to admission"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E6",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E21",
+          "raw_role": "provision interpreted",
+          "role_description": "provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F25",
+      "fact_type": "DECISION",
+      "description": "The Court held that \"executive or administrative action\" covers action of the State or its agencies or instrumentalities exercising governmental functions, but not an individual's private wrong.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "It refers to exertion of State power in all its forms."
+      },
+      "predicate": {
+        "raw_predicate": "MEANING_OF_EXECUTIVE_ACTION",
+        "description": "Meaning of executive action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E6",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E22",
+          "raw_role": "provision interpreted",
+          "role_description": "provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F26",
+      "fact_type": "STATE",
+      "description": "The Act puts the Commission in charge of planning University education, admissions and distributing funds voted by Parliament, under the Minister's general direction.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "The Universities Act has assigned the execution of a very important governmental function to the Respondent."
+      },
+      "predicate": {
+        "raw_predicate": "COMMISSION_FUNCTIONS",
+        "description": "Commission functions"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "body with the functions",
+          "role_description": "body with the functions"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E17",
+          "raw_role": "Act",
+          "role_description": "Act"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E19",
+          "raw_role": "provision on the Minister's direction",
+          "role_description": "provision on the Minister's direction"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E29",
+          "raw_role": "Minister",
+          "role_description": "Minister"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E30",
+          "raw_role": "source of funds",
+          "role_description": "source of funds"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F27",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Commission is an organ or delegate of the Government and that its admission decisions are executive or administrative action, and overruled the preliminary objection.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "it is idle to contend that the Respondent is not an organ or delegate of the Government"
+      },
+      "predicate": {
+        "raw_predicate": "COMMISSION_IS_STATE_ORGAN",
+        "description": "Commission is state organ"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E6",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "body held to be a State organ",
+          "role_description": "body held to be a State organ"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E22",
+          "raw_role": "provision applied",
+          "role_description": "provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F28",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Commission must use its discretion to select students with due regard to fundamental rights.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "The Respondent has to exercise its discretion with due regard to the fundamental rights guaranteed by the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "DISCRETION_SUBJECT_TO_RIGHTS",
+        "description": "Discretion subject to rights"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "body with the discretion",
+          "role_description": "body with the discretion"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E18",
+          "raw_role": "source of the discretion",
+          "role_description": "source of the discretion"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E20",
+          "raw_role": "source of the rights",
+          "role_description": "source of the rights"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F29",
+      "fact_type": "DECISION",
+      "description": "The Court held that a classification must rest on an intelligible differentia with a reasonable nexus to its object.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "there must be some rational nexus between the basis of classification and the objects intended to be achieved by such classification"
+      },
+      "predicate": {
+        "raw_predicate": "CLASSIFICATION_TEST",
+        "description": "Classification test"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E6",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E21",
+          "raw_role": "provision interpreted",
+          "role_description": "provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F30",
+      "fact_type": "DECISION",
+      "description": "The Court held that it looks at the effect of executive action on the citizen and not at its motive.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "The Court is not concerned with the motive for such action; it is only concerned with its effect or impact on the citizen."
+      },
+      "predicate": {
+        "raw_predicate": "EFFECT_NOT_MOTIVE",
+        "description": "Effect not motive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E6",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F31",
+      "fact_type": "STATE",
+      "description": "The Court found the Commission's claim of different standards inconsistent with its use of the same 160-mark requirement for both examinations.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "is inconsistent with its earlier adoption of both the examinations to be equally competent tests of suitability"
+      },
+      "predicate": {
+        "raw_predicate": "RESPONDENT_INCONSISTENT",
+        "description": "Respondent inconsistent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "party found inconsistent",
+          "role_description": "party found inconsistent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E24",
+          "raw_role": "examination",
+          "role_description": "examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E25",
+          "raw_role": "examination",
+          "role_description": "examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F32",
+      "fact_type": "DECISION",
+      "description": "The Court held that qualified candidates from both examinations became one class and cannot then be treated differently by their source.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "Once the qualified students from both sources were clubbed together, they constituted one class and there could not be a class within that class."
+      },
+      "predicate": {
+        "raw_predicate": "ONE_CLASS",
+        "description": "One class"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E6",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E26",
+          "raw_role": "part of the class",
+          "role_description": "part of the class"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E27",
+          "raw_role": "part of the class",
+          "role_description": "part of the class"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F33",
+      "fact_type": "DECISION",
+      "description": "The Court held that the differences between the two sources have no reasonable nexus with the aim of securing the best talent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "there was no reasonable nexus between the differences in the two sources and the ultimate objective of selection"
+      },
+      "predicate": {
+        "raw_predicate": "NO_NEXUS",
+        "description": "No nexus"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E6",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F34",
+      "fact_type": "DECISION",
+      "description": "The Court held that merit is the only fair and satisfactory basis of selection.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "merit is the only fair and satisfactory basis of selection"
+      },
+      "predicate": {
+        "raw_predicate": "MERIT_ONLY_FAIR_BASIS",
+        "description": "Merit only fair basis"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E6",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F35",
+      "fact_type": "DECISION",
+      "description": "The Court held that the ratio violates Article 12 and the petitioner's right of equality of opportunity.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "The discriminatory ratio adopted by the Respondent is thus violative of Article 12 of the Constitution."
+      },
+      "predicate": {
+        "raw_predicate": "RATIO_VIOLATES_ARTICLE_12",
+        "description": "Ratio violates article 12"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E6",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E28",
+          "raw_role": "ratio struck down",
+          "role_description": "ratio struck down"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E21",
+          "raw_role": "right violated",
+          "role_description": "right violated"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E1",
+          "raw_role": "person whose right was infringed",
+          "role_description": "person whose right was infringed"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "body responsible",
+          "role_description": "body responsible"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F36",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the Commission argued that the April batch were mostly repeat candidates who would have no further chance if not admitted this year.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "if they do not secure admission this year, they would have no further chance"
+      },
+      "predicate": {
+        "raw_predicate": "APRIL_LAST_CHANCE",
+        "description": "April last chance"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E11",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E26",
+          "raw_role": "candidates concerned",
+          "role_description": "candidates concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F37",
+      "fact_type": "DECISION",
+      "description": "The Court held that sympathy for such students cannot override merit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "sympathy cannot supersede the claims of merit in the matter of admission to the Universities"
+      },
+      "predicate": {
+        "raw_predicate": "SYMPATHY_NOT_ENOUGH",
+        "description": "Sympathy not enough"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E26",
+          "raw_role": "students concerned",
+          "role_description": "students concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F38",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the Commission argued that favouring the April students was justified by the State objective of equal access to education in Article 27(2)(h).",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "the Respondent was justified in discriminating in favor of the April students in order to provide \"equal access to education at all levels\""
+      },
+      "predicate": {
+        "raw_predicate": "EQUAL_ACCESS_ARGUMENT",
+        "description": "Equal access argument"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E11",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E23",
+          "raw_role": "provision relied on",
+          "role_description": "provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E26",
+          "raw_role": "students favoured",
+          "role_description": "students favoured"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F39",
+      "fact_type": "DECISION",
+      "description": "The Court held that national interest demands equal opportunity of access, not equal access regardless of the calibre of applicants.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "National interest only demands provision of equal opportunity of access and not equal access regardless of the calibre of those seeking admission."
+      },
+      "predicate": {
+        "raw_predicate": "MEANING_OF_EQUAL_ACCESS",
+        "description": "Meaning of equal access"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E6",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E23",
+          "raw_role": "provision interpreted",
+          "role_description": "provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F40",
+      "fact_type": "DECISION",
+      "description": "The Court quashed the decision to use the ratio and restrained the Commission from using it or any other ratio for 1980 admissions.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "this Court quashes the Respondent's decision to adopt the ratio basis of selection"
+      },
+      "predicate": {
+        "raw_predicate": "RATIO_QUASHED",
+        "description": "Ratio quashed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "body restrained",
+          "role_description": "body restrained"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E28",
+          "raw_role": "ratio quashed",
+          "role_description": "ratio quashed"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E22",
+          "raw_role": "source of the power",
+          "role_description": "source of the power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F41",
+      "fact_type": "DECISION",
+      "description": "The Court directed the Commission to select students for 1980 in all three categories by highest aggregate in one integrated list of both examinations.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "on the basis of the highest aggregate of marks in an integrated or consolidated list of candidates at both the April and August G.C.E. (A.L.) examinations of 1979"
+      },
+      "predicate": {
+        "raw_predicate": "INTEGRATED_LIST_ORDERED",
+        "description": "Integrated list ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "body directed",
+          "role_description": "body directed"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E24",
+          "raw_role": "examination",
+          "role_description": "examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E25",
+          "raw_role": "examination",
+          "role_description": "examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F42",
+      "fact_type": "STATE",
+      "description": "Counsel for the Commission told the Court that on merit the petitioner was entitled to be selected for Medicine in 1980.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "the petitioner's record of performance in the August examination entitled her to be selected for admission in 1980 to the Medical Course"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_QUALIFIES_ON_MERIT",
+        "description": "Petitioner qualifies on merit"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E11",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E1",
+          "raw_role": "candidate entitled to selection",
+          "role_description": "candidate entitled to selection"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F43",
+      "fact_type": "DECISION",
+      "description": "The application was allowed, with Rs. 1,050 as costs to be paid by the 1st respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "The petitioner's application is allowed. The 1st Respondent shall pay the petitioner a sum of Rs. 1,050"
+      },
+      "predicate": {
+        "raw_predicate": "ALLOWED_WITH_COSTS",
+        "description": "Allowed with costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E5",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E1",
+          "raw_role": "successful petitioner",
+          "role_description": "successful petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E3",
+          "raw_role": "party ordered to pay",
+          "role_description": "party ordered to pay"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F44",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. and Weeraratne, J. agreed with the judgment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "WEERARATNE J. — I agree."
+      },
+      "predicate": {
+        "raw_predicate": "JUDGES_AGREED",
+        "description": "Judges agreed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E7",
+          "raw_role": "judge who agreed",
+          "role_description": "judge who agreed"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E8",
+          "raw_role": "judge who agreed",
+          "role_description": "judge who agreed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-014_F45",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "H.L. de Silva and Gomin Dayasiri appeared for the petitioners, K.N. Choksy and Henry Jayamaha for the 1st respondent, and V.C. Gunatilleke and S. Ratnapala for the Attorney-General.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "H.L. de Silva with Gomin Dayasiri for the petitioners."
+      },
+      "predicate": {
+        "raw_predicate": "COUNSEL_APPEARED",
+        "description": "Counsel appeared"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-014_E9",
+          "raw_role": "petitioners' counsel",
+          "role_description": "petitioners' counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E10",
+          "raw_role": "petitioners' counsel",
+          "role_description": "petitioners' counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E11",
+          "raw_role": "1st respondent's counsel",
+          "role_description": "1st respondent's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E12",
+          "raw_role": "1st respondent's counsel",
+          "role_description": "1st respondent's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E13",
+          "raw_role": "Attorney-General's counsel",
+          "role_description": "Attorney-General's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-014_E14",
+          "raw_role": "Attorney-General's counsel",
+          "role_description": "Attorney-General's counsel"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F2",
+      "target_fact_id": "SLLR-1978-V1-014_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TWO_EXAMS_RESULT",
+      "description": "Keeping the old examination beside the new one led to two examinations in 1979.",
+      "evidence_text": "Thus, in 1979, two Advanced Level examinations were held"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F3",
+      "target_fact_id": "SLLR-1978-V1-014_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EXAMS_THEN_ADMISSION_BASIS",
+      "description": "The Commission based admissions on both examinations.",
+      "evidence_text": "The Respondent, in the exercise of its statutory powers, decided"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F6",
+      "target_fact_id": "SLLR-1978-V1-014_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NUMBERS_FOR_RATIO",
+      "description": "The April numbers form one side of the ratio.",
+      "evidence_text": "Ratio = 4863"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F7",
+      "target_fact_id": "SLLR-1978-V1-014_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NUMBERS_FOR_RATIO",
+      "description": "The August numbers form the other side of the ratio.",
+      "evidence_text": "1887 or 7.2 : 2.8"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F10",
+      "target_fact_id": "SLLR-1978-V1-014_F12",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "RATIO_APPLIED",
+      "description": "Applying the ratio gives the 86 and 34 split.",
+      "evidence_text": "on the application of the rdtio of 7.2 : 2.8"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F12",
+      "target_fact_id": "SLLR-1978-V1-014_F13",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "PETITIONER_EXCLUDED",
+      "description": "With only 34 places for August, the petitioner is excluded.",
+      "evidence_text": "34 places only will be allocated to the August candidates who have qualified"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F13",
+      "target_fact_id": "SLLR-1978-V1-014_F14",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "EXCLUSION_LED_TO_PETITION",
+      "description": "The petitioner complains of not being selected for Medicine.",
+      "evidence_text": "a candidate who has failed to be selected by the 1st Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F19",
+      "target_fact_id": "SLLR-1978-V1-014_F15",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "COMBINED_LIST_DISPUTED",
+      "description": "The Commission said a common merit list would have no rational basis.",
+      "evidence_text": "it would be unfair to prepare a common merit list"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F20",
+      "target_fact_id": "SLLR-1978-V1-014_F16",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "FAIRNESS_DISPUTED",
+      "description": "The two sides disagreed on whether the ratio is fair.",
+      "evidence_text": "was neither unfair or discriminatory"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F19",
+      "target_fact_id": "SLLR-1978-V1-014_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON_FOR_RATIO",
+      "description": "The difference in examinations is given as the reason for the ratio.",
+      "evidence_text": "when the standard of the two examinations vary, a ratio based upon any other premise would not be defensible"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F26",
+      "target_fact_id": "SLLR-1978-V1-014_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "The Commission's functions show that it is an organ of the Government.",
+      "evidence_text": "In the circumstances, it is idle to contend"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F25",
+      "target_fact_id": "SLLR-1978-V1-014_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TEST_APPLIED",
+      "description": "The meaning of executive action is applied to the Commission.",
+      "evidence_text": "have the character of executive or administrative action within the meaning of Article 126"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F23",
+      "target_fact_id": "SLLR-1978-V1-014_F27",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OBJECTION_OVERRULED",
+      "description": "The Court overruled the preliminary objection.",
+      "evidence_text": "The preliminary objection is accordingly overruled."
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F8",
+      "target_fact_id": "SLLR-1978-V1-014_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SAME_REQUIREMENT",
+      "description": "The common 160-mark requirement is the basis of the finding.",
+      "evidence_text": "its requirement of the aggregate of 160 marks in either examination"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F19",
+      "target_fact_id": "SLLR-1978-V1-014_F31",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CLAIM_REJECTED",
+      "description": "The Court did not accept that the standards differed.",
+      "evidence_text": "This action of the Respondent cannot be reconciled with its present protestation"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F4",
+      "target_fact_id": "SLLR-1978-V1-014_F32",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "INTEGRATED_INTO_ONE_CLASS",
+      "description": "Using both examinations for admission made the candidates one class.",
+      "evidence_text": "eligibles from both the sources were integrated into one class"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F29",
+      "target_fact_id": "SLLR-1978-V1-014_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TEST_APPLIED",
+      "description": "The nexus test is applied to the two sources.",
+      "evidence_text": "there was no reasonable nexus"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F32",
+      "target_fact_id": "SLLR-1978-V1-014_F35",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "Because the candidates form one class, the ratio discriminates among equals.",
+      "evidence_text": "they cannot, by reference to their original source, be discriminated in the selection"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F33",
+      "target_fact_id": "SLLR-1978-V1-014_F35",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "The lack of nexus makes the ratio discriminatory.",
+      "evidence_text": "is thus violative of Article 12 of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F34",
+      "target_fact_id": "SLLR-1978-V1-014_F35",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "A selection not based on merit violates equality of opportunity.",
+      "evidence_text": "is violated by a process of selection not grounded on the merits of the candidates"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F30",
+      "target_fact_id": "SLLR-1978-V1-014_F21",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "INTENT_IRRELEVANT",
+      "description": "That the scheme was not aimed at the petitioner does not matter.",
+      "evidence_text": "the fact that the dominant, purpose of the authority was not to discriminate is immaterial"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F20",
+      "target_fact_id": "SLLR-1978-V1-014_F35",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARGUMENT_REJECTED",
+      "description": "The Court rejected the defence of the ratio.",
+      "evidence_text": "cannot be sustained"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F15",
+      "target_fact_id": "SLLR-1978-V1-014_F35",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARGUMENT_ACCEPTED",
+      "description": "The Court upheld the petitioner's objection.",
+      "evidence_text": "the Constitutional objection taken by the petitioner has to be upheld"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F36",
+      "target_fact_id": "SLLR-1978-V1-014_F37",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARGUMENT_REJECTED",
+      "description": "The Court did not accept the last chance argument.",
+      "evidence_text": "However sympathetic one may be with the plight of such students"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F38",
+      "target_fact_id": "SLLR-1978-V1-014_F39",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARGUMENT_REJECTED",
+      "description": "The Court read Article 27(2)(h) differently.",
+      "evidence_text": "All persons must be enabled to have equal opportunity of access"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F35",
+      "target_fact_id": "SLLR-1978-V1-014_F40",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "RATIO_QUASHED",
+      "description": "The infringement led to the order against the ratio.",
+      "evidence_text": "The petitioner is accordingly entitled to an order"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F40",
+      "target_fact_id": "SLLR-1978-V1-014_F41",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NEW_BASIS_ORDERED",
+      "description": "After quashing the ratio the Court set the basis to be used.",
+      "evidence_text": "directs the Respondent and its officials to make the selection of candidates"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F35",
+      "target_fact_id": "SLLR-1978-V1-014_F43",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ALLOWED",
+      "description": "The infringement led to the application being allowed.",
+      "evidence_text": "The policy decision of the Respondent infringes the petitioner's fundamental right of equality of opportunity."
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-014_F44",
+      "target_fact_id": "SLLR-1978-V1-014_F43",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONCURRENCE",
+      "description": "The other judges agreed.",
+      "evidence_text": "Application allowed"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AIR-1968-SC-1012",
+      "cited_case_title": "Rajendran v. State of Madras A.I.R. 1968 Supreme Court 1012",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Counsel for the petitioner referred to Rajendran v. State of Madras (1)"
+    },
+    {
+      "cited_case_id": "LED-25-567",
+      "cited_case_title": "Neal v. Delaware Vol. 25 Law. ed. 567",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "denies or takes away the equal protection of the laws violates the Constitutional inhibitions"
+    },
+    {
+      "cited_case_id": "AIR-1964-SC-179",
+      "cited_case_title": "Devadasan v. Union of India A.I.R. 1964 Supreme Court 179",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "What is meant by equality in this Article is equality among equals."
+    },
+    {
+      "cited_case_id": "US-336-100",
+      "cited_case_title": "Railway Express Agency v. New York (1949) Vol. 336 U.S. 100",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "it is well to remember the words of Justice Jackson"
+    },
+    {
+      "cited_case_id": "AIR-1966-SC-1044",
+      "cited_case_title": "Probhudas Morarjee v. Union of India A.I.R. 1966 Supreme Court 1044",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "must make out that not only had he been treated differently from others, but that he has been so treated from persons similarly circumstanced"
+    },
+    {
+      "cited_case_id": "AIR-1972-SC-1375",
+      "cited_case_title": "Re State of Andhra Pradesh A.I.R. 1972 Supreme Court 1375",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "The above observations of the Supreme Court of India apply equally well to the facts of the instant case."
+    },
+    {
+      "cited_case_id": "AIR-1969-PATNA-11",
+      "cited_case_title": "Singh v. Darbhanga Medical College A.I.R. (1969) Patna 11",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Singh v: Darbhanga Medical College A.I.R. (1969) Patna 11"
+    },
+    {
+      "cited_case_id": "AIR-1964-SC-1",
+      "cited_case_title": "State of J. & K. v. Khosa A.I.R. 1964 Supreme Court 1",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "This case was relied on by Counsel for the Respondent."
+    },
+    {
+      "cited_case_id": "AIR-1967-SC-1889",
+      "cited_case_title": "Roshan Lal v. Union of India A.I.R. 1967 Supreme Court 1889",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "These cases bring out the distinction that, after integration into one class"
+    },
+    {
+      "cited_case_id": "AIR-1969-SC-348",
+      "cited_case_title": "Soans v. State of Hyderabad A.I.R. 1969 Supreme Court 348",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Soans v: State of Hyderabad A.I.R. 1969 Supreme Court 348"
+    },
+    {
+      "cited_case_id": "AIR-1973-SC-1050",
+      "cited_case_title": "Rita v. Union of India A.I.R. 1973 Supreme Court 1050",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "was cited by Counsel for the Respondent to justify the impugned discrimination"
+    },
+    {
+      "cited_case_id": "AIR-1969-RAJASTHAN-182",
+      "cited_case_title": "Surendrakumar v. The State A.I.R. 1969 Raj 182",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Counsel for the Respondent cited the case of Surendra"
+    },
+    {
+      "cited_case_id": "AIR-1972-BOMBAY-242",
+      "cited_case_title": "S.G. Pandit v. The State A.I.R. 1972 Bombay 242",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "The decision in this case does not help the Respondent. The questions in issue are different and the backgrounds are different."
+    }
+  ]
+}

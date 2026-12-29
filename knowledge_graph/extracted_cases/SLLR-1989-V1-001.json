@@ -1,0 +1,1882 @@
+{
+  "case_id": "SLLR-1989-V1-001",
+  "case_title": "SAMAN v. LEELADASA AND ANOTHER",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1988-12-12",
+    "case_number": "S. C. APPLICATION NO. 4/88"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1989-V1-001_E1",
+      "name": "Saman",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a school teacher held on remand at Galle Prison."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E2",
+      "name": "Leeladasa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The prison guard who assaulted the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Jailor of Galle Prison."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E5",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Superintendent of Galle Prison."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E6",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The State, which was ordered to pay compensation."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E8",
+      "name": "Ranasinghe, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Justice, who agreed with Amerasinghe, J. on liability and relief."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E9",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote on the facts and gave different reasons on liability."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E10",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge whose view on liability and relief had the support of the Chief Justice."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E11",
+      "name": "Galle Prison",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The prison where the assault took place."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E12",
+      "name": "Galle Hospital",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The hospital where the petitioner was treated."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E13",
+      "name": "Judicial Medical Officer",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who examined the petitioner and gave two reports."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E14",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who consented to bail for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E15",
+      "name": "Magistrate, Elpitiya",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The magistrate who ordered the petitioner to be held on remand."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E16",
+      "name": "Shantha",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A former remand prisoner who gave an affidavit for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E17",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to suffer torture or cruel, inhuman or degrading treatment or punishment."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E18",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power to give relief for violations by executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E19",
+      "name": "Prisons Ordinance",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law on the duties of prison officers, including sections 10(1) and 13."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E20",
+      "name": "Prison Rules",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The rules for prison officers, including Rules 11, 121, 132 and 155."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E21",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyer who argued for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-001_E22",
+      "name": "Counsel for the respondents",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyers who argued for the respondents."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1989-V1-001_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner was arrested on 29 July 1987.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "He was arrested- on 29.7.87"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ARRESTED",
+        "description": "Petitioner arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F2",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The petitioner was brought before the Magistrate on 18 October 1987 and held on remand at Galle Prison.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "orders for remand, at the Galle Prison.were made and extended later"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_REMANDED",
+        "description": "Petitioner remanded"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E15",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E11",
+          "raw_role": "Prison",
+          "role_description": "Prison"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F3",
+      "fact_type": "ACTION",
+      "description": "On 1 December 1987 the first respondent told prisoners at a water tank that they could not bathe then, but the petitioner went on bathing.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "while the others complied with that, order, the Petitioner continued to-bathe"
+      },
+      "predicate": {
+        "raw_predicate": "ORDERED_TO_STOP_BATHING",
+        "description": "Ordered to stop bathing"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Person giving the order",
+          "role_description": "Person giving the order"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person who did not obey",
+          "role_description": "Person who did not obey"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E11",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F4",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the first respondent kicked and hit the petitioner many times with a baton, even after the petitioner left the tank.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "hit him repeatedly, despite his-.cries that his hand was broken"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULT_ALLEGED",
+        "description": "Assault alleged"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Alleged attacker",
+          "role_description": "Alleged attacker"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F5",
+      "fact_type": "EVENT",
+      "description": "The first respondent said that the petitioner slipped and fell, and denied knowing of any injury.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "he was not aware that-the Petitioner suffered any 'injury"
+      },
+      "predicate": {
+        "raw_predicate": "FALL_ALLEGED",
+        "description": "Fall alleged"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person said to have fallen",
+          "role_description": "Person said to have fallen"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F6",
+      "fact_type": "ACTION",
+      "description": "The petitioner complained to the second respondent that evening, and a full inquiry was ordered the next day.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "on the next-day he directed that a full inquiry be held"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINT_TO_CHIEF_JAILOR",
+        "description": "Complaint to chief jailor"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person complaining",
+          "role_description": "Person complaining"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E4",
+          "raw_role": "Person who ordered the inquiry",
+          "role_description": "Person who ordered the inquiry"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F7",
+      "fact_type": "EVENT",
+      "description": "The petitioner was in Galle Hospital from 2 to 3 December 1987 and then in the prison hospital until 11 December.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "From 3*12.87 to 11.12.87, the Petitioner was in the Prison Hospital"
+      },
+      "predicate": {
+        "raw_predicate": "HOSPITAL_TREATMENT",
+        "description": "Hospital treatment"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E12",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E11",
+          "raw_role": "Prison",
+          "role_description": "Prison"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F8",
+      "fact_type": "STATE",
+      "description": "Medical reports proved a broken left arm and other injuries that fit an assault with a baton.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "He had other injuries consistent with an assault with a-baton"
+      },
+      "predicate": {
+        "raw_predicate": "INJURIES_PROVED",
+        "description": "Injuries proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E13",
+          "raw_role": "Medical officer",
+          "role_description": "Medical officer"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Injured person",
+          "role_description": "Injured person"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F9",
+      "fact_type": "ACTION",
+      "description": "The first respondent was suspended at once, and disciplinary and criminal proceedings are pending.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the 1st Respondent was promptly interdicted, and that disciplinary proceedings as well as a criminal prosecution are pending"
+      },
+      "predicate": {
+        "raw_predicate": "GUARD_SUSPENDED",
+        "description": "Guard suspended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Person suspended",
+          "role_description": "Person suspended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F10",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 11 December 1987 the petitioner was released on personal bail with the Attorney-General's consent.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "had consented to bail; the same day he was released on ' personal bail"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASED_ON_BAIL",
+        "description": "Released on bail"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E14",
+          "raw_role": "Person consenting",
+          "role_description": "Person consenting"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F11",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 7 January 1988 the petitioner filed this application, claiming a violation of Article 11.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the petition filed on 7.1.88 was out of time"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F12",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that the petition was late, because it was filed more than one month after the assault.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "more than one month has elapsed after the alleged infringement on 1.1 2.87"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_OUT_OF_TIME",
+        "description": "Application out of time"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E22",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person who filed late",
+          "role_description": "Person who filed late"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F13",
+      "fact_type": "DECISION",
+      "description": "The Court rejected the objection, because time began to run only on 11 December 1987 for a remand prisoner in hospital.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "time did not begin to run in this case .until 1 1.1 2.87, and the preliminary objection fails"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_IN_TIME",
+        "description": "Application in time"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F14",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the second and third respondents were liable, because they took part in a cover-up.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "because they had participated in a \" cover-up \""
+      },
+      "predicate": {
+        "raw_predicate": "SUPERIORS_COVERED_UP",
+        "description": "Superiors covered up"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E21",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E4",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E5",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that the second and third respondents did not approve or hide the assault, and acted promptly.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "responsible for nor did they condone, ratify or seek to \" cover-up \" the act of their subordinate"
+      },
+      "predicate": {
+        "raw_predicate": "SUPERIORS_NOT_LIABLE",
+        "description": "Superiors not liable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E4",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E5",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F16",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner claimed, with an affidavit from Shantha, that the guard spoke of teaching a lesson to people who oppose the Government.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "we are here .on duty to teach you dogs a lesson"
+      },
+      "predicate": {
+        "raw_predicate": "WORDS_ABOUT_GOVERNMENT",
+        "description": "Words about government"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E16",
+          "raw_role": "Witness",
+          "role_description": "Witness"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Person said to have spoken",
+          "role_description": "Person said to have spoken"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F17",
+      "fact_type": "STATE",
+      "description": "The Court rejected this part of the petitioner's story.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "I have no hesitation in rejecting this part of the Petitioner's story"
+      },
+      "predicate": {
+        "raw_predicate": "WORDS_CLAIM_REJECTED",
+        "description": "Words claim rejected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person not believed on this point",
+          "role_description": "Person not believed on this point"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F18",
+      "fact_type": "DECISION",
+      "description": "The civil standard of proof applies, and the seriousness of the matter affects how the Court is satisfied.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the civil, and not the criminal, -standard of- persuasion applies"
+      },
+      "predicate": {
+        "raw_predicate": "CIVIL_STANDARD_OF_PROOF",
+        "description": "Civil standard of proof"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F19",
+      "fact_type": "STATE",
+      "description": "The Court found that blows with a baton, and not a fall, caused the injuries.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "caused by blows with a baton, rather than by a fall, and I so hold"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULT_PROVED",
+        "description": "Assault proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F20",
+      "fact_type": "DECISION",
+      "description": "The brutal assault was cruel, inhuman and degrading treatment, but it was not torture.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "even after the Petitioner complied with the order given to him, amounts to cruel, inhuman and degrading treatment"
+      },
+      "predicate": {
+        "raw_predicate": "CRUEL_TREATMENT_NOT_TORTURE",
+        "description": "Cruel treatment not torture"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E17",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F21",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that a guard has no power to enforce discipline, and that this guard had no duties for the petitioner.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "been assigned any duties in ’relation to the Petitioner or Ward G"
+      },
+      "predicate": {
+        "raw_predicate": "GUARD_HAD_NO_POWER",
+        "description": "Guard had no power"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E22",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Guard",
+          "role_description": "Guard"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E20",
+          "raw_role": "Rules relied on",
+          "role_description": "Rules relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F22",
+      "fact_type": "DECISION",
+      "description": "The guard acted in the course of employment, because keeping order is part of a prison guard's duty.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "is within the scope of employment of a prison guard"
+      },
+      "predicate": {
+        "raw_predicate": "ACT_WITHIN_EMPLOYMENT",
+        "description": "Act within employment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Guard",
+          "role_description": "Guard"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E19",
+          "raw_role": "Law on duties",
+          "role_description": "Law on duties"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E20",
+          "raw_role": "Rules on duties",
+          "role_description": "Rules on duties"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F23",
+      "fact_type": "DECISION",
+      "description": "The assault was unlawful, but it was executive action under Article 126 because it was closely connected with the guard's duties.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 33,
+        "evidence_text": "was therefore performing an executive act within.the meaning of Article 1 26"
+      },
+      "predicate": {
+        "raw_predicate": "ACT_WAS_EXECUTIVE_ACTION",
+        "description": "Act was executive action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Public officer",
+          "role_description": "Public officer"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E18",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F24",
+      "fact_type": "DECISION",
+      "description": "Liability depends on whether the act was done as part of official duties, and not on the officer's rank.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "relates to the performance or purported performance of his official duties and not his rank"
+      },
+      "predicate": {
+        "raw_predicate": "DUTY_NOT_RANK_IS_TEST",
+        "description": "Duty not rank is test"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E18",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F25",
+      "fact_type": "DECISION",
+      "description": "A violation of a fundamental right creates a special liability of the State under the Constitution, and is not a civil wrong for which the State answers as an employer.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 35,
+        "evidence_text": "consistently-steered away from'the vicarious liability approach"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_LIABLE_DIRECTLY",
+        "description": "State liable directly"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E6",
+          "raw_role": "State",
+          "role_description": "State"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E18",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F26",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that the State is not directly liable under the Constitution, but only under the ordinary rules on an employer's liability.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "no direct liability is cast upon the State in respect of a violation of fundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_ORDINARY_EMPLOYER_LIABILITY",
+        "description": "Separate ordinary employer liability"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E6",
+          "raw_role": "State",
+          "role_description": "State"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E18",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F27",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that fundamental rights protect people against violations by individuals as well as by the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "our Constitutional guarantees of fundamental rights are hot only against State action, but even against violations by individuals"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_RIGHTS_BIND_EVERYONE",
+        "description": "Separate rights bind everyone"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F28",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that the first respondent and the State must pay Rs. 15,000 jointly.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "from the 1st Respondent and the State jointly arid severally"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_JOINT_LIABILITY",
+        "description": "Separate joint liability"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Person liable",
+          "role_description": "Person liable"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E6",
+          "raw_role": "Body liable",
+          "role_description": "Body liable"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F29",
+      "fact_type": "DECISION",
+      "description": "Compensation is a comfort for hurt feelings and a sign of regret, and not a punishment or a way to deter the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 42,
+        "evidence_text": "by way of an acknowledgement of regret and a solatium for the hurt caused by the violation"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_IS_COMFORT",
+        "description": "Compensation is comfort"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F30",
+      "fact_type": "DECISION",
+      "description": "The parts of the compensation should not be assessed separately.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 44,
+        "evidence_text": "separate assessment of the various elements, ought not-to be made or disclosed"
+      },
+      "predicate": {
+        "raw_predicate": "SINGLE_SUM_FOR_DAMAGES",
+        "description": "Single sum for damages"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F31",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the first respondent violated the petitioner's rights under Article 11.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 45,
+        "evidence_text": "The First Respondent acting within the scope of. his duties and acting within; his powers 'violated the fundamental, rights"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_VIOLATED",
+        "description": "Article 11 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E17",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F32",
+      "fact_type": "DECISION",
+      "description": "The majority ordered the State to pay the petitioner Rs. 15,000 as compensation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 45,
+        "evidence_text": "The State shall be liable to pay a sum of Rs. 1 5,000 to the Petitioner by way of compensation"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_TO_PAY_COMPENSATION",
+        "description": "State to pay compensation"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E6",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F33",
+      "fact_type": "DECISION",
+      "description": "The Court ordered Rs. 1,500 as costs for the petitioner, as set by Fernando, J.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "together with costs in a sum of Rs. 1.500"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_ORDERED",
+        "description": "Costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E9",
+          "raw_role": "Judge who set the costs",
+          "role_description": "Judge who set the costs"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E3",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E6",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-001_F34",
+      "fact_type": "DECISION",
+      "description": "The application was dismissed against the second and third respondents without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "claim, against the 2nd and 3rd Respondents fails, arid'the application isdismissed as against them, without costs"
+      },
+      "predicate": {
+        "raw_predicate": "DISMISSED_AGAINST_SUPERIORS",
+        "description": "Dismissed against superiors"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-001_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E4",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E5",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-001_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F1",
+      "target_fact_id": "SLLR-1989-V1-001_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_REMAND",
+      "description": "The remand followed the arrest.",
+      "evidence_text": "was produced before the Magistrate. Elpitiya"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F2",
+      "target_fact_id": "SLLR-1989-V1-001_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMAND_THEN_INCIDENT",
+      "description": "The incident took place during remand.",
+      "evidence_text": "The Petitioner was bathing at -a water tank"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F3",
+      "target_fact_id": "SLLR-1989-V1-001_F19",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REFUSAL_THEN_ASSAULT",
+      "description": "The assault followed the order not to bathe.",
+      "evidence_text": "the only dispute.or altercation involving the Petitioner was with the 1st Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F19",
+      "target_fact_id": "SLLR-1989-V1-001_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_COMPLAINT",
+      "description": "The petitioner complained about the assault.",
+      "evidence_text": "complained’ of the assault to 'the 2nd Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F6",
+      "target_fact_id": "SLLR-1989-V1-001_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "COMPLAINT_THEN_TREATMENT",
+      "description": "The petitioner was sent for treatment after the complaint.",
+      "evidence_text": "took prompt action to have the Petitioner treated"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F7",
+      "target_fact_id": "SLLR-1989-V1-001_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "TREATMENT_THEN_RELEASE",
+      "description": "The petitioner was in hospital until release.",
+      "evidence_text": "the Petitioner was hospitalised from 2.1 2.87 until his release"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F10",
+      "target_fact_id": "SLLR-1989-V1-001_F11",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RELEASE_THEN_APPLICATION",
+      "description": "The application was filed after release.",
+      "evidence_text": "the petition filed on 7.1.88"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F7",
+      "target_fact_id": "SLLR-1989-V1-001_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HOSPITAL_TO_TIME_LIMIT",
+      "description": "The hospital stay stopped the petitioner from applying at once.",
+      "evidence_text": "was thus prevented from taking immediate action to petition this Court"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F12",
+      "target_fact_id": "SLLR-1989-V1-001_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LATE_OBJECTION_REJECTED",
+      "description": "The Court rejected the objection on time.",
+      "evidence_text": "There are two independent reasons why this contention cannot succeed"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F14",
+      "target_fact_id": "SLLR-1989-V1-001_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "COVER_UP_REJECTED",
+      "description": "The documents did not support the claim of a cover-up.",
+      "evidence_text": "documentary evidence referred-Jo earlier"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F16",
+      "target_fact_id": "SLLR-1989-V1-001_F17",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "WORDS_NOT_BELIEVED",
+      "description": "The Court did not believe the claim about the words.",
+      "evidence_text": "make no mention of any such utterance"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F4",
+      "target_fact_id": "SLLR-1989-V1-001_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ASSAULT_CLAIM_ACCEPTED",
+      "description": "The Court accepted the claim of assault in the petitioner's first statement.",
+      "evidence_text": "an assault by the 1st Respondent, as alleged in the Petitioner's original statement, has been established"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F5",
+      "target_fact_id": "SLLR-1989-V1-001_F19",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "FALL_REJECTED",
+      "description": "The Court rejected the claim of a fall.",
+      "evidence_text": "there is no material supporting his version"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F8",
+      "target_fact_id": "SLLR-1989-V1-001_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MEDICAL_EVIDENCE_TO_ASSAULT",
+      "description": "The medical evidence supports the finding of an assault.",
+      "evidence_text": "were the result of repeated blows with an instrument such as a baton has not been challenged"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F18",
+      "target_fact_id": "SLLR-1989-V1-001_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STANDARD_APPLIED",
+      "description": "The Court applied the civil standard to the injuries.",
+      "evidence_text": "It is much more probable that these injuries were"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F19",
+      "target_fact_id": "SLLR-1989-V1-001_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ASSAULT_TO_CRUEL_TREATMENT",
+      "description": "The nature of the assault made it cruel treatment.",
+      "evidence_text": "a brutal assault as in this case"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F21",
+      "target_fact_id": "SLLR-1989-V1-001_F22",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_POWER_REJECTED",
+      "description": "The Court rejected the argument that the guard had no power.",
+      "evidence_text": "cannot be given the meaning contended for"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F22",
+      "target_fact_id": "SLLR-1989-V1-001_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DUTY_TO_EXECUTIVE_ACTION",
+      "description": "The guard's duties made the act executive action.",
+      "evidence_text": "in the performance of the duties he was given by Section 10(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F24",
+      "target_fact_id": "SLLR-1989-V1-001_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TEST_TO_EXECUTIVE_ACTION",
+      "description": "The test of official duties was applied to the guard.",
+      "evidence_text": "was not in my view acting privately during the time he was on duty"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F23",
+      "target_fact_id": "SLLR-1989-V1-001_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXECUTIVE_ACTION_TO_STATE_LIABILITY",
+      "description": "The State is liable because the act was executive action.",
+      "evidence_text": "the State must therefore be held liable for his wrongful conduct"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F25",
+      "target_fact_id": "SLLR-1989-V1-001_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DIRECT_LIABILITY_TO_ORDER",
+      "description": "The order is against the State alone because of its own liability.",
+      "evidence_text": "therefore the State that is liable to pay compensation"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F25",
+      "target_fact_id": "SLLR-1989-V1-001_F26",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "VIEWS_ON_LIABILITY_DIFFER",
+      "description": "The majority did not accept the reasoning of Fernando, J. on liability.",
+      "evidence_text": "I am unable, however, to extend:my concurrence-to the legal reasoning"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F25",
+      "target_fact_id": "SLLR-1989-V1-001_F28",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "JOINT_LIABILITY_NOT_ACCEPTED",
+      "description": "The majority did not agree that the guard is liable jointly with the State.",
+      "evidence_text": "unable to agree that the First Respondent is jointly and severally liable with the State"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F22",
+      "target_fact_id": "SLLR-1989-V1-001_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_EMPLOYMENT_TO_JOINT_LIABILITY",
+      "description": "Fernando, J. held the State liable because the guard acted in employment.",
+      "evidence_text": "for which the State is also liable as it was inflicted in the course"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F26",
+      "target_fact_id": "SLLR-1989-V1-001_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_ORDINARY_RULES_TO_JOINT_LIABILITY",
+      "description": "Joint liability follows from the ordinary rules.",
+      "evidence_text": "This is the correct form of an order in an action' based on delict"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F27",
+      "target_fact_id": "SLLR-1989-V1-001_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_RIGHTS_TO_LIABILITY_RULE",
+      "description": "The same rules of liability must apply to private employers and the State.",
+      "evidence_text": "the same principle of liability — vicarious or otherwise — must apply"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F20",
+      "target_fact_id": "SLLR-1989-V1-001_F31",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "CRUEL_TREATMENT_TO_DECLARATION",
+      "description": "The finding led to the declaration.",
+      "evidence_text": "by subjecting him to cruel, inhuman.'or-.de,grading treatment"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F31",
+      "target_fact_id": "SLLR-1989-V1-001_F32",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "Compensation was ordered for the violation.",
+      "evidence_text": "Compensation ordered"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F29",
+      "target_fact_id": "SLLR-1989-V1-001_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PURPOSE_TO_AMOUNT",
+      "description": "The amount recognises the harm done to the petitioner.",
+      "evidence_text": "a sum of Rs. T5.000 should be awarded to the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-001_F15",
+      "target_fact_id": "SLLR-1989-V1-001_F34",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NOT_LIABLE_TO_DISMISSAL",
+      "description": "The claim against the superiors failed.",
+      "evidence_text": "Their .conduct has been unexceptionable"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AC-1979-385",
+      "cited_case_title": "Maharaj v. Attorney-General of Trinidad and Tobago (No. 2) (1979) AC 385",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "in the Privy Council decision in Maharaj v. The"
+    },
+    {
+      "cited_case_id": "SLLR-1988-V1-036",
+      "cited_case_title": "Gamaethige v. Siriwardena (1988) 1 Sri LR 384",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "I need mention only Gamaethige v. Siriwardena"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V1-038",
+      "cited_case_title": "Velmurugu v. Attorney-General 1 FRD 180",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "in Velmurugu's case (supra), at p. 212 said"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Bater v. Bater (1951) P. 35",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "a degree of . probability, which"
+    },
+    {
+      "cited_case_id": "QB-1957-1-247",
+      "cited_case_title": "Hornal v. Neuberger Products Ltd. (1957) 1 QB 247",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "in Hornal v. Neuberger Products Ltd"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V2-011",
+      "cited_case_title": "Kapugeekiyana v. Hettiarachchi (1984) 2 Sri LR 153",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the haturq and gravity of an issue must necessarily determine"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-015",
+      "cited_case_title": "Thadchanamoorthi v. Attorney-General 1 FRD 129",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "J. in Thadchanamoorthi's case, (supra) explained"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V1-003",
+      "cited_case_title": "Vivienne Goonewardene v. Hector Perera and Others 2 FRD 426",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "prefer to follow the decisions in Vivienne Goonewardene"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V2-020",
+      "cited_case_title": "Collettes v. Bank of Ceylon (1984) 2 Sri LR 253",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Collettes v. Bank of Ceylon"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-040",
+      "cited_case_title": "Mariadas Raj v. Attorney-General 2 FRD 397",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "with approval by Sharvananda. J. in- Mariadas Raj v. Attorney"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V1-012",
+      "cited_case_title": "Daramitipola Ratnasara Thero v. Udugampola and Others (1983) 1 Sri LR 461",
+      "citation_treatment": "DEPARTED_FROM",
+      "evidence_text": "I am unable to agree that deterrence is a relevent element"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "Perera v. University Grants Commission 1 FRD 103",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Perera v. University Grants Commission"
+    },
+    {
+      "cited_case_id": "SLLR-1982-V1-012",
+      "cited_case_title": "Eheliyagoda v. Janatha Estate Development Board 1 FRD 243",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "and Eheliyagoda and Others v. Janatha Estate Development Board"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V2-012",
+      "cited_case_title": "Jayanetti v. The Land Reform Commission and Others (1984) 2 Sri LR 172",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Jayanetti v. The Land Reform Commission"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V1-031",
+      "cited_case_title": "Nallanayagam v. Gunatilake (1987) 1 Sri LR 293",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Nallanayagam and make order in this case"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Kumarasinghe v. A.G. S.C. Appln. 54/82",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "upholding the principle of judicial immunity from suit"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Dayananda v. Weerasinghe 2 FRD 292",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Dayananda v. Weerasinghe"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V2-037",
+      "cited_case_title": "Fernando v. A.G. (1985) 2 Sri LR 341",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "decisionsipf-Benches of five Judges in Fernando"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V1-020",
+      "cited_case_title": "Jayasinghe v. Mahendran (1987) 1 Sri LR 206",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Jayasinghe v. Mahendran"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V1-009",
+      "cited_case_title": "Mallikarachchi v. Shiva Pasupati, Attorney-General (1985) 1 Sri LR 74",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "could not be entertained, because of the immunity conferred on the President"
+    },
+    {
+      "cited_case_id": "US-227-278",
+      "cited_case_title": "Home Telephone Co. v. City of Los Angeles 227 US 278",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Home Telephone Co. v. City of Los Angeles"
+    },
+    {
+      "cited_case_id": "US-100-313",
+      "cited_case_title": "Virginia v. Rives 100 US 313",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Virginia v. Rives"
+    },
+    {
+      "cited_case_id": "US-100-339",
+      "cited_case_title": "Ex parte Commonwealth of Virginia 100 US 339",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Commonwealth of Virginia"
+    },
+    {
+      "cited_case_id": "US-103-370",
+      "cited_case_title": "Neal v. Delaware 103 US 370",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "v. Delaware"
+    },
+    {
+      "cited_case_id": "US-207-20",
+      "cited_case_title": "Raymond v. Chicago Union Traction Co. 207 US 20",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Raymond v. Chicago Union"
+    },
+    {
+      "cited_case_id": "US-284-239",
+      "cited_case_title": "Iowa-Des Moines National Bank v. Bennet 284 US 239",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Des Moines National Bank"
+    },
+    {
+      "cited_case_id": "US-209-123",
+      "cited_case_title": "Ex parte Young 209 US 123",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Young 209 US 123"
+    },
+    {
+      "cited_case_id": "US-337-682",
+      "cited_case_title": "Larson v. Domestic & Foreign Commerce Corporation 337 US 682",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Larson v. Domestic & Foreign Commerce Corporation 337 US 682"
+    },
+    {
+      "cited_case_id": "US-313-299",
+      "cited_case_title": "United States v. Classic 313 US 299",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "That was not a principle derived from an interpretation of any Constitutional provision"
+    },
+    {
+      "cited_case_id": "US-109-3",
+      "cited_case_title": "The Civil Rights Cases 109 US 3",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "The Civil Rights Cases 109 US 3"
+    },
+    {
+      "cited_case_id": "SLLR-1986-V1-033",
+      "cited_case_title": "Gunaratne v. People's Bank (1986) 1 Sri LR 338",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "no relief could'have"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-015",
+      "cited_case_title": "Rajaratne v. Air Lanka (1987) 2 Sri LR 128",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "As Atukorale. J. observed in Rajaratne v.Air Lanka"
+    },
+    {
+      "cited_case_id": "SLLR-1982-V1-001",
+      "cited_case_title": "Nimal Tissa Wijetunga v. The Insurance Corporation of Sri Lanka 2 FRD 265",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "The Insurance Corporation of Sri Lanka. (34)"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-014",
+      "cited_case_title": "Amal Sudath Silva v. Kodituwakku, Inspector of Police and Others (1987) 2 Sri LR 119",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Amal Sudath"
+    },
+    {
+      "cited_case_id": "SLLR-1986-V2-004",
+      "cited_case_title": "Roberts v. Ratnayake (1986) 2 Sri LR 36",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Roberts v. Ratnayake"
+    },
+    {
+      "cited_case_id": "SLLR-1982-V1-002",
+      "cited_case_title": "Chandrasena and Others v. National Paper Corporation and Others (1982) 1 Sri LR 19",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Chandrasena and Others v. National Paper"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Gunasena Thenabadu v. University of Colombo and Others 1 FRD 63",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Gunasena Thenabadu v. University of Colombo"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-018",
+      "cited_case_title": "Gamini Samarasinghe v. Bank of Ceylon and Another 1 FRD 165",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Gamini Samarasinghe v. Bank of Ceylon"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V1-046",
+      "cited_case_title": "Ganeshanathan v. Vivienne Goonewardene and Others (1984) 1 Sri LR 319",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Wanasundera. J.- said - in Ganeshanathan v. Vivienne"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V1-002",
+      "cited_case_title": "K. Visvalingam and Others v. Don John Francis Liyanage (1983) 1 Sri LR 203",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "v. Don John Francis Liyanage. (41)"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V1-P0285",
+      "cited_case_title": "Elmore Perera v. Major Montague Jayawickrema and Others (1985) 1 Sri LR 285",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "v. Major Montague Jayawickrema and Others"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-012",
+      "cited_case_title": "Katunayakage Damesius Perera and Another v. R. Premadasa and Others 1 FRD 70",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "had been named did not end the. proceedings"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-010",
+      "cited_case_title": "Palihawadana v. Attorney-General and Others 1 FRD 1",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Palihawadana v. Attorney-General and Others"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V1-012",
+      "cited_case_title": "Edirisuriya v. Navaratnam and Others (1985) 1 Sri LR 100",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Edirisuriya v. Navaratnam and Others"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-013",
+      "cited_case_title": "Ranatunge v. Jayewardene and Others 1 FRD 77",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Ranatunge v. Jayewardene and Others"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Jayewardene v. Attorney-General and Others 1 FRD 175",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Jayewardene v. Attorney-General and Others"
+    },
+    {
+      "cited_case_id": "SLLR-1986-V1-038",
+      "cited_case_title": "Siriwardene v. Rodrigo (1986) 1 Sri LR 384",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "1 SRI LR 384, 387"
+    },
+    {
+      "cited_case_id": "CLR-58-479",
+      "cited_case_title": "Victoria Park Racing and Recreation Grounds Co. v. Taylor (1937) 58 CLR 479",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "per Dixon, J. in Victoria Park Racing"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Nimmo-Smith v. Burgess Garages Ltd. and London County Council (1958) C.A. No. 272",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "v. Burgess Garages Ltd"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V1-016",
+      "cited_case_title": "Laxamana and Others v. G.P.S. Weerasooriya, General Manager of Railways and Another (1987) 1 Sri LR 172",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "This was also the relief in . Laxamana and Others"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-016",
+      "cited_case_title": "Gooneratne and Others v. Chandrananda de Silva, Commissioner of Elections (1987) 2 Sri LR 165",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Gooneratne and Others v. Chandrananda de Silva"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "M'Leish v. Fulton and Sons 1955 SC 46",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "M'Leish v. Fulton and Sons"
+    },
+    {
+      "cited_case_id": "AC-1920-956",
+      "cited_case_title": "Weld-Blundell v. Stephens (1920) AC 956",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Weld-Blundell v. Stephens"
+    },
+    {
+      "cited_case_id": "ALLER-1972-1-801",
+      "cited_case_title": "Cassell & Co. v. Broome and Another (1972) 1 All ER 801",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In' Cassell & Co. Ltd. v. Broome & Another"
+    },
+    {
+      "cited_case_id": "ALLER-1964-1-269",
+      "cited_case_title": "Rookes v. Bernard (1964) 1 All ER 269",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Civil action are concerned with reparation rather than punishment"
+    },
+    {
+      "cited_case_id": "ALLER-1967-2-497",
+      "cited_case_title": "Fielding and Another v. Variety Incorporated (1967) 2 All ER 497",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Civil action are concerned with reparation rather than punishment"
+    },
+    {
+      "cited_case_id": "KB-1913-3-507",
+      "cited_case_title": "Greenlands v. Wilmshurst (1913) 3 KB 507",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "per Hamilton L.J. in Greenlands"
+    },
+    {
+      "cited_case_id": "CLR-117-150",
+      "cited_case_title": "Uren v. John Fairfax & Sons Pty Ltd. (1967) 117 CLR 150",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "John Fairfax & Sons Pty Ltd"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Ley v. Hamilton (1935) 193 LT 384",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "with Lord Atkin in Ley v. Hamilton"
+    }
+  ]
+}

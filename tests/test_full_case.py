@@ -12,6 +12,7 @@ from unittest.mock import patch
 from urllib.request import Request
 
 from pipeline.graph_extraction import run_full_case as full
+from pipeline.graph_extraction import run_full_batch as batch
 from pipeline.graph_extraction.common import Case, digest, read_json
 from pipeline.graph_extraction.extract import ChatClient
 from pipeline.graph_extraction.model_api.api_clients import portable_schema
@@ -58,7 +59,7 @@ class FullCaseTests(TestCase):
         self.together = Barrier(2)
         self.finish = {"good-model": "stop", "short-model": "length"}
 
-    def run_main(self, *arguments):
+    def run_main(self, *arguments, main=None):
         test = self
 
         class FakeClient(ChatClient):
@@ -89,11 +90,23 @@ class FullCaseTests(TestCase):
             patch.object(full, "read_manifest", return_value=[]), patch.object(full, "load_case", return_value=self.case),
             redirect_stdout(output), redirect_stderr(output),
         ):
-            return full.main(list(arguments)), output.getvalue()
+            return (main or full.main)(list(arguments)), output.getvalue()
 
     def rows(self):
         with (self.root / "scores.csv").open(encoding="utf-8", newline="") as stream:
             return list(csv.DictReader(stream))
+
+    def test_batch_records_progress_and_continues(self):
+        (self.root / "SLLR-TEST.txt").write_text(TEXT, encoding="utf-8")
+        progress = self.root / "progress.csv"
+        with patch.object(batch, "CASE_DIR", self.root), patch.object(batch, "PROGRESS_PATH", progress):
+            with patch.object(Path, "glob", lambda folder, pattern: [self.root / "SLLR-TEST.txt"]):
+                code, output = self.run_main("--providers", main=batch.main)
+                sent = len(self.requests)
+                again, second = self.run_main("--providers", main=batch.main)
+        statuses = {key[2]: row["status"] for key, row in batch.read_progress(progress).items()}
+        self.assertEqual(statuses, {"good-model": "success", "short-model": "too_long"}, output)
+        self.assertEqual((code, again, len(self.requests)), (1, 0, sent), second)
 
     def test_whole_case_is_sent_once_and_saved(self):
         code, output = self.run_main()

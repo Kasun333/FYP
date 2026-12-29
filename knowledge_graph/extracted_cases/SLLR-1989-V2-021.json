@@ -1,0 +1,1773 @@
+{
+  "case_id": "SLLR-1989-V2-021",
+  "case_title": "VEERADAS v. CONTROLLER OF IMMIGRATION AND EMIGRATION AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1989-11-08",
+    "case_number": "S.C. APPLICATION NO. 221/88"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1989-V2-021_E1",
+      "name": "K. Veeradas",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who was stopped from boarding a flight to London."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E2",
+      "name": "Controller of Immigration and Emigration",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E3",
+      "name": "Air Lanka Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The second respondent, the airline that refused to carry the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E4",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An investigations officer in Air Lanka's Security Division."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E5",
+      "name": "Air Lanka Duty Manager",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who first noticed the mark on the passport."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E6",
+      "name": "Katunayake Police",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The police to whom the petitioner was handed over."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E7",
+      "name": "Magistrate, Negombo",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The magistrate who held the petitioner on remand and later discharged the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E9",
+      "name": "Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the first judgment."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E10",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who wrote a separate judgment and proposed the order for costs."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E11",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who wrote a separate judgment on arrest by private persons."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E12",
+      "name": "Islington and Hackney Amnesty International Group",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The group that invited the petitioner to speak in London."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E13",
+      "name": "British High Commission",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The body that gave the petitioner a visa."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E14",
+      "name": "Petitioner's passport",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The passport P2, which had a mark below the photograph."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E15",
+      "name": "National Intelligence Bureau",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that said the petitioner was not on its wanted list."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E16",
+      "name": "Chairman and Managing Director of Air Lanka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who told staff to stop passengers with suspicious documents."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E17",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to suffer torture or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E18",
+      "name": "Article 13 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to be arrested or detained unlawfully."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E19",
+      "name": "Article 14(1)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to freedom of speech and expression."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E20",
+      "name": "Article 14(1)(h) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to freedom of movement within Sri Lanka."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E21",
+      "name": "Section 45(1)(f) of the Immigrants and Emigrants Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The offence of using or having a forged, altered or irregular passport."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E22",
+      "name": "Section 35 of the Code of Criminal Procedure Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power of a private person to arrest."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E23",
+      "name": "Section 32(1)(b) of the Code of Criminal Procedure Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power of a peace officer to arrest without a warrant."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E24",
+      "name": "Section 72 of the Penal Code",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The protection for acts done in good faith by a mistake of fact."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E25",
+      "name": "Article 126(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E26",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyer for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-021_E27",
+      "name": "Counsel for Air Lanka and its officers",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyers for the second to fourth respondents."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1989-V2-021_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner was taken into custody on 22 December 1985 in a search operation and was released on 9 August 1987.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the Petitioner was taken into custody by the Police, and was thereafter detained at various Camps"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_DETENTION",
+        "description": "Earlier detention"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F2",
+      "fact_type": "ACTION",
+      "description": "An Amnesty International group invited the petitioner to speak in London about human rights in Sri Lanka, and Amnesty International provided the ticket.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "to address the Group in a series of talks in their “Sri Lanka Today’’ Seminar"
+      },
+      "predicate": {
+        "raw_predicate": "INVITED_TO_SPEAK_IN_LONDON",
+        "description": "Invited to speak in london"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E12",
+          "raw_role": "Group that invited",
+          "role_description": "Group that invited"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Invited speaker",
+          "role_description": "Invited speaker"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F3",
+      "fact_type": "ACTION",
+      "description": "The British High Commission gave the petitioner a single visit visa on 31 October 1988.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "was issued to the petitioner by the British High Commision on 31.10.88"
+      },
+      "predicate": {
+        "raw_predicate": "VISA_GRANTED",
+        "description": "Visa granted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E13",
+          "raw_role": "Body giving the visa",
+          "role_description": "Body giving the visa"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Person given the visa",
+          "role_description": "Person given the visa"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F4",
+      "fact_type": "EVENT",
+      "description": "On 3 November 1988 the petitioner checked in, passed the immigration counter and waited in the departure lounge.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the petitioner had been cleared in the check-in process, and allowed into the departure lounge"
+      },
+      "predicate": {
+        "raw_predicate": "PASSED_AIRPORT_CHECKS",
+        "description": "Passed airport checks"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F5",
+      "fact_type": "EVENT",
+      "description": "The Duty Manager noticed a discoloured area below the photograph in the passport and suspected that it had been changed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "she noticed a discoloration in the space reserved for the signature of the passport:holder, immediately below his photograph"
+      },
+      "predicate": {
+        "raw_predicate": "MARK_ON_PASSPORT_NOTICED",
+        "description": "Mark on passport noticed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E5",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E14",
+          "raw_role": "Passport",
+          "role_description": "Passport"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F6",
+      "fact_type": "ACTION",
+      "description": "Air Lanka did not allow the petitioner to board the flight of 4 November 1988 and took the baggage off.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "he was not permitted to embark on that flight and his checked baggage was taken off"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_ALLOWED_TO_BOARD",
+        "description": "Not allowed to board"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Passenger refused",
+          "role_description": "Passenger refused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F7",
+      "fact_type": "ACTION",
+      "description": "An immigration officer cancelled the departure stamp after Air Lanka said that the petitioner would not travel.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the Immigration Department officer made an endorsement on the Petitioner’s passport cancelling the departure endorsemet previously made"
+      },
+      "predicate": {
+        "raw_predicate": "PERMISSION_TO_LEAVE_CANCELLED",
+        "description": "Permission to leave cancelled"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E14",
+          "raw_role": "Passport",
+          "role_description": "Passport"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline that gave the notice",
+          "role_description": "Airline that gave the notice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F8",
+      "fact_type": "ACTION",
+      "description": "The fourth respondent handed the petitioner over to the Katunayake Police with the travel documents and baggage.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "handed him over to the Katunayake Police"
+      },
+      "predicate": {
+        "raw_predicate": "HANDED_TO_POLICE",
+        "description": "Handed to police"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E4",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Person handed over",
+          "role_description": "Person handed over"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E6",
+          "raw_role": "Police",
+          "role_description": "Police"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F9",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The petitioner was brought before the Negombo Magistrate and held on remand until 11 November 1988.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "was produced before the Negombo Magistrate on 6.11.88 upon a ‘B’ Report and remanded to Fiscals custody until 11.11.88"
+      },
+      "predicate": {
+        "raw_predicate": "HELD_ON_REMAND",
+        "description": "Held on remand"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E7",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F10",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 11 November 1988 the Magistrate discharged the petitioner, because the Police were not starting a case.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The petitioner was discharged from custody on 11.11.88 by the Magistrate"
+      },
+      "predicate": {
+        "raw_predicate": "DISCHARGED",
+        "description": "Discharged"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E7",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Person discharged",
+          "role_description": "Person discharged"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E6",
+          "raw_role": "Police",
+          "role_description": "Police"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F11",
+      "fact_type": "ACTION",
+      "description": "On 22 November 1988 the first respondent confirmed that the passport is genuine despite the mark.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "it is confirmed that this passport is a genuine-issue"
+      },
+      "predicate": {
+        "raw_predicate": "PASSPORT_CONFIRMED_GENUINE",
+        "description": "Passport confirmed genuine"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E2",
+          "raw_role": "Officer confirming",
+          "role_description": "Officer confirming"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E14",
+          "raw_role": "Passport",
+          "role_description": "Passport"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F12",
+      "fact_type": "EVENT",
+      "description": "In late November 1988 the petitioner travelled to London on another Air Lanka flight and took part in the seminar.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "the petitioner left for London on another Air Lanka flight and participated in the Amnesty International Seminar"
+      },
+      "predicate": {
+        "raw_predicate": "TRAVELLED_TO_LONDON_LATER",
+        "description": "Travelled to london later"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F13",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 3 December 1988 the petitioner applied to the Supreme Court, claiming violations of Articles 11, 13, 14(1)(a) and 14(1)(h).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "this application was filed on 3.12.88"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E18",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F14",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that all documents were genuine and that the mark was too small a matter to support a reasonable suspicion.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "There were no good grounds to give rise to a reasonable suspicion about the authenticity of his travel documents"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASONABLE_SUSPICION",
+        "description": "No reasonable suspicion"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E26",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E14",
+          "raw_role": "Passport",
+          "role_description": "Passport"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline accused",
+          "role_description": "Airline accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F15",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner claimed that the real reason for the refusal was the plan to speak to the Amnesty International group.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "It was strongly contended at the hearing that 'the Petitioner was off-loaded because he was intending to address the Al Group"
+      },
+      "predicate": {
+        "raw_predicate": "STOPPED_BECAUSE_OF_TALK",
+        "description": "Stopped because of talk"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E12",
+          "raw_role": "Group",
+          "role_description": "Group"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline accused",
+          "role_description": "Airline accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F16",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that Air Lanka should have checked the passport further before handing the petitioner to the Police.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "should have conducted further investigations as to the genuineness of the passport before taking any steps to cause him to be arrested"
+      },
+      "predicate": {
+        "raw_predicate": "MORE_CHECKS_NEEDED_BEFORE_ARREST",
+        "description": "More checks needed before arrest"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E26",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E6",
+          "raw_role": "Police",
+          "role_description": "Police"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F17",
+      "fact_type": "STATE",
+      "description": "The petitioner was not on the National Intelligence Bureau's list of wanted persons.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner was not on their lists of wanted persons and was not required by the National Intelligence Bureau"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_ON_WANTED_LIST",
+        "description": "Not on wanted list"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E15",
+          "raw_role": "Body keeping the list",
+          "role_description": "Body keeping the list"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Person checked",
+          "role_description": "Person checked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F18",
+      "fact_type": "STATE",
+      "description": "Many Air Lanka passengers had been travelling with forged or missing documents, which caused fines and other costs for the airline.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "the incidence of passengers travelling on Airlanka flights with forged passports or visas"
+      },
+      "predicate": {
+        "raw_predicate": "FORGED_DOCUMENTS_COMMON",
+        "description": "Forged documents common"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline affected",
+          "role_description": "Airline affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F19",
+      "fact_type": "ACTION",
+      "description": "The Chairman of Air Lanka told staff to stop passengers with suspicious travel documents from boarding.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "he had issued strict instructions. to his staff to prevent Passengers with suspect documents from using the carrier"
+      },
+      "predicate": {
+        "raw_predicate": "STAFF_TOLD_TO_STOP_PASSENGERS",
+        "description": "Staff told to stop passengers"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E16",
+          "raw_role": "Person giving the instruction",
+          "role_description": "Person giving the instruction"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F20",
+      "fact_type": "CONTENTION",
+      "description": "The fourth respondent argued that the staff acted in good faith because of the mark, the different first names and the detention papers.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "their actions were in good faith and lawful, in the performance of duty consequent to a reasonable suspicion"
+      },
+      "predicate": {
+        "raw_predicate": "ACTED_ON_REASONABLE_SUSPICION",
+        "description": "Acted on reasonable suspicion"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E4",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E27",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E14",
+          "raw_role": "Passport",
+          "role_description": "Passport"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F21",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that a newspaper report of the petitioner's talk had false statements, which shows that the petitioner is willing to misrepresent matters.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "capable and willing to misrepresent matters when it is advantageous to him"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_NOT_TRUTHFUL",
+        "description": "Petitioner not truthful"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E27",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Person said to be untruthful",
+          "role_description": "Person said to be untruthful"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F22",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for Air Lanka argued that the airline's acts are not executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "the acts of Airlanka and its officials did not constitute \"executive or administrative action\""
+      },
+      "predicate": {
+        "raw_predicate": "NOT_EXECUTIVE_ACTION",
+        "description": "Not executive action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E27",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E25",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F23",
+      "fact_type": "STATE",
+      "description": "An airline must stop passengers from breaking the laws of Sri Lanka and other countries on travel documents.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "There is thus a duty cast on Air Lanka Ltd to prevent passengers from violating Sri Lankan laws"
+      },
+      "predicate": {
+        "raw_predicate": "AIRLINE_HAS_DUTY_TO_CHECK",
+        "description": "Airline has duty to check"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F24",
+      "fact_type": "STATE",
+      "description": "The mark, the different first names and the unwillingness to answer questions could cause a reasonable suspicion in good faith.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "a bonafide reasonable suspicion that the passport P2 was either forged, altered or irregular"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPICION_WAS_REASONABLE",
+        "description": "Suspicion was reasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E14",
+          "raw_role": "Passport",
+          "role_description": "Passport"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Person suspected",
+          "role_description": "Person suspected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F25",
+      "fact_type": "DECISION",
+      "description": "The Court held that the fourth respondent acted lawfully and in good faith in not letting the petitioner board.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "has acted bonafide and lawfully within the scope of his authority and employment"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSAL_TO_BOARD_LAWFUL",
+        "description": "Refusal to board lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E4",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F26",
+      "fact_type": "DECISION",
+      "description": "The Court held that cancelling the departure stamp and detaining the petitioner on suspicion were lawful.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "on suspicion of having in his possession a forged, altered or irregular passport is also lawful"
+      },
+      "predicate": {
+        "raw_predicate": "IMMIGRATION_AND_POLICE_ACTS_LAWFUL",
+        "description": "Immigration and police acts lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E2",
+          "raw_role": "Party cleared",
+          "role_description": "Party cleared"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E6",
+          "raw_role": "Police",
+          "role_description": "Police"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F27",
+      "fact_type": "DECISION",
+      "description": "A person reasonably suspected of having a forged passport may be arrested without a warrant.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "such a person is liable to be arrested without a warrant upon a reasonable suspicion that such an offence has been committed"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_WITHOUT_WARRANT_ALLOWED",
+        "description": "Arrest without warrant allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E21",
+          "raw_role": "Offence",
+          "role_description": "Offence"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E23",
+          "raw_role": "Power of arrest",
+          "role_description": "Power of arrest"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F28",
+      "fact_type": "DECISION",
+      "description": "The Court held that there was no violation of Articles 11, 13, 14(1)(h) or 14(1)(a).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "As the petitioner was lawfully arrested and detained there has been no violation of rights guaranteed by Articles 13 and 14(1 )(h)"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RIGHTS_VIOLATED",
+        "description": "No rights violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E17",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E18",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E19",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E20",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F29",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "I agree that his application fails and make order dismissing it"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E4",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F30",
+      "fact_type": "DECISION",
+      "description": "By a majority the Court ordered the petitioner to pay Rs. 500 as costs to the first, fifth, sixth and seventh respondents; Bandaranayake, J. would have ordered no costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "I would order the Petitioner to pay one set of costs to the 1st, and 5th to 7th Rspondents in a sum of Rs 500"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_ORDERED",
+        "description": "Costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E10",
+          "raw_role": "Judge who proposed the order",
+          "role_description": "Judge who proposed the order"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E2",
+          "raw_role": "Party to be paid",
+          "role_description": "Party to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F31",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Fernando, J. held that the newspaper report affects the petitioner's credibility, because parts of it were untrue.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "this must necessarily'affect his credibility"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_PETITIONER_NOT_BELIEVED",
+        "description": "Separate petitioner not believed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Person whose credibility was affected",
+          "role_description": "Person whose credibility was affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F32",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Fernando, J. held that the petitioner was stopped because of the suspicion about the passport, and not because of the talk.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "I hold that his off-loading was occasioned by a suspicion that his passport had been tampered with"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_REASON_WAS_PASSPORT",
+        "description": "Separate reason was passport"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E14",
+          "raw_role": "Passport",
+          "role_description": "Passport"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E1",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F33",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that section 35 also allows the arrest of a person who reasonably appeared to be committing an offence.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "includes a person who “ reasonably appeared\" to be committing such offence"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_APPARENT_OFFENCE_ENOUGH",
+        "description": "Separate apparent offence enough"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F34",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. noted that Article 14(1)(h) covers movement within Sri Lanka, and not a right to leave the country.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "did not extend to a right ‘to leave Sri Lanka"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_MOVEMENT_WITHIN_COUNTRY",
+        "description": "Separate movement within country"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E20",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E26",
+          "raw_role": "Advocate who accepted this",
+          "role_description": "Advocate who accepted this"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F35",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that the airline officers had reasonable grounds and did not violate Article 13.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "did have reasonable grounds for suspecting that the Petitioner's passport had been tampered with"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_AIRLINE_OFFICERS_HAD_GROUNDS",
+        "description": "Separate airline officers had grounds"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E4",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E18",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F36",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Fernando, J. did not decide if the airline's acts were executive action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "that is a battle left to be fought another day"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_EXECUTIVE_ACTION_LEFT_OPEN",
+        "description": "Separate executive action left open"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E3",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E25",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F37",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that a private person may arrest only for an offence committed in that person's presence.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "would be lawful only if the act which constitutes such offence is committed in the presence of such person"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_PRIVATE_ARREST_LIMITS",
+        "description": "Separate private arrest limits"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F38",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that a later release does not by itself make the first arrest by a private person unlawful.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "would not necessarily make the initial arrest by a private person unlawful"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_LATER_RELEASE_NOT_UNLAWFUL_ARREST",
+        "description": "Separate later release not unlawful arrest"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-021_F39",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that section 72 of the Penal Code protects the fourth respondent, who acted in good faith.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "the 4th respondent acted in good faith in arresting the petitioner and making him over to the Police"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_GOOD_FAITH_PROTECTED",
+        "description": "Separate good faith protected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-021_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E4",
+          "raw_role": "Person protected",
+          "role_description": "Person protected"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-021_E24",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F1",
+      "target_fact_id": "SLLR-1989-V2-021_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RELEASE_THEN_INVITATION",
+      "description": "The invitation came after the release.",
+      "evidence_text": "the Al Group Secretary refers to the Petitioner having been “an investigation case prisoner of our Group"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F2",
+      "target_fact_id": "SLLR-1989-V2-021_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "INVITATION_TO_VISA",
+      "description": "The petitioner got a visa after accepting the invitation.",
+      "evidence_text": "He duly obtained a visa from the British High Commission on 31.10.88"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F3",
+      "target_fact_id": "SLLR-1989-V2-021_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "VISA_THEN_AIRPORT",
+      "description": "The petitioner went to the airport with the visa.",
+      "evidence_text": "On 3.11.88 the petitioner says he arrived at the Katunayake International Airport"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F4",
+      "target_fact_id": "SLLR-1989-V2-021_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CHECKS_THEN_MARK",
+      "description": "The mark was noticed after the first checks.",
+      "evidence_text": "saw the Petitioner seated in the Departure Lounge, awaiting embarkation, and decided to examine his travel documents"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F5",
+      "target_fact_id": "SLLR-1989-V2-021_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "MARK_TO_REFUSAL",
+      "description": "The suspicion led to the decision not to carry the petitioner.",
+      "evidence_text": "she reported the matter to her superiors"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F6",
+      "target_fact_id": "SLLR-1989-V2-021_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_CANCELLATION",
+      "description": "The stamp was cancelled after the airline's letter.",
+      "evidence_text": "in consequence of the Duty Manager’s letter stating that the passenger had been off-loaded"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F7",
+      "target_fact_id": "SLLR-1989-V2-021_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CANCELLATION_THEN_POLICE",
+      "description": "The petitioner was handed to the Police after the cancellation.",
+      "evidence_text": "before handing the petitioner over to the Police having had the passenger’s departure authorisation cancelled"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F8",
+      "target_fact_id": "SLLR-1989-V2-021_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "POLICE_THEN_REMAND",
+      "description": "The Police brought the petitioner before the Magistrate.",
+      "evidence_text": "he was kept at the Police Station and was produced before the Negombo Magistrate"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F9",
+      "target_fact_id": "SLLR-1989-V2-021_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMAND_THEN_DISCHARGE",
+      "description": "The petitioner was discharged after the remand.",
+      "evidence_text": "they were not instituting any proceedings against him"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F10",
+      "target_fact_id": "SLLR-1989-V2-021_F11",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DISCHARGE_THEN_CONFIRMATION",
+      "description": "The passport was confirmed after the discharge.",
+      "evidence_text": "On 22.11.88, in order to dispel the suspicion created by the discoloration"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F11",
+      "target_fact_id": "SLLR-1989-V2-021_F12",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CONFIRMATION_THEN_TRAVEL",
+      "description": "The petitioner travelled after the passport was confirmed.",
+      "evidence_text": "after investigation revealed the passport was a genuine issue"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F12",
+      "target_fact_id": "SLLR-1989-V2-021_F13",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "TRAVEL_THEN_APPLICATION",
+      "description": "The application was filed after the journey.",
+      "evidence_text": "On 25.11.88 the Petitioner left for London"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F18",
+      "target_fact_id": "SLLR-1989-V2-021_F19",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "FORGERIES_TO_INSTRUCTIONS",
+      "description": "The problem of forged documents led to the instructions.",
+      "evidence_text": "Airlanka had, quite justifiably, issued strict instructions"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F14",
+      "target_fact_id": "SLLR-1989-V2-021_F24",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_SUSPICION_ARGUMENT_REJECTED",
+      "description": "The Court held that the suspicion was reasonable.",
+      "evidence_text": "there could well have arisen in the minds of the 2nd respondent’s ground staff"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F20",
+      "target_fact_id": "SLLR-1989-V2-021_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SUSPICION_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted the grounds given by the respondents.",
+      "evidence_text": "taking into account, the differences in the first names of the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F5",
+      "target_fact_id": "SLLR-1989-V2-021_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MARK_TO_SUSPICION",
+      "description": "The mark is one ground for the suspicion.",
+      "evidence_text": "there is an obvious clear visible mark like an erasure or smudge mark"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F18",
+      "target_fact_id": "SLLR-1989-V2-021_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BACKGROUND_TO_SUSPICION",
+      "description": "The background of forged documents made more care necessary.",
+      "evidence_text": "given the high degree of caution and alertness expected of the servants"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F23",
+      "target_fact_id": "SLLR-1989-V2-021_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DUTY_TO_LAWFUL_REFUSAL",
+      "description": "The airline's duty supports the refusal.",
+      "evidence_text": "the necessity for the 2nd respondent company to prevent any breach of the laws of Sri Lanka"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F19",
+      "target_fact_id": "SLLR-1989-V2-021_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INSTRUCTIONS_TO_AUTHORITY",
+      "description": "The staff acted under valid instructions.",
+      "evidence_text": "to prevent passengers with suspicious documents from boarding its aircraft"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F24",
+      "target_fact_id": "SLLR-1989-V2-021_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SUSPICION_TO_LAWFUL_REFUSAL",
+      "description": "The reasonable suspicion made the refusal lawful.",
+      "evidence_text": "in refusing embarkation to the petitioner pending investigation of his travel documents"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F25",
+      "target_fact_id": "SLLR-1989-V2-021_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REFUSAL_TO_CANCELLATION_LAWFUL",
+      "description": "The cancellation followed the lawful refusal.",
+      "evidence_text": "in cancelling the departure endorsement in The petitioner's passport"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F27",
+      "target_fact_id": "SLLR-1989-V2-021_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARREST_POWER_TO_NO_VIOLATION",
+      "description": "The law allowed the arrest.",
+      "evidence_text": "As the petitioner was lawfully arrested and detained"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F25",
+      "target_fact_id": "SLLR-1989-V2-021_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAWFUL_REFUSAL_TO_NO_VIOLATION",
+      "description": "The lawful refusal supports the finding of no violation.",
+      "evidence_text": "In the result there has been no violation of Article 11"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F26",
+      "target_fact_id": "SLLR-1989-V2-021_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAWFUL_DETENTION_TO_NO_VIOLATION",
+      "description": "The lawful detention supports the finding of no violation.",
+      "evidence_text": "As the petitioner was lawfully arrested and detained"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F12",
+      "target_fact_id": "SLLR-1989-V2-021_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LATER_TRAVEL_TO_NO_VIOLATION",
+      "description": "The petitioner was only delayed in speaking.",
+      "evidence_text": "Any consequential delay in attending the Amnesty International Seminar"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F28",
+      "target_fact_id": "SLLR-1989-V2-021_F29",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_VIOLATION_TO_DISMISSAL",
+      "description": "The application was dismissed because no right was violated.",
+      "evidence_text": "For these reasons the application is dismissed"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F15",
+      "target_fact_id": "SLLR-1989-V2-021_F32",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SEPARATE_TALK_REASON_REJECTED",
+      "description": "Fernando, J. rejected this claim.",
+      "evidence_text": "this tends to negative the suggestion that just two days later, Airlanka was motivated by a desire to prevent the Petitioner travelling"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F21",
+      "target_fact_id": "SLLR-1989-V2-021_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_CREDIBILITY_ARGUMENT_ACCEPTED",
+      "description": "Fernando, J. accepted that the report shows untrue statements.",
+      "evidence_text": "not to be averse to suppressing and distorting"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F31",
+      "target_fact_id": "SLLR-1989-V2-021_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_CREDIBILITY_TO_REASON",
+      "description": "The doubt about the petitioner's word supports this finding.",
+      "evidence_text": "indicate a readiness to depart from the .truth to suit his own purposes"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F16",
+      "target_fact_id": "SLLR-1989-V2-021_F35",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SEPARATE_MORE_CHECKS_REJECTED",
+      "description": "Fernando, J. rejected the argument that more checks were needed.",
+      "evidence_text": "This contention is unacceptable"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F33",
+      "target_fact_id": "SLLR-1989-V2-021_F35",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_ARREST_RULE_APPLIED",
+      "description": "The arrest was a use of the power in section 35.",
+      "evidence_text": "that restraint was placed in the execise of the right of arrest under section 35"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F35",
+      "target_fact_id": "SLLR-1989-V2-021_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_GROUNDS_TO_DISMISSAL",
+      "description": "Fernando, J. held that the application fails.",
+      "evidence_text": "The Petitioner’s application thus fails"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F22",
+      "target_fact_id": "SLLR-1989-V2-021_F36",
+      "relationship_type": "DEPENDS_ON",
+      "raw_relationship": "SEPARATE_ARGUMENT_NOT_DECIDED",
+      "description": "The argument was not decided, because the application failed on the facts.",
+      "evidence_text": "in view of my findings on the merits"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F37",
+      "target_fact_id": "SLLR-1989-V2-021_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_PRESENCE_RULE_APPLIED",
+      "description": "The apparent offence took place in front of the fourth respondent.",
+      "evidence_text": "the arrest and the handing over of the petitioner to the Police is justified under Section 35"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F38",
+      "target_fact_id": "SLLR-1989-V2-021_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_RELEASE_DOES_NOT_CHANGE_RESULT",
+      "description": "The later release does not make the fourth respondent liable.",
+      "evidence_text": "will not by reason of the subsequent exoneration of the petitioner become liable"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-021_F39",
+      "target_fact_id": "SLLR-1989-V2-021_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_GOOD_FAITH_TO_DISMISSAL",
+      "description": "Kulatunga, J. held that there was no violation.",
+      "evidence_text": "I therefore hold that the 4th respondent is not guilty of any violation"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "ALLER-1965-2-271",
+      "cited_case_title": "Wiltshire v. Barrett [1965] 2 All ER 271",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "as in Wiltshire v Barrett"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Thani v. State of Kerala 1965 KLT 697",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "based on the decision in Thani v. State of Kerala"
+    }
+  ]
+}

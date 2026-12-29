@@ -1,0 +1,1454 @@
+{
+  "case_id": "SLLR-1978-V1-009",
+  "case_title": "ADIAPATHAN v. ATTORNEY – GENERAL & ANOTHER",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1979-06-19",
+    "case_number": "S.C. APPLICATION NO. 17/79"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1978-V1-009_E1",
+      "name": "Adiapathan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E2",
+      "name": "Attorney-General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "Respondent whose advice the 2nd respondent followed."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E3",
+      "name": "Superintendent of the Employees' Provident Fund of the Central Bank",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The 2nd respondent."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E4",
+      "name": "Supreme Court",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "Court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E5",
+      "name": "Samerawickrame, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E6",
+      "name": "Thamotheram, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E7",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E8",
+      "name": "V.S.A. Putlenayagam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Lead counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E9",
+      "name": "S.C. Chandrahasan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E10",
+      "name": "G. Kumaratingam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E11",
+      "name": "Mrs. S. Gnartakaran",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E12",
+      "name": "K.M.M.B. Kutatunga",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Additional Solicitor-General, for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E13",
+      "name": "D. Premaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Senior State Counsel, for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E14",
+      "name": "C. Sithamparapiffai",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "State Counsel, for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E15",
+      "name": "Employees' Provident Fund",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "Fund that owed benefits to the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E16",
+      "name": "Central Bank",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "Bank to which the Superintendent of the Fund belongs."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E17",
+      "name": "Constitution of the Democratic Socialist Republic of Sri Lanka (1978)",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The Constitution."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E18",
+      "name": "Article 22(1)",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Makes the official language the language of administration."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E19",
+      "name": "Article 22(2)(a)",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Right to receive communication from, and transact business with, officials in either national language."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E20",
+      "name": "Article 22(2)(c)",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Right to obtain an official document or its translation in either national language."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E21",
+      "name": "Article 126",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Remedy for denial of fundamental or language rights."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E22",
+      "name": "Cheque for Rs. 5,585.77 written in Sinhala",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "First cheque sent to the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E23",
+      "name": "Cheque written in Sinhala with a Tamil translation",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Cheque sent after the application was filed."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E24",
+      "name": "Northern and Eastern provinces",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "Provinces where Tamil is also used in administration for certain purposes."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-009_E25",
+      "name": "Colombo",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "Place used as an example in the respondents' argument."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1978-V1-009_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner was entitled to Rs. 5,585.77 in Employees' Provident Fund benefits.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner was entitled to payment of a sum of Rs. 5,585.77 in respect of Employees' Provident Fund benefits due to him"
+      },
+      "predicate": {
+        "raw_predicate": "ENTITLED_TO_PAYMENT",
+        "description": "Entitled to payment"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "payee",
+          "role_description": "payee"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E15",
+          "raw_role": "fund",
+          "role_description": "fund"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F2",
+      "fact_type": "EVENT",
+      "description": "On or about 6 November 1978 the petitioner received a cheque for that amount written in Sinhala.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "on or about the 6th November, 1978, he received a cheque for that amount written in Sinhala"
+      },
+      "predicate": {
+        "raw_predicate": "RECEIVED_SINHALA_CHEQUE",
+        "description": "Received sinhala cheque"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "recipient",
+          "role_description": "recipient"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E22",
+          "raw_role": "cheque",
+          "role_description": "cheque"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F3",
+      "fact_type": "ACTION",
+      "description": "The petitioner states that he cannot read or understand Sinhala, and that he returned the cheque and asked the 2nd respondent for one drawn in Tamil.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner states that he cannot read or understand Sinhala and he returned the cheque and requested the 2nd respondent, who is the Superintendent of the Employees' Provident Fund of the Central Bank, to send him a cheque drawn in Tamil."
+      },
+      "predicate": {
+        "raw_predicate": "RETURNED_CHEQUE_ASKED_FOR_TAMIL",
+        "description": "Returned cheque asked for tamil"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "person making the request",
+          "role_description": "person making the request"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E3",
+          "raw_role": "person asked",
+          "role_description": "person asked"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E22",
+          "raw_role": "cheque returned",
+          "role_description": "cheque returned"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E16",
+          "raw_role": "2nd respondent's institution",
+          "role_description": "2nd respondent's institution"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F4",
+      "fact_type": "ACTION",
+      "description": "The petitioner then sent the 2nd respondent several reminders.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Thereafter, he sent the 2nd respondent several reminders."
+      },
+      "predicate": {
+        "raw_predicate": "SENT_REMINDERS",
+        "description": "Sent reminders"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "sender",
+          "role_description": "sender"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E3",
+          "raw_role": "recipient",
+          "role_description": "recipient"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F5",
+      "fact_type": "EVENT",
+      "description": "In or about March 1979 the 2nd respondent wrote that the payment procedure was being taken up with the authorities and that payment would follow their decision.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the procedure to be adopted in regard to payments was being taken up with the appropriate authorities and that once a decision has been reached, action will be taken to make payment"
+      },
+      "predicate": {
+        "raw_predicate": "PROCEDURE_UNDER_REVIEW",
+        "description": "Procedure under review"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E3",
+          "raw_role": "sender",
+          "role_description": "sender"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "recipient",
+          "role_description": "recipient"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F6",
+      "fact_type": "ACTION",
+      "description": "In the same communication the 2nd respondent offered immediate payment by a cheque written in the official language.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "it could be paid by cheque,written in the official language. He wished to know if the petitioner wished payment to be made immediately in that way."
+      },
+      "predicate": {
+        "raw_predicate": "OFFERED_OFFICIAL_LANGUAGE_CHEQUE",
+        "description": "Offered official language cheque"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E3",
+          "raw_role": "person making the offer",
+          "role_description": "person making the offer"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "person offered payment",
+          "role_description": "person offered payment"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F7",
+      "fact_type": "ACTION",
+      "description": "The petitioner states that he told the 2nd respondent he would not accept a cheque written in the official language.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Petitioner states that he informed the 2nd respondent that he is not prepared to accept a cheque written in the official language."
+      },
+      "predicate": {
+        "raw_predicate": "REFUSED_OFFER",
+        "description": "Refused offer"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "person refusing",
+          "role_description": "person refusing"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E3",
+          "raw_role": "person informed",
+          "role_description": "person informed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On or about 20 April 1979 the petitioner applied under Article 126 for an order directing the 2nd respondent to issue a cheque written in Tamil.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "petitioner has filed this application in terms of Article 126 of the Constitution of the Democratic Socialist Republic of Sri Lanka praying for an order directing the 2nd respondent to issue to him a cheque written in Tamil"
+      },
+      "predicate": {
+        "raw_predicate": "FILED_APPLICATION",
+        "description": "Filed application"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E3",
+          "raw_role": "respondent",
+          "role_description": "respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E21",
+          "raw_role": "provision relied on",
+          "role_description": "provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E17",
+          "raw_role": "Constitution containing the provision",
+          "role_description": "Constitution containing the provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F9",
+      "fact_type": "CONTENTION",
+      "description": "The 2nd respondent states by affidavit that he sought directions from the authorities and, on the Attorney-General's advice, sent a cheque written in Sinhala with a Tamil translation.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he states that on the advice of the Attorney-General, he sen£ the petitioner a cheque written in Sinhala with a Tamil translation"
+      },
+      "predicate": {
+        "raw_predicate": "SENT_CHEQUE_WITH_TRANSLATION",
+        "description": "Sent cheque with translation"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E3",
+          "raw_role": "deponent and sender",
+          "role_description": "deponent and sender"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E2",
+          "raw_role": "adviser",
+          "role_description": "adviser"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "recipient",
+          "role_description": "recipient"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E23",
+          "raw_role": "cheque",
+          "role_description": "cheque"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F10",
+      "fact_type": "EVENT",
+      "description": "The cheque with a Tamil translation was sent only after the petitioner had filed the application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "This has been done, however, after the petitioner had filed the present application in this Court."
+      },
+      "predicate": {
+        "raw_predicate": "SENT_AFTER_FILING",
+        "description": "Sent after filing"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E3",
+          "raw_role": "sender",
+          "role_description": "sender"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E23",
+          "raw_role": "cheque",
+          "role_description": "cheque"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F11",
+      "fact_type": "DECISION",
+      "description": "The Court did not deal with whether the envelope of a communication must be written in the national language, because the petition did not raise it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "This question has not been raised in the petition by the petitioner and we, therefore, did not deal with it."
+      },
+      "predicate": {
+        "raw_predicate": "ENVELOPE_QUESTION_NOT_DECIDED",
+        "description": "Envelope question not decided"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E19",
+          "raw_role": "provision discussed",
+          "role_description": "provision discussed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F12",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The petition relied on Article 22(2)(a) and (c), but the petitioner's counsel stated that he was not relying on Article 22(2)(c).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "learned Counsel appearing for the petitioner stated that he was not relying on Article 22 (2) (c)"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_RELYING_ON_22_2_C",
+        "description": "Not relying on 22 2 c"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E8",
+          "raw_role": "petitioner's counsel",
+          "role_description": "petitioner's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E20",
+          "raw_role": "provision given up",
+          "role_description": "provision given up"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "party represented",
+          "role_description": "party represented"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F13",
+      "fact_type": "DECISION",
+      "description": "The Court left open whether drawing a cheque is the execution of a document under Article 22(2)(c) and, if so, whether a person may obtain it in the national language of their choice.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "we leave the questions whether the drawing of a cheque amounts to the execution of a document within the meaning of 22 (2) ( c )"
+      },
+      "predicate": {
+        "raw_predicate": "QUESTIONS_LEFT_OPEN",
+        "description": "Questions left open"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E20",
+          "raw_role": "provision left open",
+          "role_description": "provision left open"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F14",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that the cheque formed part of the communication made by the 2nd respondent in his official capacity.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Learned counsel for the petitioner submitted that the cheque formed part of the communication received from the 2nd respondent made by him in his official capacity."
+      },
+      "predicate": {
+        "raw_predicate": "CHEQUE_IS_COMMUNICATION",
+        "description": "Cheque is communication"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E8",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "party represented",
+          "role_description": "party represented"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E3",
+          "raw_role": "sender of the communication",
+          "role_description": "sender of the communication"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E22",
+          "raw_role": "cheque",
+          "role_description": "cheque"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E19",
+          "raw_role": "provision relied on",
+          "role_description": "provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F15",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that, in any event, the right to communicate and transact business with an official entitled him to a cheque written in Tamil.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "He further submitted that in any event the provision that a person shall be entitled to communication and to transact business with any official in either of the official languages entitled the petitioner to obtain a cheque written in the Tamil language"
+      },
+      "predicate": {
+        "raw_predicate": "BUSINESS_RIGHT_COVERS_CHEQUE",
+        "description": "Business right covers cheque"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E8",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "party represented",
+          "role_description": "party represented"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E19",
+          "raw_role": "provision relied on",
+          "role_description": "provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F16",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the respondents relied on Article 22(1), which makes the official language the language of administration, with Tamil also used for certain purposes in the Northern and Eastern provinces.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the official language shall be the language of administration throughout Sri Lanka and he stressed the proviso"
+      },
+      "predicate": {
+        "raw_predicate": "LANGUAGE_OF_ADMINISTRATION",
+        "description": "Language of administration"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E12",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E18",
+          "raw_role": "provision relied on",
+          "role_description": "provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E24",
+          "raw_role": "provinces in the proviso",
+          "role_description": "provinces in the proviso"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F17",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the respondents argued that a cheque drawn in Colombo would ordinarily be in the official language, while one drawn in the Northern and Eastern provinces might be in Tamil.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "if the cheque was drawn in Colombo, it would ordinarily be drawn in the official language just as if it had been drawn in the Northern and Eastern provinces it may well have been drawn in the Tamil language"
+      },
+      "predicate": {
+        "raw_predicate": "LANGUAGE_DEPENDS_ON_PLACE",
+        "description": "Language depends on place"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E12",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E25",
+          "raw_role": "example of a place of drawing",
+          "role_description": "example of a place of drawing"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E24",
+          "raw_role": "example of a place of drawing",
+          "role_description": "example of a place of drawing"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F18",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the respondents argued that the cheque was not part of the communication.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "cheque was not part of the communication made by the 2nd respondent"
+      },
+      "predicate": {
+        "raw_predicate": "CHEQUE_NOT_COMMUNICATION",
+        "description": "Cheque not communication"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E12",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E3",
+          "raw_role": "party represented",
+          "role_description": "party represented"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E22",
+          "raw_role": "cheque",
+          "role_description": "cheque"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F19",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the respondents argued that the right to transact business in either national language did not entitle the petitioner to a cheque written in Tamil.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the latter part of the provision entitling the petitioner to transact business with the 2nd respondent in either of the national languages did not entitle him to receive a cheque written in the Tamil language"
+      },
+      "predicate": {
+        "raw_predicate": "BUSINESS_RIGHT_EXCLUDES_CHEQUE",
+        "description": "Business right excludes cheque"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E12",
+          "raw_role": "counsel",
+          "role_description": "counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "opposing party",
+          "role_description": "opposing party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E19",
+          "raw_role": "provision interpreted",
+          "role_description": "provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F20",
+      "fact_type": "DECISION",
+      "description": "The Court held that the cheque was not part of the communication, because unlike an addendum or appendix it was nothing more than an enclosure.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The cheque, however, is not of this nature and is nothing more than an enclosure."
+      },
+      "predicate": {
+        "raw_predicate": "CHEQUE_ONLY_ENCLOSURE",
+        "description": "Cheque only enclosure"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E5",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E22",
+          "raw_role": "cheque",
+          "role_description": "cheque"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F21",
+      "fact_type": "DECISION",
+      "description": "The Court held that the words on communicating and transacting business mean the negotiations, discussions, offers and acceptances that result in business, not the thing bought.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "these words refer to the negotiations, discussions, offer and acceptances which result in business"
+      },
+      "predicate": {
+        "raw_predicate": "MEANING_OF_TRANSACT_BUSINESS",
+        "description": "Meaning of transact business"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E5",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E19",
+          "raw_role": "provision interpreted",
+          "role_description": "provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F22",
+      "fact_type": "DECISION",
+      "description": "The Court held that receiving a cheque is on a par with receiving currency.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The receipt of a cheque is on a par with the receipt of currency"
+      },
+      "predicate": {
+        "raw_predicate": "CHEQUE_LIKE_CURRENCY",
+        "description": "Cheque like currency"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E5",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F23",
+      "fact_type": "DECISION",
+      "description": "The Court held that Article 22(2)(a) does not entitle the petitioner to a cheque written in a particular national language.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "does not entitle the petitioner to have a cheque written in a particular national language"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RIGHT_UNDER_22_2_A",
+        "description": "No right under 22 2 a"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E5",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E19",
+          "raw_role": "provision interpreted",
+          "role_description": "provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F24",
+      "fact_type": "DECISION",
+      "description": "The Court said the position might have been different if the cheque had to be endorsed in the official language, but no material showed that.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The position might have been different had it been shown that the cheque would require to be endorsed in the official language but there is no material before us"
+      },
+      "predicate": {
+        "raw_predicate": "ENDORSEMENT_QUALIFICATION",
+        "description": "Endorsement qualification"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E5",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F25",
+      "fact_type": "DECISION",
+      "description": "The Court said that under the ordinary law the petitioner may possibly be entitled to a cheque in the language he wished.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "it is possible that in terms of the ordinary law of the land, the petitioner may be entitled to receive a cheque written in the language in which he wished it to be written"
+      },
+      "predicate": {
+        "raw_predicate": "POSSIBLE_ORDINARY_LAW_RIGHT",
+        "description": "Possible ordinary law right"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E5",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "person who may be entitled",
+          "role_description": "person who may be entitled"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F26",
+      "fact_type": "DECISION",
+      "description": "The Court said that payment should ordinarily be by legal tender unless a legal provision or an agreement allows payment by cheque.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "ordinarily payment should be made by way of legal tender in the absence of any legal provision or any express or implied agreement for payment to be made by cheque"
+      },
+      "predicate": {
+        "raw_predicate": "LEGAL_TENDER_RULE",
+        "description": "Legal tender rule"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E5",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F27",
+      "fact_type": "DECISION",
+      "description": "The Court said that any such entitlement to a Tamil cheque would come from the civil law and not from the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "by reason of the civil law of the country and not by reason of any provision of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHT_FROM_CIVIL_LAW_ONLY",
+        "description": "Right from civil law only"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E5",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E17",
+          "raw_role": "Constitution excluded as the source",
+          "role_description": "Constitution excluded as the source"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F28",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner cannot use Article 126 for such a right, because it gives a remedy only for denial of fundamental or language rights granted by the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner cannot make an application for relief under Article 126 of the Constitution which provides a remedy only in respect of a denial of fundamental or language rights granted by the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_126_LIMIT",
+        "description": "Article 126 limit"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E5",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E21",
+          "raw_role": "provision interpreted",
+          "role_description": "provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F29",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the petitioner's application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The petitioner's application, therefore, fails and is dismissed."
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E5",
+          "raw_role": "author of the judgment",
+          "role_description": "author of the judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "unsuccessful petitioner",
+          "role_description": "unsuccessful petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F30",
+      "fact_type": "DECISION",
+      "description": "The Court accepted that the petitioner had some sense of grievance about how he was written to about the money due to him.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "there can be no doubt that he had some sense of grievance in regard to the manner in which communication was made to him"
+      },
+      "predicate": {
+        "raw_predicate": "SENSE_OF_GRIEVANCE",
+        "description": "Sense of grievance"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "person aggrieved",
+          "role_description": "person aggrieved"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F31",
+      "fact_type": "DECISION",
+      "description": "The Court made no order for the petitioner to pay costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "we do not make any order for payment of costs by him"
+      },
+      "predicate": {
+        "raw_predicate": "NO_COSTS",
+        "description": "No costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E4",
+          "raw_role": "court",
+          "role_description": "court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E1",
+          "raw_role": "petitioner",
+          "role_description": "petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F32",
+      "fact_type": "DECISION",
+      "description": "Thamotheram, J. and Ismail, J. agreed with the judgment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "THAMOTHERAM, J - I agree"
+      },
+      "predicate": {
+        "raw_predicate": "JUDGES_AGREED",
+        "description": "Judges agreed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E6",
+          "raw_role": "judge who agreed",
+          "role_description": "judge who agreed"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E7",
+          "raw_role": "judge who agreed",
+          "role_description": "judge who agreed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-009_F33",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "V.S.A. Putlenayagam and others appeared for the petitioner, and K.M.M.B. Kutatunga and others for the respondents.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "V.S.A. Putlenayagam, with S.C,Chandrahasan, G. Kumaratingam and Mrs. S. Gnartakaran, for the petitioner."
+      },
+      "predicate": {
+        "raw_predicate": "COUNSEL_APPEARED",
+        "description": "Counsel appeared"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-009_E8",
+          "raw_role": "petitioner's counsel",
+          "role_description": "petitioner's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E9",
+          "raw_role": "petitioner's counsel",
+          "role_description": "petitioner's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E10",
+          "raw_role": "petitioner's counsel",
+          "role_description": "petitioner's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E11",
+          "raw_role": "petitioner's counsel",
+          "role_description": "petitioner's counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E12",
+          "raw_role": "respondents' counsel",
+          "role_description": "respondents' counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E13",
+          "raw_role": "respondents' counsel",
+          "role_description": "respondents' counsel"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-009_E14",
+          "raw_role": "respondents' counsel",
+          "role_description": "respondents' counsel"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F1",
+      "target_fact_id": "SLLR-1978-V1-009_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ENTITLEMENT_THEN_CHEQUE",
+      "description": "The cheque was sent to pay the benefits due.",
+      "evidence_text": "he received a cheque for that amount written in Sinhala"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F2",
+      "target_fact_id": "SLLR-1978-V1-009_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CHEQUE_RETURNED",
+      "description": "Receiving a cheque in Sinhala led the petitioner to return it.",
+      "evidence_text": "he returned the cheque and requested the 2nd respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F3",
+      "target_fact_id": "SLLR-1978-V1-009_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REQUEST_THEN_REMINDERS",
+      "description": "The reminders followed the request.",
+      "evidence_text": "Thereafter, he sent the 2nd respondent several reminders."
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F4",
+      "target_fact_id": "SLLR-1978-V1-009_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMINDERS_THEN_REPLY",
+      "description": "The reply came after the reminders.",
+      "evidence_text": "In or about March 1979, he received a"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F6",
+      "target_fact_id": "SLLR-1978-V1-009_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OFFER_REFUSED",
+      "description": "The petitioner refused the offer.",
+      "evidence_text": "he is not prepared to accept a cheque written in the official language"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F7",
+      "target_fact_id": "SLLR-1978-V1-009_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REFUSAL_THEN_APPLICATION",
+      "description": "The application followed the refusal.",
+      "evidence_text": "On or about the 20th April, 1979"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F8",
+      "target_fact_id": "SLLR-1978-V1-009_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FILED_BEFORE_SENDING",
+      "description": "The application was filed before the translated cheque was sent.",
+      "evidence_text": "after the petitioner had filed the present application in this Court"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F12",
+      "target_fact_id": "SLLR-1978-V1-009_F13",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NOT_RELIED_ON_SO_LEFT_OPEN",
+      "description": "Because counsel did not rely on the provision, the Court left the questions open.",
+      "evidence_text": "We do not think that we should express any view in respect of a provision that is not relied upon by Counsel"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F16",
+      "target_fact_id": "SLLR-1978-V1-009_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PROVISION_BASIS",
+      "description": "Article 22(1) is the basis for the argument about the place of drawing.",
+      "evidence_text": "he stressed the proviso to that provision"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F14",
+      "target_fact_id": "SLLR-1978-V1-009_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARGUMENT_REJECTED",
+      "description": "The Court rejected the argument that the cheque was part of the communication.",
+      "evidence_text": "It appears to us that the cheque is not part of the communication made by the 2nd respondent to the petitioner."
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F18",
+      "target_fact_id": "SLLR-1978-V1-009_F14",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "OPPOSING_ARGUMENTS",
+      "description": "The two sides disagreed on whether the cheque was part of the communication.",
+      "evidence_text": "cheque was not part of the communication made by the 2nd respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F19",
+      "target_fact_id": "SLLR-1978-V1-009_F15",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "OPPOSING_ARGUMENTS",
+      "description": "The two sides disagreed on whether the right to transact business covers the cheque.",
+      "evidence_text": "did not entitle him to receive a cheque written in the Tamil language"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F15",
+      "target_fact_id": "SLLR-1978-V1-009_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARGUMENT_REJECTED",
+      "description": "The Court rejected the argument that the provision gave a right to a Tamil cheque.",
+      "evidence_text": "does not entitle the petitioner to have a cheque written in a particular national language"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F20",
+      "target_fact_id": "SLLR-1978-V1-009_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "That the cheque is only an enclosure supports the holding.",
+      "evidence_text": "We are, therefore, of the view"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F21",
+      "target_fact_id": "SLLR-1978-V1-009_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "The meaning given to transacting business supports the holding.",
+      "evidence_text": "We are, therefore, of the view"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F22",
+      "target_fact_id": "SLLR-1978-V1-009_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "The comparison with currency supports the holding.",
+      "evidence_text": "We are, therefore, of the view"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F26",
+      "target_fact_id": "SLLR-1978-V1-009_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON",
+      "description": "The legal tender rule supports the possible right under ordinary law.",
+      "evidence_text": "the petitioner will strictly be entitled to have payment made by legal tender"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F25",
+      "target_fact_id": "SLLR-1978-V1-009_F27",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RIGHT_THEN_ITS_SOURCE",
+      "description": "The Court first states the possible right and then its source.",
+      "evidence_text": "But if such be .the case the petitioner would be entitled to a cheque written in the Tamil language"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F27",
+      "target_fact_id": "SLLR-1978-V1-009_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONSEQUENTLY",
+      "description": "A right that comes from the civil law is outside Article 126.",
+      "evidence_text": "Consequently, on the denial of his right, the petitioner cannot make an application for relief under Article 126"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F23",
+      "target_fact_id": "SLLR-1978-V1-009_F29",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "THEREFORE_DISMISSED",
+      "description": "The holding on Article 22(2)(a) led to dismissal.",
+      "evidence_text": "therefore, fails and is dismissed"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F28",
+      "target_fact_id": "SLLR-1978-V1-009_F29",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "THEREFORE_DISMISSED",
+      "description": "The limit of Article 126 led to dismissal.",
+      "evidence_text": "therefore, fails and is dismissed"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F30",
+      "target_fact_id": "SLLR-1978-V1-009_F31",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "GRIEVANCE_SO_NO_COSTS",
+      "description": "The sense of grievance is the reason for making no costs order.",
+      "evidence_text": "In the circumstances, we do not make any order for payment of costs by him."
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-009_F32",
+      "target_fact_id": "SLLR-1978-V1-009_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONCURRENCE",
+      "description": "The other judges agreed with the dismissal.",
+      "evidence_text": "ISMAIL, J. - I agree"
+    }
+  ],
+  "citations": []
+}

@@ -1,0 +1,2056 @@
+{
+  "case_id": "SLLR-1989-V2-007",
+  "case_title": "WELIGODAPOLA v. SECRETARY MINISTRY OF WOMENS AFFAIRS AND TEACHING HOSPITA",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1989-03-31",
+    "case_number": "S.C. APPLICATION NO. 5/88"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1989-V2-007_E1",
+      "name": "Weligodapola",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a doctor who worked as ENT Surgeon at Galle."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E2",
+      "name": "Secretary, Ministry of Women's Affairs and Teaching Hospitals",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A respondent who denied discrimination."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A respondent who explained the transfer and the use of the circular."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E5",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A respondent who denied discrimination."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E6",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor appointed as ENT Surgeon, Galle, in preference to the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E8",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the majority judgment."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E9",
+      "name": "Tambiah, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who agreed with Amerasinghe, J."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E10",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who agreed that equality was violated but gave separate reasons and reliefs."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E11",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The State, which was ordered to pay the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E12",
+      "name": "Post-Graduate Institute of Medicine",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The local institute that gives MS and MD qualifications, also called PGIM."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E13",
+      "name": "Director of Health Services",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who dealt with the post, the requests to advertise it and the transfer."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E14",
+      "name": "Joe Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Additional Deputy Director of Medical Services who met the petitioner in 1983."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E15",
+      "name": "Government Medical Officers' Association",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The association that supported the petitioner's request in 1984."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E16",
+      "name": "Public Service Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body to which other doctors with foreign qualifications appealed."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E17",
+      "name": "General Hospital, Galle",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The hospital with the post of ENT Surgeon."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E18",
+      "name": "General Hospital, Colombo",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The hospital to which the petitioner was transferred."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E19",
+      "name": "Circulars No. 1089 and No. 1389 of 20 September 1979",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Ministry of Health circulars on which specialist qualifications are recognised."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E20",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection of the law."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E21",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision under which the application was made."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E22",
+      "name": "Minute in Regard to Medical Personnel of the Health Services",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The 1969 minute that welcomed back doctors who resigned to get specialist qualifications."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E23",
+      "name": "S. Mahendran",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A consultant ENT Surgeon who recommended the petitioner in 1978."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E24",
+      "name": "Post of ENT Surgeon, Galle",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The specialist post in dispute."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E25",
+      "name": "Senior State Counsel",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyer for the represented respondents."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-007_E26",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyer for the petitioner."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1989-V2-007_F1",
+      "fact_type": "ACTION",
+      "description": "In March 1978 the petitioner resigned from the Department of Health to get specialist qualifications in the United Kingdom.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he resigned from the D&partment of Health to enable him to proceed to the United Kingdom to obtain specialist qualifications"
+      },
+      "predicate": {
+        "raw_predicate": "RESIGNED_TO_STUDY_ABROAD",
+        "description": "Resigned to study abroad"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Doctor who resigned",
+          "role_description": "Doctor who resigned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner obtained specialist qualifications in the United Kingdom in 1980 and 1983.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he qualified himself on 23rd March 1983 to be admitted to the Fellowship of the Royal College of Surgeons of Edinburgh"
+      },
+      "predicate": {
+        "raw_predicate": "FOREIGN_QUALIFICATIONS_OBTAINED",
+        "description": "Foreign qualifications obtained"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Doctor who qualified",
+          "role_description": "Doctor who qualified"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F3",
+      "fact_type": "ACTION",
+      "description": "On 25 May 1983 the petitioner was offered a temporary post as Resident ENT Surgeon at Galle on a specialist's salary.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The Petitioner was offered the post of Resident ENT Surgeon, Galle, on a temporary basis but on the salary scale of a Specialist"
+      },
+      "predicate": {
+        "raw_predicate": "TEMPORARY_APPOINTMENT_AT_GALLE",
+        "description": "Temporary appointment at galle"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E17",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E14",
+          "raw_role": "Officer who discussed the post",
+          "role_description": "Officer who discussed the post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F4",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that Joe Fernando promised to advertise the post after the petitioner reported for work.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "would be advertised after the Petitioner reported for duty at the General Hospital, Galle"
+      },
+      "predicate": {
+        "raw_predicate": "PROMISE_TO_ADVERTISE",
+        "description": "Promise to advertise"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E14",
+          "raw_role": "Person said to have promised",
+          "role_description": "Person said to have promised"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E24",
+          "raw_role": "Post",
+          "role_description": "Post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F5",
+      "fact_type": "ACTION",
+      "description": "The petitioner gave up a permanent job in England and started work at Galle Hospital on 15 June 1983.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "He reported for work at Galle Hospital on 15 June 1983"
+      },
+      "predicate": {
+        "raw_predicate": "STARTED_WORK_AT_GALLE",
+        "description": "Started work at galle"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Doctor",
+          "role_description": "Doctor"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E17",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F6",
+      "fact_type": "ACTION",
+      "description": "On 15 July 1983 the Director of the institute wrote that foreign qualifications obtained by doctors on their own should not be recognised, and asked about the policy.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "These appointments are contrary to the decision that qualifications obtained by doctors on their own"
+      },
+      "predicate": {
+        "raw_predicate": "INSTITUTE_OBJECTED",
+        "description": "Institute objected"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E12",
+          "raw_role": "Institute that wrote",
+          "role_description": "Institute that wrote"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E13",
+          "raw_role": "Officer asked",
+          "role_description": "Officer asked"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Doctor concerned",
+          "role_description": "Doctor concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F7",
+      "fact_type": "ACTION",
+      "description": "On 20 January 1984 the Director of Health Services replied that the post could not be advertised for four years from the temporary appointment.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "\"cannot be advertised for 04 years from the date of temporary appointment.\""
+      },
+      "predicate": {
+        "raw_predicate": "ADVERTISEMENT_DELAYED",
+        "description": "Advertisement delayed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E13",
+          "raw_role": "Officer replying",
+          "role_description": "Officer replying"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E15",
+          "raw_role": "Association that had asked",
+          "role_description": "Association that had asked"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E24",
+          "raw_role": "Post",
+          "role_description": "Post"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Doctor concerned",
+          "role_description": "Doctor concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F8",
+      "fact_type": "EVENT",
+      "description": "The post was advertised on 3 November 1987.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "On 3 November 1987 the Post of ENT Surgeon, General Hospital Galle, was advertised"
+      },
+      "predicate": {
+        "raw_predicate": "POST_ADVERTISED",
+        "description": "Post advertised"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E24",
+          "raw_role": "Post",
+          "role_description": "Post"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E17",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F9",
+      "fact_type": "ACTION",
+      "description": "The petitioner passed the institute's MS examination in November 1987, applied for the post, and asked not to need Board Certification.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "requested that the requirement of Board Certification be waived in his case"
+      },
+      "predicate": {
+        "raw_predicate": "LOCAL_EXAM_PASSED_AND_APPLIED",
+        "description": "Local exam passed and applied"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E24",
+          "raw_role": "Post",
+          "role_description": "Post"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E12",
+          "raw_role": "Institute",
+          "role_description": "Institute"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F10",
+      "fact_type": "ACTION",
+      "description": "On 16 December 1987 the Director of Health Services transferred the petitioner to Colombo as Assistant Surgeon ENT.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "transferring him to the General Hospital Colombo as Assistant Surgeon ENT with effect from 16 January 1988"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFER_TO_COLOMBO",
+        "description": "Transfer to colombo"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E13",
+          "raw_role": "Officer ordering the transfer",
+          "role_description": "Officer ordering the transfer"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Person transferred",
+          "role_description": "Person transferred"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E18",
+          "raw_role": "New hospital",
+          "role_description": "New hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F11",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the transfer was a punishment for passing the local examination.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "“penalised for sitting and passing the MS (ENT) Examination of the PGIM.”"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFER_WAS_PUNISHMENT",
+        "description": "Transfer was punishment"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F12",
+      "fact_type": "CONTENTION",
+      "description": "The first, second and third respondents said that the transfer was for training needed for Board Certification.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "transferred to complete the training required for Board Certification by the Board of Study and not as a punishment"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFER_WAS_FOR_TRAINING",
+        "description": "Transfer was for training"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E3",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E4",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E5",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Person transferred",
+          "role_description": "Person transferred"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F13",
+      "fact_type": "ACTION",
+      "description": "The fourth respondent was appointed ENT Surgeon of Galle; the Board Certification was given in 1987 but dated back to March 1986.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "retrospectively dated the Board Certification of the Fourth Respondent to 10 March 1986"
+      },
+      "predicate": {
+        "raw_predicate": "FOURTH_RESPONDENT_APPOINTED",
+        "description": "Fourth respondent appointed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E6",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E24",
+          "raw_role": "Post",
+          "role_description": "Post"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E12",
+          "raw_role": "Institute that gave the certification",
+          "role_description": "Institute that gave the certification"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F14",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 8 January 1988 the petitioner applied to the Supreme Court, claiming a violation of Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "On 8 January 1988 the Petitioner filed papers in the Supreme Court"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E21",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F15",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 12 January 1988 the Court stopped the petitioner's transfer and the fourth respondent's appointment until the case is decided.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "The interim orders prayed for were granted on 12 January 1988"
+      },
+      "predicate": {
+        "raw_predicate": "INTERIM_ORDERS_GRANTED",
+        "description": "Interim orders granted"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Person protected",
+          "role_description": "Person protected"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E6",
+          "raw_role": "Person whose appointment was stopped",
+          "role_description": "Person whose appointment was stopped"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F16",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the post was deliberately advertised late to favour the fourth respondent; counsel did not press the claim of deliberate discrimination.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "\"was an action of purposeful discrimination by the 1st - 3rd Respondents to favour the Fourth Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "DELIBERATE_DISCRIMINATION",
+        "description": "Deliberate discrimination"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E6",
+          "raw_role": "Person said to be favoured",
+          "role_description": "Person said to be favoured"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E4",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E5",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F17",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the circular itself was discriminatory, because it denied the petitioner equal rights with others who had similar qualifications.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "He rested his case on the ground that discrimination arose out of the Circular itself"
+      },
+      "predicate": {
+        "raw_predicate": "CIRCULAR_IS_DISCRIMINATORY",
+        "description": "Circular is discriminatory"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E26",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E19",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F18",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that the petitioner was not appointed only because of a lack of the necessary qualifications.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "he lacked the necessary qualifications to be appointed to the post of permanent ENT Surgeon"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_NOT_QUALIFIED",
+        "description": "Petitioner not qualified"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E25",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Person said to be unqualified",
+          "role_description": "Person said to be unqualified"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F19",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that paragraph 8 of the circular made them prefer the fourth respondent as a graduate of the local institute.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "they were bound to give preference to the Fourth Respondent since he was a PGIM Graduate"
+      },
+      "predicate": {
+        "raw_predicate": "PREFERENCE_REQUIRED_BY_CIRCULAR",
+        "description": "Preference required by circular"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E25",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E6",
+          "raw_role": "Person preferred",
+          "role_description": "Person preferred"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E19",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F20",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the circular aimed to keep doctors from leaving the country and to give them higher education here.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "the object of the Circular is to retain the medical personnel from leaving the country"
+      },
+      "predicate": {
+        "raw_predicate": "CIRCULAR_KEEPS_DOCTORS_IN_COUNTRY",
+        "description": "Circular keeps doctors in country"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E25",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E19",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F21",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that there is no discrimination when chance circumstances give advantages to one group.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "there cannot be a case of discrimination merely because fortuitous circumstances"
+      },
+      "predicate": {
+        "raw_predicate": "DISADVANTAGE_BY_CHANCE",
+        "description": "Disadvantage by chance"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E25",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F22",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the petitioner should get no relief because the petition was vague.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "the Petitioner was not entitled to relief since the Petition was vague"
+      },
+      "predicate": {
+        "raw_predicate": "PETITION_TOO_VAGUE",
+        "description": "Petition too vague"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E25",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F23",
+      "fact_type": "STATE",
+      "description": "The Court rejected the claim that the petitioner lacked qualifications, because the petitioner had a specialist's pay and did a specialist's work for more than four years.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "I have no hesitation in rejecting the assertion of the First Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_WAS_QUALIFIED",
+        "description": "Petitioner was qualified"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Qualified doctor",
+          "role_description": "Qualified doctor"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F24",
+      "fact_type": "DECISION",
+      "description": "Equality means that similar persons must be treated alike; it does not stop the State from putting persons in different classes.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "What is required is that persons who by nature, attainment or circumstances are similar, are treated alike"
+      },
+      "predicate": {
+        "raw_predicate": "EQUALITY_ALLOWS_CLASSIFICATION",
+        "description": "Equality allows classification"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E20",
+          "raw_role": "Right explained",
+          "role_description": "Right explained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F25",
+      "fact_type": "DECISION",
+      "description": "The State may set conditions for the best service, but its classes must not be artificial or irrational.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "Classifications may be refined but. they must, not be artificial and therefore irrational"
+      },
+      "predicate": {
+        "raw_predicate": "CLASSIFICATION_MUST_BE_RATIONAL",
+        "description": "Classification must be rational"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E11",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F26",
+      "fact_type": "STATE",
+      "description": "The classes in the circular have no reasonable link to the aim of a better health service and fewer doctors leaving.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "do not bear a rational nexus to the object of providing a more efficient health service"
+      },
+      "predicate": {
+        "raw_predicate": "CLASSES_DO_NOT_SERVE_PURPOSE",
+        "description": "Classes do not serve purpose"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E19",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F27",
+      "fact_type": "STATE",
+      "description": "The date of return and who sent the doctor abroad have nothing to do with the doctor's work as a specialist.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "What has a date of return to the country or the mode of proceeding to obtain the qualifications to do with the duties and functions to be performed"
+      },
+      "predicate": {
+        "raw_predicate": "DATE_AND_SPONSOR_NOT_RELEVANT",
+        "description": "Date and sponsor not relevant"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E19",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F28",
+      "fact_type": "DECISION",
+      "description": "Article 12 includes equal opportunity in public employment, although it does not say so.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "those rights are necessary incidents of the application of the concept of equality"
+      },
+      "predicate": {
+        "raw_predicate": "EQUALITY_COVERS_EMPLOYMENT",
+        "description": "Equality covers employment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E20",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F29",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petition was clear enough and that the petitioner proved unequal treatment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "the Petitioner has sufficiently discharged the burden upon him"
+      },
+      "predicate": {
+        "raw_predicate": "DISCRIMINATION_PROVED",
+        "description": "Discrimination proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F30",
+      "fact_type": "DECISION",
+      "description": "The Court declared that Circulars 1089 and 1389 violate Article 12(1) and are invalid.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "violate, the provisions of Article 12(1) of the Constitution and being , ultra vires the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "CIRCULARS_INVALID",
+        "description": "Circulars invalid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E19",
+          "raw_role": "Invalid circulars",
+          "role_description": "Invalid circulars"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E20",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F31",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the petitioner's right to equal protection was violated by the denial of an equal chance to get the post.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "he has been denied an equality of opportunity to be appointed to the post of ENT Surgeon, Galle"
+      },
+      "predicate": {
+        "raw_predicate": "EQUALITY_VIOLATED",
+        "description": "Equality violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E20",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E24",
+          "raw_role": "Post",
+          "role_description": "Post"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E10",
+          "raw_role": "Judge agreeing on the violation",
+          "role_description": "Judge agreeing on the violation"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F32",
+      "fact_type": "DECISION",
+      "description": "The Court continued the stay on the fourth respondent's appointment until its directions are followed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "I confirm the Order of this Court dated 12 January 1988 staying the appointment of the Fourth Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "APPOINTMENT_STAY_CONTINUED",
+        "description": "Appointment stay continued"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E6",
+          "raw_role": "Person whose appointment is stopped",
+          "role_description": "Person whose appointment is stopped"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E24",
+          "raw_role": "Post",
+          "role_description": "Post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F33",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the post to be advertised within three months and filled on relevant qualifications.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "to advertise the Post of ENT Surgeon, Galle, within three months of the date of this decision"
+      },
+      "predicate": {
+        "raw_predicate": "POST_TO_BE_ADVERTISED_AGAIN",
+        "description": "Post to be advertised again"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E3",
+          "raw_role": "Person directed",
+          "role_description": "Person directed"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E4",
+          "raw_role": "Person directed",
+          "role_description": "Person directed"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E5",
+          "raw_role": "Person directed",
+          "role_description": "Person directed"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E24",
+          "raw_role": "Post",
+          "role_description": "Post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F34",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the petitioner Rs. 10,000 for distress and Rs. 5,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "by way of a solatium for the distress caused to him"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS_ORDERED",
+        "description": "Compensation and costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E11",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F35",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Fernando, J. held that Article 12(1) was violated because the circulars were not applied equally.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "the Circulars have not been applied equally, and the exclusion of the Petitioner was in denial of his rights"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_CIRCULARS_APPLIED_UNEQUALLY",
+        "description": "Separate circulars applied unequally"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E19",
+          "raw_role": "Circulars",
+          "role_description": "Circulars"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E20",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F36",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Fernando, J. held that the violation was not a mistake, because the post was advertised only when the fourth respondent could qualify.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "which in my view was no mere coincidence"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NOT_A_MISTAKE",
+        "description": "Separate not a mistake"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E6",
+          "raw_role": "Person who became eligible",
+          "role_description": "Person who became eligible"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E24",
+          "raw_role": "Post",
+          "role_description": "Post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F37",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that a preference for local qualifications does not allow other relevant matters to be ignored.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "it does not authorise the exclusion of others"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_MEANING_OF_PREFERENCE",
+        "description": "Separate meaning of preference"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E19",
+          "raw_role": "Circulars interpreted",
+          "role_description": "Circulars interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F38",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. did not decide if the circulars are invalid, but said that at most only a part would be void.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "the entirety of the Circulars would not be ultra vires and void, but only pro tanto"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_CIRCULARS_NOT_WHOLLY_VOID",
+        "description": "Separate circulars not wholly void"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E19",
+          "raw_role": "Circulars",
+          "role_description": "Circulars"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F39",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. would have cancelled the transfer and the fourth respondent's appointment, and ordered the petitioner's appointment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "a declaration that the Petitioner was entitled to be appointed as ENT Surgeon, General Hospital, Galle"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_PETITIONER_SHOULD_BE_APPOINTED",
+        "description": "Separate petitioner should be appointed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Person to be appointed",
+          "role_description": "Person to be appointed"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E6",
+          "raw_role": "Person whose appointment would be cancelled",
+          "role_description": "Person whose appointment would be cancelled"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E24",
+          "raw_role": "Post",
+          "role_description": "Post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F40",
+      "fact_type": "ACTION",
+      "description": "In April 1978 S. Mahendran recommended help and further training for the petitioner, because ENT Surgeons were very rare.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "recommended that the Petitioner be given “all assistance and further training"
+      },
+      "predicate": {
+        "raw_predicate": "TRAINING_RECOMMENDED",
+        "description": "Training recommended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E23",
+          "raw_role": "Person recommending",
+          "role_description": "Person recommending"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Person recommended",
+          "role_description": "Person recommended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F41",
+      "fact_type": "STATE",
+      "description": "The Court held that the 1969 Minute shows that the Government welcomed back all doctors who had left, including those in the petitioner's position.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "clearly indicates that the Government hoped for and welcomed the return of all doctors who had left the service"
+      },
+      "predicate": {
+        "raw_predicate": "MINUTE_WELCOMED_RETURNING_DOCTORS",
+        "description": "Minute welcomed returning doctors"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E22",
+          "raw_role": "Minute",
+          "role_description": "Minute"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E1",
+          "raw_role": "Doctor in this group",
+          "role_description": "Doctor in this group"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-007_F42",
+      "fact_type": "STATE",
+      "description": "The second respondent said that other doctors with foreign qualifications got permanent specialist posts after they appealed to the Public Service Commission.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "with foreign qualifications who were given permanent specialist employment had been taken “after they appealed to the Public Service Commission.”"
+      },
+      "predicate": {
+        "raw_predicate": "OTHER_DOCTORS_APPOINTED",
+        "description": "Other doctors appointed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-007_E4",
+          "raw_role": "Person giving this explanation",
+          "role_description": "Person giving this explanation"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-007_E16",
+          "raw_role": "Body that heard the appeals",
+          "role_description": "Body that heard the appeals"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F1",
+      "target_fact_id": "SLLR-1989-V2-007_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RESIGNATION_THEN_QUALIFICATION",
+      "description": "The petitioner qualified after leaving the Department.",
+      "evidence_text": "In the United Kingdom the Petitioner qualified himself"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F2",
+      "target_fact_id": "SLLR-1989-V2-007_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "QUALIFICATION_THEN_APPOINTMENT",
+      "description": "The temporary post came after the qualifications.",
+      "evidence_text": "returned to Sri Lanka in May 1983"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F3",
+      "target_fact_id": "SLLR-1989-V2-007_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "OFFER_THEN_WORK",
+      "description": "The petitioner started work after the offer.",
+      "evidence_text": "terminated his permanent employment as Associate Clinical Specialist"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F5",
+      "target_fact_id": "SLLR-1989-V2-007_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "WORK_THEN_OBJECTION",
+      "description": "The institute objected after the petitioner started work.",
+      "evidence_text": "the Department of Health Services had employed the Petitioner and two others as ENT Surgeons"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F6",
+      "target_fact_id": "SLLR-1989-V2-007_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "OBJECTION_THEN_DELAY",
+      "description": "The reply on the four-year delay came later.",
+      "evidence_text": "On 20 January 1984 the Director of Health Services replied"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F7",
+      "target_fact_id": "SLLR-1989-V2-007_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DELAY_THEN_ADVERTISEMENT",
+      "description": "The post was advertised more than four years after the appointment.",
+      "evidence_text": "he was expecting the Post to be advertised on 25 May 1987"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F8",
+      "target_fact_id": "SLLR-1989-V2-007_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ADVERTISEMENT_THEN_APPLICATION",
+      "description": "The petitioner applied after the advertisement.",
+      "evidence_text": "on 27 November 1987 applied for the Post which had been advertised"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F9",
+      "target_fact_id": "SLLR-1989-V2-007_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_TRANSFER",
+      "description": "The transfer came after the application for the post.",
+      "evidence_text": "On December 16, 1987 the Director of health Services wrote to the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F11",
+      "target_fact_id": "SLLR-1989-V2-007_F12",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "REASON_FOR_TRANSFER_DISPUTED",
+      "description": "The parties gave different reasons for the transfer.",
+      "evidence_text": "The First, Second and Third Respondents deny this"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F10",
+      "target_fact_id": "SLLR-1989-V2-007_F14",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TRANSFER_TO_APPLICATION",
+      "description": "The petitioner asked the Court to stop the transfer.",
+      "evidence_text": "praying for an interim order preventing his transfer"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F13",
+      "target_fact_id": "SLLR-1989-V2-007_F14",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPOINTMENT_TO_APPLICATION",
+      "description": "The petitioner also asked the Court to stop the other appointment.",
+      "evidence_text": "staying the appointment of the Fourth Respondent pending the disposal of this application"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F14",
+      "target_fact_id": "SLLR-1989-V2-007_F15",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPLICATION_TO_INTERIM_ORDERS",
+      "description": "The Court gave the interim orders on the application.",
+      "evidence_text": "The interim orders prayed for were granted"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F18",
+      "target_fact_id": "SLLR-1989-V2-007_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LACK_OF_QUALIFICATION_REJECTED",
+      "description": "The Court rejected the claim on qualifications.",
+      "evidence_text": "This is difficult to understand"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F3",
+      "target_fact_id": "SLLR-1989-V2-007_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "APPOINTMENT_SHOWS_QUALIFICATION",
+      "description": "The temporary post and salary show that the petitioner was qualified.",
+      "evidence_text": "payable to a \"fully qualified specialist.\""
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F20",
+      "target_fact_id": "SLLR-1989-V2-007_F26",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PURPOSE_ARGUMENT_REJECTED",
+      "description": "The Court held that the circular would work against its own aim.",
+      "evidence_text": "it is difficult to understand how the imposition of disabilities on those doctors like the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F21",
+      "target_fact_id": "SLLR-1989-V2-007_F31",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CHANCE_ARGUMENT_REJECTED",
+      "description": "The Court held that this was not a case of chance disadvantage.",
+      "evidence_text": "I find no support for Learned Senior State Counsel's submission"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F19",
+      "target_fact_id": "SLLR-1989-V2-007_F31",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PREFERENCE_ARGUMENT_REJECTED",
+      "description": "The Court did not accept the preference as a valid ground.",
+      "evidence_text": "must be regarded as insubstantial, arbitrary, fortuitous and artificial"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F22",
+      "target_fact_id": "SLLR-1989-V2-007_F29",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "VAGUE_PETITION_REJECTED",
+      "description": "The Court held that the petition met the legal requirements.",
+      "evidence_text": "the Petitioner in this case adequately satisfied the requirements of law"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F17",
+      "target_fact_id": "SLLR-1989-V2-007_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARGUMENT_ON_CIRCULAR_ACCEPTED",
+      "description": "The Court accepted the argument against the circular.",
+      "evidence_text": "must be declared to be ultra vires the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F24",
+      "target_fact_id": "SLLR-1989-V2-007_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EQUALITY_RULE_APPLIED",
+      "description": "The rule on equality was applied to the circular.",
+      "evidence_text": "is not a classification founded on an intelligible differentia"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F25",
+      "target_fact_id": "SLLR-1989-V2-007_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RATIONAL_CLASS_RULE_APPLIED",
+      "description": "The classes in the circular were found irrational.",
+      "evidence_text": "They cannot be upheld if they are, as presented to us in this case, irrational"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F26",
+      "target_fact_id": "SLLR-1989-V2-007_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_LINK_TO_INVALIDITY",
+      "description": "The missing link to the aim made the circular invalid.",
+      "evidence_text": "the classification in the Circular is violative of Article 12(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F27",
+      "target_fact_id": "SLLR-1989-V2-007_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "IRRELEVANT_TESTS_TO_NO_LINK",
+      "description": "The date and the way of going abroad do not relate to the work.",
+      "evidence_text": "they have no relation to the duties and functions to be performed"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F30",
+      "target_fact_id": "SLLR-1989-V2-007_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INVALID_CIRCULARS_TO_VIOLATION",
+      "description": "The invalid circulars denied the petitioner equal treatment.",
+      "evidence_text": "I further declare that the Petitioner’s right to equal protection of the law"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F23",
+      "target_fact_id": "SLLR-1989-V2-007_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "QUALIFICATION_TO_VIOLATION",
+      "description": "A qualified doctor was denied the chance.",
+      "evidence_text": "Despite the fact that the Petitioner possessed such full, specialist qualifications"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F28",
+      "target_fact_id": "SLLR-1989-V2-007_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EMPLOYMENT_RIGHT_TO_VIOLATION",
+      "description": "Equal opportunity in employment is part of the right.",
+      "evidence_text": "the application of the concept of equality enshrined in Article 12"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F29",
+      "target_fact_id": "SLLR-1989-V2-007_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PROOF_TO_VIOLATION",
+      "description": "The petitioner proved unequal treatment.",
+      "evidence_text": "some (including himself) were unreasonably treated to their prejudice"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F31",
+      "target_fact_id": "SLLR-1989-V2-007_F33",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_NEW_ADVERTISEMENT",
+      "description": "The Court ordered a new process for the post.",
+      "evidence_text": "taking due account of such educational and other qualifications"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F31",
+      "target_fact_id": "SLLR-1989-V2-007_F34",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "The Court ordered payment for the distress.",
+      "evidence_text": "I order the State to pay the Petitioner a sum"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F31",
+      "target_fact_id": "SLLR-1989-V2-007_F32",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_STAY",
+      "description": "The stay continues until the directions are followed.",
+      "evidence_text": "unless and until the. direction in the next succeeding paragraph are complied with"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F35",
+      "target_fact_id": "SLLR-1989-V2-007_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_UNEQUAL_USE_TO_VIOLATION",
+      "description": "Fernando, J. reached the same result on the violation.",
+      "evidence_text": "In the result, the Circulars have not been applied equally"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F36",
+      "target_fact_id": "SLLR-1989-V2-007_F35",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_NO_MISTAKE_TO_VIOLATION",
+      "description": "The delay shows that the violation was not a mistake.",
+      "evidence_text": "was not the result of inadvertence, a mistake, or an error of judgment"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F37",
+      "target_fact_id": "SLLR-1989-V2-007_F35",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_PREFERENCE_TO_VIOLATION",
+      "description": "The circulars did not permit the petitioner's exclusion.",
+      "evidence_text": "do not purport to permit such an exclusion"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F35",
+      "target_fact_id": "SLLR-1989-V2-007_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_VIOLATION_TO_APPOINTMENT",
+      "description": "Without the violation the petitioner would have been appointed.",
+      "evidence_text": "the Petitioner would undoubtedly have been appointed as ENT Surgeon"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F38",
+      "target_fact_id": "SLLR-1989-V2-007_F30",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "SEPARATE_VIEW_ON_CIRCULARS_DIFFERS",
+      "description": "Fernando, J. did not agree that the circulars are wholly void.",
+      "evidence_text": "I find it unnecessary to determine whether the Circulars of 1979 violate the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F41",
+      "target_fact_id": "SLLR-1989-V2-007_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MINUTE_TO_NO_LINK",
+      "description": "The Minute shows that the aim did not justify leaving out doctors who had resigned.",
+      "evidence_text": "A category specially dealt with in the Minute is one into which the Petitioner fits exactly"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-007_F42",
+      "target_fact_id": "SLLR-1989-V2-007_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OTHER_APPOINTMENTS_TO_QUALIFICATION",
+      "description": "The other appointments show that foreign qualifications were treated as enough.",
+      "evidence_text": "they would have been regarded as possessing adequate qualifications"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "US-118-356",
+      "cited_case_title": "Yick Wo v. Hopkins 30 US L Ed. 220",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Yick Wo v. Hopkins"
+    },
+    {
+      "cited_case_id": "AIR-1952-SC-75",
+      "cited_case_title": "State of West Bengal v. Anwar Ali AIR 1952 SC 75",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "J in State of West Bengal v. Anwar Ali"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V1-P0285",
+      "cited_case_title": "Elmore Perera v. Major Montague Jayawickrema [1985] 1 Sri LR 285",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "This is not a case like that of Elmore Perera"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-010",
+      "cited_case_title": "Palihawadana v. Attorney-General [1979] 1 Fundamental Rights Decisions 6",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Palihawadana v. Attorney-General, (4)"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Yasapala v. Ranil Wickremasinghe and Others [1980] 1 Fundamental Rights Decisions 143",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Yasapala v. Ranil Wickramasinghe"
+    },
+    {
+      "cited_case_id": "AIR-1966-SC-1044",
+      "cited_case_title": "Probhudas Morajee Rajkotia and Others v. Union of India AIR 1974 SC 1300",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Probhudas Morajee Rajkotia and Others v. Union of India"
+    },
+    {
+      "cited_case_id": "AIR-1974-SC-1300",
+      "cited_case_title": "State of Gujarat and Another v. Shri Ambica Mills AIR 1974 SC 1300",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "State of Gujarat and another v. Shri Ambica Mills"
+    },
+    {
+      "cited_case_id": "AIR-1951-SC-318",
+      "cited_case_title": "State of Bombay v. F.N. Balsara AIR 1951 SC 318",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "State of Bombay v. F.N.Balsara"
+    },
+    {
+      "cited_case_id": "AIR-1958-SC-538",
+      "cited_case_title": "Ram Krishna Dalmia v. Justice Tendolkar AIR 1958 SC 538",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Ram Krishna Dalmia v. Justice Tendolkar"
+    },
+    {
+      "cited_case_id": "AIR-1970-SC-2178",
+      "cited_case_title": "Ganga Ram v. Union of India AIR 1970 SC 2178",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "per Dua, J. in Ganga Ram and others v. Union of India"
+    },
+    {
+      "cited_case_id": "AIR-1970-SC-1453",
+      "cited_case_title": "Harakchand et al. v. Union of India AIR 1970 SC 1453",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "J. in Harakchand et al. v. Union of India"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Patchett v. Leathem (1949) 65 TLR 69",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "as described and explained by Justice Streatfield"
+    },
+    {
+      "cited_case_id": "SCR-1954-1-224",
+      "cited_case_title": "Dhirendra Kumar Mandal v. Superintendent and Remembrancer of Legal Affairs (1954) 1 SCR 224",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Dhirendra Kumar Mandal v. Superintendent"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "Perera v. University Grants Commission (1980) 1 Fundamental Rights Decisions 103",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Perera v. University Grants Commission"
+    },
+    {
+      "cited_case_id": "SLLR-1988-V1-017",
+      "cited_case_title": "P.S.U.N. Union v. Minister of Public Administration [1988] 1 Sri LR 229",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "P.S.U.N. Union v. Minister of Public Administration"
+    },
+    {
+      "cited_case_id": "SLLR-1988-V1-034",
+      "cited_case_title": "Dayawathie and Others v. Dr. M. Fernando and Others [1988] 1 Sri LR 371",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Dayawathie and Others v. Dr. M.Fernando"
+    },
+    {
+      "cited_case_id": "AIR-1974-SC-1",
+      "cited_case_title": "State of Jammu & Kashmir v. Triloki Nath Khosa and Others AIR 1974 SC 1",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "in their decisions in The State of Jammu v. Triloki Nath Khosa"
+    },
+    {
+      "cited_case_id": "AIR-1955-SC-191",
+      "cited_case_title": "Budhan Choudhry and Others v. State of Bihar AIR 1955 SC 191",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Budhan Choudhry and Others v. State of Bihar"
+    },
+    {
+      "cited_case_id": "AIR-1967-SC-691",
+      "cited_case_title": "Jalan Trading Co. v. Mill Mazdoor Sabha AIR 1967 SC 691",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Jalan Trading Co. v. Mill Mazdoor Sabha"
+    },
+    {
+      "cited_case_id": "AIR-1986-SC-1830",
+      "cited_case_title": "Reserve Bank of India and Others v. G.N. Sahasranaman and Others AIR 1986 SC 1830",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "I find no support for Learned Senior State Counsel's submission in The Reserve Bank decision"
+    },
+    {
+      "cited_case_id": "AIR-1980-SC-959",
+      "cited_case_title": "Union of India v. E.S. Soundara Rajan AIR 1980 SC 959",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "Union of India v. E.S. Soundara Rajan"
+    },
+    {
+      "cited_case_id": "AIR-1968-SC-349",
+      "cited_case_title": "State of Mysore v. Narasingh Rao AIR 1968 SC 349",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "State of Mysore v. Narasingh Rao"
+    },
+    {
+      "cited_case_id": "AIR-1973-SC-811",
+      "cited_case_title": "Union of India v. Dr. Mrs. Kohli AIR 1973 SC 811",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Indeed in Dr. Mrs. Kohli’s case"
+    },
+    {
+      "cited_case_id": "AIR-1963-SC-268",
+      "cited_case_title": "J. Pandurangarao et al. v. The Andhra Pradesh Public Service Commission, Hyderabad and Another AIR 1963 SC 268",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "J. Pandurangarao et. al. v. The Andhra Pradesh Public Service"
+    },
+    {
+      "cited_case_id": "AIR-1967-SC-1427",
+      "cited_case_title": "Jaisinghani v. Union of India AIR 1967 SC 1427",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "J. in Jaisinghani v. Union of India"
+    },
+    {
+      "cited_case_id": "AIR-1968-SC-507",
+      "cited_case_title": "C.A. Rajendran v. Union of India AIR 1968 SC 507",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "J. in C.A. Rajendran v. Union of India"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-018",
+      "cited_case_title": "Samarasinghe v. Bank of Ceylon (1980) 1 Fundamental Rights Decisions 165",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "This case was unlike Samarasinghe v. Bank of Ceylon"
+    },
+    {
+      "cited_case_id": "AIR-1966-SC-1307",
+      "cited_case_title": "Katra Education Society, Allahabad v. State of U.P. AIR 1966 SC 1307",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Katra Education Society, Allahabad v. State of U.P."
+    },
+    {
+      "cited_case_id": "AIR-1974-SC-1539",
+      "cited_case_title": "Andhra Industrial Works v. Chief Controller of Imports and Others AIR 1974 SC 1539",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Andhra Industrial Works v. Chief Controller of Imports"
+    },
+    {
+      "cited_case_id": "AIR-1970-SC-21",
+      "cited_case_title": "Western U.P. Electric Power and Supply Co. Ltd. v. State of U.P. and Others AIR 1970 SC 21",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Western U.P. Electric Power and Supply Co. Ltd. v. State of U.P."
+    }
+  ]
+}

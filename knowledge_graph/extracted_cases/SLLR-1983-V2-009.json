@@ -1,0 +1,1745 @@
+{
+  "case_id": "SLLR-1983-V2-009",
+  "case_title": "DAYANDANDA v. WEERASINGHE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1983-01-20",
+    "case_number": "S.C. APPLICATION NO. 97/1982"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1983-V2-009_E1",
+      "name": "Dayananda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a hotel owner in Hunnasgiriya who was held on remand."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E2",
+      "name": "Officer-in-Charge of the Hunnasgiriya Police Station",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, who filed the reports to the Magistrate."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E3",
+      "name": "Sergeant of the Hunnasgiriya Police Station",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who opposed bail in court."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E4",
+      "name": "Attorney-General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The third respondent."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E5",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that refused the application."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E6",
+      "name": "Ratwatte, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E7",
+      "name": "Colin-Thome, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E8",
+      "name": "Rodrigo, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E9",
+      "name": "Acting Magistrate of Teldeniya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Magistrate who made the first remand order."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E10",
+      "name": "Magistrate",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Magistrate who made the later remand orders."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E11",
+      "name": "Court of Appeal",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that ordered the petitioner's release on bail."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E12",
+      "name": "Deputy Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Priyantha Perera, counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E13",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Jayampathy Wickremaratne, who argued the petitioner's case."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E14",
+      "name": "Superintendent of Police, Kandy",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer to whom a complaint against the first respondent was taken."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E15",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer to whom a copy of the order was to be sent."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E16",
+      "name": "Hunnasgiriya Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The station where the petitioner was held."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E17",
+      "name": "Petitioner's hotel at Hunnasgiriya",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the police came for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E18",
+      "name": "Janatha Vimukthi Peramuna",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The organisation about which the petitioner was questioned."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E19",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee that a detained person is held only on a judge's order made by lawful procedure."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E20",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that gives the Court jurisdiction over executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E21",
+      "name": "Section 115 of the Code of Criminal Procedure Act No. 15 of 1979",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on police reports and detention orders by a Magistrate."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E22",
+      "name": "Section 404 of the Code of Criminal Procedure Act No. 15 of 1979",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision used to ask the Court of Appeal for bail."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E23",
+      "name": "Criminal Procedure (Special Provisions) Law No. 15 of 1978",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law whose schedules the Magistrate may have thought applied."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E24",
+      "name": "Police reports to the Magistrate",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The first respondent's reports on the investigation."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-009_E25",
+      "name": "Magistrates",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The Magistrates to whom the Court's guidance is given."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1983-V2-009_F1",
+      "fact_type": "EVENT",
+      "description": "On 4 September 1982 the first and second respondents took the petitioner from the hotel to the Police Station and put the petitioner in a cell.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The Petitioner was taken to the Police Station and put in the cell"
+      },
+      "predicate": {
+        "raw_predicate": "TAKEN_TO_POLICE_STATION",
+        "description": "Taken to police station"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E17",
+          "raw_role": "Place of arrest",
+          "role_description": "Place of arrest"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E16",
+          "raw_role": "Place of detention",
+          "role_description": "Place of detention"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F2",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner was given no reasons for the arrest despite asking.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "demanded to know why he was being arrested"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASONS_GIVEN",
+        "description": "No reasons given"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F3",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent abused and threatened the petitioner.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "is said to have abused and threatened"
+      },
+      "predicate": {
+        "raw_predicate": "ABUSED_AND_THREATENED",
+        "description": "Abused and threatened"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F4",
+      "fact_type": "ACTION",
+      "description": "The first respondent questioned the petitioner about the Janatha Vimukthi Peramuna and the 1971 insurgency, and the petitioner denied both allegations.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he had been involved in the insurgency of 1971"
+      },
+      "predicate": {
+        "raw_predicate": "QUESTIONED_ON_JVP",
+        "description": "Questioned on jvp"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Questioner",
+          "role_description": "Questioner"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person questioned",
+          "role_description": "Person questioned"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E18",
+          "raw_role": "Organisation",
+          "role_description": "Organisation"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F5",
+      "fact_type": "STATE",
+      "description": "The first respondent's report said that reliable information had come on 3 September 1982 about likely incidents dangerous to the State.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "there were likely to be incidents dangerous to the State and to security organisations"
+      },
+      "predicate": {
+        "raw_predicate": "INFORMATION_RECEIVED",
+        "description": "Information received"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Author of report",
+          "role_description": "Author of report"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E24",
+          "raw_role": "Report",
+          "role_description": "Report"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F6",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 5 September 1982 the Acting Magistrate remanded the petitioner till 15 September.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the Acting Magistrate had remanded the Petitioner till"
+      },
+      "predicate": {
+        "raw_predicate": "REMANDED_5_SEPTEMBER",
+        "description": "Remanded 5 september"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E9",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F7",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 8 September 1982 the Magistrate again remanded the petitioner till 15 September because the investigations were incomplete.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "had informed Court that the investigation were incomplete"
+      },
+      "predicate": {
+        "raw_predicate": "REMANDED_8_SEPTEMBER",
+        "description": "Remanded 8 september"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E10",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Officer informing court",
+          "role_description": "Officer informing court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F8",
+      "fact_type": "ACTION",
+      "description": "On 15 September 1982 the second respondent opposed bail because investigations were incomplete and the allegations concerned the security of the State.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "incidents which were a threat to the security of the State"
+      },
+      "predicate": {
+        "raw_predicate": "BAIL_OPPOSED_15_SEPTEMBER",
+        "description": "Bail opposed 15 september"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Officer opposing bail",
+          "role_description": "Officer opposing bail"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Applicant for bail",
+          "role_description": "Applicant for bail"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E10",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F9",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Magistrate then remanded the petitioner till 22 September 1982.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "thereupon remanded the Petitioner till"
+      },
+      "predicate": {
+        "raw_predicate": "REMANDED_15_SEPTEMBER",
+        "description": "Remanded 15 september"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E10",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F10",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 22 September 1982 the Magistrate remanded the petitioner till 6 October after a further report and an objection to bail.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the Magistrate had made order remanding Petitioner till"
+      },
+      "predicate": {
+        "raw_predicate": "REMANDED_22_SEPTEMBER",
+        "description": "Remanded 22 september"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E10",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Author of report",
+          "role_description": "Author of report"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Officer opposing bail",
+          "role_description": "Officer opposing bail"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F11",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 6 October 1982 the petitioner was remanded till 13 October, and on that date till 27 October.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "further remanded by the Magistrate till 13.10.1982"
+      },
+      "predicate": {
+        "raw_predicate": "REMANDED_6_OCTOBER",
+        "description": "Remanded 6 october"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E10",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Officer asking for remand",
+          "role_description": "Officer asking for remand"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Officer opposing bail",
+          "role_description": "Officer opposing bail"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F12",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 14 October 1982 the petitioner applied under Article 126 for a declaration that the first and second respondents infringed Article 13(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "prays for a declaration that the 1st and 2nd Respondents have infringed the fundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "PETITION_FILED",
+        "description": "Petition filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E4",
+          "raw_role": "Third respondent",
+          "role_description": "Third respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E20",
+          "raw_role": "Jurisdiction",
+          "role_description": "Jurisdiction"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F13",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied to the Court of Appeal for bail under section 404.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he filed an application in the Court of Appeal in terms of Section 404"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_FOR_BAIL_ON_APPEAL",
+        "description": "Applied for bail on appeal"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E22",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F14",
+      "fact_type": "DECISION",
+      "description": "On 26 November 1982 the Court of Appeal ordered the petitioner's release on bail of Rs. 2,500.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "directing that the Petitioner be released on bail in a sum of Rs. 2 , 500"
+      },
+      "predicate": {
+        "raw_predicate": "BAIL_ORDERED",
+        "description": "Bail ordered"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person granted bail",
+          "role_description": "Person granted bail"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F15",
+      "fact_type": "EVENT",
+      "description": "The petitioner was released on bail on 6 December 1982.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the Petitioner had in fact been released on bail"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASED_ON_BAIL",
+        "description": "Released on bail"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F16",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent made false and malicious reports to the Magistrate, which kept the petitioner in remand unjustly.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "had caused the Petitioner to be kept in remand unjustly"
+      },
+      "predicate": {
+        "raw_predicate": "FALSE_MALICIOUS_REPORTS",
+        "description": "False malicious reports"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E24",
+          "raw_role": "Reports",
+          "role_description": "Reports"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E10",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F17",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent aided and abetted the first respondent.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "had aided and abetted the 1st Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "AIDED_AND_ABETTED",
+        "description": "Aided and abetted"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Person aided",
+          "role_description": "Person aided"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F18",
+      "fact_type": "CONTENTION",
+      "description": "The respondents were angry because the petitioner went with two people to complain to the Superintendent of Police, Kandy, about the first respondent.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "are angry with him for accompanying two persons"
+      },
+      "predicate": {
+        "raw_predicate": "ILL_WILL",
+        "description": "Ill will"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person accompanying complainants",
+          "role_description": "Person accompanying complainants"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E14",
+          "raw_role": "Officer receiving complaint",
+          "role_description": "Officer receiving complaint"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F19",
+      "fact_type": "CONTENTION",
+      "description": "The first and second respondents denied the allegations and said they knew of no complaint to the Superintendent of Police.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "denying the allegations made against them by the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "ALLEGATIONS_DENIED",
+        "description": "Allegations denied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E14",
+          "raw_role": "Officer named",
+          "role_description": "Officer named"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F20",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Court did not consider new affidavits filed for the petitioner on the day of argument, because the respondents had no chance to answer them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "we will not be taking these affidavits in to consideration"
+      },
+      "predicate": {
+        "raw_predicate": "LATE_AFFIDAVITS_EXCLUDED",
+        "description": "Late affidavits excluded"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Party filing affidavits",
+          "role_description": "Party filing affidavits"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F21",
+      "fact_type": "CONTENTION",
+      "description": "The application had no basis because the petitioner had been released on bail.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "there was in fact no basis for the Petitioner to pursue this application"
+      },
+      "predicate": {
+        "raw_predicate": "NO_BASIS_AFTER_BAIL",
+        "description": "No basis after bail"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F22",
+      "fact_type": "DECISION",
+      "description": "The Court rejected the preliminary objection.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "there is no substance in the preliminary objection raised by the D.S.G"
+      },
+      "predicate": {
+        "raw_predicate": "PRELIMINARY_OBJECTION_REJECTED",
+        "description": "Preliminary objection rejected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E12",
+          "raw_role": "Advocate who raised it",
+          "role_description": "Advocate who raised it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F23",
+      "fact_type": "STATE",
+      "description": "Counsel for the petitioner conceded that a judicial order does not fall under Article 126.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "a judicial order does not come within the purview of Article 1 26"
+      },
+      "predicate": {
+        "raw_predicate": "JUDICIAL_ORDER_CONCEDED",
+        "description": "Judicial order conceded"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E13",
+          "raw_role": "Advocate conceding",
+          "role_description": "Advocate conceding"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E20",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F24",
+      "fact_type": "STATE",
+      "description": "Counsel could not rely on the arrest of 4 September and the remand of 5 September, because the petition was filed more than a month later.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "he is unable to rely on the arrest of the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_EVENTS_NOT_RELIED_ON",
+        "description": "Earlier events not relied on"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E20",
+          "raw_role": "Provision with time limit",
+          "role_description": "Provision with time limit"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F25",
+      "fact_type": "CONTENTION",
+      "description": "The remand orders were the inevitable result of the acts of the first and second respondents.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "they were the inevitable consequences of the acts"
+      },
+      "predicate": {
+        "raw_predicate": "REMAND_WAS_INEVITABLE_RESULT",
+        "description": "Remand was inevitable result"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Person blamed",
+          "role_description": "Person blamed"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Person blamed",
+          "role_description": "Person blamed"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E10",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F26",
+      "fact_type": "CONTENTION",
+      "description": "The words on executive and administrative action in Article 126(2) also cover the consequences of such acts.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "also means \"in consequence of executive or administrative acts"
+      },
+      "predicate": {
+        "raw_predicate": "WIDER_MEANING_OF_EXECUTIVE_ACTION",
+        "description": "Wider meaning of executive action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E20",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F27",
+      "fact_type": "CONTENTION",
+      "description": "Because of the respondents' acts, the Magistrate's orders were not made by procedure established by law.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "on account of the aforesaid acts of the 1st and 2nd Respondents the orders made by the Magistrate were not"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_LAWFUL_PROCEDURE",
+        "description": "Not lawful procedure"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E10",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E19",
+          "raw_role": "Right relied on",
+          "role_description": "Right relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F28",
+      "fact_type": "DECISION",
+      "description": "The Court did not find it necessary to consider the claims of malice and ill will.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "I do not think it is necessary to consider the allegations of the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "MALICE_NOT_CONSIDERED",
+        "description": "Malice not considered"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F29",
+      "fact_type": "DECISION",
+      "description": "The Magistrate made the remand orders in the exercise of judicial discretion.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the remand orders were made by the Magistrate in the exercise of his judicial discretion"
+      },
+      "predicate": {
+        "raw_predicate": "REMAND_WAS_JUDICIAL",
+        "description": "Remand was judicial"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E10",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F30",
+      "fact_type": "DECISION",
+      "description": "A judge's orders made in the exercise of judicial discretion are outside Article 126, even if that discretion was wrongly used.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "do not come within the purview of the special jurisdiction of the Supreme Court under Article 126 of the Constitution , even though"
+      },
+      "predicate": {
+        "raw_predicate": "JUDICIAL_ORDERS_OUTSIDE_ARTICLE_126",
+        "description": "Judicial orders outside article 126"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E20",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F31",
+      "fact_type": "DECISION",
+      "description": "The remedy for a wrong judicial order is to use the appeal or revision powers of the Appellate Courts.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "to invoke the appellate or revisionary powers of the Appellate Courts"
+      },
+      "predicate": {
+        "raw_predicate": "REMEDY_IS_APPEAL",
+        "description": "Remedy is appeal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F32",
+      "fact_type": "DECISION",
+      "description": "The petitioner is not entitled to any relief.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "we are unable to hold that the petitioner is entitled to any relief"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RELIEF",
+        "description": "No relief"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F33",
+      "fact_type": "DECISION",
+      "description": "On 13 December 1982 the Court dismissed the application without costs and gave its reasons later.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "made order dismissing the Petitioner's application without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E6",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E7",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E8",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F34",
+      "fact_type": "STATE",
+      "description": "The first respondent's reports were filed without the summary of witness statements that section 115(1) requires.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "It is apparent from P1 that no such summary had been filed"
+      },
+      "predicate": {
+        "raw_predicate": "NO_SUMMARY_FILED",
+        "description": "No summary filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Author of reports",
+          "role_description": "Author of reports"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E24",
+          "raw_role": "Reports",
+          "role_description": "Reports"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E21",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F35",
+      "fact_type": "DECISION",
+      "description": "The reports of 15 and 22 September and 6 October were woefully inadequate.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "are woefully inadequate"
+      },
+      "predicate": {
+        "raw_predicate": "REPORTS_INADEQUATE",
+        "description": "Reports inadequate"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Author of reports",
+          "role_description": "Author of reports"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E24",
+          "raw_role": "Reports",
+          "role_description": "Reports"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F36",
+      "fact_type": "STATE",
+      "description": "The Acting Magistrate and the Magistrate did not record proper reasons for the remand orders.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "has not recorded any reasons when he remanded the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASONS_RECORDED",
+        "description": "No reasons recorded"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E9",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E10",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E21",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F37",
+      "fact_type": "STATE",
+      "description": "The petitioner was deprived of personal liberty for three months.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "he has been deprived of his personal liberty for a period of three months"
+      },
+      "predicate": {
+        "raw_predicate": "THREE_MONTHS_IN_REMAND",
+        "description": "Three months in remand"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person deprived of liberty",
+          "role_description": "Person deprived of liberty"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F38",
+      "fact_type": "DECISION",
+      "description": "A person who is remanded is entitled to know why, so the Magistrate should have recorded the reasons.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "The Magistrate should have recorded his reasons for ordering"
+      },
+      "predicate": {
+        "raw_predicate": "REASONS_MUST_BE_RECORDED",
+        "description": "Reasons must be recorded"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E10",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F39",
+      "fact_type": "DECISION",
+      "description": "Magistrates should be more vigilant when they make remand orders and not act as rubber stamps.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "not act as mere rubber stamps"
+      },
+      "predicate": {
+        "raw_predicate": "MAGISTRATES_TOLD_TO_BE_VIGILANT",
+        "description": "Magistrates told to be vigilant"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E25",
+          "raw_role": "Magistrates",
+          "role_description": "Magistrates"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F40",
+      "fact_type": "DECISION",
+      "description": "The Registrar must send a copy of the order to the Inspector-General of Police for necessary action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "forward a copy of this order to the Inspector General of Police for necessary action"
+      },
+      "predicate": {
+        "raw_predicate": "COPY_SENT_TO_IGP",
+        "description": "Copy sent to igp"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E15",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F41",
+      "fact_type": "DECISION",
+      "description": "S.C. Application No. 54/82 is directly in point, because relief was refused there when a misleading police report led to a wrongful use of judicial discretion.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "In my view this judgment is directly in point"
+      },
+      "predicate": {
+        "raw_predicate": "QUESTION_COVERED_BY_AUTHORITY",
+        "description": "Question covered by authority"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E19",
+          "raw_role": "Right in issue",
+          "role_description": "Right in issue"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-009_F42",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent tried to make the Magistrate believe that the petitioner came under the first schedule to Law No. 15 of 1978, without saying so directly.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "sought to make the Magistrate believe that the Petitioner came within the 1st schedule"
+      },
+      "predicate": {
+        "raw_predicate": "MAGISTRATE_LED_TO_BELIEVE_SPECIAL_LAW_APPLIED",
+        "description": "Magistrate led to believe special law applied"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-009_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E10",
+          "raw_role": "Judicial officer",
+          "role_description": "Judicial officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E1",
+          "raw_role": "Person affected",
+          "role_description": "Person affected"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-009_E23",
+          "raw_role": "Law concerned",
+          "role_description": "Law concerned"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F1",
+      "target_fact_id": "SLLR-1983-V2-009_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_REMAND",
+      "description": "The petitioner was produced and remanded the day after being taken to the Police Station.",
+      "evidence_text": "the Petitioner was produced before the Acting Magistrate of Teldeniya"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F6",
+      "target_fact_id": "SLLR-1983-V2-009_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FIRST_TO_SECOND_REMAND",
+      "description": "The second remand order followed the first.",
+      "evidence_text": "order had again be made to rem and the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F7",
+      "target_fact_id": "SLLR-1983-V2-009_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SECOND_TO_THIRD_REMAND",
+      "description": "The remand order of 15 September followed that of 8 September.",
+      "evidence_text": "The Magistrate had thereupon remanded the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F8",
+      "target_fact_id": "SLLR-1983-V2-009_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OBJECTION_THEN_REMAND",
+      "description": "The Magistrate remanded the petitioner after the objection to bail.",
+      "evidence_text": "The Magistrate had thereupon remanded the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F9",
+      "target_fact_id": "SLLR-1983-V2-009_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "THIRD_TO_FOURTH_REMAND",
+      "description": "The remand order of 22 September followed that of 15 September.",
+      "evidence_text": "the Petitioner was produced in the Magistrate's Court"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F10",
+      "target_fact_id": "SLLR-1983-V2-009_F11",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FOURTH_TO_FIFTH_REMAND",
+      "description": "The remand order of 6 October followed that of 22 September.",
+      "evidence_text": "the Petitoner had been further remanded by the Magistrate"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F11",
+      "target_fact_id": "SLLR-1983-V2-009_F12",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMAND_THEN_PETITION",
+      "description": "The petition was filed after the remand order of 6 October.",
+      "evidence_text": "on the rem and orders made on those days"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F13",
+      "target_fact_id": "SLLR-1983-V2-009_F14",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPLICATION_THEN_BAIL",
+      "description": "The Court of Appeal ordered bail on the petitioner's application.",
+      "evidence_text": "on the application made by the Petitioner to the Court of Appeal for bail"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F14",
+      "target_fact_id": "SLLR-1983-V2-009_F15",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ORDER_THEN_RELEASE",
+      "description": "The petitioner was released after the bail order.",
+      "evidence_text": "the Petitioner had in fact been released on bail"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F16",
+      "target_fact_id": "SLLR-1983-V2-009_F19",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REPORTS_DISPUTED",
+      "description": "The respondents deny the petitioner's allegations.",
+      "evidence_text": "denying the allegations made against them"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F18",
+      "target_fact_id": "SLLR-1983-V2-009_F19",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MOTIVE_DISPUTED",
+      "description": "The respondents said they knew of no complaint to the Superintendent of Police.",
+      "evidence_text": "any complaint made to the S.P. against the 1 st Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F15",
+      "target_fact_id": "SLLR-1983-V2-009_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RELEASE_BEHIND_OBJECTION",
+      "description": "The preliminary objection was based on the petitioner's release.",
+      "evidence_text": "as the Petitioner has now been released on bail"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F21",
+      "target_fact_id": "SLLR-1983-V2-009_F22",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OBJECTION_ANSWERED",
+      "description": "The Court rejected the objection.",
+      "evidence_text": "I do not think that judgment applies to the facts of the instant case"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F16",
+      "target_fact_id": "SLLR-1983-V2-009_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REPORTS_BEHIND_ARGUMENT",
+      "description": "The claim of false reports supports the argument that the respondents caused the remand.",
+      "evidence_text": "were due to the false and malicious reports filed by the 1 st Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F25",
+      "target_fact_id": "SLLR-1983-V2-009_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CAUSE_BEHIND_PROCEDURE_ARGUMENT",
+      "description": "The respondents' acts are the basis of the argument that lawful procedure was not followed.",
+      "evidence_text": "on account of the aforesaid acts"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F26",
+      "target_fact_id": "SLLR-1983-V2-009_F30",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "WIDER_MEANING_REJECTED",
+      "description": "The Court held that such judicial orders stay outside Article 126.",
+      "evidence_text": "Even if such orders were made on false or misleading reports it does not help the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F25",
+      "target_fact_id": "SLLR-1983-V2-009_F30",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CAUSE_ARGUMENT_REJECTED",
+      "description": "The Court held that the cause of the orders does not bring them under Article 126.",
+      "evidence_text": "Even if such orders were made on false or misleading reports it does not help the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F41",
+      "target_fact_id": "SLLR-1983-V2-009_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EARLIER_CASE_FOLLOWED",
+      "description": "The earlier decision supports the finding that Article 126 does not apply.",
+      "evidence_text": "This question is now covered by authority"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F29",
+      "target_fact_id": "SLLR-1983-V2-009_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JUDICIAL_ORDERS_SO_NO_RELIEF",
+      "description": "The remand orders were judicial, so no relief is available.",
+      "evidence_text": "The fact remains that the remand orders were made by the Magistrate"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F30",
+      "target_fact_id": "SLLR-1983-V2-009_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RULE_APPLIED",
+      "description": "The rule on judicial orders is the reason for refusing relief.",
+      "evidence_text": "For these reasons we are unable to hold"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F31",
+      "target_fact_id": "SLLR-1983-V2-009_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OTHER_REMEDY_EXISTS",
+      "description": "The remedy lies in the Appellate Courts.",
+      "evidence_text": "In such an event an aggrieved person's remedy"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F32",
+      "target_fact_id": "SLLR-1983-V2-009_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_RELIEF_SUPPORTS_DISMISSAL",
+      "description": "The finding that no relief is due supports the dismissal.",
+      "evidence_text": "For these reasons we are unable to hold"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F34",
+      "target_fact_id": "SLLR-1983-V2-009_F35",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MISSING_SUMMARY_SHOWS_INADEQUACY",
+      "description": "The missing summaries support the criticism of the reports.",
+      "evidence_text": "a summary of statements made by witnesses have not been filed"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F36",
+      "target_fact_id": "SLLR-1983-V2-009_F39",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "MISSING_REASONS_TO_GUIDANCE",
+      "description": "The failure to record reasons led to the Court's guidance to Magistrates.",
+      "evidence_text": "Magistrates should be more vigilant and comply with the requirements of the law"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-009_F38",
+      "target_fact_id": "SLLR-1983-V2-009_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RIGHT_TO_REASONS_SUPPORTS_GUIDANCE",
+      "description": "The right to know the reasons supports the guidance to Magistrates.",
+      "evidence_text": "is entitled to know the reasons why he is so remanded"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Unnamed case, S.C. Application No. 54/82, S.C. Minutes of 6.9.1982",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "In my view this judgment is directly in point"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Unnamed case, S.C. Application No. 35/79, S.C. Minutes of 17.9.1979",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "I do not think that judgment applies to the facts of the instant case"
+    }
+  ]
+}

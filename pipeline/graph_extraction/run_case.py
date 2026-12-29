@@ -1,8 +1,16 @@
 """Run one cleaned judgment with v16 Qwen Q4."""
 
 import argparse
+import subprocess
 import sys
 from pathlib import Path
+
+# VS Code's Run button may use another .venv. Run again with this pipeline's own Python.
+VENV = Path(__file__).resolve().parent / ".venv"
+VENV_PYTHON = VENV / ("Scripts/python.exe" if sys.platform == "win32" else "bin/python")
+if __name__ == "__main__" and VENV_PYTHON.is_file() and Path(sys.prefix).resolve() != VENV:
+    print(f"Switching to {VENV_PYTHON}", flush=True)
+    raise SystemExit(subprocess.call([str(VENV_PYTHON), str(Path(__file__).resolve()), *sys.argv[1:]]))
 
 # Make the package available when Python or VS Code launches this file directly.
 if not __package__:
@@ -14,7 +22,7 @@ from .common import OUTPUT_ROOT, load_case, read_manifest
 from .extract import OllamaUnavailableError
 
 # Change this path to select a different case. Paths start at the repository root.
-CASE_PATH = Path("dataset/fundamental_rights/text_clean/SLLR-1978-V1-009.txt")
+CASE_PATH = Path("dataset/fundamental_rights/text_clean/SLLR-2010-V2-002.txt")
 STOP_AFTER = "merge"  # "chunks", "extract" or "merge"
 CASE_OUTPUT_ROOT = OUTPUT_ROOT
 RUN_VERSION = "v16"  # Resume saved chunks. Use "v16-trial2" for a fresh run.

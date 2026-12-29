@@ -244,6 +244,7 @@ def prepare_rows(embedded: dict[str, Any], source: dict[str, Any],
                 "cited_case_id": cited_id,
                 "properties": {
                     "citation_key": citation_key,
+                    "cited_case_title": title,
                     "citation_treatment": treatment,
                     "evidence_text": evidence,
                 },
@@ -378,6 +379,8 @@ def run_ingestion(tx: Any, payload: dict[str, Any]) -> None:
             MATCH (source:Case {case_id: $source_case_id})
             MERGE (target:Case {case_id: row.cited_case_id})
             ON CREATE SET target.ingestion_status = 'PLACEHOLDER'
+            // A cited name never replaces the title of an imported case.
+            SET target.case_title = coalesce(target.case_title, row.properties.cited_case_title)
             MERGE (source)-[r:CITES {citation_key: row.citation_key}]->(target)
             SET r += row.properties
             """,
