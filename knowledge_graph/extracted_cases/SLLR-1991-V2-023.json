@@ -1,0 +1,1425 @@
+{
+  "case_id": "SLLR-1991-V2-023",
+  "case_title": "GAMLATH V. NEVILLE SILVA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1991-08-27",
+    "case_number": "S. C. APPLICATION NO. 78/90."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1991-V2-023_E1",
+      "name": "Gamlath",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who was arrested by the Padukka Police about a stolen water pump."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E2",
+      "name": "Neville Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Sub-Inspector of Police of the Padukka Police."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Police Sergeant of the Padukka Police."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E5",
+      "name": "Dharmadasa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first suspect arrested about the theft."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E6",
+      "name": "Kirthipala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second suspect, who said that the pump was sold to the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E7",
+      "name": "Sergeant Rupasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Homagama police officer who named Dharmadasa as a suspect."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E8",
+      "name": "Mrs. Delgoda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The owner of the estate, married to a Superintendent of Police."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E9",
+      "name": "Punchimahattaya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The watcher who reported the theft."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E10",
+      "name": "Rohan Gamalath",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An attorney-at-law and relation of the petitioner, who visited the petitioner at the station."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E11",
+      "name": "Assistant Judicial Medical Officer, Colombo",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor who wrote report P1."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E12",
+      "name": "District Medical Officer, Padukka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor who wrote report R8."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E13",
+      "name": "Magistrate, Homagama",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that gave the petitioner bail and recorded the petitioner's statement."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E14",
+      "name": "Padukka Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The police station where the petitioner was held."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E15",
+      "name": "Water pump",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The stolen article, valued at Rs. 4,000."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E16",
+      "name": "Medical report P1",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The report listing seventeen injuries and signs."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E17",
+      "name": "Medico Legal Report R8",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The Padukka hospital report recording six injuries."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E18",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E19",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E20",
+      "name": "Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E21",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E22",
+      "name": "R. K. W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E23",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E24",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to suffer torture or cruel, inhuman or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E25",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to be arrested except by legal procedure."
+    },
+    {
+      "entity_id": "SLLR-1991-V2-023_E26",
+      "name": "Section 32(1)(b) of the Code of Criminal Procedure Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to arrest without a warrant on reasonable suspicion."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1991-V2-023_F1",
+      "fact_type": "EVENT",
+      "description": "On 20 November 1990 the watcher reported the theft of a water pump from Mrs. Delgoda's land, but could not name a suspect.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The theft was reported to the Padukka Police on 20.11.90 by Punchimahat-taya watcher of the estate who said that he could not name any suspect"
+      },
+      "predicate": {
+        "raw_predicate": "THEFT_REPORTED",
+        "description": "Theft reported"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E9",
+          "raw_role": "Person reporting",
+          "role_description": "Person reporting"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E15",
+          "raw_role": "Stolen article",
+          "role_description": "Stolen article"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E8",
+          "raw_role": "Owner of the land",
+          "role_description": "Owner of the land"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F2",
+      "fact_type": "EVENT",
+      "description": "Sergeant Rupasinghe named Dharmadasa as a suspect, because of work on the estate and earlier arrests for similar thefts.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "he suspects Dharmadasa for the theft of the water pump as he had been arrested by the police previously for theft of similar articles"
+      },
+      "predicate": {
+        "raw_predicate": "SERGEANT_NAMED_SUSPECT",
+        "description": "Sergeant named suspect"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E7",
+          "raw_role": "Person giving the information",
+          "role_description": "Person giving the information"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E5",
+          "raw_role": "Person suspected",
+          "role_description": "Person suspected"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E15",
+          "raw_role": "Stolen article",
+          "role_description": "Stolen article"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F3",
+      "fact_type": "EVENT",
+      "description": "According to the recorded statements, Dharmadasa confessed to the theft and Kirthipala said that the pump was sold to the petitioner, after telling the petitioner that Kirthipala owned it.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "admitted having sold the water pump to the petitioner after representing that it belonged to him"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPECTS_SAID_PUMP_WAS_SOLD",
+        "description": "Suspects said pump was sold"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E5",
+          "raw_role": "Person making a statement",
+          "role_description": "Person making a statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E6",
+          "raw_role": "Person making a statement",
+          "role_description": "Person making a statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Person said to have bought it",
+          "role_description": "Person said to have bought it"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E15",
+          "raw_role": "Stolen article",
+          "role_description": "Stolen article"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F4",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the first respondent and four officers made the arrest at about 3.30 a.m. on 1 December 1990.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "On 01.12.90 at about 3.30 a.m. the 1st respondent accompanied by four other Police Officers came to his house in a jeep and arrested him"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_IN_EARLY_MORNING",
+        "description": "Arrested in early morning"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F5",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the first and second respondents tied the petitioner's hands, hung the petitioner from a beam, beat the petitioner with clubs and threw chilli water.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "While he was in that position both respondents assaulted him with “ Kitul Clubs”"
+      },
+      "predicate": {
+        "raw_predicate": "HUNG_AND_BEATEN",
+        "description": "Hung and beaten"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E3",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E4",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E14",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F6",
+      "fact_type": "EVENT",
+      "description": "On the evening of 1 December 1990 the petitioner was sent to the Padukka Hospital, and left it on 3 December.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "he had been admitted to the hospital at 7.20 p.m. on 01.12.90 with a history of assault by police"
+      },
+      "predicate": {
+        "raw_predicate": "TAKEN_TO_HOSPITAL",
+        "description": "Taken to hospital"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E12",
+          "raw_role": "Doctor",
+          "role_description": "Doctor"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E17",
+          "raw_role": "Report",
+          "role_description": "Report"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F7",
+      "fact_type": "ACTION",
+      "description": "The petitioner said that the assault was reported to the Police Headquarters on 3 December 1990 and a statement was recorded the next day.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "On 03.12.90 he visited the Police Headquarters and reported the assault"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINED_TO_POLICE_HEADQUARTERS",
+        "description": "Complained to police headquarters"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Person complaining",
+          "role_description": "Person complaining"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F8",
+      "fact_type": "EVENT",
+      "description": "On 5 December 1990 the Assistant Judicial Medical Officer found many injuries that agreed with an assault with a blunt weapon and with tied wrists.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "all injuries were consistent with the history of assault with a blunt weapon"
+      },
+      "predicate": {
+        "raw_predicate": "EXAMINED_IN_COLOMBO",
+        "description": "Examined in colombo"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E11",
+          "raw_role": "Doctor",
+          "role_description": "Doctor"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E16",
+          "raw_role": "Report",
+          "role_description": "Report"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F9",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The petitioner said that the petitioner told the Magistrate about the assault on 14 December 1990.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "On 14.12.90 he appeared before the Magistrate when his case was called and made a statement regarding the assault"
+      },
+      "predicate": {
+        "raw_predicate": "STATEMENT_TO_MAGISTRATE",
+        "description": "Statement to magistrate"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F10",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied to the Supreme Court for a declaration that Articles 11 and 13(1) were violated and for compensation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "He prays for a declaration that his fundamental rights guaranteed by Articles 11 and 13(1) of the Constitution have been infringed and for compensation"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E24",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E25",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F11",
+      "fact_type": "STATE",
+      "description": "The water pump was not recovered.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the stolen article was not recovered"
+      },
+      "predicate": {
+        "raw_predicate": "PUMP_NOT_FOUND",
+        "description": "Pump not found"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E15",
+          "raw_role": "Stolen article",
+          "role_description": "Stolen article"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F12",
+      "fact_type": "EVENT",
+      "description": "Rohan Gamalath said that the petitioner was unharmed at 7.30 a.m. but was found hardly able to move or speak at about 10.00 a.m.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "he found the petitioner lying inside the cell hardly able to move or speak"
+      },
+      "predicate": {
+        "raw_predicate": "LAWYER_SAW_PETITIONER_INJURED",
+        "description": "Lawyer saw petitioner injured"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E10",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Injured person",
+          "role_description": "Injured person"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E14",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F13",
+      "fact_type": "CONTENTION",
+      "description": "The respondents said that all three suspects were arrested that afternoon, and the petitioner at 5.10 p.m. after being told of the allegation.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The police party next arrested the petitioner at his house at 5.10 p.m. after explaining the allegation of receiving stolen property"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_IN_AFTERNOON",
+        "description": "Arrested in afternoon"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E3",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E4",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E5",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E6",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F14",
+      "fact_type": "CONTENTION",
+      "description": "The respondents said that the petitioner slipped and rolled down a rock while showing where the pump was hidden.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "At that stage the petitioner slipped and rolled down the rock"
+      },
+      "predicate": {
+        "raw_predicate": "FELL_DOWN_ROCK",
+        "description": "Fell down rock"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E3",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E4",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Person said to have fallen",
+          "role_description": "Person said to have fallen"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F15",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the facts gave no reasonable suspicion, and that the test is objective and not the officer's own satisfaction.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "it cannot be said that there was a reasonable suspicion of the petitioner having been concerned in any cognizable offence"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASONABLE_SUSPICION",
+        "description": "No reasonable suspicion"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E22",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E26",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F16",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner complained of not being told the reason for the arrest.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "It is alleged that the petitioner was not informed of the reason for his arrest"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASON_GIVEN",
+        "description": "No reason given"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F17",
+      "fact_type": "DECISION",
+      "description": "A lawful arrest without a warrant needs a reasonable suspicion based on credible information, judged by an objective test, and this is now a constitutional right.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "a lawful arrest can be made only on reasonable suspicion based on credible information"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_NEEDS_CREDIBLE_INFORMATION",
+        "description": "Arrest needs credible information"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E25",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E26",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F18",
+      "fact_type": "STATE",
+      "description": "The Court held that there was no credible information that the petitioner dishonestly received stolen property, because Kirthipala claimed to own the pump.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "there is no credible information giving rise to a reasonable suspicion that the petitioner is concerned in the offence of dishonestly receiving stolen property"
+      },
+      "predicate": {
+        "raw_predicate": "NO_CREDIBLE_INFORMATION",
+        "description": "No credible information"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E6",
+          "raw_role": "Person whose statement was used",
+          "role_description": "Person whose statement was used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F19",
+      "fact_type": "STATE",
+      "description": "The Court held that the arrest was arbitrary, because the pump belonged to a senior police officer's wife and the first information came from a junior officer.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "It is an arbitrary arrest particularly having regard to the background to the case"
+      },
+      "predicate": {
+        "raw_predicate": "ARBITRARY_ARREST",
+        "description": "Arbitrary arrest"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E8",
+          "raw_role": "Owner",
+          "role_description": "Owner"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E7",
+          "raw_role": "Officer who gave the information",
+          "role_description": "Officer who gave the information"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F20",
+      "fact_type": "DECISION",
+      "description": "The Court decided that the arrest was unlawful and violated Article 13(1), and that the first and second respondents are responsible.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "I determine the arrest to be unlawful for non-conformity with the requirements of S.32(l,)(b) of the Code of Criminal Procedure and hence violative of Article 13(1)"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_1_VIOLATED",
+        "description": "Article 13 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E3",
+          "raw_role": "Person responsible",
+          "role_description": "Person responsible"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E4",
+          "raw_role": "Person responsible",
+          "role_description": "Person responsible"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E25",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E26",
+          "raw_role": "Provision not followed",
+          "role_description": "Provision not followed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F21",
+      "fact_type": "STATE",
+      "description": "The Court rejected the respondents' account of the arrest time and of the cause of the injuries.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "I reject the respondents, version that the petitioner and other suspects were arrested during the afternoon of that day"
+      },
+      "predicate": {
+        "raw_predicate": "RESPONDENTS_VERSION_REJECTED",
+        "description": "Respondents version rejected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E3",
+          "raw_role": "Party not believed",
+          "role_description": "Party not believed"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E4",
+          "raw_role": "Party not believed",
+          "role_description": "Party not believed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F22",
+      "fact_type": "STATE",
+      "description": "The Court accepted that the petitioner was arrested early in the morning and later tortured at the station by the first and second respondents.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "I accept the petitioner’s version that he was arrested during the early hours of the morning and was later on tortured at the Police Station by the 1st and 2nd respondents"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONERS_VERSION_ACCEPTED",
+        "description": "Petitioners version accepted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E3",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E4",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E14",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F23",
+      "fact_type": "DECISION",
+      "description": "The Court decided that the first and second respondents violated Article 11.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "I determine that the 1st and 2nd respondents have infringed the petitioner’s rights under Article 11 of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_VIOLATED",
+        "description": "Article 11 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E4",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E24",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F24",
+      "fact_type": "STATE",
+      "description": "The Court said that its earlier strong condemnation of torture has had no effect on the Police.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "has had no effect on the police"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_IGNORED_EARLIER_CASES",
+        "description": "Police ignored earlier cases"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F25",
+      "fact_type": "DECISION",
+      "description": "Such violations make the State primarily liable, and the use of public funds is no reason to refuse compensation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "Such infractions make the State primarily liable"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_PRIMARILY_LIABLE",
+        "description": "State primarily liable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E23",
+          "raw_role": "Liable body",
+          "role_description": "Liable body"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F26",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the petitioner Rs. 1,000 for the violation of Article 13(1) and Rs. 14,000 for the violation of Article 11.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "Rs. 14,000/- (Rupees Fourteen Thousand) as compensation on account of the infringement of his rights under Article 11"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E20",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E21",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E23",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1991-V2-023_F27",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the first and second respondents to pay Rs. 875 each as costs, and warned that police officers may face heavier orders in future.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "I direct the 1st and 2nd respondents to pay Rs. 1750/- (Rupees One Thousand Seven Hundred and Fifty) to the Petitioner as costs"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICERS_TO_PAY_COSTS",
+        "description": "Officers to pay costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1991-V2-023_E18",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E19",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E20",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E21",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E3",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E4",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1991-V2-023_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F1",
+      "target_fact_id": "SLLR-1991-V2-023_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REPORT_THEN_NAMING",
+      "description": "The sergeant named a suspect after the report.",
+      "evidence_text": "The watcher cannot name asuspect. Then a Police Sergeant who is known to the owner comes in"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F2",
+      "target_fact_id": "SLLR-1991-V2-023_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NAMING_TO_STATEMENTS",
+      "description": "The naming led to the arrests and statements.",
+      "evidence_text": "On this material Dharmadasa is arrested"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F3",
+      "target_fact_id": "SLLR-1991-V2-023_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "STATEMENT_TO_ARREST",
+      "description": "The petitioner was arrested because of Kirthipala's statement.",
+      "evidence_text": "It was on this statement that the petitioner was arrested"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F4",
+      "target_fact_id": "SLLR-1991-V2-023_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_ASSAULT",
+      "description": "The assault came some hours after the arrest.",
+      "evidence_text": "At about 8.30 a.m. the petitioner was taken to a room inside the Police Station"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F5",
+      "target_fact_id": "SLLR-1991-V2-023_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_HOSPITAL",
+      "description": "The petitioner was sent to hospital because of the injuries.",
+      "evidence_text": "Owing to the injuries received by him during the assault the police took him to the Padukka Hospital"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F6",
+      "target_fact_id": "SLLR-1991-V2-023_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "HOSPITAL_THEN_COMPLAINT",
+      "description": "The complaint was made after leaving the hospital.",
+      "evidence_text": "The petitioner was discharged from hospital on 03.12.90"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F7",
+      "target_fact_id": "SLLR-1991-V2-023_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "COMPLAINT_THEN_EXAMINATION",
+      "description": "The examination in Colombo followed the complaint.",
+      "evidence_text": "issued a police ticket to him to enter the General Hospital, Colombo"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F8",
+      "target_fact_id": "SLLR-1991-V2-023_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EXAMINATION_THEN_MAGISTRATE",
+      "description": "The statement to the Magistrate came later.",
+      "evidence_text": "This was followed up with a complaint to the Magistrate"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F17",
+      "target_fact_id": "SLLR-1991-V2-023_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INFORMATION_RULE_APPLIED",
+      "description": "The Court applied the rule to the facts.",
+      "evidence_text": "If as pointed out above the petitioner was arrested entirely on the basis of Kirthipala’s statement"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F3",
+      "target_fact_id": "SLLR-1991-V2-023_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OWNERSHIP_CLAIM_SHOWS_NO_DISHONESTY",
+      "description": "The petitioner was told that Kirthipala owned the pump.",
+      "evidence_text": "he repre sented to the petitioner that the water pump belonged to him"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F15",
+      "target_fact_id": "SLLR-1991-V2-023_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SUSPICION_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted this argument.",
+      "evidence_text": "I determine the arrest to be unlawful"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F18",
+      "target_fact_id": "SLLR-1991-V2-023_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_INFORMATION_TO_VIOLATION",
+      "description": "Without credible information the arrest is unlawful.",
+      "evidence_text": "I determine the arrest to be unlawful"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F19",
+      "target_fact_id": "SLLR-1991-V2-023_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARBITRARY_TO_VIOLATION",
+      "description": "An arbitrary arrest violates Article 13(1).",
+      "evidence_text": "would be arbitrary and violative of Article 13(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F13",
+      "target_fact_id": "SLLR-1991-V2-023_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "AFTERNOON_CLAIM_REJECTED",
+      "description": "The Court rejected this version.",
+      "evidence_text": "their statements were recorded so fast and in quick succession"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F14",
+      "target_fact_id": "SLLR-1991-V2-023_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ROCK_CLAIM_REJECTED",
+      "description": "The Court rejected this cause of the injuries.",
+      "evidence_text": "by injuries caused by rolling down a rock as the respondents attempt to make out"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F8",
+      "target_fact_id": "SLLR-1991-V2-023_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MEDICAL_REPORT_SUPPORTS_VERSION",
+      "description": "The medical report supports the petitioner.",
+      "evidence_text": "This is supported by the Medical Report PI"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F6",
+      "target_fact_id": "SLLR-1991-V2-023_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HOSPITAL_REPORT_SUPPORTS_VERSION",
+      "description": "The hospital report confirms the other report.",
+      "evidence_text": "which is in turn confirmed by the Medical Report R8 despite its brevity"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F12",
+      "target_fact_id": "SLLR-1991-V2-023_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAWYER_SUPPORTS_VERSION",
+      "description": "The lawyer's affidavit supports the time of the assault.",
+      "evidence_text": "is supported by the affidavit of Gamalath Attorney-at-Law"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F7",
+      "target_fact_id": "SLLR-1991-V2-023_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PROMPT_COMPLAINT_SUPPORTS_VERSION",
+      "description": "The prompt complaint supports the petitioner.",
+      "evidence_text": "the complaint to the Police Headquarters"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F5",
+      "target_fact_id": "SLLR-1991-V2-023_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ASSAULT_CLAIM_ACCEPTED",
+      "description": "The Court accepted the claim of torture.",
+      "evidence_text": "I accept the petitioner’s version"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F22",
+      "target_fact_id": "SLLR-1991-V2-023_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TORTURE_TO_VIOLATION",
+      "description": "The torture violated Article 11.",
+      "evidence_text": "subjected to severe assault constituting torture or cruel, inhuman or degrading treatment"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F20",
+      "target_fact_id": "SLLR-1991-V2-023_F26",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "ARREST_VIOLATION_TO_COMPENSATION",
+      "description": "Compensation was ordered for the unlawful arrest.",
+      "evidence_text": "as compensation on account of the infringement of his rights under Article 13(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F23",
+      "target_fact_id": "SLLR-1991-V2-023_F26",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "TORTURE_VIOLATION_TO_COMPENSATION",
+      "description": "Compensation was ordered for the torture.",
+      "evidence_text": "as compensation on account of the infringement of his rights under Article 11"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F25",
+      "target_fact_id": "SLLR-1991-V2-023_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATE_LIABILITY_TO_COMPENSATION",
+      "description": "The State must pay for the acts of its officers.",
+      "evidence_text": "The State has to pay in view of the principle of State responsibility for executive and administrative action"
+    },
+    {
+      "source_fact_id": "SLLR-1991-V2-023_F23",
+      "target_fact_id": "SLLR-1991-V2-023_F27",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "PERSONAL_RESPONSIBILITY_TO_COSTS",
+      "description": "The officers are personally responsible.",
+      "evidence_text": "The 1st and 2nd respondents are personally responsible for such infringements"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "NLR-52-324",
+      "cited_case_title": "Muttusamy v. Kannangara 52 NLR 324, 327",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "The decision in Muttusamy v. Kannangara is also authority for the principle relied upon"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Chandradasa v. Lal Fernando S. C. Application 174-5/87",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "as Atukorale J. described in Chandradasa’s case (supra)"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-014",
+      "cited_case_title": "Amal Sudath Silva v. Kodituwakku [1987] 2 Sri L.R. 119, 127",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "I am in respectful agreement with the above quoted views"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Geekiyanage Premalal de Silva v. Rodrigo S. C. Application No. 24/89",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "recent judgments of this Court in Geekiyanage"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Jayaratne v. Tennakoon S. C. Application No. 18/89 & 10/89",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "v. Rodrigo (4) and Jayaratne v. Tennakoon"
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "case_id": "SLLR-1995-V2-032",
+  "case_title": "SIRISUMANA V. ILLANGARATNE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1995-07-27",
+    "case_number": null
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1995-V2-032_E1",
+      "name": "Sirisumana",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, an Administrative Officer Grade V."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-032_E2",
+      "name": "Illangaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-032_E3",
+      "name": "Sixth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who was promoted instead of the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-032_E4",
+      "name": "Tea Small Holdings Development Authority",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The employer of both officers."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-032_E5",
+      "name": "Tea Control Department",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The department where both officers started as clerks in 1970."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-032_E6",
+      "name": "Jathika Sevaka Sangamaya",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "A trade union that the Government then favoured and whose branch the petitioner was said to have led."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-032_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-032_E8",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-032_E9",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Justice, who agreed."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-032_E10",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-032_E11",
+      "name": "Senior Administrative Officer Grade IV",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The post for which both officers competed."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-032_E12",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1995-V2-032_F1",
+      "fact_type": "STATE",
+      "description": "Both officers joined the Tea Control Department in 1970 and the Authority in 1978, and each was senior to the other at different times.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Both the petitioner and the 6th respondent joined the Tea Control Department as clerks on 10.03.70"
+      },
+      "predicate": {
+        "raw_predicate": "SIMILAR_CAREERS",
+        "description": "Similar careers"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-032_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E5",
+          "raw_role": "First employer",
+          "role_description": "First employer"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E4",
+          "raw_role": "Later employer",
+          "role_description": "Later employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-032_F2",
+      "fact_type": "EVENT",
+      "description": "Both officers got equal marks at the written test; the petitioner got more for seniority and the sixth respondent more at the interview, with totals of 62.8 and 63.4.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The final score was 63.4 for the 6th respondent and 62.8 for the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "MARKS_IN_SELECTION",
+        "description": "Marks in selection"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-032_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E3",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E11",
+          "raw_role": "Post",
+          "role_description": "Post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-032_F3",
+      "fact_type": "ACTION",
+      "description": "The sixth respondent was promoted to Senior Administrative Officer Grade IV from 17 January 1995.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the promotion of the 6th Respondent to a post of Senior Administrative Officer Grade IV at the Head Office with effect from 17.01.95"
+      },
+      "predicate": {
+        "raw_predicate": "SIXTH_RESPONDENT_PROMOTED",
+        "description": "Sixth respondent promoted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-032_E3",
+          "raw_role": "Officer promoted",
+          "role_description": "Officer promoted"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E11",
+          "raw_role": "Post",
+          "role_description": "Post"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E4",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-032_F4",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that the promotion was discriminatory and violated Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "was discriminatory and violative of his rights under Article 12(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-032_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E12",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-032_F5",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that an exact calculation of seniority gives the petitioner 64.8 marks and the sixth respondent only 62.508.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he claims that he would have received 64.8 marks whilst the 6th respondent would have received only 62.508 marks"
+      },
+      "predicate": {
+        "raw_predicate": "EXACT_SENIORITY_GIVES_HIGHER_MARKS",
+        "description": "Exact seniority gives higher marks"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-032_E1",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E3",
+          "raw_role": "Officer compared",
+          "role_description": "Officer compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-032_F6",
+      "fact_type": "CONTENTION",
+      "description": "The sixth respondent said that the petitioner had earlier been promoted over the sixth respondent, who was senior then, and was supported by a union close to the Government.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "After interview, the petitioner was appointed, though the 6th respondent was more senior"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ONCE_PREFERRED",
+        "description": "Petitioner once preferred"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-032_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E1",
+          "raw_role": "Officer promoted earlier",
+          "role_description": "Officer promoted earlier"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E6",
+          "raw_role": "Union",
+          "role_description": "Union"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-032_F7",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner did not claim bad faith or a political motive, and that there was no intentional discrimination.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "There is no intentional or purposeful discrimination which vitiates the impugned appointment"
+      },
+      "predicate": {
+        "raw_predicate": "NO_PURPOSEFUL_DISCRIMINATION",
+        "description": "No purposeful discrimination"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E3",
+          "raw_role": "Officer promoted",
+          "role_description": "Officer promoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-032_F8",
+      "fact_type": "DECISION",
+      "description": "The State may set conditions for getting the best service, and the classification does not have to be perfect.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "will not, in my opinion, insist that the classification is scientifically perfect and logically complete"
+      },
+      "predicate": {
+        "raw_predicate": "SELECTION_NEED_NOT_BE_PERFECT",
+        "description": "Selection need not be perfect"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E12",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-032_F9",
+      "fact_type": "DECISION",
+      "description": "The Court held that a violation of Article 12(1) was not proved.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the alleged infringement of rights under Article 12(1) has not been established"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_NOT_VIOLATED",
+        "description": "Article 12 1 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E12",
+          "raw_role": "Right not proved violated",
+          "role_description": "Right not proved violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-032_F10",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application and ordered the petitioner to pay the sixth respondent Rs. 750 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The petitioner will pay Rs. 750/- as costs to the 6th respondent"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED_WITH_COSTS",
+        "description": "Application dismissed with costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-032_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E1",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-032_E3",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1995-V2-032_F1",
+      "target_fact_id": "SLLR-1995-V2-032_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CAREERS_THEN_SELECTION",
+      "description": "Both officers later competed for the same post.",
+      "evidence_text": "In the selection to the Senior Administrative Officer, Grade IV"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-032_F2",
+      "target_fact_id": "SLLR-1995-V2-032_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "MARKS_TO_PROMOTION",
+      "description": "The higher total decided the promotion.",
+      "evidence_text": "In the result, the petitioner was not selected for appointment"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-032_F3",
+      "target_fact_id": "SLLR-1995-V2-032_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "PROMOTION_TO_APPLICATION",
+      "description": "The petitioner challenged this promotion.",
+      "evidence_text": "the appointment which is the subject matter of these proceedings should have been given to him"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-032_F5",
+      "target_fact_id": "SLLR-1995-V2-032_F9",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EXACT_SENIORITY_ARGUMENT_REJECTED",
+      "description": "The Court did not accept that this shows a violation.",
+      "evidence_text": "On the available evidence"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-032_F7",
+      "target_fact_id": "SLLR-1995-V2-032_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_INTENTION_TO_NO_VIOLATION",
+      "description": "There was no discrimination on purpose.",
+      "evidence_text": "The petitioner does not allege mala"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-032_F8",
+      "target_fact_id": "SLLR-1995-V2-032_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOT_PERFECT_RULE_APPLIED",
+      "description": "A small difference in marking does not violate equality.",
+      "evidence_text": "These principles apply to the case before us"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-032_F9",
+      "target_fact_id": "SLLR-1995-V2-032_F10",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_VIOLATION_TO_DISMISSAL",
+      "description": "The application failed.",
+      "evidence_text": "This application is accordingly dismissed"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1978-V1-011",
+      "cited_case_title": "Wijesinghe v. Attorney-General FRD (1) 40, 45",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "There is no intentional or purposeful discrimination which vitiates the impugned appointment"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Gunatilleke v. Attorney-General FRD (1) 86",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "There is no intentional or purposeful discrimination which vitiates the impugned appointment"
+    },
+    {
+      "cited_case_id": "SLLR-1989-V2-007",
+      "cited_case_title": "Weligodapola v. Secretary, Ministry of Womens Affairs 1989 2 SLR 63, 82-83",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "is entitled to lay down conditions of efficiency and other qualifications for securing the best service"
+    }
+  ]
+}

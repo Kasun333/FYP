@@ -1,0 +1,1522 @@
+{
+  "case_id": "SLLR-1982-V1-001",
+  "case_title": "WIJETUNGA v. INSURANCE CORPORATION AND ANOTHER",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1982-11-29",
+    "case_number": "S. C. APPLICATION No. 87/82."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1982-V1-001_E1",
+      "name": "Wijetunga",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, an employee of the Insurance Corporation and Organising Secretary of its employees' union."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E2",
+      "name": "Insurance Corporation of Sri Lanka",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, a statutory corporation and the petitioner's employer."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E3",
+      "name": "Insurance Employees' Union",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The registered trade union that ran the poster campaign."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E4",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that upheld the preliminary objection."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E5",
+      "name": "Sharvananda, A.C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E6",
+      "name": "Colin-Thome, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E7",
+      "name": "Soza, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E8",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that gives jurisdiction over infringement by executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E9",
+      "name": "Article 17 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on the right to apply to the Supreme Court, read with Article 126."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E10",
+      "name": "Article 14(1)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of freedom of speech and expression including publication."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E11",
+      "name": "Article 14(1)(d) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of freedom to join a trade union."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E12",
+      "name": "Insurance Corporation Act No. 2 of 1961",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The Act that established the Insurance Corporation."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E13",
+      "name": "The Minister",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Minister with powers over the Insurance Corporation under its Act."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E14",
+      "name": "Batticaloa Regional Office",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The office to which the petitioner was transferred."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E15",
+      "name": "Chairman of the Insurance Corporation",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer whom the posters allegedly sought to discredit."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E16",
+      "name": "Petroleum Corporation",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "A corporation held to be an agent of the State in an earlier case."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E17",
+      "name": "University Grants Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "A body whose admission of students was held to be executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E18",
+      "name": "Article 12 of the Indian Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision with a wide definition of the State."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E19",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The advocate who presented the petitioner's submissions."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E20",
+      "name": "The State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The Sri Lankan State, against which fundamental rights are guaranteed."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E21",
+      "name": "Article 15(5)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "A provision that mentions the State, a State agency and a Public Corporation together."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-001_E22",
+      "name": "Personnel Manager of the Insurance Corporation",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who gave the Corporation's affidavit."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1982-V1-001_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner was Organising Secretary of the Insurance Employees Union, a registered trade union.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The petitioner is the Organising Secretary of the Insurance Employees Union, a trade union registered under the Trade Union Ordinance"
+      },
+      "predicate": {
+        "raw_predicate": "HOLDS_UNION_OFFICE",
+        "description": "Holds union office"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E1",
+          "raw_role": "Organising Secretary",
+          "role_description": "Organising Secretary"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E3",
+          "raw_role": "Trade union",
+          "role_description": "Trade union"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F2",
+      "fact_type": "DECISION",
+      "description": "The Union's Committee decided to launch a poster campaign to draw attention to the employees' grievances.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "had decided to launch a poster campaign in order to focus attention on the grievances of the employees"
+      },
+      "predicate": {
+        "raw_predicate": "POSTER_CAMPAIGN_DECIDED",
+        "description": "Poster campaign decided"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E3",
+          "raw_role": "Union that decided",
+          "role_description": "Union that decided"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E1",
+          "raw_role": "Person stating",
+          "role_description": "Person stating"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F3",
+      "fact_type": "ACTION",
+      "description": "Members of the Union put up posters in line with the Union's decision.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "members of the Union had put up posters"
+      },
+      "predicate": {
+        "raw_predicate": "POSTERS_PUT_UP",
+        "description": "Posters put up"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E3",
+          "raw_role": "Union whose members acted",
+          "role_description": "Union whose members acted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F4",
+      "fact_type": "CONTENTION",
+      "description": "The posters carried obnoxious slogans meant to incite fellow workers to disaffection and indiscipline, and the petitioner helped to put them up.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "carrying slogans which were obnoxious and calculated to incite fellow workers to disaffection and indiscipline"
+      },
+      "predicate": {
+        "raw_predicate": "POSTERS_OBNOXIOUS",
+        "description": "Posters obnoxious"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E22",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E1",
+          "raw_role": "Alleged participant",
+          "role_description": "Alleged participant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F5",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The petitioner was charged over the posters and found guilty at a domestic inquiry.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner was found guilty as charged at a domestic inquiry"
+      },
+      "predicate": {
+        "raw_predicate": "FOUND_GUILTY_AT_INQUIRY",
+        "description": "Found guilty at inquiry"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E1",
+          "raw_role": "Employee charged",
+          "role_description": "Employee charged"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F6",
+      "fact_type": "ACTION",
+      "description": "The Corporation suspended the petitioner's increments for two years and transferred him from Colombo to Batticaloa.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "suspended his increments for a period of two years and transferred him out of the Head Office in Colombo to the Regional Office of the Corporation at Batticaloa"
+      },
+      "predicate": {
+        "raw_predicate": "PUNISHED",
+        "description": "Punished"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E1",
+          "raw_role": "Employee punished",
+          "role_description": "Employee punished"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E14",
+          "raw_role": "Place of transfer",
+          "role_description": "Place of transfer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said he was punished on the allegation that he put up posters to discredit the Chairman.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "had also put up obnoxious posters with the intention of bringing into disrepute the Chairman of the Insurance Corporation"
+      },
+      "predicate": {
+        "raw_predicate": "ALLEGED_DISREPUTE_GROUND",
+        "description": "Alleged disrepute ground"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E1",
+          "raw_role": "Employee accused",
+          "role_description": "Employee accused"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E15",
+          "raw_role": "Person allegedly discredited",
+          "role_description": "Person allegedly discredited"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied to the Supreme Court for relief under Article 126.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "This is an application made to this Court by the petitioner who is an employee of the 1st respondent"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_TO_COURT",
+        "description": "Applied to court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E8",
+          "raw_role": "Provision invoked",
+          "role_description": "Provision invoked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F9",
+      "fact_type": "CONTENTION",
+      "description": "The Corporation infringed the petitioner's freedom of speech and expression and his freedom to join a trade union.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "He alleges that his fundamental rights of freedom of speech"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_INFRINGED",
+        "description": "Rights infringed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Alleged infringer",
+          "role_description": "Alleged infringer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E10",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E11",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F10",
+      "fact_type": "CONTENTION",
+      "description": "The Corporation objected that its action was not executive or administrative action, so the application was misconceived.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was misconceived, on the ground that its action did not savour of ' executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_EXECUTIVE_ACTION",
+        "description": "Not executive action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Objecting party",
+          "role_description": "Objecting party"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E8",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F11",
+      "fact_type": "DECISION",
+      "description": "The Court's jurisdiction under Article 126 is limited to infringement by executive or administrative action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "is limited to cases of such infringement by ' executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "JURISDICTION_LIMITED",
+        "description": "Jurisdiction limited"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E8",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E9",
+          "raw_role": "Provision read with it",
+          "role_description": "Provision read with it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F12",
+      "fact_type": "DECISION",
+      "description": "Private conduct that abridges individual rights does not attract the Court's jurisdiction.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "Private conduct abridging individual rights does not attract the jurisdiction of this Court"
+      },
+      "predicate": {
+        "raw_predicate": "PRIVATE_CONDUCT_EXCLUDED",
+        "description": "Private conduct excluded"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E8",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F13",
+      "fact_type": "DECISION",
+      "description": "Private persons whom the State gives governmental powers or functions become agencies of the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "governmental in nature, they become agencies or instrumentalities"
+      },
+      "predicate": {
+        "raw_predicate": "DELEGATED_POWER_IS_STATE_ACTION",
+        "description": "Delegated power is state action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E20",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F14",
+      "fact_type": "DECISION",
+      "description": "A corporation's status depends on its constitution, powers, duties and activities, including ministerial control and financial dependence.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "One must see whether the Corporation is under government control or exercises governmental functions"
+      },
+      "predicate": {
+        "raw_predicate": "CORPORATION_STATUS_TEST",
+        "description": "Corporation status test"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation assessed",
+          "role_description": "Corporation assessed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F15",
+      "fact_type": "STATE",
+      "description": "The Corporation has five members appointed by the Minister, who may also remove them.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "shall consist of five members appointed by the Minister"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_APPOINTS_MEMBERS",
+        "description": "Minister appoints members"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E13",
+          "raw_role": "Appointing authority",
+          "role_description": "Appointing authority"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E12",
+          "raw_role": "Source of power",
+          "role_description": "Source of power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F16",
+      "fact_type": "STATE",
+      "description": "The Corporation must act in accordance with the Minister's general or special directions.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "act in accordance with such general or special directions as the Minister may issue from time to time"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_GIVES_DIRECTIONS",
+        "description": "Minister gives directions"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E13",
+          "raw_role": "Directing authority",
+          "role_description": "Directing authority"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E12",
+          "raw_role": "Source of power",
+          "role_description": "Source of power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F17",
+      "fact_type": "STATE",
+      "description": "The Corporation's initial capital of twenty million rupees was payable from the Consolidated Fund.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the initial capital of the Corporation shall be twenty million rupees"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_CAPITAL",
+        "description": "State capital"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E12",
+          "raw_role": "Source",
+          "role_description": "Source"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E20",
+          "raw_role": "Source of capital",
+          "role_description": "Source of capital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F18",
+      "fact_type": "STATE",
+      "description": "The Corporation's powers do not identify it with the Government.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "Its powers do not identify it with the Government and in some respect preclude identification with the Government"
+      },
+      "predicate": {
+        "raw_predicate": "COMMERCIAL_ACTIVITY",
+        "description": "Commercial activity"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E12",
+          "raw_role": "Act examined",
+          "role_description": "Act examined"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F19",
+      "fact_type": "STATE",
+      "description": "The Corporation carries on business on its own account and not on behalf of the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "The Corporation carries on business on its own account and not on behalf of the State"
+      },
+      "predicate": {
+        "raw_predicate": "BUSINESS_ON_OWN_ACCOUNT",
+        "description": "Business on own account"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E20",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F20",
+      "fact_type": "STATE",
+      "description": "The Corporation employs and disciplines its own staff, who are not in the Public Service.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the Corporation employs its own servants and officers and exercises disciplinary control over them"
+      },
+      "predicate": {
+        "raw_predicate": "EMPLOYS_OWN_STAFF",
+        "description": "Employs own staff"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F21",
+      "fact_type": "DECISION",
+      "description": "The Act aimed to create an autonomous public body free from Ministerial control except on broad policy.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "The object and purpose of the statute was the creation of an autonomous public body carrying on its business activity free from Ministerial control"
+      },
+      "predicate": {
+        "raw_predicate": "AUTONOMOUS_BODY",
+        "description": "Autonomous body"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E12",
+          "raw_role": "Act interpreted",
+          "role_description": "Act interpreted"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Body created",
+          "role_description": "Body created"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E13",
+          "raw_role": "Minister",
+          "role_description": "Minister"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F22",
+      "fact_type": "DECISION",
+      "description": "Business carried on by an independent legal entity on its own account, free from a Minister's operative control, is not executive action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "free from the operative control of any Minister or State official, such activity cannot be stamped 'executive action"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_ENTITY_NOT_EXECUTIVE",
+        "description": "Separate entity not executive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E20",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F23",
+      "fact_type": "DECISION",
+      "description": "The grouping of the State, State agencies and Public Corporations in Article 15(5)(a) does not make a Public Corporation an arm of the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "is not by itself sufficient to treat a Public Corporation as an arm of the State or as a State agency"
+      },
+      "predicate": {
+        "raw_predicate": "GROUPING_NOT_SUFFICIENT",
+        "description": "Grouping not sufficient"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F24",
+      "fact_type": "DECISION",
+      "description": "Whether the Corporation is a servant of the State ultimately depends on the degree of control the State exercises through its Ministers.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "ultimately depends on the degree of control which the State through its Ministers can exercise over it"
+      },
+      "predicate": {
+        "raw_predicate": "CONTROL_IS_DECISIVE",
+        "description": "Control is decisive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation assessed",
+          "role_description": "Corporation assessed"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E20",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F25",
+      "fact_type": "DECISION",
+      "description": "In Dahanayake v. de Silva the Petroleum Corporation was held to be an agent of the State.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "the Petroleum Corporation was held to be an agent of the State"
+      },
+      "predicate": {
+        "raw_predicate": "PETROLEUM_CORPORATION_AGENT",
+        "description": "Petroleum corporation agent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E16",
+          "raw_role": "Corporation held to be an agent",
+          "role_description": "Corporation held to be an agent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E20",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F26",
+      "fact_type": "DECISION",
+      "description": "The Insurance Corporation differs materially from the Petroleum Corporation because it performs no such essential service.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "The character of the Insurance Corporation differs in material respects from that of the Petroleum Corporation"
+      },
+      "predicate": {
+        "raw_predicate": "DIFFERS_FROM_PETROLEUM",
+        "description": "Differs from petroleum"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation compared",
+          "role_description": "Corporation compared"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E16",
+          "raw_role": "Corporation compared",
+          "role_description": "Corporation compared"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F27",
+      "fact_type": "DECISION",
+      "description": "The Minister's control over the Corporation is not far-reaching enough to make it an agent of the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "is insufficient to make it the servant or agent of the State"
+      },
+      "predicate": {
+        "raw_predicate": "CONTROL_INSUFFICIENT",
+        "description": "Control insufficient"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E13",
+          "raw_role": "Minister",
+          "role_description": "Minister"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F28",
+      "fact_type": "CONTENTION",
+      "description": "The Insurance Corporation should be treated as an organ of the Government in the same way as the University Grants Commission.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "He submitted that by parity of reasoning"
+      },
+      "predicate": {
+        "raw_predicate": "PARITY_WITH_COMMISSION",
+        "description": "Parity with commission"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E17",
+          "raw_role": "Body compared",
+          "role_description": "Body compared"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F29",
+      "fact_type": "DECISION",
+      "description": "The State's involvement in the work of the University Grants Commission is far greater than in that of the Corporation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "are far more extensive than in that of the Corporation"
+      },
+      "predicate": {
+        "raw_predicate": "COMMISSION_DIFFERENT",
+        "description": "Commission different"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E17",
+          "raw_role": "Body compared",
+          "role_description": "Body compared"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation compared",
+          "role_description": "Corporation compared"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E20",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F30",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued from Indian cases that executive or administrative action is not limited to acts of an organ of Government.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "cannot be equated to an act of an organ of Government"
+      },
+      "predicate": {
+        "raw_predicate": "INDIAN_CASES_CITED",
+        "description": "Indian cases cited"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E8",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F31",
+      "fact_type": "DECISION",
+      "description": "The Indian cases must be read with the wide definition of the State in Article 12 of the Indian Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "contained in Article 12 of the Indian Constitution has to be borne in mind"
+      },
+      "predicate": {
+        "raw_predicate": "INDIAN_DEFINITION_WIDER",
+        "description": "Indian definition wider"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E18",
+          "raw_role": "Provision compared",
+          "role_description": "Provision compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F32",
+      "fact_type": "DECISION",
+      "description": "The Insurance Corporation cannot be identified with the Government under either the functional test or the control test.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the Insurance Corporation cannot be identified with the Government"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_IDENTIFIED_WITH_GOVERNMENT",
+        "description": "Not identified with government"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation assessed",
+          "role_description": "Corporation assessed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F33",
+      "fact_type": "DECISION",
+      "description": "The Corporation's action is not executive or administrative action under Articles 17 and 126.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Hence its action cannot be designated"
+      },
+      "predicate": {
+        "raw_predicate": "ACTION_NOT_EXECUTIVE",
+        "description": "Action not executive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E8",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E9",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F34",
+      "fact_type": "DECISION",
+      "description": "The Court upheld the Corporation's preliminary objection.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "Preliminary objection upheld"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTION_UPHELD",
+        "description": "Objection upheld"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E2",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F35",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Court did not go into the factual merits of the petitioner's complaint.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "In view of the above conclusion it is not necessary to go into"
+      },
+      "predicate": {
+        "raw_predicate": "MERITS_NOT_CONSIDERED",
+        "description": "Merits not considered"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-001_F36",
+      "fact_type": "DECISION",
+      "description": "The application was dismissed with no order as to costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "application dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_REFUSED",
+        "description": "Application refused"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-001_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E5",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E6",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-001_E7",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F2",
+      "target_fact_id": "SLLR-1982-V1-001_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DECISION_THEN_POSTERS",
+      "description": "The posters were put up in line with the Union's decision.",
+      "evidence_text": "in pursuance of the said decision of the Trade Union, members of the Union had put up posters"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F3",
+      "target_fact_id": "SLLR-1982-V1-001_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "POSTERS_THEN_CHARGES",
+      "description": "The petitioner was charged for putting up the posters.",
+      "evidence_text": "charges were framed against the petitioner for putting up such posters"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F5",
+      "target_fact_id": "SLLR-1982-V1-001_F6",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "GUILT_TO_PUNISHMENT",
+      "description": "The punishment followed the finding of guilt.",
+      "evidence_text": "by way of punishment, suspended his increments for a period of two years"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F6",
+      "target_fact_id": "SLLR-1982-V1-001_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PUNISHMENT_THEN_APPLICATION",
+      "description": "The petitioner applied to the Court after he was punished.",
+      "evidence_text": "taken objection, in limine, that the petitioner's application under Article 126 of the Constitution was misconceived"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F6",
+      "target_fact_id": "SLLR-1982-V1-001_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PUNISHMENT_AS_GROUND",
+      "description": "The punishment is the act that the petitioner says infringed his rights.",
+      "evidence_text": "in breach of his fundamental rights guaranteed"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F12",
+      "target_fact_id": "SLLR-1982-V1-001_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRIVATE_CONDUCT_REASON",
+      "description": "The exclusion of private conduct explains the limit on jurisdiction.",
+      "evidence_text": "individual invasion of individual rights does not come within the remedial protection afforded by Article 126"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F18",
+      "target_fact_id": "SLLR-1982-V1-001_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POWERS_SHOW_SEPARATION",
+      "description": "The nature of the Corporation's powers supports the finding that it is not the Government.",
+      "evidence_text": "it cannot be regarded as"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F19",
+      "target_fact_id": "SLLR-1982-V1-001_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OWN_ACCOUNT_SHOWS_SEPARATION",
+      "description": "Business on its own account supports the finding that the Corporation is separate from the Government.",
+      "evidence_text": "It does not purport to carry on this business on behalf of the State"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F20",
+      "target_fact_id": "SLLR-1982-V1-001_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STAFF_SHOW_SEPARATION",
+      "description": "The Corporation's control of its own staff supports its separation from the Government.",
+      "evidence_text": "Its servants and officers do not belong to the Public Service"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F21",
+      "target_fact_id": "SLLR-1982-V1-001_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AUTONOMY_SHOWS_SEPARATION",
+      "description": "The purpose of the Act supports the finding that the Corporation is not the Government.",
+      "evidence_text": "It was this freedom that was sought to be achieved by the creation of a separate legal entity"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F24",
+      "target_fact_id": "SLLR-1982-V1-001_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTROL_TEST_APPLIED",
+      "description": "The control test was applied to the Minister's powers over the Corporation.",
+      "evidence_text": "the extent Of the control exercised by the Minister over its operation is not so far reaching"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F27",
+      "target_fact_id": "SLLR-1982-V1-001_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMITED_CONTROL",
+      "description": "The limited control supports the finding that the Corporation is not the Government.",
+      "evidence_text": "Whether we apply the functional test or the governmental-control test"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F26",
+      "target_fact_id": "SLLR-1982-V1-001_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COMPARISON_SUPPORTS_LIMIT",
+      "description": "The comparison with the Petroleum Corporation supports the finding on control.",
+      "evidence_text": "It was not created to perform and does not perform any such essential service to the community as the Petroleum Corporation"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F28",
+      "target_fact_id": "SLLR-1982-V1-001_F29",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PARITY_REJECTED",
+      "description": "The Court rejected the comparison with the University Grants Commission.",
+      "evidence_text": "I cannot agree with that submission"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F30",
+      "target_fact_id": "SLLR-1982-V1-001_F31",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "INDIAN_CASES_NOT_APPLIED",
+      "description": "The Court explained why the Indian cases do not apply.",
+      "evidence_text": "In the perspective of such a wide definition"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F32",
+      "target_fact_id": "SLLR-1982-V1-001_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATUS_DECIDES_ACTION",
+      "description": "The Corporation's status means its action is not executive action.",
+      "evidence_text": "Hence its action cannot be designated"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F10",
+      "target_fact_id": "SLLR-1982-V1-001_F34",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OBJECTION_SUCCEEDS",
+      "description": "The Corporation's preliminary objection was upheld.",
+      "evidence_text": "Preliminary objection upheld and application dismissed"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F33",
+      "target_fact_id": "SLLR-1982-V1-001_F34",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FINDING_SUPPORTS_OBJECTION",
+      "description": "The finding on the Corporation's action supports upholding the objection.",
+      "evidence_text": "which only attracts Articles 17 and 126 of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F34",
+      "target_fact_id": "SLLR-1982-V1-001_F35",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OBJECTION_ENDS_INQUIRY",
+      "description": "The Court did not consider the merits because the objection succeeded.",
+      "evidence_text": "In view of the above conclusion it is not necessary to go into"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-001_F34",
+      "target_fact_id": "SLLR-1982-V1-001_F36",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "OBJECTION_TO_DISMISSAL",
+      "description": "The successful objection resulted in dismissal.",
+      "evidence_text": "Preliminary objection upheld and application dismissed"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "Perera v. University Grants Commission, S.C. No. 57/80, S.C. Minutes of 4.8.1980",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In this connection I would reiterate what I said in Perera v. University Grants Commission"
+    },
+    {
+      "cited_case_id": "AIR-1958-MADRAS-343",
+      "cited_case_title": "Narayanasamy v. Krishnamoorthy A.I.R. [1958] Madras 343",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Vide-Narayanasamy v. Krishnamoorthy"
+    },
+    {
+      "cited_case_id": "KB-1950-1-18",
+      "cited_case_title": "Tamlin v. Hannaford [1950] 1 K.B. 18",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "The Court of Appeal decided in Tamlin v. Hannaford"
+    },
+    {
+      "cited_case_id": "ALLER-1964-1-923",
+      "cited_case_title": "B.B.C. v. Johns [1964] 1 All E.R. 923",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "B.B.C. v. Johns"
+    },
+    {
+      "cited_case_id": "HL-1866-1-93",
+      "cited_case_title": "Mersey Docks & Harbour Board Trustees v. Gibbs [1966] L.R. 1 H.L. 93",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Docks & Harbour Board Trustees v. Gibbs (5)"
+    },
+    {
+      "cited_case_id": "AC-1927-890",
+      "cited_case_title": "Metropolitan Meat Industry Board v. Sheedy [1927] A.C. 890",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Their Lordships agree with the view taken by"
+    },
+    {
+      "cited_case_id": "AC-1954-584",
+      "cited_case_title": "Bank Voor Handel v. Administrator of Hungarian Properties [1954] A.C. 584",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Bank Voor Handel v. Administrator of Hungarian Properties (supra) the question in issue"
+    },
+    {
+      "cited_case_id": "NLR-64-49",
+      "cited_case_title": "Ceylon Bank Employees' Union v. Yatawara [1962] 64 NLR 49",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In the Ceylon Bank Employees Union v. Yatawara"
+    },
+    {
+      "cited_case_id": "ALLER-1977-1-881",
+      "cited_case_title": "Trendtex Trading Corporation v. Central Bank [1977] 1 All E.R. 881",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Trendtex Trading Corporation v. Central Bank"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-007",
+      "cited_case_title": "Dahanayake v. de Silva [1978/79] 1 S.L.R. 41",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "The character of the Insurance Corporation differs in material respects from that of the Petroleum Corporation"
+    },
+    {
+      "cited_case_id": "AIR-1962-SC-1167",
+      "cited_case_title": "Kameshwar Prasad v. State of Bihar A.I.R. [1962] S.C. 1167",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "contained in Article 12 of the Indian Constitution has to be borne in mind"
+    },
+    {
+      "cited_case_id": "AIR-1961-SC-812",
+      "cited_case_title": "The First National City Bank v. Commissioner of Income Tax, Bombay City A.I.R. [1961] S.C. 812",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "contained in Article 12 of the Indian Constitution has to be borne in mind"
+    },
+    {
+      "cited_case_id": "AIR-1958-SC-232",
+      "cited_case_title": "Balakotaiah v. Union of India A.I.R. [1958] S.C. 232",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "contained in Article 12 of the Indian Constitution has to be borne in mind"
+    }
+  ]
+}

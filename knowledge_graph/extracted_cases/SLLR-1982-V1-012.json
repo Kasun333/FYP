@@ -1,0 +1,1081 @@
+{
+  "case_id": "SLLR-1982-V1-012",
+  "case_title": "G H Eheliyagoda and two others V. Janatha Estates Development Board and others",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1982-01-28",
+    "case_number": "S.C. Application Nos. 91 - 93181"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1982-V1-012_E1",
+      "name": "G.H. Eheliyagoda and two others",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The three petitioners, two Assistant Branch Managers and one Branch Manager on nationalised estates."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E2",
+      "name": "Janatha Estate Development Board",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent, which took over the management of the estates in 1977."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E3",
+      "name": "M.N. Sadanandan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, the Director of the Board."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E4",
+      "name": "Attorney-General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The third respondent, who did not appear at the hearing."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E5",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that allowed the three applications."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E6",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E7",
+      "name": "Wimalaratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E8",
+      "name": "Ratwatte, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E9",
+      "name": "Dehiowita Electorate Land Reform Co-operative Society Limited",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The co-operative society in which the petitioners held their posts."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E10",
+      "name": "Land Reform Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body in which the nationalised estates were vested."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E11",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision under which the applications were made."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E12",
+      "name": "Reorganisation scheme",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The Board's scheme under which the petitioners were offered other posts."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E13",
+      "name": "Document 1R1",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The respondents' document that gave the results of the interview."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E14",
+      "name": "Deputy General Manager of the Board",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who gave the affidavit for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E15",
+      "name": "Counsel for the petitioners",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The advocate who presented the petitioners' submissions."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E16",
+      "name": "Counsel for the respondents",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The advocate who presented the respondents' submissions."
+    },
+    {
+      "entity_id": "SLLR-1982-V1-012_E17",
+      "name": "Interview panel",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The unnamed panel that interviewed the employees."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1982-V1-012_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioners were appointed in 1972 after the estates were nationalised and vested in the Land Reform Commission.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "All these appointments were made in 1972 consequent to the nationalization of estates and their vesting in the Land Reform Commission"
+      },
+      "predicate": {
+        "raw_predicate": "APPOINTED_1972",
+        "description": "Appointed 1972"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Appointees",
+          "role_description": "Appointees"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E9",
+          "raw_role": "Society",
+          "role_description": "Society"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E10",
+          "raw_role": "Body in which estates vested",
+          "role_description": "Body in which estates vested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F2",
+      "fact_type": "EVENT",
+      "description": "The first and second respondents took over the management of the Society in 1977 after the change of Government.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Land Reform Co-operative Society Limited in 1977 after the change of Government"
+      },
+      "predicate": {
+        "raw_predicate": "MANAGEMENT_TAKEN_OVER",
+        "description": "Management taken over"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Body taking over",
+          "role_description": "Body taking over"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E3",
+          "raw_role": "Director",
+          "role_description": "Director"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E9",
+          "raw_role": "Society taken over",
+          "role_description": "Society taken over"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F3",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners were classified as Executive Grade officers with the duties of Superintendents and Assistant Superintendents.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "have been equivalent to those of Superintendents and Assistant Superintendents of Company-owned estates"
+      },
+      "predicate": {
+        "raw_predicate": "EXECUTIVE_GRADE",
+        "description": "Executive grade"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Officers classified",
+          "role_description": "Officers classified"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F4",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners' kind of posts were a novelty of the previous administration and had no special duties.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "These employees did not have any special duties to perform"
+      },
+      "predicate": {
+        "raw_predicate": "POSTS_HAD_NO_DUTIES",
+        "description": "Posts had no duties"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Employees described",
+          "role_description": "Employees described"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F5",
+      "fact_type": "CONTENTION",
+      "description": "The Board adopted the reorganisation scheme because it was a problem to keep these employees in employment.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "hence a scheme of reorganisation was adopted to harmonise the situation"
+      },
+      "predicate": {
+        "raw_predicate": "REORGANISATION_ADOPTED",
+        "description": "Reorganisation adopted"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E12",
+          "raw_role": "Scheme adopted",
+          "role_description": "Scheme adopted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F6",
+      "fact_type": "DECISION",
+      "description": "The petitioners' functions were substantially the same as those of Superintendents and Assistant Superintendents of estates.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it is however clear that the functions and responsibilities of these petitioners were substantially the same as"
+      },
+      "predicate": {
+        "raw_predicate": "DUTIES_SAME_AS_SUPERINTENDENTS",
+        "description": "Duties same as superintendents"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Officers assessed",
+          "role_description": "Officers assessed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F7",
+      "fact_type": "EVENT",
+      "description": "The petitioners were interviewed on 3 July 1981, and that interview decided their future.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the second on 3rd July 1981"
+      },
+      "predicate": {
+        "raw_predicate": "INTERVIEWED_1981",
+        "description": "Interviewed 1981"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Persons interviewed",
+          "role_description": "Persons interviewed"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E17",
+          "raw_role": "Interviewers",
+          "role_description": "Interviewers"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F8",
+      "fact_type": "ACTION",
+      "description": "In November 1981 the second respondent offered the petitioners the post of Assistant Field Officer.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "offering them the post of Assistant Field Officer"
+      },
+      "predicate": {
+        "raw_predicate": "OFFERED_LOWER_POST",
+        "description": "Offered lower post"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E3",
+          "raw_role": "Person making offer",
+          "role_description": "Person making offer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Persons offered post",
+          "role_description": "Persons offered post"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E12",
+          "raw_role": "Scheme applied",
+          "role_description": "Scheme applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F9",
+      "fact_type": "STATE",
+      "description": "The letters gave the petitioners barely two days to accept the offer.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "gave them barely two days"
+      },
+      "predicate": {
+        "raw_predicate": "SHORT_TIME_TO_ACCEPT",
+        "description": "Short time to accept"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Persons given deadline",
+          "role_description": "Persons given deadline"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E3",
+          "raw_role": "Sender",
+          "role_description": "Sender"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F10",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioners made three applications to the Supreme Court under Article 126.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "under Article 126 of the Constitution were consolidated and taken up together for hearing"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_TO_COURT",
+        "description": "Applied to court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E11",
+          "raw_role": "Provision invoked",
+          "role_description": "Provision invoked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F11",
+      "fact_type": "CONTENTION",
+      "description": "The reorganisation only regularised the designations of the petitioners.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "this involved only a regularisation of the designations"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_REGULARISATION",
+        "description": "Only regularisation"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E12",
+          "raw_role": "Scheme described",
+          "role_description": "Scheme described"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Employees affected",
+          "role_description": "Employees affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F12",
+      "fact_type": "STATE",
+      "description": "Counsel for the respondents conceded that the change demoted the petitioners in some respects.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "them in some respects to a position and status lower"
+      },
+      "predicate": {
+        "raw_predicate": "DEMOTION_CONCEDED",
+        "description": "Demotion conceded"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E16",
+          "raw_role": "Advocate conceding",
+          "role_description": "Advocate conceding"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Persons demoted",
+          "role_description": "Persons demoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F13",
+      "fact_type": "STATE",
+      "description": "The respondents justified their action only with a bare statement in an affidavit and the document 1R1.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "consists of a bare statement in"
+      },
+      "predicate": {
+        "raw_predicate": "BARE_JUSTIFICATION",
+        "description": "Bare justification"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Party justifying action",
+          "role_description": "Party justifying action"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E14",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E13",
+          "raw_role": "Document relied on",
+          "role_description": "Document relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F14",
+      "fact_type": "DECISION",
+      "description": "Once a prima facie case of arbitrary and discriminatory acts is shown, the Court will insist on frank disclosure of material that justifies them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "which would justify the impugned acts, so that we can satisfy ourselves of the legality of those acts"
+      },
+      "predicate": {
+        "raw_predicate": "DISCLOSURE_REQUIRED",
+        "description": "Disclosure required"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Party required to disclose",
+          "role_description": "Party required to disclose"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F15",
+      "fact_type": "DECISION",
+      "description": "The determinations about the petitioners were not based on just and reasonable criteria.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "are based on just and reasonable criteria"
+      },
+      "predicate": {
+        "raw_predicate": "NO_JUST_CRITERIA",
+        "description": "No just criteria"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Persons affected",
+          "role_description": "Persons affected"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F16",
+      "fact_type": "DECISION",
+      "description": "The discretion used in these cases was unfettered, unregulated and without guidelines.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "is one that is unfettered, unregulated, and without guidelines"
+      },
+      "predicate": {
+        "raw_predicate": "DISCRETION_UNREGULATED",
+        "description": "Discretion unregulated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Body using discretion",
+          "role_description": "Body using discretion"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F17",
+      "fact_type": "STATE",
+      "description": "Nothing showed that the petitioners' cases were considered on their merits or compared with those of others who were appointed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the cases of the petitioners were considered on their merits"
+      },
+      "predicate": {
+        "raw_predicate": "MERITS_NOT_CONSIDERED",
+        "description": "Merits not considered"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Persons not assessed",
+          "role_description": "Persons not assessed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F18",
+      "fact_type": "CONTENTION",
+      "description": "There was a genuine need to restructure the administration.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "referred to a genuine need for a restructuring of the present administrative structure"
+      },
+      "predicate": {
+        "raw_predicate": "RESTRUCTURING_NEEDED",
+        "description": "Restructuring needed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E12",
+          "raw_role": "Scheme defended",
+          "role_description": "Scheme defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F19",
+      "fact_type": "CONTENTION",
+      "description": "The demotion was an improper use of disciplinary powers by an ad hoc tribunal after a single interview.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "was in fact an exercise of disciplinary powers"
+      },
+      "predicate": {
+        "raw_predicate": "DISGUISED_DISCIPLINE",
+        "description": "Disguised discipline"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Persons demoted",
+          "role_description": "Persons demoted"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E17",
+          "raw_role": "Alleged ad hoc tribunal",
+          "role_description": "Alleged ad hoc tribunal"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F20",
+      "fact_type": "DECISION",
+      "description": "The Court saw much force in the submission on disciplinary powers, but treated it only as indirect support.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "There is much to be said for this submission"
+      },
+      "predicate": {
+        "raw_predicate": "DISCIPLINE_SUBMISSION_HAS_FORCE",
+        "description": "Discipline submission has force"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F21",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Court withheld its ruling at counsel's request so that the parties could try to settle the matter, but they did not.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "we withheld a ruling in this matter so as to enable them to adjust this matter if that was possible"
+      },
+      "predicate": {
+        "raw_predicate": "RULING_WITHHELD",
+        "description": "Ruling withheld"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E15",
+          "raw_role": "Counsel",
+          "role_description": "Counsel"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E16",
+          "raw_role": "Counsel",
+          "role_description": "Counsel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F22",
+      "fact_type": "DECISION",
+      "description": "The Court allowed the three petitions.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "we pronounced our decision in open court allowing the three petitions"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_ALLOWED",
+        "description": "Applications allowed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Successful parties",
+          "role_description": "Successful parties"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E6",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E7",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E8",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F23",
+      "fact_type": "DECISION",
+      "description": "The Court declared the determinations to place the petitioners as Field Officers or Assistant Field Officers null and void.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "we declare that the determinations of the respondents to place the three petitioners in the category of Field Officers"
+      },
+      "predicate": {
+        "raw_predicate": "DETERMINATIONS_VOID",
+        "description": "Determinations void"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Beneficiaries",
+          "role_description": "Beneficiaries"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F24",
+      "fact_type": "DECISION",
+      "description": "The petitioners' status, salary and perquisites must not be reduced, or they must be given no less favourable ones.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "have hitherto enjoyed shall not be reduced or diminished"
+      },
+      "predicate": {
+        "raw_predicate": "STATUS_PROTECTED",
+        "description": "Status protected"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Beneficiaries",
+          "role_description": "Beneficiaries"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Party bound",
+          "role_description": "Party bound"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V1-012_F25",
+      "fact_type": "DECISION",
+      "description": "The first respondent must pay the costs of each petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "We also order the 1st respondent to pay the costs of each of the petitioners"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_AWARDED",
+        "description": "Costs awarded"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V1-012_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E2",
+          "raw_role": "Paying party",
+          "role_description": "Paying party"
+        },
+        {
+          "entity_id": "SLLR-1982-V1-012_E1",
+          "raw_role": "Beneficiaries",
+          "role_description": "Beneficiaries"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F1",
+      "target_fact_id": "SLLR-1982-V1-012_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPOINTMENT_THEN_TAKEOVER",
+      "description": "The appointments came before the Board took over the management.",
+      "evidence_text": "in 1977 after the change of Government"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F7",
+      "target_fact_id": "SLLR-1982-V1-012_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "INTERVIEW_THEN_OFFER",
+      "description": "The offer of a lower post followed the 1981 interview.",
+      "evidence_text": "this was the one which decided the future of"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F8",
+      "target_fact_id": "SLLR-1982-V1-012_F10",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OFFER_THEN_APPLICATION",
+      "description": "The petitioners went to Court after they received the letters.",
+      "evidence_text": "stage that the petitioners sought relief"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F4",
+      "target_fact_id": "SLLR-1982-V1-012_F5",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON_FOR_SCHEME",
+      "description": "The respondents gave the lack of duties as the reason for the scheme.",
+      "evidence_text": "So it became a problem for the 1st Respondent Board to keep them in employment"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F4",
+      "target_fact_id": "SLLR-1982-V1-012_F6",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DUTIES_FOUND",
+      "description": "The finding on the petitioners' duties contradicts the claim that they had none.",
+      "evidence_text": "attempt was made to controvert this position"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F11",
+      "target_fact_id": "SLLR-1982-V1-012_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REGULARISATION_REJECTED",
+      "description": "The concession that the petitioners were demoted contradicts the claim of mere regularisation.",
+      "evidence_text": "was frank enough to concede"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F13",
+      "target_fact_id": "SLLR-1982-V1-012_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BARE_MATERIAL",
+      "description": "The lack of adequate material supports the finding that there were no just criteria.",
+      "evidence_text": "Upon a careful consideration of the material before us"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F14",
+      "target_fact_id": "SLLR-1982-V1-012_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCLOSURE_NOT_MADE",
+      "description": "The respondents did not give the disclosure that the Court required.",
+      "evidence_text": "which would justify the impugned acts"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F18",
+      "target_fact_id": "SLLR-1982-V1-012_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "RESTRUCTURING_NOT_ENOUGH",
+      "description": "The need for restructuring did not satisfy the Court that the determinations were just.",
+      "evidence_text": "which is the only objection taken before us, we are not satisfied"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F17",
+      "target_fact_id": "SLLR-1982-V1-012_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_COMPARISON",
+      "description": "The failure to consider merits supports the finding that there were no just criteria.",
+      "evidence_text": "how their cases compared with those of the others who obtained appointment"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F19",
+      "target_fact_id": "SLLR-1982-V1-012_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCIPLINE_ARGUMENT_CONSIDERED",
+      "description": "The Court saw force in the submission on disciplinary powers.",
+      "evidence_text": "There is much to be said for this submission"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F21",
+      "target_fact_id": "SLLR-1982-V1-012_F22",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "NO_SETTLEMENT_THEN_DECISION",
+      "description": "The Court gave its decision when no settlement was reached.",
+      "evidence_text": "Since no such adjustment has taken place we pronounced our decision"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F15",
+      "target_fact_id": "SLLR-1982-V1-012_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_CRITERIA_MAKES_VOID",
+      "description": "The lack of just criteria supports the declaration that the determinations are void.",
+      "evidence_text": "not based on just and reasonable criteria"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F16",
+      "target_fact_id": "SLLR-1982-V1-012_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNREGULATED_MAKES_VOID",
+      "description": "The unregulated discretion supports the declaration that the determinations are void.",
+      "evidence_text": "guidelines and so were null and void"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V1-012_F22",
+      "target_fact_id": "SLLR-1982-V1-012_F23",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ALLOWED_THEN_DECLARATION",
+      "description": "The Court gave its directions after it allowed the petitions.",
+      "evidence_text": "In regard to the three"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AIR-1973-SC-1147",
+      "cited_case_title": "State of Mysore v. Krishnamurthy 1973 A.I.R. (S.C.) 1147",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "there are numerous decisions of the Indian Courts from which we can derive assistance"
+    },
+    {
+      "cited_case_id": "AIR-1968-SC-346",
+      "cited_case_title": "State of Mysore v. S.R. Jayaram A.I.R. 1968 (S.C.) 346",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "there are numerous decisions of the Indian Courts from which we can derive assistance"
+    },
+    {
+      "cited_case_id": "AIR-1967-SC-1427",
+      "cited_case_title": "Jaisinghani v. Union of India A.I.R. 1967 (S.C.) 1427",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "there are numerous decisions of the Indian Courts from which we can derive assistance"
+    },
+    {
+      "cited_case_id": "US-342-98",
+      "cited_case_title": "United States v. Wunderlich (1951) 342 US 98",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "United States v. Wunderlich, (1951) 342 US 98"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "John Wilkes (1770) 4 Burr 2528",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "in the case of John Wilkes, (1770) 4 Burr 2528"
+    }
+  ]
+}

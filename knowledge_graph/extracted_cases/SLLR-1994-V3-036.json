@@ -1,0 +1,485 @@
+{
+  "case_id": "SLLR-1994-V3-036",
+  "case_title": "HETTIARACHCHI v. SENEVIRATNE DEPUTY BRIBERY COMMISSIONER AND OTHERS NO.1",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1994-04-28",
+    "case_number": "S. C. APPLICATION 127/94"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1994-V3-036_E1",
+      "name": "Hettiarachchi",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who challenged the appointment."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-036_E2",
+      "name": "Seneviratne, Deputy Bribery Commissioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, whose appointment was challenged."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-036_E3",
+      "name": "Cabinet of Ministers",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that made the appointment."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-036_E4",
+      "name": "Public Service Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body to which the Cabinet had delegated the power of appointment."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-036_E5",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the request for leave to proceed."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-036_E6",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the order."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-036_E7",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-036_E8",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-036_E9",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyer who argued for leave to proceed."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-036_E10",
+      "name": "Delegation P3",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The document of 26 February 1992 delegating the power to the Commission."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-036_E11",
+      "name": "Circulars P4 to P7 and P11",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "Circulars with the national policy on recruitment and promotion in the public service."
+    },
+    {
+      "entity_id": "SLLR-1994-V3-036_E12",
+      "name": "Article 158 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that a body may still use a power that it has delegated."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1994-V3-036_F1",
+      "fact_type": "ACTION",
+      "description": "The Cabinet of Ministers appointed the first respondent as Deputy Bribery Commissioner.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the appointment of the 1st respondent as the Deputy Bribery Commissioner by the Cabinet of Ministers"
+      },
+      "predicate": {
+        "raw_predicate": "APPOINTED_BY_CABINET",
+        "description": "Appointed by cabinet"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-036_E3",
+          "raw_role": "Appointing body",
+          "role_description": "Appointing body"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E2",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-036_F2",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner asked for leave to proceed on two legal grounds.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "supports this application for leave to proceed on two grounds only"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_REQUESTED",
+        "description": "Leave requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-036_F3",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the appointment was illegal because the Cabinet had already delegated this power to the Public Service Commission.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "thereafter it was only the Commission which could have made that appointment"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_COMMISSION_COULD_APPOINT",
+        "description": "Only commission could appoint"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-036_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E3",
+          "raw_role": "Body challenged",
+          "role_description": "Body challenged"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E4",
+          "raw_role": "Body said to have the power",
+          "role_description": "Body said to have the power"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E10",
+          "raw_role": "Delegation",
+          "role_description": "Delegation"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-036_F4",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the Circulars on recruitment also bind the Cabinet and that the appointment broke them.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "in appointing the 1st respondent the Cabinet acted in violation of those Circulars"
+      },
+      "predicate": {
+        "raw_predicate": "CIRCULARS_BIND_CABINET",
+        "description": "Circulars bind cabinet"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-036_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E3",
+          "raw_role": "Body said to be bound",
+          "role_description": "Body said to be bound"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E11",
+          "raw_role": "Circulars",
+          "role_description": "Circulars"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-036_F5",
+      "fact_type": "DECISION",
+      "description": "Under Article 158 the Cabinet can still make appointments after delegating the power.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the Cabinet is entitled to exercise the power of appointment notwithstanding prior delegation"
+      },
+      "predicate": {
+        "raw_predicate": "CABINET_KEEPS_POWER",
+        "description": "Cabinet keeps power"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-036_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E3",
+          "raw_role": "Body with the power",
+          "role_description": "Body with the power"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E12",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-036_F6",
+      "fact_type": "STATE",
+      "description": "The Court found that the Circulars are addressed to other officials, and that some of their rules do not fit appointments by the Cabinet.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "they have not been expressly made applicable to the Cabinet itself"
+      },
+      "predicate": {
+        "raw_predicate": "CIRCULARS_ADDRESSED_TO_OTHERS",
+        "description": "Circulars addressed to others"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-036_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E11",
+          "raw_role": "Circulars",
+          "role_description": "Circulars"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E3",
+          "raw_role": "Body not addressed",
+          "role_description": "Body not addressed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-036_F7",
+      "fact_type": "DECISION",
+      "description": "The Circulars do not in law apply to or bind the Cabinet.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "these Circulars are not, as a matter of law, applicable to or binding on the Cabinet"
+      },
+      "predicate": {
+        "raw_predicate": "CIRCULARS_DO_NOT_BIND_CABINET",
+        "description": "Circulars do not bind cabinet"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-036_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E11",
+          "raw_role": "Circulars",
+          "role_description": "Circulars"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E3",
+          "raw_role": "Body not bound",
+          "role_description": "Body not bound"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-036_F8",
+      "fact_type": "STATE",
+      "description": "Counsel did not argue any of the facts in the petition to support a violation of the petitioner's rights.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "learned Counsel did not address us on any of the other averments of fact contained in the petition"
+      },
+      "predicate": {
+        "raw_predicate": "NO_ARGUMENT_ON_FACTS",
+        "description": "No argument on facts"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-036_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V3-036_F9",
+      "fact_type": "DECISION",
+      "description": "The Court refused leave to proceed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Leave to proceed is therefore refused"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_REFUSED",
+        "description": "Leave refused"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V3-036_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E7",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V3-036_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1994-V3-036_F1",
+      "target_fact_id": "SLLR-1994-V3-036_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPOINTMENT_TO_APPLICATION",
+      "description": "The petitioner challenged this appointment.",
+      "evidence_text": "the power and authority of the Cabinet to make the impugned appointment"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-036_F3",
+      "target_fact_id": "SLLR-1994-V3-036_F5",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DELEGATION_ARGUMENT_REJECTED",
+      "description": "The Constitution says otherwise.",
+      "evidence_text": "Article 158 of the Constitution expressly provides otherwise"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-036_F4",
+      "target_fact_id": "SLLR-1994-V3-036_F7",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CIRCULAR_ARGUMENT_REJECTED",
+      "description": "The Court rejected this argument.",
+      "evidence_text": "Learned Counsel was unable to cite any authority"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-036_F6",
+      "target_fact_id": "SLLR-1994-V3-036_F7",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ADDRESSEES_TO_NOT_BINDING",
+      "description": "The Circulars were not made for the Cabinet.",
+      "evidence_text": "quite inappropriate in relation to appointments by the Cabinet"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-036_F5",
+      "target_fact_id": "SLLR-1994-V3-036_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POWER_TO_REFUSAL",
+      "description": "The first ground failed.",
+      "evidence_text": "These two contentions"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-036_F7",
+      "target_fact_id": "SLLR-1994-V3-036_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOT_BINDING_TO_REFUSAL",
+      "description": "The second ground failed.",
+      "evidence_text": "are unsustainable"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V3-036_F8",
+      "target_fact_id": "SLLR-1994-V3-036_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_FACTS_TO_REFUSAL",
+      "description": "No other ground was argued.",
+      "evidence_text": "to support an allegation that the fundamental rights of the petitioner had been violated"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "NLR-60-145",
+      "cited_case_title": "Silva v. Attorney General (1958) 60 NLR 145",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "the principle that delegation denudes the delegating authority of its power was upheld in Silva"
+    }
+  ]
+}

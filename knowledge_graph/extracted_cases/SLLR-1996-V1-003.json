@@ -1,0 +1,2033 @@
+{
+  "case_id": "SLLR-1996-V1-003",
+  "case_title": "DE SILVA AND OTHERS V. JEYARAJ FERNANDOPULLE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1995-11-30",
+    "case_number": "S.C. APPLICATIONS"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1996-V1-003_E1",
+      "name": "De Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner named first in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E2",
+      "name": "Individual petitioners",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Taxi operators who were members of the two petitioner societies."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E3",
+      "name": "United Airport Taxi Services Society Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The petitioner society in Application No. 66/95."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E4",
+      "name": "Airport Taxi Services Co-operative Society Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The petitioner society in Application No. 67/95."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E5",
+      "name": "Airport Taxi Services Society Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "A third taxi society, whose members mostly supported the Peoples' Alliance."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E6",
+      "name": "Jeyaraj Fernandopulle",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, a Deputy Minister and Member of Parliament."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E7",
+      "name": "Second to sixth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Members of Parliament or Provincial Councillors who were at the ceremony."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E8",
+      "name": "Seventh respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent's Co-ordinating Secretary and Chairman of the new taxi company."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E9",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The eighth respondent."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E10",
+      "name": "Tenth and thirteenth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The Senior Superintendent of Police, Negombo and the Chief Inspector of the Katunayake Police."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E11",
+      "name": "Police",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The police who were on duty at the Airport and received the complaints."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E12",
+      "name": "Airport and Aviation Services (Sri Lanka) Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The fourteenth respondent, which runs the Airport's taxi counter."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E13",
+      "name": "Chairman of Airport and Aviation Services (Sri Lanka) Ltd.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fifteenth respondent."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E14",
+      "name": "Manager of Airport and Aviation Services (Sri Lanka) Ltd.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who gave an affidavit for the fourteenth respondent."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E15",
+      "name": "Colombo International Airport Taxi Services (Pvt.) Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The sixteenth respondent, a new taxi company with 400 members."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E16",
+      "name": "Wijepala Mendis",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Member of Parliament who asked for police protection for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E17",
+      "name": "United National Party",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The party that most of the petitioners supported."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E18",
+      "name": "Peoples' Alliance",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The party in government."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E19",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E20",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the applications."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E21",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the main judgment."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E22",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed and wrote on Parliamentary privilege."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E23",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who disagreed on the first respondent's liability."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E24",
+      "name": "Counsel for the first to seventh respondents",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "R. K. W. Goonesekera, who argued that the statements in Parliament should not be used."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E25",
+      "name": "Colombo International Airport, Katunayake",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The airport where the taxis worked."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E26",
+      "name": "Agreements with the petitioner societies",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "Taxi service agreements valid until 31 December 1996."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E27",
+      "name": "Hansard of 7 February 1995",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The record of the first respondent's statements in Parliament on the airport events."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E28",
+      "name": "First respondent's affidavit",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The affidavit of 23 May 1995 denying threats and violence."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E29",
+      "name": "Parliament (Powers and Privileges) Act",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law on the freedom of speech in Parliament, in sections 3, 4, 7 and 9."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E30",
+      "name": "Section 155(c) of the Evidence Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that an earlier different statement can be used against a witness."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E31",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E32",
+      "name": "Article 12(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule against discrimination, including on political opinion."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E33",
+      "name": "Article 14(1)(g) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom to engage in a lawful occupation."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E34",
+      "name": "Article 14(1)(c) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of association."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-003_E35",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power over violations by executive or administrative action."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1996-V1-003_F1",
+      "fact_type": "STATE",
+      "description": "The two petitioner societies had agreements with the Airport company to provide taxis at the Airport until the end of 1996; with a third society they ran 200 taxis in turns.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "for a period of 6 years commencing from 1.1.91. The said agreements are valid until 31.12.96"
+      },
+      "predicate": {
+        "raw_predicate": "TAXI_AGREEMENTS_IN_FORCE",
+        "description": "Taxi agreements in force"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E3",
+          "raw_role": "Society",
+          "role_description": "Society"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E4",
+          "raw_role": "Society",
+          "role_description": "Society"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E5",
+          "raw_role": "Third society",
+          "role_description": "Third society"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E12",
+          "raw_role": "Airport company",
+          "role_description": "Airport company"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E26",
+          "raw_role": "Agreements",
+          "role_description": "Agreements"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E25",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F2",
+      "fact_type": "ACTION",
+      "description": "A new taxi company led by the seventh respondent was formed on 3 January 1995 and was quickly approved to run taxis from 1 February 1995.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "Permission was granted to operate the taxi service from 1.00 a.m. on 1.2.95"
+      },
+      "predicate": {
+        "raw_predicate": "NEW_COMPANY_APPROVED",
+        "description": "New company approved"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E15",
+          "raw_role": "New company",
+          "role_description": "New company"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E8",
+          "raw_role": "Chairman of the company",
+          "role_description": "Chairman of the company"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E12",
+          "raw_role": "Approving body",
+          "role_description": "Approving body"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Person who recommended it",
+          "role_description": "Person who recommended it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F3",
+      "fact_type": "ACTION",
+      "description": "Expecting violence, the petitioners asked a Member of Parliament and the Airport company for police protection.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "requesting that adequate steps be taken inter alia to provide security for the members and their vehicles in terms of their agreements"
+      },
+      "predicate": {
+        "raw_predicate": "PROTECTION_REQUESTED",
+        "description": "Protection requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Persons who asked",
+          "role_description": "Persons who asked"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E16",
+          "raw_role": "Person asked",
+          "role_description": "Person asked"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E13",
+          "raw_role": "Person asked",
+          "role_description": "Person asked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F4",
+      "fact_type": "EVENT",
+      "description": "On 31 January 1995 the first to seventh respondents spoke at a gathering at the Airport about the new taxi service, with many police officers present.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "A simple ceremony was organised on 31.1.95 to inaugurate the new taxi service at the Airport"
+      },
+      "predicate": {
+        "raw_predicate": "GATHERING_AT_AIRPORT",
+        "description": "Gathering at airport"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Speaker",
+          "role_description": "Speaker"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E7",
+          "raw_role": "Speakers",
+          "role_description": "Speakers"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E8",
+          "raw_role": "Speaker",
+          "role_description": "Speaker"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E11",
+          "raw_role": "Officers present",
+          "role_description": "Officers present"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E25",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E15",
+          "raw_role": "New company",
+          "role_description": "New company"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F5",
+      "fact_type": "EVENT",
+      "description": "The petitioners said that the first and seventh respondents called them UNP stooges and told them to leave within 15 minutes, and that armed and masked persons threatened them while the police did nothing.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "they should take their vehicles and leave the Airport premises within 15 minutes, failing which they would have to face grave consequences"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONERS_THREATENED_AND_DRIVEN_AWAY",
+        "description": "Petitioners threatened and driven away"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Persons threatened",
+          "role_description": "Persons threatened"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E8",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E11",
+          "raw_role": "Officers who did nothing",
+          "role_description": "Officers who did nothing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E17",
+          "raw_role": "Party of the petitioners",
+          "role_description": "Party of the petitioners"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E25",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F6",
+      "fact_type": "EVENT",
+      "description": "The petitioners said that armed persons kept them out of the Airport after that day, and that only the new company's members could work.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "preventing their members from entering the Airport and engaging in their occupation"
+      },
+      "predicate": {
+        "raw_predicate": "KEPT_OUT_OF_AIRPORT",
+        "description": "Kept out of airport"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Persons kept out",
+          "role_description": "Persons kept out"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E15",
+          "raw_role": "Company that did the work",
+          "role_description": "Company that did the work"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E18",
+          "raw_role": "Party of its members",
+          "role_description": "Party of its members"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E25",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F7",
+      "fact_type": "ACTION",
+      "description": "The petitioners made over 45 complaints to the police in February 1995 and wrote to the Airport company and its Chairman.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 45,
+        "evidence_text": "There were over 45 individual complaints made during the period 3.2.95 and 10.2.95"
+      },
+      "predicate": {
+        "raw_predicate": "MANY_COMPLAINTS_MADE",
+        "description": "Many complaints made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Persons complaining",
+          "role_description": "Persons complaining"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E11",
+          "raw_role": "Police",
+          "role_description": "Police"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E12",
+          "raw_role": "Company addressed",
+          "role_description": "Company addressed"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E13",
+          "raw_role": "Person addressed",
+          "role_description": "Person addressed"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E9",
+          "raw_role": "Person who got copies",
+          "role_description": "Person who got copies"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioners claimed violations of Articles 12(1), 12(2) and 14(1)(g), read with Article 14(1)(c), and lost earnings of about Rs. 40,000 a month.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "Leave to proceed has been granted in respect of the alleged infringement of Articles 12(1), 12 (2) and 14 (1) (g) of the Constitution, read with Article 14(1) (c)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_FILED",
+        "description": "Applications filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E1",
+          "raw_role": "First-named petitioner",
+          "role_description": "First-named petitioner"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E3",
+          "raw_role": "Petitioner society",
+          "role_description": "Petitioner society"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E4",
+          "raw_role": "Petitioner society",
+          "role_description": "Petitioner society"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E7",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E8",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E9",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E10",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E12",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E13",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E15",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E31",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E32",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E33",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E34",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F9",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent said in the affidavit that the ceremony was peaceful and that nobody threatened the petitioners; the seventh respondent agreed.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "He claims that the ceremony was peaceful and that there was no incident of violence or intimidation against the petitioners whatsoever"
+      },
+      "predicate": {
+        "raw_predicate": "CEREMONY_WAS_PEACEFUL",
+        "description": "Ceremony was peaceful"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E8",
+          "raw_role": "Person who agreed",
+          "role_description": "Person who agreed"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E28",
+          "raw_role": "Affidavit",
+          "role_description": "Affidavit"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F10",
+      "fact_type": "CONTENTION",
+      "description": "The tenth and thirteenth respondents said that they saw no threats or armed persons, and that the complaints were investigated but the persons could not be identified.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "They deny that there were masked or armed thugs present or that any incidents leading to a breach of the peace took place on that day"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_SAW_NO_VIOLENCE",
+        "description": "Police saw no violence"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E10",
+          "raw_role": "Persons making the statement",
+          "role_description": "Persons making the statement"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E11",
+          "raw_role": "Police",
+          "role_description": "Police"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F11",
+      "fact_type": "CONTENTION",
+      "description": "The Airport company's Manager said that there was no disturbance and that the petitioners were free to take their turns.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 36,
+        "evidence_text": "Nor did he notice any mass exodus of taxis of the three companies which had subsisting agreements with the 14th Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "AIRPORT_MANAGER_SAW_NOTHING",
+        "description": "Airport manager saw nothing"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E14",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E12",
+          "raw_role": "Company",
+          "role_description": "Company"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F12",
+      "fact_type": "EVENT",
+      "description": "On 7 February 1995 the first respondent spoke in Parliament about the taxi drivers being driven away from the Airport.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 39,
+        "evidence_text": "The 1st Respondent then made a long statement, and, later, further observations on the same subject, as to what happened and the reasons therefor"
+      },
+      "predicate": {
+        "raw_predicate": "STATEMENTS_IN_PARLIAMENT",
+        "description": "Statements in parliament"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Speaker",
+          "role_description": "Speaker"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E27",
+          "raw_role": "Record",
+          "role_description": "Record"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F13",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that these were general political remarks in debate and should not be used to test the affidavit.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 38,
+        "evidence_text": "gave a political response, rather than a factual response"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_A_POLITICAL_REPLY",
+        "description": "Only a political reply"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E24",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E27",
+          "raw_role": "Record concerned",
+          "role_description": "Record concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that the first respondent's affidavit cannot be relied on, because it seriously differs from the statements in Parliament and no explanation was filed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 40,
+        "evidence_text": "Those inconsistencies are so grave, that his affidavit cannot safely be acted upon"
+      },
+      "predicate": {
+        "raw_predicate": "AFFIDAVIT_CONTRADICTED",
+        "description": "Affidavit contradicted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Person not believed",
+          "role_description": "Person not believed"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E28",
+          "raw_role": "Affidavit rejected",
+          "role_description": "Affidavit rejected"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E27",
+          "raw_role": "Different statements",
+          "role_description": "Different statements"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F15",
+      "fact_type": "STATE",
+      "description": "The Court used the statements in Parliament only to test the affidavit, and not as an admission or as proof of the petitioners' account.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "but only as facts (i.e. inconsistent statements) relevant to the credibility of his affidavit"
+      },
+      "predicate": {
+        "raw_predicate": "STATEMENTS_USED_ONLY_AS_FACTS",
+        "description": "Statements used only as facts"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E27",
+          "raw_role": "Statements used",
+          "role_description": "Statements used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F16",
+      "fact_type": "DECISION",
+      "description": "The Court held that the first respondent probably urged on those present by calling the petitioners UNP stooges and threatening them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 40,
+        "evidence_text": "it is more probable that the 1st Respondent did (as alleged by the petitioners) instigate those present"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_RESPONDENT_INSTIGATED",
+        "description": "First respondent instigated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E22",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Persons threatened",
+          "role_description": "Persons threatened"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F17",
+      "fact_type": "STATE",
+      "description": "The Court held that the seventh respondent's part was not proved, as nothing contradicts that affidavit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 41,
+        "evidence_text": "the petitioners have failed to establish instigation, participation or other involvement by the 7th Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "SEVENTH_RESPONDENTS_PART_NOT_PROVED",
+        "description": "Seventh respondents part not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E8",
+          "raw_role": "Person not proved involved",
+          "role_description": "Person not proved involved"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F18",
+      "fact_type": "STATE",
+      "description": "The Court held that, apart from seven hires on 1 February, the petitioners got no work after 9.30 a.m. on 31 January 1995.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 42,
+        "evidence_text": "beyond reasonable doubt, that on and after 2.2.95 they received no hires"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONERS_GOT_NO_HIRES",
+        "description": "Petitioners got no hires"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Persons without work",
+          "role_description": "Persons without work"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E12",
+          "raw_role": "Company that gave no records",
+          "role_description": "Company that gave no records"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F19",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioners stayed away because of threats, and that the Airport company knew this.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 43,
+        "evidence_text": "they knew that the petitioners were not keeping away voluntarily"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_VOLUNTARY",
+        "description": "Not voluntary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Persons kept away",
+          "role_description": "Persons kept away"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E12",
+          "raw_role": "Company that knew",
+          "role_description": "Company that knew"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E13",
+          "raw_role": "Person who knew",
+          "role_description": "Person who knew"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F20",
+      "fact_type": "STATE",
+      "description": "The Court held that the Airport company and its Chairman took no action to let the petitioners return safely and so accepted what was happening.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 45,
+        "evidence_text": "they were aware of what was happening, and acquiesced in it"
+      },
+      "predicate": {
+        "raw_predicate": "AIRPORT_COMPANY_ACCEPTED_IT",
+        "description": "Airport company accepted it"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E12",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E13",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F21",
+      "fact_type": "DECISION",
+      "description": "The Court held that the police had a duty to protect the petitioners' work and, by giving no protection, denied them the equal protection of the law.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 45,
+        "evidence_text": "the police denied the petitioners the equal protection of the law"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_DENIED_PROTECTION",
+        "description": "Police denied protection"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E11",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Persons not protected",
+          "role_description": "Persons not protected"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E31",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F22",
+      "fact_type": "DECISION",
+      "description": "A private person's act can be executive action if officials approve it or fail to act when they must, and a person who causes the violation is also responsible.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 46,
+        "evidence_text": "such authority transforms an otherwise purely private act into executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "PRIVATE_ACT_MAY_BE_EXECUTIVE",
+        "description": "Private act may be executive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E35",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F23",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the police, the first respondent and the Airport company violated the petitioners' rights under Articles 12(1), 12(2) and 14(1)(g) with 14(1)(c), and the societies' rights under Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 47,
+        "evidence_text": "have been infringed by the police and the 1st and 14th Respondents"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_VIOLATED",
+        "description": "Rights violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E22",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E11",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E12",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Victims",
+          "role_description": "Victims"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E3",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E4",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E31",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E32",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E33",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E34",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F24",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that a statement in Parliament may be used to contradict a Member's affidavit, but must be taken exactly as recorded, without comment or explanation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "this may be used, not as substantive evidence, but to contradict his evidence, given orally or in an affidavit, in judicial proceedings"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_HANSARD_CAN_CONTRADICT",
+        "description": "Separate hansard can contradict"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E22",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E27",
+          "raw_role": "Record",
+          "role_description": "Record"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E29",
+          "raw_role": "Law interpreted",
+          "role_description": "Law interpreted"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E30",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F25",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that Parliamentary privilege does not depend on the kind or result of the court case.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "does not depend on the formof the proceedings in which the issue arises"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_PRIVILEGE_NOT_ABOUT_FORM",
+        "description": "Separate privilege not about form"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E22",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E29",
+          "raw_role": "Law interpreted",
+          "role_description": "Law interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F26",
+      "fact_type": "DECISION",
+      "description": "In dissent, Perera, J. held that the first respondent's violation was not proved, as other affidavits support the denial and the remarks in Parliament were a political reply.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "the Petitioners have failed to prove that the 1 st Respondent has acted in violation of any of their fundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_FIRST_RESPONDENT_NOT_LIABLE",
+        "description": "Dissent first respondent not liable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E23",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Person he would clear",
+          "role_description": "Person he would clear"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E28",
+          "raw_role": "Affidavit accepted",
+          "role_description": "Affidavit accepted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F27",
+      "fact_type": "DECISION",
+      "description": "In dissent, Perera, J. held that using the Hansard to attack a Member's credit breaks the absolute privilege of speech in Parliament, which courts must notice themselves.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "they are infringing the absolute privilege and the immunity enjoyed by the 1st Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_HANSARD_USE_BREAKS_PRIVILEGE",
+        "description": "Dissent hansard use breaks privilege"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E23",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E27",
+          "raw_role": "Record",
+          "role_description": "Record"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E29",
+          "raw_role": "Law interpreted",
+          "role_description": "Law interpreted"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Member protected",
+          "role_description": "Member protected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F28",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay each individual petitioner Rs. 10,000.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 47,
+        "evidence_text": "The State is directed to pay each individual petitioner a sum of Rs. 10,000/- as compensation"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_TO_PAY",
+        "description": "State to pay"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E22",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E23",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E19",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Persons to be paid",
+          "role_description": "Persons to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F29",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Airport company to pay each petitioner society Rs. 50,000.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 47,
+        "evidence_text": "The 14th Respondent is directed to pay each petitioner-society a sum of Rs.50,000/- as compensation"
+      },
+      "predicate": {
+        "raw_predicate": "AIRPORT_COMPANY_TO_PAY",
+        "description": "Airport company to pay"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E22",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E23",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E12",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E3",
+          "raw_role": "Society to be paid",
+          "role_description": "Society to be paid"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E4",
+          "raw_role": "Society to be paid",
+          "role_description": "Society to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F30",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the first respondent to pay Rs. 50,000 as costs, half to each society.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 47,
+        "evidence_text": "he is directed to pay a sum of Rs.50,000/as costs"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_RESPONDENT_TO_PAY_COSTS",
+        "description": "First respondent to pay costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E22",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E6",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E3",
+          "raw_role": "Society to be paid",
+          "role_description": "Society to be paid"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E4",
+          "raw_role": "Society to be paid",
+          "role_description": "Society to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F31",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the police to give security so that the petitioners can work, and the Inspector-General to report by 15 December 1995.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 47,
+        "evidence_text": "are directed to take immediate steps. to provide necessary security"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_TO_GIVE_SECURITY",
+        "description": "Police to give security"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E22",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E23",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E9",
+          "raw_role": "Officer ordered",
+          "role_description": "Officer ordered"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E10",
+          "raw_role": "Officers ordered",
+          "role_description": "Officers ordered"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Persons to be protected",
+          "role_description": "Persons to be protected"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E25",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F32",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Airport company and its Chairman to let the petitioners work under the agreements and to report on the turns given by 8 January 1996.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 48,
+        "evidence_text": "to operate their taxis at the Airport in terms of the duty roster hitherto in existence"
+      },
+      "predicate": {
+        "raw_predicate": "AIRPORT_COMPANY_TO_LET_THEM_WORK",
+        "description": "Airport company to let them work"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E22",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E23",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E12",
+          "raw_role": "Body ordered",
+          "role_description": "Body ordered"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E13",
+          "raw_role": "Person ordered",
+          "role_description": "Person ordered"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E2",
+          "raw_role": "Persons who may work",
+          "role_description": "Persons who may work"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E26",
+          "raw_role": "Agreements",
+          "role_description": "Agreements"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-003_F33",
+      "fact_type": "DECISION",
+      "description": "The Court rejected the claims against the second to sixth respondents, for which there was no evidence, and ordered the societies to pay them Rs. 20,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 48,
+        "evidence_text": "will be entitled, jointly, to a sum of Rs.20,000/- as costs"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_FOR_SECOND_TO_SIXTH_RESPONDENTS",
+        "description": "Costs for second to sixth respondents"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-003_E20",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E21",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E22",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E7",
+          "raw_role": "Persons to be paid",
+          "role_description": "Persons to be paid"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E3",
+          "raw_role": "Society ordered to pay",
+          "role_description": "Society ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-003_E4",
+          "raw_role": "Society ordered to pay",
+          "role_description": "Society ordered to pay"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F2",
+      "target_fact_id": "SLLR-1996-V1-003_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NEW_COMPANY_TO_CEREMONY",
+      "description": "The gathering was for the start of the new service.",
+      "evidence_text": "He invited the 1st to 6th Respondents for the inauguration ceremony"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F3",
+      "target_fact_id": "SLLR-1996-V1-003_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REQUEST_THEN_GATHERING",
+      "description": "The petitioners had asked for protection before the gathering.",
+      "evidence_text": "in anticipation of violence directed towards them"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F4",
+      "target_fact_id": "SLLR-1996-V1-003_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "GATHERING_WITH_THREATS",
+      "description": "The petitioners said that the threats were made at the gathering.",
+      "evidence_text": "The main theme at this meeting"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F5",
+      "target_fact_id": "SLLR-1996-V1-003_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "THREATS_TO_EXCLUSION",
+      "description": "The petitioners said that they were kept out from then on.",
+      "evidence_text": "continued to be in the Airport premises even thereafter"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F6",
+      "target_fact_id": "SLLR-1996-V1-003_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "EXCLUSION_TO_COMPLAINTS",
+      "description": "The complaints were about being kept out.",
+      "evidence_text": "pertaining to the aforesaid intimidation and wrongful restraint"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F7",
+      "target_fact_id": "SLLR-1996-V1-003_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "COMPLAINTS_THEN_APPLICATIONS",
+      "description": "The petitioners came to the Court when nothing was done.",
+      "evidence_text": "but the police have failed to take any action"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F5",
+      "target_fact_id": "SLLR-1996-V1-003_F12",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "EVENTS_TO_PARLIAMENT",
+      "description": "A newspaper report of the events was raised in Parliament.",
+      "evidence_text": "This news item was referred to in Parliament on 7.2.95"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F9",
+      "target_fact_id": "SLLR-1996-V1-003_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PEACEFUL_CLAIM_REJECTED",
+      "description": "The first respondent's own words in Parliament differ.",
+      "evidence_text": "he made statements in Parliament which are quite inconsistent with his affidavit"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F12",
+      "target_fact_id": "SLLR-1996-V1-003_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PARLIAMENT_WORDS_AGAINST_AFFIDAVIT",
+      "description": "The two statements do not agree.",
+      "evidence_text": "It is not a mere inconsistency but a fundamental contradiction"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F13",
+      "target_fact_id": "SLLR-1996-V1-003_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "POLITICAL_REPLY_ARGUMENT_REJECTED",
+      "description": "The Court did not accept this argument.",
+      "evidence_text": "I am not at all attracted by this contention"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F24",
+      "target_fact_id": "SLLR-1996-V1-003_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMITED_USE_ALLOWED",
+      "description": "The law allows this limited use.",
+      "evidence_text": "the use made by Wijetunga, J, of the Hansard extracts is well within that principle"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F14",
+      "target_fact_id": "SLLR-1996-V1-003_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAILED_AFFIDAVIT_TO_INSTIGATION",
+      "description": "The petitioners' account is the more probable one.",
+      "evidence_text": "as between the petitioners' and the 1 st Respondent's versions"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F10",
+      "target_fact_id": "SLLR-1996-V1-003_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "POLICE_ACCOUNT_NOT_ENOUGH",
+      "description": "Supporting affidavits could not repair the main one.",
+      "evidence_text": "it cannot be offset by the other affidavits"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F11",
+      "target_fact_id": "SLLR-1996-V1-003_F18",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MANAGER_ACCOUNT_REJECTED",
+      "description": "The company did not produce its duty records.",
+      "evidence_text": "The 14th Respondent's failure to furnish the relevant information to Court lends credence to the petitioners' claim"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F18",
+      "target_fact_id": "SLLR-1996-V1-003_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LOST_INCOME_SHOWS_FORCE",
+      "description": "Nobody would give up this income by choice.",
+      "evidence_text": "One cannot imagine that all of them suddenly decided to forego this income voluntarily"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F7",
+      "target_fact_id": "SLLR-1996-V1-003_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COMPLAINTS_IGNORED",
+      "description": "The answers came late and gave no help.",
+      "evidence_text": "did not receive any satisfactory response"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F7",
+      "target_fact_id": "SLLR-1996-V1-003_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COMPLAINTS_GIVE_DUTY",
+      "description": "The petitioners were right to ask the police for help.",
+      "evidence_text": "were justified in appealing to the police for protection"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F16",
+      "target_fact_id": "SLLR-1996-V1-003_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INSTIGATION_TO_VIOLATION",
+      "description": "The first respondent caused the violation.",
+      "evidence_text": "the 1 st Respondent rendered himself liable, in having instigated those who chased away the petitioners"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F19",
+      "target_fact_id": "SLLR-1996-V1-003_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FORCED_ABSENCE_TO_VIOLATION",
+      "description": "The petitioners could not work.",
+      "evidence_text": "has been prevented during a period of over nine months from engaging in his chosen occupation"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F20",
+      "target_fact_id": "SLLR-1996-V1-003_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ACCEPTANCE_TO_VIOLATION",
+      "description": "The Airport company is responsible for this reason.",
+      "evidence_text": "acquiesced in the treatment meted out to the petititoners"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F21",
+      "target_fact_id": "SLLR-1996-V1-003_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_PROTECTION_TO_VIOLATION",
+      "description": "The police are responsible for this reason.",
+      "evidence_text": "thereafter the police were guilty of inaction"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F22",
+      "target_fact_id": "SLLR-1996-V1-003_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RESPONSIBILITY_RULE_APPLIED",
+      "description": "The Court applied this rule to all of them.",
+      "evidence_text": "Applying the said principles to the facts and circumstances of this case"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F26",
+      "target_fact_id": "SLLR-1996-V1-003_F23",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "DISSENT_ON_FIRST_RESPONDENT",
+      "description": "One judge did not agree about the first respondent.",
+      "evidence_text": "My brother Perera disagrees as to the liability of the 1st Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F27",
+      "target_fact_id": "SLLR-1996-V1-003_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRIVILEGE_TO_DISSENT",
+      "description": "Without the Hansard the denial stands.",
+      "evidence_text": "this Court should not countenance such a transgression"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F24",
+      "target_fact_id": "SLLR-1996-V1-003_F27",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "JUDGES_DIFFER_ON_HANSARD",
+      "description": "The majority allowed this use.",
+      "evidence_text": "I find myself unable to agree with Perera, J."
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F25",
+      "target_fact_id": "SLLR-1996-V1-003_F27",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "JUDGES_DIFFER_ON_FORM_OF_CASE",
+      "description": "The dissent treats fundamental rights cases differently from writ cases.",
+      "evidence_text": "such a distinction introduces two factors which the Privileges Act does not recognise"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F23",
+      "target_fact_id": "SLLR-1996-V1-003_F28",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_STATE_PAYMENT",
+      "description": "The State must pay for the violation.",
+      "evidence_text": "I accordingly grant the petitioners the following reliefs"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F20",
+      "target_fact_id": "SLLR-1996-V1-003_F29",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "COMPANY_INACTION_TO_PAYMENT",
+      "description": "The company pays for doing nothing.",
+      "evidence_text": "culpable inaction on the part of the 14th Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F16",
+      "target_fact_id": "SLLR-1996-V1-003_F30",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "INSTIGATION_TO_COSTS",
+      "description": "The first respondent must pay for this reason.",
+      "evidence_text": "Since the violation resulted from the 1st respondent's instigation"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F21",
+      "target_fact_id": "SLLR-1996-V1-003_F31",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_PROTECTION_TO_SECURITY_ORDER",
+      "description": "The police must now protect them.",
+      "evidence_text": "to ensure that the members of the two petitioner-societies are able to operate their taxis at the Airport"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F1",
+      "target_fact_id": "SLLR-1996-V1-003_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AGREEMENTS_GIVE_RIGHT_TO_WORK",
+      "description": "The agreements were still valid.",
+      "evidence_text": "under the respective agreements in force"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-003_F23",
+      "target_fact_id": "SLLR-1996-V1-003_F32",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_RETURN",
+      "description": "The petitioners must be able to work again.",
+      "evidence_text": "which violations yet continue"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1995-V1-035",
+      "cited_case_title": "Faiz v. Attorney-General and Others S.C. 89/91",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "it does not impose a further requirement that such action must be by an Executive officer"
+    },
+    {
+      "cited_case_id": "SLLR-1995-V1-019",
+      "cited_case_title": "Upaliratne v. Tikiri Banda and Others S.C. 86/95",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "These principles were adopted in Upaliratne"
+    },
+    {
+      "cited_case_id": "ALLER-1972-1-378",
+      "cited_case_title": "Church of Scientology v. Johnson Smith (1972) 1 All ER 378",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "could be read simply as evidence of fact"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V1-016",
+      "cited_case_title": "J.B. Textiles Ltd. v. Minister of Finance [1981] 1 Sri LR 156, 161, 164",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Samarakoon, CJ, decided that the Hansard could be admitted to prove that link"
+    },
+    {
+      "cited_case_id": "AIR-1935-PC-34",
+      "cited_case_title": "Strickland v. Mifsud Bonnici AIR 1935 PC 34, 35",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "can only be evidence of what was stated by the speakers in the Legislative Assembly"
+    },
+    {
+      "cited_case_id": "NLR-46-433",
+      "cited_case_title": "De Zoysa v. Wijesinghe (1945) 46 NLR 433, 437",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "They are evidence of what was stated by any speaker in the Legislature"
+    },
+    {
+      "cited_case_id": "NLR-69-262",
+      "cited_case_title": "Weerasinghe v. Samarasinghe (1966) 69 NLR 262, 264",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "They are evidence of what was stated by any speaker in the Legislature"
+    },
+    {
+      "cited_case_id": "ALLER-1968-3-795",
+      "cited_case_title": "Schmidt v. Secretary of State for Home Affairs (1968) 3 All ER 795",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "was used to judge the validity of the Home Secretary's decision"
+    },
+    {
+      "cited_case_id": "ALLER-1977-2-182",
+      "cited_case_title": "Laker Airways Ltd. v. Department of Trade (1977) 2 All ER 182",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "the Court of Appeal took into account an announcement made in the House by the Secretary of State"
+    },
+    {
+      "cited_case_id": "SLLR-1993-V2-016",
+      "cited_case_title": "Dissanayake v. Kaleel [1993] 2 Sri LR 135",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "refrain from comment on recent decisions of this Court"
+    },
+    {
+      "cited_case_id": "SLLR-1994-V1-011",
+      "cited_case_title": "Jayatilleke v. Kaleel [1994] 1 Sri LR 319",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "refrain from comment on recent decisions of this Court"
+    }
+  ]
+}

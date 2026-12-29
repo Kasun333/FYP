@@ -1,0 +1,967 @@
+{
+  "case_id": "SLLR-1996-V2-030",
+  "case_title": "MENDIS v. AIR LANKA LIMITED AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1996-09-20",
+    "case_number": "S.C. APPLICATION NO. 443/96"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1996-V2-030_E1",
+      "name": "Mendis",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Second Officer (Flight Engineer)."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E2",
+      "name": "Air Lanka Limited",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, the airline that employed the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E3",
+      "name": "Daher",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Flight Engineer Instructor who tested the petitioner on the first check."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E4",
+      "name": "Jansz",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who tested the petitioner on the second check."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E5",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Instructor Flight Engineer, the petitioner's immediate superior."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E6",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A pilot who passed a different test at the second attempt."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E7",
+      "name": "Five Cadet Pilots",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Pilots who failed their tests and were later re-employed."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E8",
+      "name": "Another Second Officer",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An officer who got simulator training and passed the second check."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E10",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E11",
+      "name": "Shibly Aziz, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E12",
+      "name": "R.K.W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first to fourth respondents."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E13",
+      "name": "Air Lanka Manual",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The airline's rules on what to do when a pilot fails a check."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E14",
+      "name": "Air Canada Manual",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "Another manual given to some Air Lanka staff."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E15",
+      "name": "Memorandum of 21 December 1989",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "A note asking that bad reports be countersigned by the Training Captain."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E16",
+      "name": "Recurrent Simulator Check",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "A test that a Second Officer must take every six months."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E17",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-030_E18",
+      "name": "Labour Tribunal",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The tribunal used by the cadet pilots, where questions on this case may also be pending."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1996-V2-030_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner joined Air Lanka in July 1995 and became a Second Officer (Flight Engineer) in September 1995.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "as a Second Officer (Flight Engineer) with effect from 21.9.95"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_WAS_SECOND_OFFICER",
+        "description": "Petitioner was second officer"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F2",
+      "fact_type": "STATE",
+      "description": "Under the Air Lanka Manual, an officer who fails a check must be interviewed and helped to regain the standard, and a later failure is treated very seriously.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "A subsequent failure at a future date will be treated very seriously"
+      },
+      "predicate": {
+        "raw_predicate": "MANUAL_REQUIRES_HELP",
+        "description": "Manual requires help"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E13",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E16",
+          "raw_role": "Check",
+          "role_description": "Check"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E2",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F3",
+      "fact_type": "EVENT",
+      "description": "On 19 January 1996 the petitioner failed the first check, and the tester wrote that much study was needed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "\"Check ride is NOT UP TO SATISFACTORY level"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_CHECK_FAILED",
+        "description": "First check failed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E1",
+          "raw_role": "Officer tested",
+          "role_description": "Officer tested"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E3",
+          "raw_role": "Tester",
+          "role_description": "Tester"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E16",
+          "raw_role": "Check",
+          "role_description": "Check"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F4",
+      "fact_type": "ACTION",
+      "description": "From 29 to 31 January 1996 the petitioner was trained in Colombo, but without a simulator.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "but not any Simulator training or practice"
+      },
+      "predicate": {
+        "raw_predicate": "TRAINING_WITHOUT_SIMULATOR",
+        "description": "Training without simulator"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E1",
+          "raw_role": "Officer trained",
+          "role_description": "Officer trained"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E2",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F5",
+      "fact_type": "EVENT",
+      "description": "On 2 February 1996 the petitioner failed again; the tester advised more simulator sessions and another check.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "He then presented himself for the repeat Check on 2.2.96, and was again unsuccessful"
+      },
+      "predicate": {
+        "raw_predicate": "SECOND_CHECK_FAILED",
+        "description": "Second check failed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E1",
+          "raw_role": "Officer tested",
+          "role_description": "Officer tested"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E4",
+          "raw_role": "Tester",
+          "role_description": "Tester"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E16",
+          "raw_role": "Check",
+          "role_description": "Check"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F6",
+      "fact_type": "ACTION",
+      "description": "The petitioner got no third check, and the airline ended the employment in April 1996.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "his services were terminated in April 1996"
+      },
+      "predicate": {
+        "raw_predicate": "SERVICES_ENDED",
+        "description": "Services ended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E1",
+          "raw_role": "Officer dismissed",
+          "role_description": "Officer dismissed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that the way the two checks were conducted violated Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "in the way it conducted two \"Recurrent Simulator Checks\" on 19.1.96 and 2.2.96"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E6",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the more detailed Air Canada Manual had to be followed, and that a second failure must not lead to dismissal.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "even after a failure at a repeat Check, an officer should not be dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "AIR_CANADA_MANUAL_APPLIES",
+        "description": "Air canada manual applies"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E14",
+          "raw_role": "Manual relied on",
+          "role_description": "Manual relied on"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E1",
+          "raw_role": "Officer defended",
+          "role_description": "Officer defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F9",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that there was no proper interview, advice or simulator practice, and that the bad report was not shown or signed.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the 1st Respondent had not given the Petitioner the benefit of an interview, advice, guidance and further Simulator practice"
+      },
+      "predicate": {
+        "raw_predicate": "NO_INTERVIEW_OR_PRACTICE",
+        "description": "No interview or practice"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E2",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E3",
+          "raw_role": "Tester",
+          "role_description": "Tester"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E13",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F10",
+      "fact_type": "CONTENTION",
+      "description": "Counsel said that other officers who failed were treated better: one got a third chance, five cadet pilots stayed in service and the third respondent got more practice.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the 1 st Respondent had treated several other officers more favourably"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_TREATED_BETTER",
+        "description": "Others treated better"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E2",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E6",
+          "raw_role": "Officer compared",
+          "role_description": "Officer compared"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E7",
+          "raw_role": "Officers compared",
+          "role_description": "Officers compared"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E8",
+          "raw_role": "Officer compared",
+          "role_description": "Officer compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F11",
+      "fact_type": "CONTENTION",
+      "description": "Daher and the fourth respondent said that they told the petitioner of the failure and the reasons, and arranged study of abnormal procedures and the handbook.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "interviewed the Petitioner as to the reasons for failure, gave him a copy of the assessment"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICER_WAS_TOLD_AND_TRAINED",
+        "description": "Officer was told and trained"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E5",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F12",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the safety of passengers comes first and that refusing a third check was a proper decision.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the paramount consideration was the safety of passengers"
+      },
+      "predicate": {
+        "raw_predicate": "PASSENGER_SAFETY_FIRST",
+        "description": "Passenger safety first"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E2",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F13",
+      "fact_type": "DECISION",
+      "description": "The Air Lanka Manual is part of the employment contract; the Air Canada Manual is at most a guideline.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The Air Canada Manual cannot be regarded as binding"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_AIR_LANKA_MANUAL_BINDS",
+        "description": "Only air lanka manual binds"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E13",
+          "raw_role": "Binding rules",
+          "role_description": "Binding rules"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E14",
+          "raw_role": "Guideline",
+          "role_description": "Guideline"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F14",
+      "fact_type": "DECISION",
+      "description": "Dismissal after a second failure is not automatic, but the airline may choose it, especially for safety.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "dismissal was within the discretion of the Airline"
+      },
+      "predicate": {
+        "raw_predicate": "DISMISSAL_WAS_A_CHOICE",
+        "description": "Dismissal was a choice"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E2",
+          "raw_role": "Airline with the choice",
+          "role_description": "Airline with the choice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F15",
+      "fact_type": "STATE",
+      "description": "The Court held that countersigning of a bad report was not required, because the 1989 note was never put into practice, although it would be good practice.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "I therefore cannot accept that countersigning was mandatory"
+      },
+      "predicate": {
+        "raw_predicate": "COUNTERSIGNING_NOT_REQUIRED",
+        "description": "Countersigning not required"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E15",
+          "raw_role": "Note",
+          "role_description": "Note"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F16",
+      "fact_type": "STATE",
+      "description": "The Court held that Daher and the fourth respondent in substance interviewed, advised and helped the petitioner, though informally.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "I hold that Daher and the 4th Respondent substantially complied with the duty to “interview\" the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "MANUAL_SUBSTANTIALLY_FOLLOWED",
+        "description": "Manual substantially followed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E3",
+          "raw_role": "Officer who complied",
+          "role_description": "Officer who complied"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E5",
+          "raw_role": "Officer who complied",
+          "role_description": "Officer who complied"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E13",
+          "raw_role": "Rules followed",
+          "role_description": "Rules followed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F17",
+      "fact_type": "STATE",
+      "description": "The Court held that there was no unequal treatment: most examples were different, and the one similar officer passed the second check.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "The allegation of unequal treatment therefore fails"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_NOT_COMPARABLE",
+        "description": "Others not comparable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E6",
+          "raw_role": "Officer compared",
+          "role_description": "Officer compared"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E7",
+          "raw_role": "Officers compared",
+          "role_description": "Officers compared"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E8",
+          "raw_role": "Officer compared",
+          "role_description": "Officer compared"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F18",
+      "fact_type": "DECISION",
+      "description": "The Court cannot replace the views of those responsible for the safety of passengers and aircraft with its own.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "we would not be entitled to substitute any opinion of ours in place of the considered views"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_DOES_NOT_REPLACE_SAFETY_VIEWS",
+        "description": "Court does not replace safety views"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E2",
+          "raw_role": "Body responsible for safety",
+          "role_description": "Body responsible for safety"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-030_F19",
+      "fact_type": "DECISION",
+      "description": "The Court held that refusing a third check and ending the employment did not break the Manual or the right to equality; it gave no opinion on matters before the Labour Tribunal.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the refusal to grant the Petitioner a third chance and the termination of his services were not vitiated"
+      },
+      "predicate": {
+        "raw_predicate": "DISMISSAL_NOT_UNLAWFUL",
+        "description": "Dismissal not unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-030_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E1",
+          "raw_role": "Person who lost",
+          "role_description": "Person who lost"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E2",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E13",
+          "raw_role": "Rules not broken",
+          "role_description": "Rules not broken"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E17",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-030_E18",
+          "raw_role": "Tribunal with other questions",
+          "role_description": "Tribunal with other questions"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F3",
+      "target_fact_id": "SLLR-1996-V2-030_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "FAILURE_TO_TRAINING",
+      "description": "Training followed the first failure.",
+      "evidence_text": "Accordingly he was given the task of training the Petitioner on that basis"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F1",
+      "target_fact_id": "SLLR-1996-V2-030_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPOINTMENT_THEN_CHECK",
+      "description": "This was the first check after the appointment.",
+      "evidence_text": "The Petitioner faced his first Recurrent Simulator Check after appointment as Second Officer"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F4",
+      "target_fact_id": "SLLR-1996-V2-030_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "TRAINING_THEN_SECOND_CHECK",
+      "description": "The second check came days later.",
+      "evidence_text": "He then presented himself for the repeat Check"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F5",
+      "target_fact_id": "SLLR-1996-V2-030_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SECOND_FAILURE_TO_DISMISSAL",
+      "description": "The airline ended the employment after the second failure.",
+      "evidence_text": "After considering representations made by him and reports by his superiors"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F6",
+      "target_fact_id": "SLLR-1996-V2-030_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DISMISSAL_THEN_APPLICATION",
+      "description": "The petitioner then came to the Court.",
+      "evidence_text": "His complaint is that his fundamental right under Article 12(1) was infringed"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F8",
+      "target_fact_id": "SLLR-1996-V2-030_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OTHER_MANUAL_REJECTED",
+      "description": "There was no proof that the other manual applied.",
+      "evidence_text": "in the absence of evidence of intention or practice in regard to its distribution and use"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F8",
+      "target_fact_id": "SLLR-1996-V2-030_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_DISMISSAL_ARGUMENT_REJECTED",
+      "description": "The airline may dismiss after a second failure.",
+      "evidence_text": "As for his other submission"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F9",
+      "target_fact_id": "SLLR-1996-V2-030_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_HELP_CLAIM_REJECTED",
+      "description": "The Court found that the petitioner was told what to do.",
+      "evidence_text": "It is therefore more probable that the petitioner was informed by both"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F11",
+      "target_fact_id": "SLLR-1996-V2-030_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OFFICERS_ACCOUNT_ACCEPTED",
+      "description": "The petitioner did not answer this account well.",
+      "evidence_text": "the Petitioner does not satisfactorily deal with Daher's account of what happened after the first Check"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F15",
+      "target_fact_id": "SLLR-1996-V2-030_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_SIGNATURE_NEEDED",
+      "description": "The missing signature does not matter.",
+      "evidence_text": "the assessment forms approved by the Director-General of Civil Aviation do not provide for such countersigning"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F10",
+      "target_fact_id": "SLLR-1996-V2-030_F17",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "COMPARISONS_REJECTED",
+      "description": "The examples were different.",
+      "evidence_text": "all but one of the examples cited are in no way comparable"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F12",
+      "target_fact_id": "SLLR-1996-V2-030_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SAFETY_ARGUMENT_ACCEPTED",
+      "description": "The Court respected the safety views.",
+      "evidence_text": "those entrusted with the duty of ensuring the safety of passengers and aircraft"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F14",
+      "target_fact_id": "SLLR-1996-V2-030_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CHOICE_TO_LAWFUL_DISMISSAL",
+      "description": "The airline used its choice for safety.",
+      "evidence_text": "particularly having regard to the safety considerations involved"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F16",
+      "target_fact_id": "SLLR-1996-V2-030_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MANUAL_FOLLOWED_TO_LAWFUL_DISMISSAL",
+      "description": "The Manual was followed.",
+      "evidence_text": "by reason of non-compliance with the Air Lanka Manual"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F17",
+      "target_fact_id": "SLLR-1996-V2-030_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EQUAL_TREATMENT_TO_LAWFUL_DISMISSAL",
+      "description": "There was no unequal treatment.",
+      "evidence_text": "non-compliance with the Air Lanka Manual and/or unequal treatment"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-030_F18",
+      "target_fact_id": "SLLR-1996-V2-030_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SAFETY_VIEWS_TO_LAWFUL_DISMISSAL",
+      "description": "The Court did not replace the airline's decision.",
+      "evidence_text": "Even if we were to regard this case with greater indulgence"
+    }
+  ],
+  "citations": []
+}

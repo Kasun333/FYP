@@ -1,0 +1,1933 @@
+{
+  "case_id": "SLLR-1983-V1-003",
+  "case_title": "GUNAWARDENA v. PERERA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1983-06-08",
+    "case_number": "S.C. APPLICATION NO.20/83."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1983-V1-003_E1",
+      "name": "Vivienne Gunawardena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a veteran politician aged 66 and President of a women's organisation."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E2",
+      "name": "Officer-in-Charge of the Kollupitiya Police Station",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, accused of the arrest and of degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E3",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E4",
+      "name": "Attorney-General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The third respondent."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E5",
+      "name": "Sub-Inspector Ganeshanantham",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who stated that he arrested the petitioner on Galle Road."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E6",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that allowed the application."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E7",
+      "name": "Soza, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E8",
+      "name": "Ratwatte, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E9",
+      "name": "Colin-Thome, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E10",
+      "name": "Ouida Keuneman",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A companion of the petitioner who gave an affidavit."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E11",
+      "name": "Press photographer",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The cameraman who was taken to the Police Station."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E12",
+      "name": "Constable Thaveendiradas",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A police constable who gave affidavit 1R1."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E13",
+      "name": "Ratnaseeli Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A reserve woman police constable who detained the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E14",
+      "name": "Bernard Soysa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who signed as surety for the petitioner's bail."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E15",
+      "name": "Kollupitiya Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The station where the petitioner was detained."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E16",
+      "name": "Galle Road",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The road along which the petitioner and others walked."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E17",
+      "name": "American Embassy",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place of the demonstration."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E18",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee against cruel, inhuman or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E19",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee against arrest except according to procedure established by law."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E20",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that gives relief for infringement by executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E21",
+      "name": "Section 77 of the Police Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that requires notice of a procession."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E22",
+      "name": "Section 32(1)(f) of the Code of Criminal Procedure Act No. 15 of 1979",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that allows arrest without a warrant for obstructing a police officer."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E23",
+      "name": "Article 14(1)(b) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of freedom of assembly."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E24",
+      "name": "The State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body held liable for the infringement."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E25",
+      "name": "Senior Counsel for the first respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "H.L. de Silva, who argued on State liability."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E26",
+      "name": "Additional Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Sunil de Silva, counsel for the second and third respondents."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E27",
+      "name": "Letter A",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The letter of 18 March 1983 from the petitioner's lawyer."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E28",
+      "name": "Document X",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The typewritten account of the incident filed by the first respondent."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-003_E29",
+      "name": "Women demonstrators",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The members of the women's organisations who took part with the petitioner."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1983-V1-003_F1",
+      "fact_type": "EVENT",
+      "description": "On 8 March 1983 the petitioner and members of women's organisations held a demonstration opposite the American Embassy.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "staged a demonstration displaying banners and placards opposite the American Embassy"
+      },
+      "predicate": {
+        "raw_predicate": "DEMONSTRATED",
+        "description": "Demonstrated"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Participant",
+          "role_description": "Participant"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E29",
+          "raw_role": "Participants",
+          "role_description": "Participants"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E17",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F2",
+      "fact_type": "ACTION",
+      "description": "Policemen snatched the banners as the women passed the Kollupitiya Police Station.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "a posse of policemen snatched the banners which were being taken along"
+      },
+      "predicate": {
+        "raw_predicate": "BANNERS_SNATCHED",
+        "description": "Banners snatched"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E29",
+          "raw_role": "Persons carrying banners",
+          "role_description": "Persons carrying banners"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner heard that the cameraman had been taken to the Police Station for photographing the policemen.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "cameraman who had been walking along with them had been taken to"
+      },
+      "predicate": {
+        "raw_predicate": "CAMERAMAN_TAKEN",
+        "description": "Cameraman taken"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E11",
+          "raw_role": "Person taken",
+          "role_description": "Person taken"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F4",
+      "fact_type": "ACTION",
+      "description": "The petitioner went into the Police Station with companions to ask for the cameraman's release.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "walked into the Police Station to request the cameraman's release"
+      },
+      "predicate": {
+        "raw_predicate": "ENTERED_STATION_VOLUNTARILY",
+        "description": "Entered station voluntarily"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Visitor",
+          "role_description": "Visitor"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E10",
+          "raw_role": "Companion",
+          "role_description": "Companion"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E11",
+          "raw_role": "Person whose release was sought",
+          "role_description": "Person whose release was sought"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F5",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent shouted at the petitioner in the Police Station that the petitioner was under arrest.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "Shut up, you are under arrest"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_BY_FIRST_RESPONDENT",
+        "description": "Arrested by first respondent"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E2",
+          "raw_role": "Alleged arresting officer",
+          "role_description": "Alleged arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F6",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent threw the petitioner on the floor, kicked the petitioner and stood on the petitioner's leg.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "kicked her and put his foot on her leg"
+      },
+      "predicate": {
+        "raw_predicate": "THROWN_AND_KICKED",
+        "description": "Thrown and kicked"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E2",
+          "raw_role": "Alleged assailant",
+          "role_description": "Alleged assailant"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F7",
+      "fact_type": "CONTENTION",
+      "description": "The police officers gave no reason for the petitioner's arrest and detention.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The police officers gave no reason for her arrest and detention"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASON_GIVEN",
+        "description": "No reason given"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E15",
+          "raw_role": "Place of detention",
+          "role_description": "Place of detention"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F8",
+      "fact_type": "CONTENTION",
+      "description": "Sub-Inspector Ganeshanantham saw a procession of over fifty people on Galle Road, and nobody produced a permit.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "neither she nor any other member of the procession produced a permit"
+      },
+      "predicate": {
+        "raw_predicate": "PROCESSION_WITHOUT_PERMIT",
+        "description": "Procession without permit"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Leader asked for permit",
+          "role_description": "Leader asked for permit"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E16",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E29",
+          "raw_role": "Processionists",
+          "role_description": "Processionists"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F9",
+      "fact_type": "ACTION",
+      "description": "The Sub-Inspector ordered the procession to stop and disperse.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "he directed the members of the procession to"
+      },
+      "predicate": {
+        "raw_predicate": "ORDERED_TO_DISPERSE",
+        "description": "Ordered to disperse"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Officer giving order",
+          "role_description": "Officer giving order"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E29",
+          "raw_role": "Persons ordered",
+          "role_description": "Persons ordered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F10",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner pushed the Sub-Inspector aside and carried on with the procession.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "pushed him aside and proceeded with the procession and thereby obstructed him in the performance of his lawful duty"
+      },
+      "predicate": {
+        "raw_predicate": "OBSTRUCTED_OFFICER",
+        "description": "Obstructed officer"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Person accused of obstruction",
+          "role_description": "Person accused of obstruction"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F11",
+      "fact_type": "ACTION",
+      "description": "Sub-Inspector Ganeshanantham arrested the petitioner and four others on Galle Road.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "he arrested the petitioner and four other persons and took charge of the banners"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_BY_SUB_INSPECTOR",
+        "description": "Arrested by sub inspector"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E16",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F12",
+      "fact_type": "CONTENTION",
+      "description": "The Sub-Inspector told the arrested persons the reason for their arrest when he arrested them.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "At the time when he arrested the five persons he informed them of the reason for their arrest"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_GIVEN_AT_ARREST",
+        "description": "Reason given at arrest"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F13",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner slapped Constable Thaveendiradas, who tried to stop the petitioner from leaving the Police Station.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "from going away but she slapped him"
+      },
+      "predicate": {
+        "raw_predicate": "SLAPPED_CONSTABLE",
+        "description": "Slapped constable"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E12",
+          "raw_role": "Constable",
+          "role_description": "Constable"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F14",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent only held the petitioner by the hand, and the petitioner slipped and fell while struggling.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "She struggled to free herself and in doing so slipped and fell"
+      },
+      "predicate": {
+        "raw_predicate": "SLIPPED_AND_FELL",
+        "description": "Slipped and fell"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E2",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Person who fell",
+          "role_description": "Person who fell"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F15",
+      "fact_type": "EVENT",
+      "description": "A woman constable detained the petitioner, who was later released on bail with Mr. Bernard Soysa as surety.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "she was released on bail on Mr. Bernard Soysa signing as surety"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASED_ON_BAIL",
+        "description": "Released on bail"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E14",
+          "raw_role": "Surety",
+          "role_description": "Surety"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E13",
+          "raw_role": "Detaining constable",
+          "role_description": "Detaining constable"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F16",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied under Article 126 for relief for illegal arrest and detention and for cruel, inhuman and degrading treatment.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "She now seeks relief and redress under Article 126 of our Constitution of 1978"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_TO_COURT",
+        "description": "Applied to court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E3",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E4",
+          "raw_role": "Third respondent",
+          "role_description": "Third respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E20",
+          "raw_role": "Provision invoked",
+          "role_description": "Provision invoked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F17",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Court admitted Mrs. Keuneman's late affidavit because the delay was sufficiently explained.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "we felt that the excuse given sufficiently explained the delay"
+      },
+      "predicate": {
+        "raw_predicate": "LATE_AFFIDAVIT_ADMITTED",
+        "description": "Late affidavit admitted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E10",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F18",
+      "fact_type": "DECISION",
+      "description": "The standard of proof is a preponderance of probabilities, as in a civil case.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "standard of proof should be preponderance of probabilities as in a civil case"
+      },
+      "predicate": {
+        "raw_predicate": "CIVIL_STANDARD",
+        "description": "Civil standard"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F19",
+      "fact_type": "DECISION",
+      "description": "The Court requires a high degree of probability in proportion to the gravity of the allegation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "will insist on a high degree of probability"
+      },
+      "predicate": {
+        "raw_predicate": "HIGH_DEGREE_OF_PROBABILITY",
+        "description": "High degree of probability"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F20",
+      "fact_type": "STATE",
+      "description": "The letter from the petitioner's lawyer made no specific allegation of kicking or degrading treatment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "No specific allegation of kicking or degrading treatment"
+      },
+      "predicate": {
+        "raw_predicate": "LETTER_SILENT_ON_KICKING",
+        "description": "Letter silent on kicking"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E27",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Client",
+          "role_description": "Client"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E2",
+          "raw_role": "Person not accused",
+          "role_description": "Person not accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F21",
+      "fact_type": "STATE",
+      "description": "No affidavit of the press photographer was filed, although it would have been very valuable.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "sparked off this incident has not been filed"
+      },
+      "predicate": {
+        "raw_predicate": "PHOTOGRAPHER_AFFIDAVIT_MISSING",
+        "description": "Photographer affidavit missing"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E11",
+          "raw_role": "Missing deponent",
+          "role_description": "Missing deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Party who did not file it",
+          "role_description": "Party who did not file it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F22",
+      "fact_type": "DECISION",
+      "description": "The allegation of degrading treatment was not proved to the high degree of probability required.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "to hold that the allegation of degrading"
+      },
+      "predicate": {
+        "raw_predicate": "DEGRADING_TREATMENT_NOT_PROVED",
+        "description": "Degrading treatment not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Party with burden",
+          "role_description": "Party with burden"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E18",
+          "raw_role": "Right in issue",
+          "role_description": "Right in issue"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F23",
+      "fact_type": "DECISION",
+      "description": "The petitioner did not prove that the first arrest was by the first respondent in the Police Station.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "it cannot be said that the petitioner has affirmatively proved in the manner required"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_BY_FIRST_RESPONDENT_NOT_PROVED",
+        "description": "Arrest by first respondent not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Party with burden",
+          "role_description": "Party with burden"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F24",
+      "fact_type": "DECISION",
+      "description": "The petitioner can rely on the Sub-Inspector's own claim to have made the arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "claim to have arrested her to prove her case"
+      },
+      "predicate": {
+        "raw_predicate": "MAY_RELY_ON_ADMISSION",
+        "description": "May rely on admission"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Party relying",
+          "role_description": "Party relying"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Officer making admission",
+          "role_description": "Officer making admission"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F25",
+      "fact_type": "DECISION",
+      "description": "The Sub-Inspector's failure to state in the affidavit the reason given for the arrest was a grave lapse.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "The omission to mention the reason given at the time of arrest is no doubt a grave lapse"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_NOT_DISCLOSED_IN_AFFIDAVIT",
+        "description": "Reason not disclosed in affidavit"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F26",
+      "fact_type": "DECISION",
+      "description": "Section 77 of the Police Ordinance requires only notice of a procession and not a permit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "No permit or even permission is required but only notice has to be given"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_NOTICE_REQUIRED",
+        "description": "Only notice required"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F27",
+      "fact_type": "DECISION",
+      "description": "Breach of section 77(1) is an offence for which arrest without a warrant is not allowed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "offence for which arrest without a warrant is not permissible"
+      },
+      "predicate": {
+        "raw_predicate": "NO_ARREST_WITHOUT_WARRANT",
+        "description": "No arrest without warrant"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F28",
+      "fact_type": "CONTENTION",
+      "description": "The police were on alert and the Sub-Inspector would have known that no notice of the procession had been given.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "would have been aware that no notice had been given of this procession"
+      },
+      "predicate": {
+        "raw_predicate": "AWARE_NO_NOTICE_GIVEN",
+        "description": "Aware no notice given"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E21",
+          "raw_role": "Provision on notice",
+          "role_description": "Provision on notice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F29",
+      "fact_type": "DECISION",
+      "description": "The Court treated the argument on lack of notice as surmise, because the Sub-Inspector's affidavit did not mention it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "But here we are in the field of surmise"
+      },
+      "predicate": {
+        "raw_predicate": "NOTICE_ARGUMENT_IS_SURMISE",
+        "description": "Notice argument is surmise"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F30",
+      "fact_type": "DECISION",
+      "description": "The Sub-Inspector had no legal basis to order the procession to disperse.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "there was no legal basis for Sub- Inspector Ganeshanantham's order"
+      },
+      "predicate": {
+        "raw_predicate": "DISPERSAL_ORDER_UNLAWFUL",
+        "description": "Dispersal order unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F31",
+      "fact_type": "DECISION",
+      "description": "The petitioner and the others were within their rights to ignore the order, and freedom of assembly is a guaranteed right.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "were well within their rights to ignore the orders"
+      },
+      "predicate": {
+        "raw_predicate": "ENTITLED_TO_IGNORE_ORDER",
+        "description": "Entitled to ignore order"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Person entitled",
+          "role_description": "Person entitled"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E29",
+          "raw_role": "Persons entitled",
+          "role_description": "Persons entitled"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E23",
+          "raw_role": "Right mentioned",
+          "role_description": "Right mentioned"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F32",
+      "fact_type": "DECISION",
+      "description": "The Sub-Inspector could not justify the arrest without a warrant under section 32(1)(f).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "he is in no position to justify arresting the petitioner without a warrant"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_NOT_JUSTIFIED",
+        "description": "Arrest not justified"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E22",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F33",
+      "fact_type": "CONTENTION",
+      "description": "The State is liable only if it authorised, ratified, adopted, condoned or acquiesced in the acts.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "only if the State has either expressly or impliedly authorised or ratified or adopted or condoned or acquiesced in the acts"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_AUTHORISATION_REQUIRED",
+        "description": "State authorisation required"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E25",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E26",
+          "raw_role": "Supporting advocate",
+          "role_description": "Supporting advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E24",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F34",
+      "fact_type": "STATE",
+      "description": "The Inspector-General swore that illegal acts by officers were not and would not be authorised or condoned.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "authorise or condone any illegal acts on the part of his officers"
+      },
+      "predicate": {
+        "raw_predicate": "ILLEGAL_ACTS_NOT_CONDONED",
+        "description": "Illegal acts not condoned"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E3",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F35",
+      "fact_type": "DECISION",
+      "description": "It is a reasonable inference that the Inspector-General adopted the Sub-Inspector's action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "the 2nd respondent is adopting the action taken by"
+      },
+      "predicate": {
+        "raw_predicate": "ACTION_ADOPTED",
+        "description": "Action adopted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E3",
+          "raw_role": "Officer adopting",
+          "role_description": "Officer adopting"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Officer whose action was adopted",
+          "role_description": "Officer whose action was adopted"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F36",
+      "fact_type": "DECISION",
+      "description": "The State is liable when a police officer breaches fundamental rights while enforcing the law.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "the State is liable for the transgressions of fundamental rights he commits when he is enforcing the law"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_LIABLE_FOR_POLICE",
+        "description": "State liable for police"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E24",
+          "raw_role": "Liable party",
+          "role_description": "Liable party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F37",
+      "fact_type": "DECISION",
+      "description": "The State is not liable for infringements in an officer's personal pursuits or to settle personal grudges.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "committed in the course of personal pursuits of a public officer or to pay off his personal grudges"
+      },
+      "predicate": {
+        "raw_predicate": "PERSONAL_ACTS_EXCLUDED",
+        "description": "Personal acts excluded"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E24",
+          "raw_role": "Party not liable",
+          "role_description": "Party not liable"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F38",
+      "fact_type": "DECISION",
+      "description": "The Constitution created a new liability in public law.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "Constitution has created a new liability in public law"
+      },
+      "predicate": {
+        "raw_predicate": "NEW_PUBLIC_LAW_LIABILITY",
+        "description": "New public law liability"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E24",
+          "raw_role": "Liable party",
+          "role_description": "Liable party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F39",
+      "fact_type": "DECISION",
+      "description": "Soza, J. did not agree that State liability should depend on the rank of the official.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "basis of the rank of the official"
+      },
+      "predicate": {
+        "raw_predicate": "NO_DISTINCTION_BY_RANK",
+        "description": "No distinction by rank"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E24",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F40",
+      "fact_type": "DECISION",
+      "description": "The Sub-Inspector's action was executive action whether or not the State adopted it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "whether the State adopted it or not"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_WAS_EXECUTIVE_ACTION",
+        "description": "Arrest was executive action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E24",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F41",
+      "fact_type": "DECISION",
+      "description": "The petitioner's arrest was unlawful and contravened Article 13(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "arrest of the petitioner was unlawful and contravened Article 13(1)"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_1_VIOLATED",
+        "description": "Article 13 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E5",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E19",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E24",
+          "raw_role": "Liable party",
+          "role_description": "Liable party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F42",
+      "fact_type": "DECISION",
+      "description": "The State must pay the petitioner Rs. 2,500 in compensation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "I order the State to pay Rs. 2500/- as compensation to the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E24",
+          "raw_role": "Paying party",
+          "role_description": "Paying party"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Beneficiary",
+          "role_description": "Beneficiary"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E7",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E8",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E9",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F43",
+      "fact_type": "DECISION",
+      "description": "The Court ordered no costs because the award rested on material from the police officers.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "As this award is based on material placed before Court by the Police Officers, I order no costs"
+      },
+      "predicate": {
+        "raw_predicate": "NO_COSTS",
+        "description": "No costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F44",
+      "fact_type": "DECISION",
+      "description": "The Inspector-General must proceed with inquiries into the allegations against the first respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "direct the 2nd respondent to proceed with his inquiries"
+      },
+      "predicate": {
+        "raw_predicate": "INQUIRY_DIRECTED",
+        "description": "Inquiry directed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E3",
+          "raw_role": "Officer directed",
+          "role_description": "Officer directed"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E2",
+          "raw_role": "Person under inquiry",
+          "role_description": "Person under inquiry"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F45",
+      "fact_type": "STATE",
+      "description": "The Court might have considered cross-examination on the affidavits, but the time limit for its order did not allow it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "such a course was not in any event feasible"
+      },
+      "predicate": {
+        "raw_predicate": "CROSS_EXAMINATION_NOT_FEASIBLE",
+        "description": "Cross examination not feasible"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-003_F46",
+      "fact_type": "STATE",
+      "description": "The first respondent stated that document X, which claims to be the petitioner's account, came to the Police Station by post.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "purports to be an account of the. incident by the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "DOCUMENT_RECEIVED_BY_POST",
+        "description": "Document received by post"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-003_E2",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E28",
+          "raw_role": "Document",
+          "role_description": "Document"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-003_E1",
+          "raw_role": "Alleged author",
+          "role_description": "Alleged author"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F1",
+      "target_fact_id": "SLLR-1983-V1-003_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DEMONSTRATION_THEN_SNATCHING",
+      "description": "The banners were snatched on the walk back from the demonstration.",
+      "evidence_text": "As they passed the Kollupitiya Police Station"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F3",
+      "target_fact_id": "SLLR-1983-V1-003_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NEWS_THEN_VISIT",
+      "description": "The petitioner went to the Police Station after hearing about the cameraman.",
+      "evidence_text": "Thereupon the petitioner along with"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F4",
+      "target_fact_id": "SLLR-1983-V1-003_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "VISIT_THEN_ALLEGED_ARREST",
+      "description": "The alleged arrest came after the petitioner asked for the release.",
+      "evidence_text": "The petitioner walked up to him and requested the release of the cameraman"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F5",
+      "target_fact_id": "SLLR-1983-V1-003_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_ASSAULT",
+      "description": "The alleged assault followed the alleged arrest.",
+      "evidence_text": "almost immediately the 1st respondent held her"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F8",
+      "target_fact_id": "SLLR-1983-V1-003_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NO_PERMIT_THEN_ORDER",
+      "description": "The Sub-Inspector gave the order because there was no permit.",
+      "evidence_text": "On thus becoming aware that the procession was being conducted"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F9",
+      "target_fact_id": "SLLR-1983-V1-003_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ORDER_THEN_OBSTRUCTION",
+      "description": "The alleged obstruction followed the order to disperse.",
+      "evidence_text": "The petitioner however pushed him aside"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F10",
+      "target_fact_id": "SLLR-1983-V1-003_F11",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OBSTRUCTION_THEN_ARREST",
+      "description": "The respondents gave obstruction as the reason for the arrest.",
+      "evidence_text": "it was obstruction of a police officer while in the execution of his duty"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F5",
+      "target_fact_id": "SLLR-1983-V1-003_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PLACE_OF_ARREST_DISPUTED",
+      "description": "The respondents say that the arrest took place on Galle Road before the first respondent arrived.",
+      "evidence_text": "the arrest took place on the Galle Road before the 1st respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F6",
+      "target_fact_id": "SLLR-1983-V1-003_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ASSAULT_DISPUTED",
+      "description": "The respondents say that the petitioner slipped and fell.",
+      "evidence_text": "two widely different versions of the incident"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F7",
+      "target_fact_id": "SLLR-1983-V1-003_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REASON_DISPUTED",
+      "description": "The Sub-Inspector stated that a reason was given.",
+      "evidence_text": "he gave the reason for the arrest to the arrestees at the time he arrested them"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F13",
+      "target_fact_id": "SLLR-1983-V1-003_F14",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SLAP_THEN_FALL",
+      "description": "The first respondent is said to have stepped in after the slap.",
+      "evidence_text": "respondent intervened and held her firmly by her hand"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F18",
+      "target_fact_id": "SLLR-1983-V1-003_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STANDARD_ALLOWS_DEGREES",
+      "description": "The civil standard allows different degrees of probability.",
+      "evidence_text": "within this standard there could be"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F19",
+      "target_fact_id": "SLLR-1983-V1-003_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HIGH_DEGREE_NOT_MET",
+      "description": "The evidence did not meet the high degree of probability required.",
+      "evidence_text": "the high degree of probability required"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F20",
+      "target_fact_id": "SLLR-1983-V1-003_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LETTER_WEAKENS_CLAIM",
+      "description": "The silence of the lawyer's letter weighed against the allegation.",
+      "evidence_text": "written obviously on petitioner's instructions"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F21",
+      "target_fact_id": "SLLR-1983-V1-003_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MISSING_AFFIDAVIT_WEAKENS_CLAIM",
+      "description": "The missing affidavit weighed against the allegation.",
+      "evidence_text": "his testimony would have been very valuable"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F21",
+      "target_fact_id": "SLLR-1983-V1-003_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MISSING_AFFIDAVIT_ON_ARREST",
+      "description": "The missing affidavit also weighed against the claim about the arrest.",
+      "evidence_text": "be regarded as a serious shortcoming"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F5",
+      "target_fact_id": "SLLR-1983-V1-003_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "FIRST_ARREST_CLAIM_NOT_ACCEPTED",
+      "description": "The Court did not accept that the first respondent made the first arrest.",
+      "evidence_text": "she was first arrested by the 1st respondent inside the Police Station"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F11",
+      "target_fact_id": "SLLR-1983-V1-003_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ADMISSION_HELPS_PETITIONER",
+      "description": "The Sub-Inspector's admission lets the petitioner prove an arrest.",
+      "evidence_text": "there is the admission by Sub-Inspector Ganeshanantham"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F28",
+      "target_fact_id": "SLLR-1983-V1-003_F29",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NOTICE_ARGUMENT_REJECTED",
+      "description": "The Court rejected the argument on lack of notice.",
+      "evidence_text": "himself says nothing of no notice having been given in his affidavit"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F26",
+      "target_fact_id": "SLLR-1983-V1-003_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_PERMIT_NEEDED",
+      "description": "Because no permit was needed, the order to disperse had no legal basis.",
+      "evidence_text": "permit did not make the continuance of the procession an offence"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F30",
+      "target_fact_id": "SLLR-1983-V1-003_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNLAWFUL_ORDER_MAY_BE_IGNORED",
+      "description": "Because the order was unlawful, it could be ignored.",
+      "evidence_text": "were well within their rights to ignore the orders"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F30",
+      "target_fact_id": "SLLR-1983-V1-003_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNLAWFUL_ORDER_DEFEATS_ARREST",
+      "description": "Because the order was illegal, obstruction could not justify the arrest.",
+      "evidence_text": "is in no position to complain that the petitioner obstructed him"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F27",
+      "target_fact_id": "SLLR-1983-V1-003_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WARRANT_WAS_NEEDED",
+      "description": "The offence did not allow arrest without a warrant.",
+      "evidence_text": "arrest without a warrant is not permissible"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F32",
+      "target_fact_id": "SLLR-1983-V1-003_F41",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNJUSTIFIED_ARREST_IS_VIOLATION",
+      "description": "The unjustified arrest is an infringement of Article 13(1).",
+      "evidence_text": "The arrest constitutes an infringement of a fundamental right"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F24",
+      "target_fact_id": "SLLR-1983-V1-003_F41",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ADMISSION_PROVES_ARREST",
+      "description": "The Sub-Inspector's own account supports the finding of a violation.",
+      "evidence_text": "On his own showing"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F33",
+      "target_fact_id": "SLLR-1983-V1-003_F40",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "AUTHORISATION_NOT_NEEDED",
+      "description": "The Court held that adoption by the State is not needed.",
+      "evidence_text": "whether the State adopted it or not"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F35",
+      "target_fact_id": "SLLR-1983-V1-003_F40",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ADOPTION_MEETS_TEST",
+      "description": "The adoption of the action meets even the respondents' test.",
+      "evidence_text": "passes even the test formulated by learned Senior Counsel"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F36",
+      "target_fact_id": "SLLR-1983-V1-003_F40",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POLICE_POWER_IS_STATE_POWER",
+      "description": "The rule on police powers supports the finding of executive action.",
+      "evidence_text": "acts as an organ of the State"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F38",
+      "target_fact_id": "SLLR-1983-V1-003_F36",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NEW_LIABILITY_BINDS_STATE",
+      "description": "The new public law liability supports the State's liability for the police.",
+      "evidence_text": "must attract State liability"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F40",
+      "target_fact_id": "SLLR-1983-V1-003_F42",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIABILITY_SUPPORTS_COMPENSATION",
+      "description": "The State must pay because the arrest was executive action.",
+      "evidence_text": "The State is liable for the infringement"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F41",
+      "target_fact_id": "SLLR-1983-V1-003_F42",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "The violation resulted in an order for compensation.",
+      "evidence_text": "Therefore I order the State to pay"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-003_F45",
+      "target_fact_id": "SLLR-1983-V1-003_F44",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CONFLICT_LEFT_TO_INQUIRY",
+      "description": "The Court directed an inquiry because it could not test the conflicting evidence.",
+      "evidence_text": "direct the 2nd respondent to proceed with his inquiries"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1981-V1-038",
+      "cited_case_title": "Velmurugu v. The Attorney-General and another, S.C. Application No. 74/81, S.C. Minutes of 9.11.1981",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "agree with Wanasundera, J. that the standard of proof"
+    },
+    {
+      "cited_case_id": "AC-1979-385",
+      "cited_case_title": "Maharaj v. The Attorney General of Trinidad and Tobago (No. 2) [1979] A.C. 385",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "The nature of the liability has been neatly explained by Lord Diplock"
+    },
+    {
+      "cited_case_id": "WLR-1980-2-510",
+      "cited_case_title": "Thornhill v. Attorney General of Trinidad and Tobago [1980] 2 W.L.R. 510",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "again made an authoritative"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-040",
+      "cited_case_title": "Mariyadas Raj v. Attorney General and another, S.C. Application No. 130/82, S.C. Minutes of 14.2.1983",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "respectfully agree"
+    }
+  ]
+}

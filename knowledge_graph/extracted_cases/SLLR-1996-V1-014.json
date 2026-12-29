@@ -1,0 +1,838 @@
+{
+  "case_id": "SLLR-1996-V1-014",
+  "case_title": "ATUKORALE V. ATTORNEY GENERAL",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1995-12-28",
+    "case_number": "S.C. (S.D) NO. 2 of 1995."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1996-V1-014_E1",
+      "name": "Atukorale",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a citizen who challenged the Bill."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E2",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The respondent, who defended the Bill for the State."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E3",
+      "name": "K.N. Choksy PC",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E4",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that examined the Bill."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E5",
+      "name": "G.P.S de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who took part in the unanimous determination."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E6",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who took part in the unanimous determination."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E7",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who took part in the unanimous determination."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E8",
+      "name": "Parliament",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that makes laws."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E9",
+      "name": "Minister",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Minister who would get new powers over Pradeshiya Sabhas."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E10",
+      "name": "Cabinet of Ministers",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that considered new boundaries from about 1989."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E11",
+      "name": "Pradeshiya Sabhas",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The elected local bodies affected by the Bill."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E12",
+      "name": "Bill to amend the Pradeshiya Sabhas Act",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Bill challenged in this case."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E13",
+      "name": "Clause 2 of the Bill",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The clause that adds sections 9A and 9B to the Act."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E14",
+      "name": "Pradeshiya Sabhas Act",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law that sets up Pradeshiya Sabhas, with guidelines in sections 2 and 4."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E15",
+      "name": "Article 3 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that sovereignty is in the People and includes the franchise."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E16",
+      "name": "Article 4(e) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on how the franchise is used."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E17",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E18",
+      "name": "Article 84 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on the special majority for inconsistent Bills."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E19",
+      "name": "Article 27(4) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The state policy on strengthening democratic government."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E20",
+      "name": "Article 154 G (3) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on getting views on a Bill before it is placed on the Order Paper."
+    },
+    {
+      "entity_id": "SLLR-1996-V1-014_E21",
+      "name": "Article 121(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision under which the petition was made."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1996-V1-014_F1",
+      "fact_type": "STATE",
+      "description": "Clause 2 of the Bill would let the Minister change the limits and number of members of a Pradeshiya Sabha and dissolve it.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "dissolve any existing Pradeshiya Sabha and direct that it shall be replaced by a new Pradeshiya Sabha"
+      },
+      "predicate": {
+        "raw_predicate": "BILL_GIVES_MINISTER_POWERS",
+        "description": "Bill gives minister powers"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E13",
+          "raw_role": "Clause",
+          "role_description": "Clause"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E12",
+          "raw_role": "Bill",
+          "role_description": "Bill"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E9",
+          "raw_role": "Person given power",
+          "role_description": "Person given power"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E11",
+          "raw_role": "Bodies affected",
+          "role_description": "Bodies affected"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E14",
+          "raw_role": "Act to be changed",
+          "role_description": "Act to be changed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F2",
+      "fact_type": "STATE",
+      "description": "Under the existing Act, the limits follow the Assistant Government Agent's division, and the number of members depends on the area, population and development.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "having regard to the extent, population and the level of economic development of the Pradeshiya Sabha area"
+      },
+      "predicate": {
+        "raw_predicate": "EXISTING_LAW_HAS_GUIDELINES",
+        "description": "Existing law has guidelines"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E14",
+          "raw_role": "Law",
+          "role_description": "Law"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E9",
+          "raw_role": "Person who decides",
+          "role_description": "Person who decides"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E11",
+          "raw_role": "Bodies concerned",
+          "role_description": "Bodies concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F3",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner claimed that the Bill is inconsistent with Articles 3 and 12(1), and that Article 154 G (3) was not followed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "PETITION under Article 121(1) of the Constitution against Bill to amend the Pradeshiya Sabhas Act"
+      },
+      "predicate": {
+        "raw_predicate": "CITIZEN_PETITION_FILED",
+        "description": "Citizen petition filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E12",
+          "raw_role": "Bill challenged",
+          "role_description": "Bill challenged"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E21",
+          "raw_role": "Basis of the petition",
+          "role_description": "Basis of the petition"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E15",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E17",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E20",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F4",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "At the hearing the petitioner's counsel limited the objections to Articles 3 and 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he would limit the objections to the Bill by confining himself to the submissions based on Articles 3 and 12(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTIONS_LIMITED",
+        "description": "Objections limited"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E3",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E15",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E17",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F5",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the Minister's powers would harm the franchise of the voters, so the Bill is inconsistent with Article 3.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "would adversely affect the franchise of the voters who elected the existing Pradeshiya Sabhas"
+      },
+      "predicate": {
+        "raw_predicate": "POWERS_HURT_FRANCHISE",
+        "description": "Powers hurt franchise"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E3",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E9",
+          "raw_role": "Person given power",
+          "role_description": "Person given power"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E11",
+          "raw_role": "Bodies elected",
+          "role_description": "Bodies elected"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E15",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F6",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the franchise in Article 3 must be read widely and that Article 4(e) is not a complete list.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "this Court should give the expression 'franchise' in Article 3 a wider construction"
+      },
+      "predicate": {
+        "raw_predicate": "FRANCHISE_HAS_WIDE_MEANING",
+        "description": "Franchise has wide meaning"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E3",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E15",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E16",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E19",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F7",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that powers without guidelines would lead to discrimination, against Article 12(1).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "Mr. Choksy next submitted that Clause 2 of the Bill is inconsistent with Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "NO_GUIDELINES_CAUSE_DISCRIMINATION",
+        "description": "No guidelines cause discrimination"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E3",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E13",
+          "raw_role": "Clause challenged",
+          "role_description": "Clause challenged"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E9",
+          "raw_role": "Person given power",
+          "role_description": "Person given power"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E17",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F8",
+      "fact_type": "CONTENTION",
+      "description": "The Attorney-General argued that the Bill is needed because the administrative limits of the divisions were revised and the Act has no provision for such changes.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the amending Bill has become necessary in consequence of a revision of the administrative limits"
+      },
+      "predicate": {
+        "raw_predicate": "BILL_NEEDED_FOR_NEW_BOUNDARIES",
+        "description": "Bill needed for new boundaries"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E2",
+          "raw_role": "Person making the argument",
+          "role_description": "Person making the argument"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E12",
+          "raw_role": "Bill",
+          "role_description": "Bill"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E10",
+          "raw_role": "Body that considered the boundaries",
+          "role_description": "Body that considered the boundaries"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E14",
+          "raw_role": "Act without the provision",
+          "role_description": "Act without the provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F9",
+      "fact_type": "CONTENTION",
+      "description": "The Attorney-General accepted that guidelines are needed and said that the powers would be used under the guidelines in the existing laws.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The Attorney-General does not deny the need for adequate guidelines for the exercise of the powers vested in the Minister"
+      },
+      "predicate": {
+        "raw_predicate": "NEED_FOR_GUIDELINES_ACCEPTED",
+        "description": "Need for guidelines accepted"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E2",
+          "raw_role": "Person making the argument",
+          "role_description": "Person making the argument"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E9",
+          "raw_role": "Person given power",
+          "role_description": "Person given power"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E14",
+          "raw_role": "Law with guidelines",
+          "role_description": "Law with guidelines"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F10",
+      "fact_type": "DECISION",
+      "description": "The franchise in Article 3 covers only the elections of the President and Members of Parliament and Referendums, and not local elections.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "limited it to voting at the occasions referred to in Article 4(e)"
+      },
+      "predicate": {
+        "raw_predicate": "FRANCHISE_LIMITED_TO_ARTICLE_4_E",
+        "description": "Franchise limited to article 4 e"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E8",
+          "raw_role": "Body that set the limit",
+          "role_description": "Body that set the limit"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E15",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E16",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F11",
+      "fact_type": "DECISION",
+      "description": "The Court held that Clause 2 is not inconsistent with Article 3, so no Referendum is needed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "we hold that Clause 2 of the Bill is not inconsistent with Article 3 of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "BILL_CONSISTENT_WITH_ARTICLE_3",
+        "description": "Bill consistent with article 3"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E13",
+          "raw_role": "Clause examined",
+          "role_description": "Clause examined"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E15",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F12",
+      "fact_type": "DECISION",
+      "description": "Parliament must make sure that its laws give equality and equal protection to persons in similar circumstances.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "in enacting legislation Parliament is bound to ensure equality before the law and equal protection of the law"
+      },
+      "predicate": {
+        "raw_predicate": "LAWS_MUST_ENSURE_EQUALITY",
+        "description": "Laws must ensure equality"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E8",
+          "raw_role": "Body bound",
+          "role_description": "Body bound"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E17",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F13",
+      "fact_type": "DECISION",
+      "description": "The headnote states that Clause 2 is inconsistent with Article 12(1) because it has no proper guidelines, so it needs a special majority under Article 84.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the impugned clause is inconsistent with Article 12(1) and it can only be passed with the special majority required under paragraph 2 of Article 84"
+      },
+      "predicate": {
+        "raw_predicate": "CLAUSE_INCONSISTENT_WITH_ARTICLE_12_1",
+        "description": "Clause inconsistent with article 12 1"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E13",
+          "raw_role": "Clause examined",
+          "role_description": "Clause examined"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E17",
+          "raw_role": "Provision broken",
+          "role_description": "Provision broken"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E18",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E9",
+          "raw_role": "Person given power without guidelines",
+          "role_description": "Person given power without guidelines"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V1-014_F14",
+      "fact_type": "DECISION",
+      "description": "The headnote states that the clause would no longer be inconsistent with Article 12(1) if it is changed in the way given by the Court.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "it will cease to be inconsistent with Article 12(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "AMENDMENT_WOULD_CURE_CLAUSE",
+        "description": "Amendment would cure clause"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V1-014_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E13",
+          "raw_role": "Clause to be changed",
+          "role_description": "Clause to be changed"
+        },
+        {
+          "entity_id": "SLLR-1996-V1-014_E17",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1996-V1-014_F1",
+      "target_fact_id": "SLLR-1996-V1-014_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "BILL_TO_PETITION",
+      "description": "The petition is against these powers.",
+      "evidence_text": "the power vested in the Minister to vary the limits of Pradeshiya Sabhas"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-014_F3",
+      "target_fact_id": "SLLR-1996-V1-014_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PETITION_THEN_LIMIT",
+      "description": "Some objections were dropped at the hearing.",
+      "evidence_text": "At the hearing before us"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-014_F6",
+      "target_fact_id": "SLLR-1996-V1-014_F5",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WIDE_MEANING_TO_HARM",
+      "description": "The first argument depends on a wide meaning of franchise.",
+      "evidence_text": "He argued that the expression \"franchise\" should not be limited"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-014_F6",
+      "target_fact_id": "SLLR-1996-V1-014_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "WIDE_MEANING_REJECTED",
+      "description": "The Court did not accept the wide meaning.",
+      "evidence_text": "has not been adopted"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-014_F10",
+      "target_fact_id": "SLLR-1996-V1-014_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMITED_FRANCHISE_TO_CONSISTENT",
+      "description": "Local elections are not part of the franchise in Article 3.",
+      "evidence_text": "For the foregoing reasons, we hold that Clause 2"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-014_F5",
+      "target_fact_id": "SLLR-1996-V1-014_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "FRANCHISE_ARGUMENT_REJECTED",
+      "description": "The Court rejected the main argument.",
+      "evidence_text": "the Bill will not require the approval by the People at a Referendum"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-014_F12",
+      "target_fact_id": "SLLR-1996-V1-014_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EQUALITY_DUTY_APPLIED",
+      "description": "A law without guidelines does not ensure equality.",
+      "evidence_text": "the absence of appropriate guidelines would result in discrimination"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-014_F7",
+      "target_fact_id": "SLLR-1996-V1-014_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GUIDELINE_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted this argument.",
+      "evidence_text": "The proposed legislation did not carry appropriate guidelines for the exercise of the powers of the Minister"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-014_F9",
+      "target_fact_id": "SLLR-1996-V1-014_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NEED_FOR_GUIDELINES_AGREED",
+      "description": "The State agreed that guidelines are needed.",
+      "evidence_text": "subject to the guidelines contained in sections 2 and 4 respectively"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V1-014_F13",
+      "target_fact_id": "SLLR-1996-V1-014_F14",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DEFECT_TO_CURE",
+      "description": "The Court said how the defect can be removed.",
+      "evidence_text": "If the impugned clause (2) of the Bill is amended as specified"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "ALLER-1979-3-21",
+      "cited_case_title": "Minister of Home Affairs v. Fisher (1979) 3 All ER 21 (PC)",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the Constitution should be liberally interpreted in the context of contemporary circumstances"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-029",
+      "cited_case_title": "Re The Thirteenth Amendment to the Constitution (1987) 2 Sri L.R. 324",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Article 4 is not entrenched and is open to amendment provided that such amendment has no prejudicial impact on the sovereignty of the People"
+    }
+  ]
+}

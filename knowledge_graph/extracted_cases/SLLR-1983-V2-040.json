@@ -1,0 +1,1365 @@
+{
+  "case_id": "SLLR-1983-V2-040",
+  "case_title": "MARIYADAS RAJ v. ATTORNEY GENERAL AND ANOTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1983-02-14",
+    "case_number": "S.C. APPLICATION NO. 130/83"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1983-V2-040_E1",
+      "name": "Mariyadas Raj",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a citizen of India who was visiting Sri Lanka."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E2",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, who answers for the State."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E3",
+      "name": "Nihal Karunaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, an Inspector of Police at Chilaw."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E4",
+      "name": "Dhammika Godagama",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Sub-Inspector of Police at Chilaw who arrested the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E5",
+      "name": "Anthony Rodrigo",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person at whose house in Chilaw the petitioner was staying."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E6",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that allowed the application against the State."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E7",
+      "name": "Sharvananda, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E8",
+      "name": "Ranasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E9",
+      "name": "Rodrigo, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E10",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "V.S.A. Pullenayagam, who appeared with others for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E11",
+      "name": "Deputy Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Priyantha Perera, counsel for the first respondent."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E12",
+      "name": "Acting Magistrate",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judicial officer who remanded the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E13",
+      "name": "Chilaw Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The station to which the petitioner was taken."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E14",
+      "name": "State of Sri Lanka",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The State, which was held liable for the action of its officer."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E15",
+      "name": "Indian passport and Sri Lankan visa",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The documents that show that the petitioner was in Sri Lanka lawfully."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E16",
+      "name": "B Report",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The police report of 13 November 1982 to the court."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E17",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee against cruel and inhuman treatment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E18",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be arrested only by lawful procedure and to be told the reasons."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E19",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on relief for a violation by executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E20",
+      "name": "Article 4(d) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The duty of all organs of government to respect fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E21",
+      "name": "Section 23(1) of the Code of Criminal Procedure Act No. 15 of 1979",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The duty to tell a person the nature of the charge when making an arrest."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-040_E22",
+      "name": "International Covenant on Civil and Political Rights",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Covenant that also requires reasons at the time of arrest."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1983-V2-040_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner came to Sri Lanka on 10 November 1982 on a visa issued in Madras on 2 November 1982.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "He has come to Sri Lanka on 10.11.1 982 on a Sri Lankan visa"
+      },
+      "predicate": {
+        "raw_predicate": "ARRIVED_ON_VISA",
+        "description": "Arrived on visa"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Visitor",
+          "role_description": "Visitor"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E15",
+          "raw_role": "Travel documents",
+          "role_description": "Travel documents"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F2",
+      "fact_type": "EVENT",
+      "description": "The police arrested the petitioner in the early hours of 13 November 1982.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "who arrested the petitioner in the early hours of 13.1 1.1 982"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED",
+        "description": "Arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E4",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the second respondent woke, assaulted and arrested them at Anthony Rodrigo's house and took them to the Chilaw Police Station.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "was brutally assaulted and was arrested and taken to the Chilaw Police Station"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_BY_SECOND_RESPONDENT",
+        "description": "Assaulted by second respondent"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Person assaulted",
+          "role_description": "Person assaulted"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E5",
+          "raw_role": "Householder",
+          "role_description": "Householder"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E13",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F4",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner was not told the reason for the arrest.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he was not informed of the cause or ground for his arrest"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_TOLD_REASONS",
+        "description": "Not told reasons"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F5",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner told the police about being a visitor from India and offered to show a passport and air ticket.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he had stated that he could show his passport and air ticket"
+      },
+      "predicate": {
+        "raw_predicate": "OFFERED_PASSPORT",
+        "description": "Offered passport"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E15",
+          "raw_role": "Documents offered",
+          "role_description": "Documents offered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F6",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The petitioner was produced before the Acting Magistrate on 13 November 1982 and was remanded.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "on the order of the Magistrate he was remanded"
+      },
+      "predicate": {
+        "raw_predicate": "REMANDED",
+        "description": "Remanded"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E12",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F7",
+      "fact_type": "EVENT",
+      "description": "The petitioner was discharged from detention on 3 December 1982.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "He was ultimately discharged from detention only on 3.1 2.1 982"
+      },
+      "predicate": {
+        "raw_predicate": "DISCHARGED",
+        "description": "Discharged"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner filed a petition under Article 126 for violations of Articles 11 and 13(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "By his petition under Article 126 of the Constitution the petitioner complains"
+      },
+      "predicate": {
+        "raw_predicate": "PETITION_FILED",
+        "description": "Petition filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E3",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E18",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E19",
+          "raw_role": "Jurisdiction",
+          "role_description": "Jurisdiction"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F9",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent denied any part in the arrest and assault.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he had nothing to do with the arrest and assault of the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "SECOND_RESPONDENT_DENIES",
+        "description": "Second respondent denies"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E3",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F10",
+      "fact_type": "CONTENTION",
+      "description": "Sub-Inspector Godagama stated that the arrest was made on suspicion that the petitioner was an illegal immigrant.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he arrested the petitioner because he suspected the petitioner to be an illegal immigrant"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_ON_SUSPICION",
+        "description": "Arrest on suspicion"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E4",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F11",
+      "fact_type": "STATE",
+      "description": "It appears that the petitioner wrongly identified the second respondent as the officer who made the arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner had made a mistake in identifying the 2nd Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "MISTAKEN_IDENTITY",
+        "description": "Mistaken identity"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Person who was mistaken",
+          "role_description": "Person who was mistaken"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E3",
+          "raw_role": "Person wrongly identified",
+          "role_description": "Person wrongly identified"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F12",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "Counsel did not press the case against the second respondent.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The case against 2nd Respondent was therefore not pressed by Counsel for the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "CASE_NOT_PRESSED",
+        "description": "Case not pressed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E3",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F13",
+      "fact_type": "STATE",
+      "description": "The B Report states that the police took the petitioner into custody because the petitioner had come from India and had no visa.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "found that he has come from India and that he has no visa to remain here"
+      },
+      "predicate": {
+        "raw_predicate": "B_REPORT_CONTENT",
+        "description": "B report content"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E16",
+          "raw_role": "Report",
+          "role_description": "Report"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Person in custody",
+          "role_description": "Person in custody"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F14",
+      "fact_type": "CONTENTION",
+      "description": "Counsel pointed out that Godagama's affidavit did not refute the claim that no reasons were given.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "had not refuted the petitioner's averments in his affidavit"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_REFUTED",
+        "description": "Not refuted"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E4",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F15",
+      "fact_type": "STATE",
+      "description": "If the reason had been given, the petitioner could have shown the passport and visa and removed the suspicion.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "could and would have satisfied Sub-Inspector that he was not an illegal immigrant"
+      },
+      "predicate": {
+        "raw_predicate": "PASSPORT_WOULD_HAVE_CLEARED_DOUBT",
+        "description": "Passport would have cleared doubt"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E4",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E15",
+          "raw_role": "Documents",
+          "role_description": "Documents"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F16",
+      "fact_type": "DECISION",
+      "description": "It was established that the arresting officer did not tell the petitioner the reasons for the arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "when he was arrested he was not made aware of the reasons for his arrest"
+      },
+      "predicate": {
+        "raw_predicate": "REASONS_NOT_GIVEN",
+        "description": "Reasons not given"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E4",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F17",
+      "fact_type": "STATE",
+      "description": "Articles 11 and 13(1) apply to all persons and not only to citizens.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "apply to all persons; not only to citizens"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_APPLY_TO_ALL",
+        "description": "Rights apply to all"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E17",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E18",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F18",
+      "fact_type": "DECISION",
+      "description": "A person must be told the reason on being arrested, and without this the detention after the arrest is illegal.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "if he is not informed, his detention after the arrest is illegal"
+      },
+      "predicate": {
+        "raw_predicate": "DUTY_TO_GIVE_REASONS",
+        "description": "Duty to give reasons"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E18",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E21",
+          "raw_role": "Similar statutory duty",
+          "role_description": "Similar statutory duty"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E22",
+          "raw_role": "Similar international rule",
+          "role_description": "Similar international rule"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F19",
+      "fact_type": "STATE",
+      "description": "The rule gives the arrested person the earliest chance to clear up a mistake in the officer's mind.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "to afford the earliest opportunity to the arrested person to remove any mistake"
+      },
+      "predicate": {
+        "raw_predicate": "PURPOSE_OF_RULE",
+        "description": "Purpose of rule"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E18",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F20",
+      "fact_type": "CONTENTION",
+      "description": "The petition should fail because Godagama was not made a respondent and a finding would go against that officer.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the petition should fail for the reason that Godagama"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICER_NOT_RESPONDENT",
+        "description": "Officer not respondent"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E4",
+          "raw_role": "Officer not named",
+          "role_description": "Officer not named"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F21",
+      "fact_type": "DECISION",
+      "description": "Article 126 protects against violations by the State, and relief is granted principally against the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The relief granted is principally against the State"
+      },
+      "predicate": {
+        "raw_predicate": "CLAIM_IS_AGAINST_STATE",
+        "description": "Claim is against state"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E14",
+          "raw_role": "Party liable",
+          "role_description": "Party liable"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F22",
+      "fact_type": "CONTENTION",
+      "description": "The police officer's action was not executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the action of the Police Officer concerned does not constitute"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_EXECUTIVE_ACTION",
+        "description": "Not executive action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E4",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E19",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F23",
+      "fact_type": "DECISION",
+      "description": "A police officer on duty represents the executive arm of the State, so the officer's action is the action of the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "he represents the executive arm of the State and his action is to be deemed the action of the State"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_ACTION_IS_STATE_ACTION",
+        "description": "Police action is state action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E4",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E14",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F24",
+      "fact_type": "STATE",
+      "description": "Article 4(d) requires all organs of government to secure and advance fundamental rights and not to restrict them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "mandates all organs of government not to restrict or deny the fundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "ORGANS_MUST_RESPECT_RIGHTS",
+        "description": "Organs must respect rights"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E20",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F25",
+      "fact_type": "DECISION",
+      "description": "The petitioner's right under Article 13(1) was violated by executive or administrative action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "his fundamental right assured to him by Article 13(1) of the Constitution has been infringed"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_1_VIOLATED",
+        "description": "Article 13 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Person whose right was violated",
+          "role_description": "Person whose right was violated"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E18",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E4",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F26",
+      "fact_type": "DECISION",
+      "description": "The material does not justify a declaration of cruel and inhuman treatment under Article 11, and counsel did not press this claim.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "The material on record does not justify the grant of a declaration"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_NOT_PROVED",
+        "description": "Article 11 not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E17",
+          "raw_role": "Right not proved to be violated",
+          "role_description": "Right not proved to be violated"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F27",
+      "fact_type": "DECISION",
+      "description": "The State is liable to pay fair compensation for Godagama's default.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "liable to pay a fair compensation"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_LIABLE",
+        "description": "State liable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E14",
+          "raw_role": "Party liable",
+          "role_description": "Party liable"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E4",
+          "raw_role": "Officer at fault",
+          "role_description": "Officer at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F28",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the arrest violated Article 13(1), and ordered the State to pay Rs. 5,000 and the first respondent to pay costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "direct the State to pay Rs. 5000/- as compensation to the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "DECLARATION_AND_COMPENSATION",
+        "description": "Declaration and compensation"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E14",
+          "raw_role": "Party to pay compensation",
+          "role_description": "Party to pay compensation"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E2",
+          "raw_role": "Party to pay costs",
+          "role_description": "Party to pay costs"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E18",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E7",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E8",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E9",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F29",
+      "fact_type": "DECISION",
+      "description": "The Court made no order against Godagama, who was not a party, but strongly disapproved of the officer's conduct.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "I do not make any order against him though strongly I disapprove"
+      },
+      "predicate": {
+        "raw_predicate": "NO_ORDER_AGAINST_GODAGAMA",
+        "description": "No order against godagama"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E4",
+          "raw_role": "Officer not a party",
+          "role_description": "Officer not a party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-040_F30",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application against the second respondent and ordered the petitioner to pay that respondent Rs. 150 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "I dismiss the application against him and direct the petitioner to pay him Rs. 150"
+      },
+      "predicate": {
+        "raw_predicate": "DISMISSED_AGAINST_SECOND_RESPONDENT",
+        "description": "Dismissed against second respondent"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-040_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E3",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-040_E1",
+          "raw_role": "Party to pay costs",
+          "role_description": "Party to pay costs"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F1",
+      "target_fact_id": "SLLR-1983-V2-040_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARRIVAL_THEN_ARREST",
+      "description": "The arrest took place a few days after the petitioner arrived.",
+      "evidence_text": "having come from India two days ago"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F2",
+      "target_fact_id": "SLLR-1983-V2-040_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_REMAND",
+      "description": "The petitioner was remanded on the day of the arrest.",
+      "evidence_text": "was produced before the Acting Magistrate"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F6",
+      "target_fact_id": "SLLR-1983-V2-040_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMAND_THEN_DISCHARGE",
+      "description": "The petitioner was released after the remand.",
+      "evidence_text": "He was ultimately discharged from detention"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F3",
+      "target_fact_id": "SLLR-1983-V2-040_F9",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SECOND_RESPONDENT_DISPUTES",
+      "description": "The second respondent denied the claim.",
+      "evidence_text": "he had nothing to do with the arrest and assault"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F9",
+      "target_fact_id": "SLLR-1983-V2-040_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DENIAL_SUPPORTS_MISTAKE",
+      "description": "The affidavits show that the petitioner was mistaken about the officer.",
+      "evidence_text": "In view of these affidavits"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F11",
+      "target_fact_id": "SLLR-1983-V2-040_F12",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "MISTAKE_TO_CASE_NOT_PRESSED",
+      "description": "Counsel did not press the case because of the mistake.",
+      "evidence_text": "was therefore not pressed"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F10",
+      "target_fact_id": "SLLR-1983-V2-040_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GODAGAMA_SHOWS_MISTAKE",
+      "description": "Godagama's own statement shows that another officer made the arrest.",
+      "evidence_text": "who arrested the petitioner in the early hours"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F4",
+      "target_fact_id": "SLLR-1983-V2-040_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CLAIM_ACCEPTED",
+      "description": "The Court accepted the petitioner's claim.",
+      "evidence_text": "The allegation of the petitioner that when he was arrested"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F13",
+      "target_fact_id": "SLLR-1983-V2-040_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REPORT_SUPPORTS_CLAIM",
+      "description": "The B Report supports the petitioner's version.",
+      "evidence_text": "provides relevant material"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F14",
+      "target_fact_id": "SLLR-1983-V2-040_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_DENIAL_SUPPORTS_CLAIM",
+      "description": "The missing denial supports the finding that no reasons were given.",
+      "evidence_text": "the allegation of infringement of the petitioner's constitutional right"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F15",
+      "target_fact_id": "SLLR-1983-V2-040_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNUSED_PASSPORT_SUPPORTS_CLAIM",
+      "description": "It is not believable that the petitioner would not show the passport if told the reason.",
+      "evidence_text": "These circumstances tend to militate against the acceptance of any denial by Godagama"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F19",
+      "target_fact_id": "SLLR-1983-V2-040_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PURPOSE_SUPPORTS_DUTY",
+      "description": "The purpose of the rule explains the duty to give reasons.",
+      "evidence_text": "There is thus good reason and sense for the person arrested to be entitled to know why he is being arrested"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F20",
+      "target_fact_id": "SLLR-1983-V2-040_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PARTY_OBJECTION_REJECTED",
+      "description": "The Court rejected the objection about the missing officer.",
+      "evidence_text": "This submission is based on a misapprehension"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F22",
+      "target_fact_id": "SLLR-1983-V2-040_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EXECUTIVE_ACTION_OBJECTION_REJECTED",
+      "description": "The Court rejected the argument on executive action.",
+      "evidence_text": "In my view this contention is not well founded"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F16",
+      "target_fact_id": "SLLR-1983-V2-040_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_REASONS_TO_VIOLATION",
+      "description": "The failure to give reasons violated Article 13(1).",
+      "evidence_text": "the petitioner was not informed of the reasons for which he was arrested, in contravention of Article 13(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F18",
+      "target_fact_id": "SLLR-1983-V2-040_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DUTY_APPLIED",
+      "description": "The duty to give reasons was applied to this arrest.",
+      "evidence_text": "was not according to procedure established by law"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F23",
+      "target_fact_id": "SLLR-1983-V2-040_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATE_ACTION_TO_VIOLATION",
+      "description": "The officer's action counts as executive or administrative action.",
+      "evidence_text": "On the application of the above criterion"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F21",
+      "target_fact_id": "SLLR-1983-V2-040_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CLAIM_AGAINST_STATE_TO_LIABILITY",
+      "description": "The State itself is liable under Article 126.",
+      "evidence_text": "it is a liability of the State itself"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F23",
+      "target_fact_id": "SLLR-1983-V2-040_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATE_ACTION_TO_LIABILITY",
+      "description": "The State answers for how its officer used the powers.",
+      "evidence_text": "the State cannot disown responsibility"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F25",
+      "target_fact_id": "SLLR-1983-V2-040_F28",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_ORDER",
+      "description": "The violation led to the declaration and compensation.",
+      "evidence_text": "I allow the application of the petitioner against the 1st Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F27",
+      "target_fact_id": "SLLR-1983-V2-040_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIABILITY_TO_COMPENSATION",
+      "description": "The State's liability supports the compensation order.",
+      "evidence_text": "direct the State to pay"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-040_F11",
+      "target_fact_id": "SLLR-1983-V2-040_F30",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "MISTAKE_TO_DISMISSAL",
+      "description": "The application against the second respondent failed because of the mistake.",
+      "evidence_text": "mistakenly made Inspector Nihal Karunaratne. the 2nd Respondent, instead of Sub-Inspector, Godagama"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "NLR-52-324",
+      "cited_case_title": "Muthusamy v. Kannangara 52 NLR 524",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "in Muthusamy v. Kannangara"
+    },
+    {
+      "cited_case_id": "AC-1947-573",
+      "cited_case_title": "Christie v. Leachinsky (1947) AC 573",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "According to Viscount Simon in the Leachinsky's case"
+    },
+    {
+      "cited_case_id": "NLR-55-457",
+      "cited_case_title": "Corea v. The Queen 55 NLR 457",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In Corea v. The Queen"
+    },
+    {
+      "cited_case_id": "US-318-332",
+      "cited_case_title": "McNabb v. U.S.A. (1943) 318 US 332",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In McNabb v. U.S.A"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V1-038",
+      "cited_case_title": "Velmurugu v. Attorney-General and Another, S.C. Application No. 74/81, S.C. Minutes of 9.11.1981",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "it is apposite that I should reiterate what I stated in my judgment in Velmurugu v. Attorney-General"
+    },
+    {
+      "cited_case_id": "AC-1979-385",
+      "cited_case_title": "Maharaja v. Attorney-General of Trinidad (1978) 2 All ER 670",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "vide Maharaja v. Attorney-General of Trinidad"
+    },
+    {
+      "cited_case_id": "AC-1981-61",
+      "cited_case_title": "Thornhill v. Attorney-General (1981) AC 61",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "As was stated by the Privy Council in Thornhill v. Attorney-General"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V1-012",
+      "cited_case_title": "Ratnasara Thero v. Udugampola, S.C. Application No. 125/82, S.C. Minutes of 8.2.83",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "It is to be noted that in Ratnasara Thero v. Udugampola"
+    }
+  ]
+}

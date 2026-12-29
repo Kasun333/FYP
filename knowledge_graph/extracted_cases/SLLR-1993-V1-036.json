@@ -1,0 +1,1041 @@
+{
+  "case_id": "SLLR-1993-V1-036",
+  "case_title": "SURENDRAN v. THE UNIVERSITY GRANTS COMMISSION AND ANOTHER",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1993-03-26",
+    "case_number": "S.C. APPEAL NO. 480/92."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1993-V1-036_E1",
+      "name": "Surendran",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a student from the Jaffna District who wanted to study Engineering."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E2",
+      "name": "University Grants Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent, which selects students for the universities."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E3",
+      "name": "Chairman of the University Grants Commission",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person whose affidavit gave reasons for dividing the Merit Quota."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E4",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E5",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E6",
+      "name": "Goonewardena, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E7",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E8",
+      "name": "R. K. W. Goonasekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E9",
+      "name": "D. P. Kumarasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Deputy Solicitor-General for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E10",
+      "name": "Rules Relating to Admission to Undergraduate Courses in the Universities",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The admission rules for 1991/92, including the Merit Quota in Rule 2."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E11",
+      "name": "Rule 29 of the admission rules",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that all examinations of a year are considered jointly."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E12",
+      "name": "August 1990 examination",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The G.C.E. (Advanced Level) examination held in most Districts."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E13",
+      "name": "April 1991 examination",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The special examination held later in the affected Districts."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E14",
+      "name": "Affected Districts",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "Jaffna, Kilinochchi, Mannar, Mullaitivu, Vavuniya and parts of three other Districts."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E15",
+      "name": "Documents 1R2 and 1R3",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Figures on examination results filed by the Commission."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E16",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-036_E17",
+      "name": "Other students similarly placed",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Students who lost places because the Merit Quota was divided."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1993-V1-036_F1",
+      "fact_type": "EVENT",
+      "description": "The August 1990 examination was not held in the affected Districts because of unrest.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "that examination was not held in that month in the Districts of Jaffna, Kilinochchi, Mannar"
+      },
+      "predicate": {
+        "raw_predicate": "EXAMINATION_NOT_HELD_IN_SOME_DISTRICTS",
+        "description": "Examination not held in some districts"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E12",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E14",
+          "raw_role": "Districts affected",
+          "role_description": "Districts affected"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E1",
+          "raw_role": "Student affected",
+          "role_description": "Student affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F2",
+      "fact_type": "EVENT",
+      "description": "In April 1991 an examination was held in those areas on the same syllabi, with no sign that it would be treated differently.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "there was no indication that this examination would be treated as being in any way different to the August 1990 examination"
+      },
+      "predicate": {
+        "raw_predicate": "SPECIAL_EXAMINATION_HELD",
+        "description": "Special examination held"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E13",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E14",
+          "raw_role": "Districts",
+          "role_description": "Districts"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E12",
+          "raw_role": "Examination compared",
+          "role_description": "Examination compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner got 276 marks and applied for Engineering as the first choice.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The Petitioner secured an aggregate of 276 marks at that examination"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_GOT_276_MARKS",
+        "description": "Petitioner got 276 marks"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E1",
+          "raw_role": "Student",
+          "role_description": "Student"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E13",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Body applied to",
+          "role_description": "Body applied to"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F4",
+      "fact_type": "STATE",
+      "description": "Under the rules, 40% of places are filled on all-island merit and 60% by District quotas.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "40% of the available places will be filled on the basis of all-island merit, and the remaining 60% according to quotas"
+      },
+      "predicate": {
+        "raw_predicate": "QUOTA_RULES",
+        "description": "Quota rules"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E10",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Body applying them",
+          "role_description": "Body applying them"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F5",
+      "fact_type": "ACTION",
+      "description": "The Commission divided the Merit Quota for Engineering I between the two examinations by number of applicants, giving 154 places to August and 48 to April.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "154 places were filled from among students who sat the August examination, and 48 from among those who sat the April examination"
+      },
+      "predicate": {
+        "raw_predicate": "MERIT_QUOTA_DIVIDED",
+        "description": "Merit quota divided"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Body that divided it",
+          "role_description": "Body that divided it"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E12",
+          "raw_role": "Examination with 154 places",
+          "role_description": "Examination with 154 places"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E13",
+          "raw_role": "Examination with 48 places",
+          "role_description": "Examination with 48 places"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F6",
+      "fact_type": "EVENT",
+      "description": "Because of this division the petitioner was not selected for Engineering I or Engineering II.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "consequently the Petitioner was not selected for Engineering I or Engineering"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_NOT_SELECTED",
+        "description": "Petitioner not selected"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E1",
+          "raw_role": "Student not selected",
+          "role_description": "Student not selected"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Body that selects",
+          "role_description": "Body that selects"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained to the Supreme Court of a violation of equality under Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The Petitioner complains of the infringement of his fundamental right to equality before the law under Article 12 (1)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that under Rule 29 the Commission could not treat the April examination as separate or divide the Merit Quota.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the 1st Respondent was not entitled to treat the April Examination as being separate or distinct"
+      },
+      "predicate": {
+        "raw_predicate": "RULE_29_MUST_BE_FOLLOWED",
+        "description": "Rule 29 must be followed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E8",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Body challenged",
+          "role_description": "Body challenged"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E11",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F9",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that the Commission could depart from Rule 29 to prevent injustice, because April candidates had eight more months to prepare.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the 1st Respondent was entitled to depart from Rule 29 in order to prevent injustice"
+      },
+      "predicate": {
+        "raw_predicate": "DEPARTURE_PREVENTS_INJUSTICE",
+        "description": "Departure prevents injustice"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Body defended",
+          "role_description": "Body defended"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E11",
+          "raw_role": "Rule not followed",
+          "role_description": "Rule not followed"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E13",
+          "raw_role": "Examination said to have an advantage",
+          "role_description": "Examination said to have an advantage"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F10",
+      "fact_type": "CONTENTION",
+      "description": "The Commission said that results in the special examination were unusually good and that admissions should follow the average of the last five years.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "Performance levels of students who sat the special examination compared to the performance levels of the other districts"
+      },
+      "predicate": {
+        "raw_predicate": "JAFFNA_RESULTS_UNUSUALLY_GOOD",
+        "description": "Jaffna results unusually good"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E15",
+          "raw_role": "Documents relied on",
+          "role_description": "Documents relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F11",
+      "fact_type": "EVENT",
+      "description": "The Deputy Solicitor-General accepted that no notice was given before the April examination that the Merit Quota would be divided.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the 1st Respondent had not given any intimation whatsoever, prior to the April examination"
+      },
+      "predicate": {
+        "raw_predicate": "NO_NOTICE_ADMITTED",
+        "description": "No notice admitted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E9",
+          "raw_role": "Advocate who accepted this",
+          "role_description": "Advocate who accepted this"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Body that gave no notice",
+          "role_description": "Body that gave no notice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F12",
+      "fact_type": "DECISION",
+      "description": "The Court held that there can be no discrimination between the August and April examinations.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "there can be no discrimination as between the August and April examinations"
+      },
+      "predicate": {
+        "raw_predicate": "NO_DIFFERENCE_BETWEEN_EXAMINATIONS",
+        "description": "No difference between examinations"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E12",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E13",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F13",
+      "fact_type": "DECISION",
+      "description": "The Court held that April candidates could legitimately expect that Rule 29 would be followed, and a decision to depart from it did not change the Rule.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "had a legitimate expectation that this Rule would not be departed from"
+      },
+      "predicate": {
+        "raw_predicate": "LEGITIMATE_EXPECTATION",
+        "description": "Legitimate expectation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E11",
+          "raw_role": "Rule",
+          "role_description": "Rule"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Body that departed from it",
+          "role_description": "Body that departed from it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F14",
+      "fact_type": "DECISION",
+      "description": "The Court held that eight more months to prepare do not justify different treatment, because students who repeat examinations are treated equally.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "because candidates who repeat these examinations are treated equally with those who sit for the first time"
+      },
+      "predicate": {
+        "raw_predicate": "MORE_TIME_IS_NO_REASON",
+        "description": "More time is no reason"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E1",
+          "raw_role": "Student affected",
+          "role_description": "Student affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F15",
+      "fact_type": "STATE",
+      "description": "The Court found that the documents do not support the Commission and were not properly analysed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the documents produced by the Respondents do not support their submissions"
+      },
+      "predicate": {
+        "raw_predicate": "FIGURES_DO_NOT_SUPPORT_COMMISSION",
+        "description": "Figures do not support commission"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E15",
+          "raw_role": "Documents",
+          "role_description": "Documents"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Body relying on them",
+          "role_description": "Body relying on them"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F16",
+      "fact_type": "STATE",
+      "description": "The Court held that the Commission's methods were seriously flawed, for example by comparing only small samples of candidates.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the methods used by the 1st Respondent are seriously flawed for several reasons"
+      },
+      "predicate": {
+        "raw_predicate": "METHODS_FLAWED",
+        "description": "Methods flawed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F17",
+      "fact_type": "STATE",
+      "description": "The Court held that the division was arbitrary and made a small difference of five or six marks into one of 19 marks.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "does not bear any rational relationship to the extent by which performance in April was better than in August"
+      },
+      "predicate": {
+        "raw_predicate": "REMEDY_ARBITRARY",
+        "description": "Remedy arbitrary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F18",
+      "fact_type": "DECISION",
+      "description": "The Court held that dividing the Merit Quota violated the petitioner's right to equality under Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the Petitioner's fundamental right under Article 12(1) has been violated by the 1st Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E16",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F19",
+      "fact_type": "STATE",
+      "description": "The Court held that relief only for the petitioner is not enough, because university admission must be fair and be seen to be fair.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "granting the Petitioner relief personally would be insufficient"
+      },
+      "predicate": {
+        "raw_predicate": "PERSONAL_RELIEF_NOT_ENOUGH",
+        "description": "Personal relief not enough"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E17",
+          "raw_role": "Others affected",
+          "role_description": "Others affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F20",
+      "fact_type": "DECISION",
+      "description": "The Court quashed the decision to divide the Merit Quota and ordered the Commission to select Engineering students under Rule 29.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "I quash the 1st Respondent’s decision to sub-divide the Merit Quota, and direct the 1st Respondent to select candidates"
+      },
+      "predicate": {
+        "raw_predicate": "DIVISION_QUASHED",
+        "description": "Division quashed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E6",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E7",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E2",
+          "raw_role": "Body ordered",
+          "role_description": "Body ordered"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E11",
+          "raw_role": "Rule to be followed",
+          "role_description": "Rule to be followed"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E17",
+          "raw_role": "Persons who benefit",
+          "role_description": "Persons who benefit"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-036_F21",
+      "fact_type": "DECISION",
+      "description": "The Court gave the petitioner Rs. 5,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "The Petitioner will be entitled to costs in a sum of Rs. 5,000"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_ORDERED",
+        "description": "Costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-036_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E6",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E7",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-036_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F1",
+      "target_fact_id": "SLLR-1993-V1-036_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "MISSED_EXAM_TO_SPECIAL_EXAM",
+      "description": "The special examination was held for these areas.",
+      "evidence_text": "An examination was later held in those areas in April 1991"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F2",
+      "target_fact_id": "SLLR-1993-V1-036_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EXAM_THEN_APPLICATION",
+      "description": "The petitioner applied after the examination.",
+      "evidence_text": "duly applied for admission"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F3",
+      "target_fact_id": "SLLR-1993-V1-036_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_DIVISION",
+      "description": "The Commission divided the quota when selecting students.",
+      "evidence_text": "However the 1st Respondent treated the two examinations as distinct"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F5",
+      "target_fact_id": "SLLR-1993-V1-036_F6",
+      "relationship_type": "CAUSES",
+      "raw_relationship": "DIVISION_TO_NOT_SELECTED",
+      "description": "The petitioner lost the place because of the division.",
+      "evidence_text": "in consequence of the apportionment of the Merit Quota in respect of that course"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F6",
+      "target_fact_id": "SLLR-1993-V1-036_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NOT_SELECTED_TO_APPLICATION",
+      "description": "The complaint is about not being admitted.",
+      "evidence_text": "to admit him to a University to follow a course of study in Engineering"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F8",
+      "target_fact_id": "SLLR-1993-V1-036_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RULE_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted that both examinations must be treated alike.",
+      "evidence_text": "thereby confirming the principle that there would be no discrimination between two like examinations"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F9",
+      "target_fact_id": "SLLR-1993-V1-036_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "INJUSTICE_ARGUMENT_REJECTED",
+      "description": "The Court rejected this reason.",
+      "evidence_text": "Discrimination cannot be justified on the basis that candidates for the April examination had eight months more time"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F11",
+      "target_fact_id": "SLLR-1993-V1-036_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_NOTICE_TO_EXPECTATION",
+      "description": "No notice was given of a change.",
+      "evidence_text": "Candidates who sat for the April examination had a legitimate expectation"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F10",
+      "target_fact_id": "SLLR-1993-V1-036_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "RESULTS_CLAIM_REJECTED",
+      "description": "The Court held that the figures do not show this.",
+      "evidence_text": "do not support the assumptions on which these submissions are based"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F16",
+      "target_fact_id": "SLLR-1993-V1-036_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BAD_METHODS_TO_NO_SUPPORT",
+      "description": "The methods could not give a correct picture.",
+      "evidence_text": "could not give a correct picture of the April examination"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F12",
+      "target_fact_id": "SLLR-1993-V1-036_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EQUAL_EXAMS_TO_VIOLATION",
+      "description": "The two examinations had to be treated equally.",
+      "evidence_text": "I therefore hold that the Petitioner's fundamental right to equality has been infringed"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F13",
+      "target_fact_id": "SLLR-1993-V1-036_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXPECTATION_TO_VIOLATION",
+      "description": "The Commission did not follow its own rule.",
+      "evidence_text": "The 1st Respondent's decision was not only wrong in law"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F14",
+      "target_fact_id": "SLLR-1993-V1-036_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_REASON_TO_VIOLATION",
+      "description": "The extra time gives no reason for the difference.",
+      "evidence_text": "that advantage has never been the basis of discrimination against them"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F15",
+      "target_fact_id": "SLLR-1993-V1-036_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FIGURES_TO_VIOLATION",
+      "description": "The decision had no proper factual basis.",
+      "evidence_text": "was based on factual inferences incorrectly drawn from incomplete statistical data"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F17",
+      "target_fact_id": "SLLR-1993-V1-036_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARBITRARY_TO_VIOLATION",
+      "description": "The remedy used was arbitrary.",
+      "evidence_text": "in any event the proposed remedy was quite arbitrary"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F18",
+      "target_fact_id": "SLLR-1993-V1-036_F20",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_QUASHING",
+      "description": "The decision was quashed because of the violation.",
+      "evidence_text": "I quash the 1st Respondent’s decision"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F19",
+      "target_fact_id": "SLLR-1993-V1-036_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WIDER_RELIEF_NEEDED",
+      "description": "The whole scheme had to be set aside.",
+      "evidence_text": "it is just and equitable that the entire scheme of admission be set aside"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-036_F18",
+      "target_fact_id": "SLLR-1993-V1-036_F21",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "VIOLATION_TO_COSTS",
+      "description": "Costs were given to the successful petitioner.",
+      "evidence_text": "The Petitioner will be entitled to costs"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1978-V1-017",
+      "cited_case_title": "Seneviratne v. U. G. C. [1978-79-80] 1 Sri LR 170, 211",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "was held not to be unconstitutional (Seneviratne v. U.G.C."
+    },
+    {
+      "cited_case_id": "SLLR-1991-V1-002",
+      "cited_case_title": "Ramupillai v. Minister of Public Administration [1991] 1 Sri LR 11, 61",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "I expressed doubt as to its constitutionality a decade later"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "Perera v. U. G. C. [1978-79-80] 1 Sri LR 128",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "The decision in Perera v U.G.C. compels me to hold"
+    }
+  ]
+}

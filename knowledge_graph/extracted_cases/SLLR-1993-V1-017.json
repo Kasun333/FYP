@@ -1,0 +1,1191 @@
+{
+  "case_id": "SLLR-1993-V1-017",
+  "case_title": "ELASINGHE v. WIJEWIKREMA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1993-03-19",
+    "case_number": "SC APPLICATION 218/92."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1993-V1-017_E1",
+      "name": "Elasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Mathematics Instructor at the Sri Jayawardenapura University."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E2",
+      "name": "Sub-Inspector Wijewickrema",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, who made the arrest."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E3",
+      "name": "Inspector of Police Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourth respondent, whom the petitioner accused of questioning at the N.I.B."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E4",
+      "name": "Assistant Superintendent of Police Gnanaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer before whom the statement 1R6 was said to be made."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E5",
+      "name": "Informant",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who pointed out the petitioner to the Police."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E6",
+      "name": "Gamini",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The wanted person whom the Police were looking for."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E7",
+      "name": "Vice-Chancellor, Sri Jayawardenapura University",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person whom the Police told about the arrest."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E8",
+      "name": "Additional Secretary, Ministry of Defence",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who made the preventive detention order."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E9",
+      "name": "National Intelligence Bureau",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The N.I.B., where the petitioner said the questioning took place."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E10",
+      "name": "Sixth floor of the Police Headquarters",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the petitioner was held."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E11",
+      "name": "High Court",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court where the murder conspiracy case is pending."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E12",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E13",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E14",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E15",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E16",
+      "name": "R. K. W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E17",
+      "name": "Statement 1R6",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The petitioner's statement of 4 March 1992, said to be a confession."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E18",
+      "name": "Detention orders 1R2, 1R3 and 1R4",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The orders under Regulation 19(2) from 10 January 1992."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E19",
+      "name": "Detention order 1R5",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The preventive detention order dated 20 March 1992."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E20",
+      "name": "Regulation 18(1) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to arrest on reasonable suspicion."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E21",
+      "name": "Regulation 19(2) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to detain for investigation."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E22",
+      "name": "Regulation 17(1) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power of preventive detention."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E23",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be arrested only by legal procedure and to be told the reason."
+    },
+    {
+      "entity_id": "SLLR-1993-V1-017_E24",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to be detained unlawfully."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1993-V1-017_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the army had held the petitioner from 29 October 1989 to 20 March 1990 without charges.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he had been previously arrested on 29.10.89 by the army and was released on 20.03.90 without any charges"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_DETENTION",
+        "description": "Earlier detention"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F2",
+      "fact_type": "EVENT",
+      "description": "According to the police notes, the Police were looking for Gamini when their informant pointed out the petitioner as wanted for murders and subversive activities.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the informant showed a person who was at the bus stop and said that he is a person wanted in connection with murders and subversive activities"
+      },
+      "predicate": {
+        "raw_predicate": "INFORMANT_POINTED_OUT_PETITIONER",
+        "description": "Informant pointed out petitioner"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E5",
+          "raw_role": "Informant",
+          "role_description": "Informant"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person pointed out",
+          "role_description": "Person pointed out"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E6",
+          "raw_role": "Person first looked for",
+          "role_description": "Person first looked for"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E2",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F3",
+      "fact_type": "EVENT",
+      "description": "On 9 January 1992 the first respondent and three officers in civilian clothes arrested the petitioner near the Wijerama Junction.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "admits having arrested the petitoner on 09.01.92 accompanied by 3 other police officers"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ARRESTED",
+        "description": "Petitioner arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E2",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E20",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F4",
+      "fact_type": "ACTION",
+      "description": "The petitioner was held at the Police Headquarters for 90 days from 10 January 1992 under Regulation 19(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "issued under Regulation 19 (2) of the Emergency Regulations for a period of 90 days commencing 10.01.92"
+      },
+      "predicate": {
+        "raw_predicate": "DETAINED_FOR_INVESTIGATION",
+        "description": "Detained for investigation"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E18",
+          "raw_role": "Orders",
+          "role_description": "Orders"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E21",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E10",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F5",
+      "fact_type": "ACTION",
+      "description": "By 14 January 1992 the Police had told the Vice-Chancellor and the petitioner's family about the arrest.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "by 14.01.92 the Vice-Chancellor and the petitioner's family were so informed"
+      },
+      "predicate": {
+        "raw_predicate": "FAMILY_AND_UNIVERSITY_TOLD",
+        "description": "Family and university told"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E7",
+          "raw_role": "Person told",
+          "role_description": "Person told"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F6",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The petitioner said that they were brought before a Magistrate on 3 February 1992, who ordered 30 more days of detention.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "On 03.02.92 he was produced before a Magistrate and was ordered to be detained for a further period of 30 days"
+      },
+      "predicate": {
+        "raw_predicate": "TAKEN_TO_MAGISTRATE",
+        "description": "Taken to magistrate"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F7",
+      "fact_type": "EVENT",
+      "description": "The respondents said that on 4 March 1992 the petitioner confessed to a conspiracy to kill politicians, police officers and others.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the petitioner made a statement before A.S.P. Gnanaratne confessing having conspired to assassinate a number of persons"
+      },
+      "predicate": {
+        "raw_predicate": "CONFESSION_MADE",
+        "description": "Confession made"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E4",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E17",
+          "raw_role": "Statement",
+          "role_description": "Statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F8",
+      "fact_type": "ACTION",
+      "description": "On 20 March 1992 a preventive detention order was made because of that statement.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "an Additional Secretary, Ministry of Defence issued a preventive detention order dated 20.03.92"
+      },
+      "predicate": {
+        "raw_predicate": "PREVENTIVE_ORDER_MADE",
+        "description": "Preventive order made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E8",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E19",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E22",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F9",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 20 July 1992 the petitioner was charged with conspiracy to commit murders, and the case is pending in the High Court.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the petitioner has since been indicted on 20.07.92 with charges of conspiracy to commit murders"
+      },
+      "predicate": {
+        "raw_predicate": "CHARGED",
+        "description": "Charged"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Accused",
+          "role_description": "Accused"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F10",
+      "fact_type": "DECISION",
+      "description": "The Court gave the petitioner leave to go on with the claims under Articles 13(1) and 13(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "leave to proceed in respect of the alleged infringement of Articles 13 (1) and (2) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_GRANTED",
+        "description": "Leave granted"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E23",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E24",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F11",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that they were forced into a car and abducted without being given any reason.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he was abducted by the police without giving any reasons"
+      },
+      "predicate": {
+        "raw_predicate": "ABDUCTED_WITHOUT_REASON",
+        "description": "Abducted without reason"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E2",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E23",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F12",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that officers at the N.I.B. assaulted the petitioner, and that the statement was signed under force.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he was forced to sign a statement before Police Sergeant Wijeratne and Police Constable Kalyani"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_AND_FORCED_TO_SIGN",
+        "description": "Assaulted and forced to sign"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E3",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E9",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E17",
+          "raw_role": "Statement",
+          "role_description": "Statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F13",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that there was no material for a reasonable suspicion and that the arrest was made only in the hope of finding evidence later.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the said arrest is speculative i.e., in the hope that further investigations might disclose evidence"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_WAS_SPECULATIVE",
+        "description": "Arrest was speculative"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E20",
+          "raw_role": "Power in issue",
+          "role_description": "Power in issue"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F14",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent said that the arrest was made on reliable information and after explaining the allegation.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "having disclosed his identity he arrested the petitioner at 4.15 p.m., after explaining the allegation"
+      },
+      "predicate": {
+        "raw_predicate": "ALLEGATION_WAS_EXPLAINED",
+        "description": "Allegation was explained"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E2",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E5",
+          "raw_role": "Source of information",
+          "role_description": "Source of information"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F15",
+      "fact_type": "CONTENTION",
+      "description": "The respondents denied taking the petitioner to the N.I.B. or that the fourth respondent questioned the petitioner.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The respondents deny taking the petitioner to the N.I.B. and interrogating him there"
+      },
+      "predicate": {
+        "raw_predicate": "NIB_QUESTIONING_DENIED",
+        "description": "Nib questioning denied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E2",
+          "raw_role": "Person denying",
+          "role_description": "Person denying"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E3",
+          "raw_role": "Person denying",
+          "role_description": "Person denying"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E9",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F16",
+      "fact_type": "DECISION",
+      "description": "An arrest is lawful if there was material for a reasonable officer; proof of the offence is not needed, and police have a wider discretion in an emergency.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The question for the Court is whether there was material for a reasonable officer to cause the arrest"
+      },
+      "predicate": {
+        "raw_predicate": "TEST_FOR_ARREST",
+        "description": "Test for arrest"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E20",
+          "raw_role": "Power interpreted",
+          "role_description": "Power interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F17",
+      "fact_type": "DECISION",
+      "description": "The reason for an arrest must be given at once or, if excused, at the first reasonable opportunity, and this is now a fundamental right.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "This duty which was established by common law and recognized by statute is now a fundamental right"
+      },
+      "predicate": {
+        "raw_predicate": "DUTY_TO_GIVE_REASON",
+        "description": "Duty to give reason"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E23",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F18",
+      "fact_type": "STATE",
+      "description": "The Court was satisfied that the Police had reason for suspicion and told the petitioner the reason for the arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the police had reason for suspicion to justify the petitioner's"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_FOR_SUSPICION_EXISTED",
+        "description": "Reason for suspicion existed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E2",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F19",
+      "fact_type": "DECISION",
+      "description": "The Court held that the arrest was lawful and that a violation of Article 13(1) was not proved.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the petitioner's arrest under Regulation 18 (1) of the Emergency Regulations is lawful"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_LAWFUL",
+        "description": "Arrest lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E20",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E23",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F20",
+      "fact_type": "DECISION",
+      "description": "The Court held that the detention under Regulation 19(2) was lawful because of the serious allegations.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the petitioner's detention under Regulation 19 (2) on orders, 1R2, 1R3 and 1R4, pending investigtions is lawful"
+      },
+      "predicate": {
+        "raw_predicate": "INVESTIGATION_DETENTION_LAWFUL",
+        "description": "Investigation detention lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E18",
+          "raw_role": "Lawful orders",
+          "role_description": "Lawful orders"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E24",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F21",
+      "fact_type": "DECISION",
+      "description": "The Court held that the preventive order now in force is justified by the statement 1R6, without deciding if the statement was voluntary.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "in the light of the petitioner's statement 1R6 the detention order 1R5 which is currently in force is justified"
+      },
+      "predicate": {
+        "raw_predicate": "PREVENTIVE_ORDER_JUSTIFIED",
+        "description": "Preventive order justified"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E19",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E17",
+          "raw_role": "Statement",
+          "role_description": "Statement"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E11",
+          "raw_role": "Court that will decide on the statement",
+          "role_description": "Court that will decide on the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V1-017_F22",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "Accordingly, I dismiss this application, but without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V1-017_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E2",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1993-V1-017_E3",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F1",
+      "target_fact_id": "SLLR-1993-V1-017_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FIRST_DETENTION_THEN_ARREST",
+      "description": "The arrest came after the earlier detention.",
+      "evidence_text": "On the day of his second arrest on 09.01.92"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F2",
+      "target_fact_id": "SLLR-1993-V1-017_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "INFORMATION_TO_ARREST",
+      "description": "The Police arrested the petitioner on this information.",
+      "evidence_text": "as the said informant had previously given reliable information"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F3",
+      "target_fact_id": "SLLR-1993-V1-017_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ARREST_TO_DETENTION",
+      "description": "The detention followed the arrest.",
+      "evidence_text": "obtained instructions to have the petitioner detained on the 6th floor pending investigations"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F4",
+      "target_fact_id": "SLLR-1993-V1-017_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DETENTION_THEN_NOTICE",
+      "description": "The family was told within days.",
+      "evidence_text": "send messages to the Mirihana and Elpitiya police stations regarding the said arrest"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F5",
+      "target_fact_id": "SLLR-1993-V1-017_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "NOTICE_THEN_MAGISTRATE",
+      "description": "The petitioner was brought before a Magistrate later.",
+      "evidence_text": "he was kept incommunicado until 04.02.92"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F6",
+      "target_fact_id": "SLLR-1993-V1-017_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "MAGISTRATE_THEN_STATEMENT",
+      "description": "The statement was made a month later.",
+      "evidence_text": "on 04.03.92 the petitioner made a statement"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F7",
+      "target_fact_id": "SLLR-1993-V1-017_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "STATEMENT_TO_PREVENTIVE_ORDER",
+      "description": "The order was made because of the statement.",
+      "evidence_text": "In view of the statement 1R6"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F8",
+      "target_fact_id": "SLLR-1993-V1-017_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ORDER_THEN_CHARGE",
+      "description": "The charges came during the preventive detention.",
+      "evidence_text": "the case against him is presently pending before the High Court"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F12",
+      "target_fact_id": "SLLR-1993-V1-017_F7",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "CONFESSION_DISPUTED",
+      "description": "The petitioner said that the statement was forced.",
+      "evidence_text": "It is this statement which the petitioner states he was forced to sign"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F2",
+      "target_fact_id": "SLLR-1993-V1-017_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INFORMATION_TO_SUSPICION",
+      "description": "The informant gave a reason for suspicion.",
+      "evidence_text": "they engaged a reliable informant to look for one Gamini"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F5",
+      "target_fact_id": "SLLR-1993-V1-017_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PROMPT_NOTICE_TO_FINDING",
+      "description": "The Police acted openly after the arrest.",
+      "evidence_text": "The police had taken prompt action to inform the Vice Chancellor"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F14",
+      "target_fact_id": "SLLR-1993-V1-017_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXPLANATION_ACCEPTED",
+      "description": "The Court accepted that the reason was given.",
+      "evidence_text": "he was informed of the reason for his arrest as required by law"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F11",
+      "target_fact_id": "SLLR-1993-V1-017_F18",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ABDUCTION_CLAIM_REJECTED",
+      "description": "The Court rejected this claim.",
+      "evidence_text": "his interrogation relating to, inter alia, alleged murders commenced on the day of the arrest itself"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F13",
+      "target_fact_id": "SLLR-1993-V1-017_F19",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SPECULATION_ARGUMENT_REJECTED",
+      "description": "The Court held that there was reason for suspicion.",
+      "evidence_text": "the alleged infringement of Article 13 (1) of the Constitution has not been established"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F16",
+      "target_fact_id": "SLLR-1993-V1-017_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARREST_TEST_APPLIED",
+      "description": "The Court applied the test to the facts.",
+      "evidence_text": "On the basis of the above facts"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F17",
+      "target_fact_id": "SLLR-1993-V1-017_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASON_RULE_APPLIED",
+      "description": "The duty to give the reason was met.",
+      "evidence_text": "he was informed of the reason for his arrest as required by law"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F18",
+      "target_fact_id": "SLLR-1993-V1-017_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SUSPICION_TO_LAWFUL_ARREST",
+      "description": "The suspicion made the arrest lawful.",
+      "evidence_text": "As such, the petitioner's arrest under Regulation 18 (1)"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F19",
+      "target_fact_id": "SLLR-1993-V1-017_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAWFUL_ARREST_TO_DISMISSAL",
+      "description": "This finding supports the dismissal.",
+      "evidence_text": "the petitioner has failed to establish any violation of his fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F20",
+      "target_fact_id": "SLLR-1993-V1-017_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAWFUL_DETENTION_TO_DISMISSAL",
+      "description": "This finding supports the dismissal.",
+      "evidence_text": "the petitioner has failed to establish any violation of his fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V1-017_F21",
+      "target_fact_id": "SLLR-1993-V1-017_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JUSTIFIED_ORDER_TO_DISMISSAL",
+      "description": "This finding supports the dismissal.",
+      "evidence_text": "the petitioner has failed to establish any violation of his fundamental rights"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "NLR-52-324",
+      "cited_case_title": "Muttusamy v. Kannangara 52 NLR 324",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "in a way which justify him giving them credit. Muttusamy v. Kannangara"
+    },
+    {
+      "cited_case_id": "NLR-55-457",
+      "cited_case_title": "R. v. Corea 55 NLR 457",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "many decisions including Muttusamy v. Kannangara"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Withanachchi v. Herat SC 144-45/86",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "whether there was material for a reasonable officer to cause the arrest. Withanachchi v. Herat"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Wijewardena v. Zain SC 202/87",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Wijewardena v. Zain"
+    },
+    {
+      "cited_case_id": "SLLR-1988-V1-012",
+      "cited_case_title": "Piyasiri v. Fernando [1988] 1 Sri LR 173",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "and Piyasiri v. Fernando"
+    },
+    {
+      "cited_case_id": "SLLR-1992-V1-027",
+      "cited_case_title": "Joseph Perera v. Attorney-General S.C. Nos. 107-109/86",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "As Wanasundera, J. said in Joseph Perera v. Attorney-General"
+    },
+    {
+      "cited_case_id": "ALLER-1944-1-326",
+      "cited_case_title": "Dumbell v. Roberts (1944) 1 All ER 326, 329",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Dumbell v. Roberts (7)"
+    },
+    {
+      "cited_case_id": "NLR-75-246",
+      "cited_case_title": "Gunasekera v. De Fonseka 75 NLR 246",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "v. de Fonseka (8)"
+    },
+    {
+      "cited_case_id": "SLLR-1988-V1-006",
+      "cited_case_title": "Yapa v. Bandaranayake [1988] 1 Sri LR 63",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "also Yapa v. Bandaranayake"
+    },
+    {
+      "cited_case_id": "SLLR-1992-V1-025",
+      "cited_case_title": "Mallawarachchi v. Seneviratne SC Appeal No. 212/88",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Seneviratne (10) it was held"
+    }
+  ]
+}

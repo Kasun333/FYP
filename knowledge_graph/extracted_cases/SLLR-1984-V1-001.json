@@ -1,0 +1,1025 @@
+{
+  "case_id": "SLLR-1984-V1-001",
+  "case_title": "WIJERATNE AND ANOTHER V. THE PEOPLES BANK AND ANOTHER",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1984-01-24",
+    "case_number": "S.C. - 63/83 & 65/83"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1984-V1-001_E1",
+      "name": "Wijeratne and another",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The petitioners, who are security officers of the People's Bank."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E2",
+      "name": "People's Bank",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, a statutory corporation that carries on banking."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E3",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that dismissed the applications."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E4",
+      "name": "Sharvananda, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E5",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E6",
+      "name": "Colin-Thome, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E7",
+      "name": "Soza, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E8",
+      "name": "Ranasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E9",
+      "name": "Counsel for the petitioners",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Nimal Senanayake, who appeared with others for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E10",
+      "name": "Counsel for the People's Bank",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel who raised the preliminary objection."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E11",
+      "name": "Board of Directors of the People's Bank",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The body that supervises and controls the business of the Bank."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E12",
+      "name": "Minister",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Minister who appoints and may remove the directors and may give directions to the Board."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E13",
+      "name": "Co-operative movement of Sri Lanka",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The movement that the Bank was set up to develop."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E14",
+      "name": "Co-operative Federal Bank of Ceylon Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The bank that was dissolved, with its assets and liabilities passing to the People's Bank."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E15",
+      "name": "People's Bank Act No. 29 of 1961",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The Act that created the People's Bank."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E16",
+      "name": "Section 71 of the Finance Act No. 11 of 1963",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that lets the Bank acquire certain premises."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E17",
+      "name": "Article 12 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of equality."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E18",
+      "name": "Article 4(c) and (d) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Provisions also relied on by the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1984-V1-001_E19",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that limits relief to violations by executive or administrative action."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1984-V1-001_F1",
+      "fact_type": "STATE",
+      "description": "The petitioners are security officers of the People's Bank and protect the transport of cash.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "are security officers of the People's Bank"
+      },
+      "predicate": {
+        "raw_predicate": "SECURITY_OFFICERS",
+        "description": "Security officers"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E1",
+          "raw_role": "Employees",
+          "role_description": "Employees"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F2",
+      "fact_type": "EVENT",
+      "description": "When the Bank reorganised its security service, it placed the petitioners in Class B although their salary was higher than that of Class A inspectors.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioners had been placed in the category of Class B inspectors of the security service"
+      },
+      "predicate": {
+        "raw_predicate": "PLACED_IN_CLASS_B",
+        "description": "Placed in class b"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E1",
+          "raw_role": "Employees placed",
+          "role_description": "Employees placed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F3",
+      "fact_type": "CONTENTION",
+      "description": "The placing in Class B was meant to take away the petitioners' chance of promotion, and officers with a lower salary kept that chance.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "is to deprive them of the opportunity of promotion to Superintendent's grade"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTION_DENIED",
+        "description": "Promotion denied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E1",
+          "raw_role": "Employees affected",
+          "role_description": "Employees affected"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F4",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioners applied under Article 126 and claimed a violation of Articles 12 and 4(c) and (d).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "By their applications they have applied to this Court for relief under Article 126"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_FILED",
+        "description": "Applications filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E1",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E18",
+          "raw_role": "Provision claimed",
+          "role_description": "Provision claimed"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E19",
+          "raw_role": "Jurisdiction",
+          "role_description": "Jurisdiction"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F5",
+      "fact_type": "CONTENTION",
+      "description": "The Bank denied discrimination and justified its scheme for the security service.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "has denied the petitioners' allegation of discrimination"
+      },
+      "predicate": {
+        "raw_predicate": "DISCRIMINATION_DENIED",
+        "description": "Discrimination denied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Party denying",
+          "role_description": "Party denying"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F6",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the Bank objected that the applications cannot be maintained because there was no executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "took the preliminary objection that the applications under Article 126 of the Constitution cannot be maintained"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_EXECUTIVE_ACTION",
+        "description": "Not executive action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Party objecting",
+          "role_description": "Party objecting"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E19",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F7",
+      "fact_type": "CONTENTION",
+      "description": "The co-operative movement was organised as part of executive and administrative action, so the Bank, which promotes it, is an organ or agency of the State.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "hence the Bank was an organ of Government and/or administrative agency of the State"
+      },
+      "predicate": {
+        "raw_predicate": "BANK_IS_STATE_AGENCY",
+        "description": "Bank is state agency"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Body said to be a State agency",
+          "role_description": "Body said to be a State agency"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E13",
+          "raw_role": "Movement promoted",
+          "role_description": "Movement promoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F8",
+      "fact_type": "STATE",
+      "description": "The People's Bank is a statutory corporation set up to develop the co-operative movement, rural banking and agricultural credit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "It was established as a body corporate having perpetual succession"
+      },
+      "predicate": {
+        "raw_predicate": "BANK_CREATED_BY_STATUTE",
+        "description": "Bank created by statute"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Corporation",
+          "role_description": "Corporation"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E15",
+          "raw_role": "Act",
+          "role_description": "Act"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E13",
+          "raw_role": "Movement to be developed",
+          "role_description": "Movement to be developed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F9",
+      "fact_type": "STATE",
+      "description": "The Minister appoints and may remove the directors, and may give the Board directions that it must follow.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the Minister may from time to time give general or special directions in writing to the Board"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_CONTROLS_BOARD",
+        "description": "Minister controls board"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E12",
+          "raw_role": "Minister",
+          "role_description": "Minister"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E11",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Bank",
+          "role_description": "Bank"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F10",
+      "fact_type": "STATE",
+      "description": "The Act requires the Government to grant money to the Bank from the Consolidated Fund.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "grant to the Bank out of the Consolidated Funds of Ceylon"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_FUNDS_FOR_BANK",
+        "description": "State funds for bank"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Bank",
+          "role_description": "Bank"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E15",
+          "raw_role": "Act",
+          "role_description": "Act"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F11",
+      "fact_type": "STATE",
+      "description": "The Act provides for the end of the Co-operative Federal Bank and passes its assets and liabilities to the People's Bank.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "provides for the dissolution of the Co-operative Federal Bank of Ceylon Ltd"
+      },
+      "predicate": {
+        "raw_predicate": "TOOK_OVER_FEDERAL_BANK",
+        "description": "Took over federal bank"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E14",
+          "raw_role": "Bank dissolved",
+          "role_description": "Bank dissolved"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Bank that took over",
+          "role_description": "Bank that took over"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F12",
+      "fact_type": "DECISION",
+      "description": "Under Article 126 the Supreme Court can give relief only for violations by executive or administrative action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "is limited to infringemews of fundamental rigljts by ' executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "RELIEF_ONLY_FOR_EXECUTIVE_ACTION",
+        "description": "Relief only for executive action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F13",
+      "fact_type": "DECISION",
+      "description": "State aid to co-operative societies does not make them departments of the State or their action State action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "do not thereby become departments of State and their action cannot be characterised as State action"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_AID_NOT_STATE_ACTION",
+        "description": "State aid not state action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E13",
+          "raw_role": "Movement concerned",
+          "role_description": "Movement concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F14",
+      "fact_type": "DECISION",
+      "description": "The Bank's legal relationship with the co-operative movement need not be decided, because the petitioners' service has no connection with it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "has no connections to that relationship"
+      },
+      "predicate": {
+        "raw_predicate": "SERVICE_NOT_LINKED_TO_COOPERATIVES",
+        "description": "Service not linked to cooperatives"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E1",
+          "raw_role": "Employees",
+          "role_description": "Employees"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E13",
+          "raw_role": "Movement",
+          "role_description": "Movement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F15",
+      "fact_type": "DECISION",
+      "description": "A public corporation can be an agent of the State for some purposes, but its non-governmental functions are not State action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "A public corporation can for certain purposes serve as an agent or surrogate of the State"
+      },
+      "predicate": {
+        "raw_predicate": "DEPENDS_ON_FUNCTION",
+        "description": "Depends on function"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F16",
+      "fact_type": "DECISION",
+      "description": "A corporation wholly controlled by Government in policy and in carrying out its functions would be an agency of the State, but one whose directors are otherwise free is not.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the corporation cannot be treated as instrumentality or agency of the State"
+      },
+      "predicate": {
+        "raw_predicate": "CONTROL_TEST",
+        "description": "Control test"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F17",
+      "fact_type": "DECISION",
+      "description": "No single factor decides whether a corporation is a State agency, and the Court must look at the total effect of all the factors.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "It is the cumulative effect of all the relevant factors that determines the measure of State responsibility"
+      },
+      "predicate": {
+        "raw_predicate": "CUMULATIVE_EFFECT",
+        "description": "Cumulative effect"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F18",
+      "fact_type": "STATE",
+      "description": "It may be argued that the Bank's acquisition of land under section 71 is executive or administrative action, but the petitioners were not employed for that work.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the petitioners were not employed in the service of the Bank for the performance of duties connected with"
+      },
+      "predicate": {
+        "raw_predicate": "ACQUISITION_MAY_BE_EXECUTIVE",
+        "description": "Acquisition may be executive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E16",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Bank",
+          "role_description": "Bank"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E1",
+          "raw_role": "Employees",
+          "role_description": "Employees"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F19",
+      "fact_type": "STATE",
+      "description": "The Bank's main role is that of a commercial bank, and its commercial activities are not State action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "its main role is that of a commercial bank"
+      },
+      "predicate": {
+        "raw_predicate": "MAINLY_COMMERCIAL_BANK",
+        "description": "Mainly commercial bank"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Bank",
+          "role_description": "Bank"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F20",
+      "fact_type": "STATE",
+      "description": "The petitioners work in connection with the Bank's commercial activities, so their employment is not State employment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "their employment in the Bank cannot be stamped as State employment"
+      },
+      "predicate": {
+        "raw_predicate": "EMPLOYMENT_NOT_STATE_EMPLOYMENT",
+        "description": "Employment not state employment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E1",
+          "raw_role": "Employees",
+          "role_description": "Employees"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F21",
+      "fact_type": "DECISION",
+      "description": "The Bank's reorganisation of its security services and its recruitment scheme involve no State action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "I cannot find any State action involved in the People's Bank reorganising its security services"
+      },
+      "predicate": {
+        "raw_predicate": "NO_STATE_ACTION",
+        "description": "No state action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Bank",
+          "role_description": "Bank"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F22",
+      "fact_type": "DECISION",
+      "description": "Even if there was discrimination, the petitioners cannot use Article 126 without executive or administrative action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "even if there is substance in"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_126_NOT_AVAILABLE",
+        "description": "Article 126 not available"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E1",
+          "raw_role": "Unsuccessful parties",
+          "role_description": "Unsuccessful parties"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E19",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V1-001_F23",
+      "fact_type": "DECISION",
+      "description": "The Court upheld the preliminary objection and dismissed both applications with half costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "I uphold the preliminary objection of the 1st respondent and dismiss each of the applicatioos"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTION_UPHELD_APPLICATIONS_DISMISSED",
+        "description": "Objection upheld applications dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V1-001_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E1",
+          "raw_role": "Unsuccessful parties",
+          "role_description": "Unsuccessful parties"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E2",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E4",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E5",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E6",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E7",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V1-001_E8",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F2",
+      "target_fact_id": "SLLR-1984-V1-001_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PLACING_THEN_APPLICATION",
+      "description": "The petitioners applied to the Court after they were placed in Class B.",
+      "evidence_text": "They complain that the purpose and result of placing them in Class B"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F3",
+      "target_fact_id": "SLLR-1984-V1-001_F5",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DISCRIMINATION_DISPUTED",
+      "description": "The Bank denied the claim of discrimination.",
+      "evidence_text": "has sought to justify their scheme of security service"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F4",
+      "target_fact_id": "SLLR-1984-V1-001_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_OBJECTION",
+      "description": "The objection was made at the start of the hearing.",
+      "evidence_text": "At the commencement of the hearing of the applications"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F8",
+      "target_fact_id": "SLLR-1984-V1-001_F7",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PURPOSE_BEHIND_ARGUMENT",
+      "description": "The purpose of the Bank is the basis of the petitioners' argument.",
+      "evidence_text": "the Bank was established principally for the purpose of developing the Co-operative Movement"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F11",
+      "target_fact_id": "SLLR-1984-V1-001_F7",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FEDERAL_BANK_BEHIND_ARGUMENT",
+      "description": "The taking over of the Federal Bank's work is part of the petitioners' argument.",
+      "evidence_text": "performance of the objectives of the Co-operative Federal Bank"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F7",
+      "target_fact_id": "SLLR-1984-V1-001_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "STATE_AGENCY_ARGUMENT_REJECTED",
+      "description": "The Court did not accept that the Bank's action here was State action.",
+      "evidence_text": "There is no nexus between the State and the banking activities of the 1st respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F6",
+      "target_fact_id": "SLLR-1984-V1-001_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OBJECTION_ACCEPTED",
+      "description": "The Court accepted the objection.",
+      "evidence_text": "in the absence of executive or administrative action"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F12",
+      "target_fact_id": "SLLR-1984-V1-001_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMIT_APPLIED",
+      "description": "The limit on Article 126 was applied to the petitioners' claim.",
+      "evidence_text": "the Supreme Court has no jurisdiction"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F15",
+      "target_fact_id": "SLLR-1984-V1-001_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FUNCTION_TEST_APPLIED",
+      "description": "The nature of the function decides whether there is State action.",
+      "evidence_text": "It all depends on the nature of its functions"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F17",
+      "target_fact_id": "SLLR-1984-V1-001_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FACTORS_APPLIED",
+      "description": "The Court considered all the factors before it reached its finding.",
+      "evidence_text": "Bearing the above considerations in mind"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F19",
+      "target_fact_id": "SLLR-1984-V1-001_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COMMERCIAL_ROLE_TO_EMPLOYMENT",
+      "description": "The Bank's commercial role shows that the petitioners' employment is not State employment.",
+      "evidence_text": "Having regard to the duties performed by the petitioners"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F18",
+      "target_fact_id": "SLLR-1984-V1-001_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOT_ACQUISITION_WORK",
+      "description": "The petitioners do not do the work that might count as governmental.",
+      "evidence_text": "But in this case, the petitioners were not employed"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F20",
+      "target_fact_id": "SLLR-1984-V1-001_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EMPLOYMENT_TO_NO_STATE_ACTION",
+      "description": "The commercial nature of the employment supports the finding of no State action.",
+      "evidence_text": "The petitioners are employed in connexion with the commercial activiiy of the Bank"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F21",
+      "target_fact_id": "SLLR-1984-V1-001_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_STATE_ACTION_TO_NO_REMEDY",
+      "description": "Without State action there is no relief under Article 126.",
+      "evidence_text": "their grievance cannot form the subject-matter of an application"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V1-001_F22",
+      "target_fact_id": "SLLR-1984-V1-001_F23",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_REMEDY_TO_DISMISSAL",
+      "description": "The applications were dismissed because Article 126 is not available.",
+      "evidence_text": "Their application to this Court is misconceived"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1982-V1-001",
+      "cited_case_title": "Wijetunga v. Insurance Corporation of Sri Lanka (1982) 1 Sri LR 1",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "re-examination of the problem has confirmed the correctness of the above judgement"
+    },
+    {
+      "cited_case_id": "ALLER-1977-1-881",
+      "cited_case_title": "Trendtex Trading Corporation v. Central Bank (1977) 1 All ER 881",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "As Lord Denning stated in Trendtex Trading Corporation v. Central Bank"
+    },
+    {
+      "cited_case_id": "ALLER-1963-3-779",
+      "cited_case_title": "Pfizer v. Minister of Health (1963) 3 All ER 779",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "pointed out in Pfizer v. Minister of Health"
+    },
+    {
+      "cited_case_id": "US-326-572",
+      "cited_case_title": "New York v. United States (1945) 326 US 572",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "observed to the same effect in New York v. United States"
+    },
+    {
+      "cited_case_id": "AIR-1979-SC-1628",
+      "cited_case_title": "Ramana v. I.A. Authority of India AIR 1979 SC 1628",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "in his very lucid judgement in Ramana"
+    },
+    {
+      "cited_case_id": "US-419-345",
+      "cited_case_title": "Jackson v. Metropolitan Edison Co. (1974) 419 US 365",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "in Jackson v. Metropolitan Edition Co"
+    }
+  ]
+}

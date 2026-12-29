@@ -1,0 +1,942 @@
+{
+  "case_id": "SLLR-1988-V2-019",
+  "case_title": "JAYASEKERA V. WIPULASENA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1988-07-21",
+    "case_number": "S. C, APPLICATION NO. 157/87"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1988-V2-019_E1",
+      "name": "Jayasekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Police Sergeant attached to the Bribery Commissioner's Department."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E2",
+      "name": "Wipulasena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The bus conductor, attached to the North Central Transport Board."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E4",
+      "name": "Abeysinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Police Sergeant and colleague who was allowed to travel."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E5",
+      "name": "Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An Army Corporal who was allowed to travel."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E6",
+      "name": "Samaranayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Assistant Manager (Traffic)."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E7",
+      "name": "Tilakaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who questioned the petitioner and took the bus pass."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E8",
+      "name": "W. H. Gunatilake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Traffic Manager on duty that day."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E9",
+      "name": "Transport Manager of the Colombo North Regional Transport Board",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E10",
+      "name": "Chairman of the Colombo North Regional Transport Board",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E11",
+      "name": "Police Department",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The department that gave the petitioner the bus pass."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E12",
+      "name": "Transport Board",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The board that made the contract on bus passes."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E13",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that dismissed the application."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E14",
+      "name": "G. P. S. de Silva, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E15",
+      "name": "H. A. G. de Silva, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E16",
+      "name": "Jameel, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E17",
+      "name": "R. K. W. Goonasekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E18",
+      "name": "Bus pass P1",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The petitioner's bus pass, which had no expiry date."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E19",
+      "name": "Bus pass P2",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Abeysinghe's bus pass, which also had no expiry date."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E20",
+      "name": "Conditions 2R1",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The conditions for travel passes."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E21",
+      "name": "Colombo central bus stand",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place in Pettah where the events happened."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E22",
+      "name": "Kurunegala",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the petitioner lived."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E23",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality."
+    },
+    {
+      "entity_id": "SLLR-1988-V2-019_E24",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision under which the application was made."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1988-V2-019_F1",
+      "fact_type": "EVENT",
+      "description": "On 8 October 1987 the petitioner boarded a bus for Polonnaruwa through Kurunegala with a bus pass, together with Abeysinghe and Fernando.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "boarded the bus, having informed the 1st respondent that they were all travelling on bus passes"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_BOARDED_BUS",
+        "description": "Petitioner boarded bus"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E1",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E4",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E5",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E3",
+          "raw_role": "Conductor",
+          "role_description": "Conductor"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E18",
+          "raw_role": "Pass",
+          "role_description": "Pass"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E21",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E22",
+          "raw_role": "Destination",
+          "role_description": "Destination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F2",
+      "fact_type": "EVENT",
+      "description": "The conductor objected to the petitioner's use of the pass and reported the matter to Samaranayake.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "in turn had instructed one Tilakaratne to look into the complaint of the 1st respondent"
+      },
+      "predicate": {
+        "raw_predicate": "CONDUCTOR_OBJECTED",
+        "description": "Conductor objected"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E3",
+          "raw_role": "Conductor",
+          "role_description": "Conductor"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E1",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E6",
+          "raw_role": "Manager who was told",
+          "role_description": "Manager who was told"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E7",
+          "raw_role": "Officer sent",
+          "role_description": "Officer sent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F3",
+      "fact_type": "EVENT",
+      "description": "Tilakaratne took the petitioner's bus pass and gave it to Samaranayake, and the petitioner was not allowed to travel.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "had taken the petitioner's bus pass and handed it over to Samaranayake"
+      },
+      "predicate": {
+        "raw_predicate": "PASS_TAKEN_AWAY",
+        "description": "Pass taken away"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E7",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E6",
+          "raw_role": "Manager",
+          "role_description": "Manager"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E1",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E18",
+          "raw_role": "Pass",
+          "role_description": "Pass"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F4",
+      "fact_type": "STATE",
+      "description": "The petitioner's pass had no expiry date.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "did not bear the date of expiry is not disputed by the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "PASS_HAD_NO_EXPIRY_DATE",
+        "description": "Pass had no expiry date"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E18",
+          "raw_role": "Pass",
+          "role_description": "Pass"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E1",
+          "raw_role": "Holder",
+          "role_description": "Holder"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied under Article 126 and complained of unequal treatment in violation of Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "This is an application under Article 126 of the Constitution complaining of"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E2",
+          "raw_role": "Respondent named in the title",
+          "role_description": "Respondent named in the title"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E3",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E9",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E10",
+          "raw_role": "Third respondent",
+          "role_description": "Third respondent"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E23",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E24",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F6",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that it was hostile discrimination to stop them while Abeysinghe and Fernando could travel.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "amounts to hostile discrimination in violation of Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "HOSTILE_DISCRIMINATION",
+        "description": "Hostile discrimination"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E1",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E4",
+          "raw_role": "Person compared",
+          "role_description": "Person compared"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E5",
+          "raw_role": "Person compared",
+          "role_description": "Person compared"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E23",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that a police officer's pass needs no expiry date and stays valid until events such as a change of station.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it is not at all necessary to have the date of expiry stamped"
+      },
+      "predicate": {
+        "raw_predicate": "EXPIRY_DATE_NOT_NEEDED",
+        "description": "Expiry date not needed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E1",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E18",
+          "raw_role": "Pass",
+          "role_description": "Pass"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F8",
+      "fact_type": "CONTENTION",
+      "description": "The conductor stated that the petitioner boarded without waiting in the queue, and that passengers going beyond Kurunegala had priority.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "boarded the bus out of turn"
+      },
+      "predicate": {
+        "raw_predicate": "BOARDED_OUT_OF_TURN",
+        "description": "Boarded out of turn"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E3",
+          "raw_role": "Person stating",
+          "role_description": "Person stating"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E1",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F9",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that the pass is invalid because it has no expiry date.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it was the position of the respondents that P1 was invalid"
+      },
+      "predicate": {
+        "raw_predicate": "PASS_WAS_INVALID",
+        "description": "Pass was invalid"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E3",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E8",
+          "raw_role": "Officer who told the petitioner",
+          "role_description": "Officer who told the petitioner"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E18",
+          "raw_role": "Pass",
+          "role_description": "Pass"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F10",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that there was discrimination even if the pass is invalid, because Abeysinghe's pass had no expiry date either.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "Counsel for the petitioner next contended that even if"
+      },
+      "predicate": {
+        "raw_predicate": "DISCRIMINATION_EVEN_IF_INVALID",
+        "description": "Discrimination even if invalid"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E4",
+          "raw_role": "Person compared",
+          "role_description": "Person compared"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E19",
+          "raw_role": "Pass compared",
+          "role_description": "Pass compared"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E23",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F11",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that the right to travel comes from a non-statutory contract, so Article 12(1) does not apply.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "arises from a non-statutory contract between the Police Department and the Transport Board"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_ONLY_CONTRACTUAL",
+        "description": "Rights only contractual"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E3",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E11",
+          "raw_role": "Party to the contract",
+          "role_description": "Party to the contract"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E12",
+          "raw_role": "Party to the contract",
+          "role_description": "Party to the contract"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E23",
+          "raw_role": "Provision concerned",
+          "role_description": "Provision concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F12",
+      "fact_type": "DECISION",
+      "description": "The petitioner's pass was not valid, because the conditions say that a pass expires on 31 December each year.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "was not a valid bus pass"
+      },
+      "predicate": {
+        "raw_predicate": "PASS_NOT_VALID",
+        "description": "Pass not valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E18",
+          "raw_role": "Pass",
+          "role_description": "Pass"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E20",
+          "raw_role": "Conditions applied",
+          "role_description": "Conditions applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F13",
+      "fact_type": "STATE",
+      "description": "Abeysinghe travelled only because the conductor forgot to check the pass, and the respondents did not know that it was invalid.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "owing to an inadvertent omission on the part of"
+      },
+      "predicate": {
+        "raw_predicate": "COLLEAGUE_PASS_NOT_CHECKED",
+        "description": "Colleague pass not checked"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E4",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E19",
+          "raw_role": "Pass not checked",
+          "role_description": "Pass not checked"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E3",
+          "raw_role": "Conductor",
+          "role_description": "Conductor"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F14",
+      "fact_type": "DECISION",
+      "description": "The petitioner was rightly not allowed to travel.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was rightly not allowed to travel in the bus"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSAL_WAS_RIGHT",
+        "description": "Refusal was right"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E1",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E3",
+          "raw_role": "Conductor",
+          "role_description": "Conductor"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F15",
+      "fact_type": "DECISION",
+      "description": "Article 12(1) cannot give the petitioner a right that the contract on the passes does not give.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "cannot confer on the petitioner a right to which he is not entitled in terms of the very contract"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RIGHT_BEYOND_CONTRACT",
+        "description": "No right beyond contract"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E23",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E1",
+          "raw_role": "Person claiming",
+          "role_description": "Person claiming"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E11",
+          "raw_role": "Party to the contract",
+          "role_description": "Party to the contract"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E12",
+          "raw_role": "Party to the contract",
+          "role_description": "Party to the contract"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F16",
+      "fact_type": "STATE",
+      "description": "The Court did not decide whether Article 12(1) applies to purely contractual rights.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "it is not necessary to consider the submissions based on"
+      },
+      "predicate": {
+        "raw_predicate": "CONTRACT_ARGUMENT_NOT_DECIDED",
+        "description": "Contract argument not decided"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E23",
+          "raw_role": "Provision concerned",
+          "role_description": "Provision concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1988-V2-019_F17",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the application fails and is dismissed, but without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1988-V2-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E14",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E15",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1988-V2-019_E16",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F1",
+      "target_fact_id": "SLLR-1988-V2-019_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "BOARDING_THEN_OBJECTION",
+      "description": "The conductor objected after the petitioner boarded.",
+      "evidence_text": "He had then examined the petitioner's bus"
+    },
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F2",
+      "target_fact_id": "SLLR-1988-V2-019_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OBJECTION_TO_TAKING_PASS",
+      "description": "The pass was taken after the conductor's report.",
+      "evidence_text": "Tilakaratne had thereupon boarded the bus and questioned the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F3",
+      "target_fact_id": "SLLR-1988-V2-019_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_APPLICATION",
+      "description": "The petitioner complained of not being allowed to travel.",
+      "evidence_text": "he was not allowed to travel on the bus"
+    },
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F4",
+      "target_fact_id": "SLLR-1988-V2-019_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_DATE_TO_INVALID",
+      "description": "The missing date is the reason for the respondents' argument.",
+      "evidence_text": "as it did not have the date of expiry stamped on it"
+    },
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F7",
+      "target_fact_id": "SLLR-1988-V2-019_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_DATE_NEEDED_REJECTED",
+      "description": "The Court rejected the petitioner's reading.",
+      "evidence_text": "Having regard to the above condition stipulated in"
+    },
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F9",
+      "target_fact_id": "SLLR-1988-V2-019_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INVALID_PASS_ACCEPTED",
+      "description": "The Court accepted that the pass was invalid.",
+      "evidence_text": "The travel pass is valid for a calendar year"
+    },
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F12",
+      "target_fact_id": "SLLR-1988-V2-019_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INVALID_PASS_TO_REFUSAL",
+      "description": "Without a valid pass the petitioner could not travel.",
+      "evidence_text": "The petitioner not having a valid bus pass"
+    },
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F6",
+      "target_fact_id": "SLLR-1988-V2-019_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DISCRIMINATION_CLAIM_REJECTED",
+      "description": "The Court rejected the claim of discrimination.",
+      "evidence_text": "In these circumstances, could the challenge based on Article 12(1) succeed"
+    },
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F10",
+      "target_fact_id": "SLLR-1988-V2-019_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "COLLEAGUE_ARGUMENT_REJECTED",
+      "description": "The Court rejected the argument about the colleague.",
+      "evidence_text": "was not a matter which the respondents were aware of on that day"
+    },
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F13",
+      "target_fact_id": "SLLR-1988-V2-019_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MISTAKE_TO_NO_RIGHT",
+      "description": "A mistake for a colleague gives no right to the petitioner.",
+      "evidence_text": "The view I have taken gains some support"
+    },
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F11",
+      "target_fact_id": "SLLR-1988-V2-019_F16",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CONTRACT_ARGUMENT_THEN_NOT_DECIDED",
+      "description": "The Court left this argument undecided.",
+      "evidence_text": "Having regard to the view I have expressed above"
+    },
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F14",
+      "target_fact_id": "SLLR-1988-V2-019_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RIGHT_REFUSAL_TO_DISMISSAL",
+      "description": "The refusal was right.",
+      "evidence_text": "In the result, the application fails"
+    },
+    {
+      "source_fact_id": "SLLR-1988-V2-019_F15",
+      "target_fact_id": "SLLR-1988-V2-019_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_RIGHT_TO_DISMISSAL",
+      "description": "The claim under Article 12(1) failed.",
+      "evidence_text": "In the result, the application fails"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AIR-1968-MYSORE-251",
+      "cited_case_title": "T. V. Setty v. Commissioner, Corporation of the City of Bangalore AIR 1968 Mysore 251",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Commissioner, Corporation of the City of Bangalore"
+    },
+    {
+      "cited_case_id": "SLLR-1986-V2-004",
+      "cited_case_title": "Roberts v. Ratnayake (1986) 2 Sri LR 36",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the majority judgment in Roberts v. Ratnayake"
+    }
+  ]
+}

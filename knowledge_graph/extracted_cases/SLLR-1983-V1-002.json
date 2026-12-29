@@ -1,0 +1,2636 @@
+{
+  "case_id": "SLLR-1983-V1-002",
+  "case_title": "VISUVANAGAM AND OTHERS v. LIYANAGE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1983-10-20",
+    "case_number": "S.C. APPLICATION NO, 47/6*3, September 8,9,19,22,23,"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1983-V1-002_E1",
+      "name": "Visuvalingam and others",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The petitioners in the fundamental rights application."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E2",
+      "name": "Liyanage and others",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The respondents to the application."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E3",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court whose Full Bench of nine judges decided the issues."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E4",
+      "name": "Court of Appeal",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court whose judges were also affected by the oath requirement."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E5",
+      "name": "Samarakoon, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Justice, who wrote the leading majority judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E6",
+      "name": "Sharvananda, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A majority judge, who dealt fully with estoppel."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E7",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A majority judge, who also examined the scope of Article 165(1)."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E8",
+      "name": "Wimalaratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A majority judge, who agreed with the Chief Justice and Sharvananda, J."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E9",
+      "name": "Ratwatte, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A majority judge, who agreed with the Chief Justice."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E10",
+      "name": "Soza, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A majority judge, who agreed with the Chief Justice."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E11",
+      "name": "Abdul Cader, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A majority judge, who agreed with the Chief Justice."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E12",
+      "name": "Ranasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A dissenting judge."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E13",
+      "name": "Rodrigo, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A dissenting judge."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E14",
+      "name": "Judges of the Supreme Court and Court of Appeal",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The judges whose continuation in office was in issue."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E15",
+      "name": "President of Sri Lanka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The appointing authority, before whom the oath was to be taken."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E16",
+      "name": "Attorney-General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The officer who advised the President on the time limit."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E17",
+      "name": "Deputy Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "S. Aziz, counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E18",
+      "name": "S. Nadesan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E19",
+      "name": "Parliament",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The legislature that passed the Sixth Amendment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E20",
+      "name": "Sixth Amendment to the Constitution",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The amendment that prohibits support for a separate State and requires a new oath."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E21",
+      "name": "Article 157A of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that requires the Seventh Schedule oath within one month."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E22",
+      "name": "Article 165 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The transitional provision on loss of office for failure to take an oath."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E23",
+      "name": "Article 126(5) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that sets a two-month limit for deciding a petition."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E24",
+      "name": "Article 107 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on appointment, tenure and removal of superior court judges."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E25",
+      "name": "Article 35 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on the President's immunity from proceedings."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E26",
+      "name": "Seventh Schedule oath",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The oath introduced by the Sixth Amendment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E27",
+      "name": "Fourth Schedule oath",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The official oath of office under the Constitution."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E28",
+      "name": "Letters of appointment of 15 September 1983",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The fresh letters of appointment issued to the judges."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E29",
+      "name": "Letter of 9 September 1983",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The judges' letter to the President on the last date for the oath."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E30",
+      "name": "Armed police guards",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The guards placed at the courts to stop access."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E31",
+      "name": "Article 14(1)(a) and (b) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rights that the petitioners said were infringed."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E32",
+      "name": "Justice of the Peace",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The office whose holder may administer oaths, held ex officio by superior court judges."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E33",
+      "name": "Speaker of Parliament",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who certified the Sixth Amendment."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E34",
+      "name": "Cabinet of Ministers",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body to which the President referred the judges' letter."
+    },
+    {
+      "entity_id": "SLLR-1983-V1-002_E35",
+      "name": "Interpretation Ordinance",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The Ordinance that defines a month as a calendar month."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1983-V1-002_F1",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 22 July 1983 the petitioners filed Application No. 47 of 1983 for infringement of their rights under Article 14(1)(a) and (b).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "instituted this application against the Respondents complaining of an infringement"
+      },
+      "predicate": {
+        "raw_predicate": "FILED_APPLICATION",
+        "description": "Filed application"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E1",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E2",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E31",
+          "raw_role": "Rights claimed",
+          "role_description": "Rights claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F2",
+      "fact_type": "EVENT",
+      "description": "The Sixth Amendment was passed by Parliament and certified by the Speaker on 8 August 1983.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "was certified by the Speaker on the 8th August"
+      },
+      "predicate": {
+        "raw_predicate": "AMENDMENT_CERTIFIED",
+        "description": "Amendment certified"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E19",
+          "raw_role": "Legislature",
+          "role_description": "Legislature"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E33",
+          "raw_role": "Certifying officer",
+          "role_description": "Certifying officer"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E20",
+          "raw_role": "Amendment",
+          "role_description": "Amendment"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F3",
+      "fact_type": "STATE",
+      "description": "The requirement to take the oath before the President was added at the Committee stage in Parliament and the judges did not know of it.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 54,
+        "evidence_text": "at the Committee stage and was unknown"
+      },
+      "predicate": {
+        "raw_predicate": "PRESIDENT_REQUIREMENT_ADDED",
+        "description": "President requirement added"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E19",
+          "raw_role": "Legislature",
+          "role_description": "Legislature"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Persons unaware",
+          "role_description": "Persons unaware"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Person before whom oath is taken",
+          "role_description": "Person before whom oath is taken"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E20",
+          "raw_role": "Amendment",
+          "role_description": "Amendment"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F4",
+      "fact_type": "ACTION",
+      "description": "The judges took the Seventh Schedule oath before fellow judges, who are ex officio Justices of the Peace.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "took the oath set out in the Seventh Schedule to the Bill before another Judge of the Supreme Court"
+      },
+      "predicate": {
+        "raw_predicate": "OATH_BEFORE_FELLOW_JUDGES",
+        "description": "Oath before fellow judges"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Oath takers",
+          "role_description": "Oath takers"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E26",
+          "raw_role": "Oath taken",
+          "role_description": "Oath taken"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E32",
+          "raw_role": "Capacity of person administering oath",
+          "role_description": "Capacity of person administering oath"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F5",
+      "fact_type": "STATE",
+      "description": "All the judges took that oath within the one-month limit.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "They were all well within the time limit of one month stipulated in the Bill and the Act"
+      },
+      "predicate": {
+        "raw_predicate": "OATH_WITHIN_ONE_MONTH",
+        "description": "Oath within one month"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Oath takers",
+          "role_description": "Oath takers"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E26",
+          "raw_role": "Oath taken",
+          "role_description": "Oath taken"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F6",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "A Bench of five judges began to hear the application on 8 September 1983.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "This application was taken up for hearing by a Bench of five Judges of this Court on 8th September, 1983"
+      },
+      "predicate": {
+        "raw_predicate": "HEARING_STARTED",
+        "description": "Hearing started"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E1",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F7",
+      "fact_type": "EVENT",
+      "description": "On 9 September 1983 the judges found that the oath had to be taken before the President, which none of them had done.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "which in fact had not been done"
+      },
+      "predicate": {
+        "raw_predicate": "REQUIREMENT_DISCOVERED",
+        "description": "Requirement discovered"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Persons who had not complied",
+          "role_description": "Persons who had not complied"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Person before whom oath is taken",
+          "role_description": "Person before whom oath is taken"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E21",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F8",
+      "fact_type": "ACTION",
+      "description": "The judges wrote to the President that the month ended at midnight on 9 September and that they were ready to take the oath.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "considered this matter and wrote to the"
+      },
+      "predicate": {
+        "raw_predicate": "JUDGES_WROTE_TO_PRESIDENT",
+        "description": "Judges wrote to president"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Writers",
+          "role_description": "Writers"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E29",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F9",
+      "fact_type": "STATE",
+      "description": "The Attorney-General advised the President that the month had ended on 7 September.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the President had been advised by the Attorney-General that the period of one month had expired on the 7th"
+      },
+      "predicate": {
+        "raw_predicate": "ATTORNEY_GENERAL_ADVICE",
+        "description": "Attorney general advice"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E16",
+          "raw_role": "Adviser",
+          "role_description": "Adviser"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Person advised",
+          "role_description": "Person advised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F10",
+      "fact_type": "EVENT",
+      "description": "On 12 September the courts and the judges' chambers were locked and armed police guards were posted to stop access.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the Chambers of all Judges had been locked and barred and armed police guards had been placed on the premises"
+      },
+      "predicate": {
+        "raw_predicate": "JUDGES_LOCKED_OUT",
+        "description": "Judges locked out"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Persons locked out",
+          "role_description": "Persons locked out"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E30",
+          "raw_role": "Guards",
+          "role_description": "Guards"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E3",
+          "raw_role": "Premises",
+          "role_description": "Premises"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E4",
+          "raw_role": "Premises",
+          "role_description": "Premises"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F11",
+      "fact_type": "EVENT",
+      "description": "On 15 September 1983 all the judges received fresh letters of appointment from the President.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "received fresh letters of appointment commencing 15th September"
+      },
+      "predicate": {
+        "raw_predicate": "FRESH_APPOINTMENTS",
+        "description": "Fresh appointments"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Appointing authority",
+          "role_description": "Appointing authority"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Appointees",
+          "role_description": "Appointees"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E28",
+          "raw_role": "Letters",
+          "role_description": "Letters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F12",
+      "fact_type": "EVENT",
+      "description": "The judges took both the Fourth Schedule and the Seventh Schedule oaths on 15 September.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "administered to each. One was the oath of office"
+      },
+      "predicate": {
+        "raw_predicate": "TWO_OATHS_TAKEN",
+        "description": "Two oaths taken"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Oath takers",
+          "role_description": "Oath takers"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E27",
+          "raw_role": "Oath taken",
+          "role_description": "Oath taken"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E26",
+          "raw_role": "Oath taken",
+          "role_description": "Oath taken"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F13",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Chief Justice referred the disputed points to a Full Bench of nine judges.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "in dispute to this Full Bench of nine Judges"
+      },
+      "predicate": {
+        "raw_predicate": "REFERRED_TO_FULL_BENCH",
+        "description": "Referred to full bench"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Referring judge",
+          "role_description": "Referring judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E3",
+          "raw_role": "Full Bench",
+          "role_description": "Full Bench"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F14",
+      "fact_type": "CONTENTION",
+      "description": "The requirement to take the oath before the President is mandatory, so the judges ceased to hold office.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "It was submitted by the Deputy Solicitor-General that this was a mandatory provision"
+      },
+      "predicate": {
+        "raw_predicate": "OATH_BEFORE_PRESIDENT_MANDATORY",
+        "description": "Oath before president mandatory"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Persons affected",
+          "role_description": "Persons affected"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E22",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F15",
+      "fact_type": "CONTENTION",
+      "description": "The requirement to take the oath before the President is only directory.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "for the Petitioners contended that this was merely"
+      },
+      "predicate": {
+        "raw_predicate": "OATH_BEFORE_PRESIDENT_DIRECTORY",
+        "description": "Oath before president directory"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E18",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F16",
+      "fact_type": "DECISION",
+      "description": "The principles for interpreting ordinary law apply equally to the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "ordinary law are equally applicable to the provisions of a Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "CONSTITUTION_INTERPRETED_LIKE_LAW",
+        "description": "Constitution interpreted like law"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F17",
+      "fact_type": "DECISION",
+      "description": "The Sixth Amendment's sole object is to prohibit violation of Sri Lanka's territorial integrity and so preserve a Unitary State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "prohibit the violation of the territorial integrity of Sri Lanka and thereby to preserve a Unitary State"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECT_OF_AMENDMENT",
+        "description": "Object of amendment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E20",
+          "raw_role": "Amendment interpreted",
+          "role_description": "Amendment interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F18",
+      "fact_type": "DECISION",
+      "description": "Taking the Seventh Schedule oath within one month is mandatory, on pain of losing office.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "within a month of the Article coming into force on pain of losing"
+      },
+      "predicate": {
+        "raw_predicate": "OATH_IN_TIME_MANDATORY",
+        "description": "Oath in time mandatory"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E26",
+          "raw_role": "Oath required",
+          "role_description": "Oath required"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F19",
+      "fact_type": "CONTENTION",
+      "description": "Article 165(1) should be adapted by deleting most of its words, so that any failure to take the oath ends the office.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "He submitted that the mutation must be done in this manner"
+      },
+      "predicate": {
+        "raw_predicate": "MUTATION_OF_ARTICLE_165",
+        "description": "Mutation of article 165"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F20",
+      "fact_type": "DECISION",
+      "description": "The Chief Justice held that this would mutilate Article 165, because only necessary changes of detail are allowed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "This is not a mutation but a mutilation of Article 165"
+      },
+      "predicate": {
+        "raw_predicate": "MUTATION_REJECTED",
+        "description": "Mutation rejected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F21",
+      "fact_type": "DECISION",
+      "description": "Loss of office applies only to failure to take the oath within one month, and not to the person before whom it is taken.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "has no application to the person before whom the"
+      },
+      "predicate": {
+        "raw_predicate": "SANCTION_LIMITED",
+        "description": "Sanction limited"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F22",
+      "fact_type": "CONTENTION",
+      "description": "The President, as Head of State, is entitled to have the judges show their allegiance openly before the President.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "The Head of the State is entitled to ensure that the allegiance"
+      },
+      "predicate": {
+        "raw_predicate": "ALLEGIANCE_TO_HEAD_OF_STATE",
+        "description": "Allegiance to head of state"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Head of State",
+          "role_description": "Head of State"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Persons owing allegiance",
+          "role_description": "Persons owing allegiance"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F23",
+      "fact_type": "DECISION",
+      "description": "Sovereignty is indivisible and stays with the People, so the judges do not owe personal allegiance to the President.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "Sovereignty of the People under the 1978 Constitution is one and indivisible"
+      },
+      "predicate": {
+        "raw_predicate": "SOVEREIGNTY_WITH_PEOPLE",
+        "description": "Sovereignty with people"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Holder of delegated power",
+          "role_description": "Holder of delegated power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F24",
+      "fact_type": "CONTENTION",
+      "description": "A Justice of the Peace has never been known to administer a constitutional oath.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "a J.P. has never been known to administer a Constitutional Oath"
+      },
+      "predicate": {
+        "raw_predicate": "JP_NEVER_GIVES_CONSTITUTIONAL_OATH",
+        "description": "Jp never gives constitutional oath"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E32",
+          "raw_role": "Office concerned",
+          "role_description": "Office concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F25",
+      "fact_type": "DECISION",
+      "description": "The oath taken before a Justice of the Peace who is empowered by law to administer oaths is valid.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "such an oath taken before a J.P. empowered by law to administer an oath is a perfectly valid oath"
+      },
+      "predicate": {
+        "raw_predicate": "OATH_BEFORE_JP_VALID",
+        "description": "Oath before jp valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E32",
+          "raw_role": "Office administering oath",
+          "role_description": "Office administering oath"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E26",
+          "raw_role": "Oath",
+          "role_description": "Oath"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F26",
+      "fact_type": "DECISION",
+      "description": "By a majority, the Court held that the requirement to take the oath before the President is directory and not mandatory.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 92,
+        "evidence_text": "the oath to be taken before the President is directory and not mandatory"
+      },
+      "predicate": {
+        "raw_predicate": "PRESIDENT_REQUIREMENT_DIRECTORY",
+        "description": "President requirement directory"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Majority judge",
+          "role_description": "Majority judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E6",
+          "raw_role": "Majority judge",
+          "role_description": "Majority judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E7",
+          "raw_role": "Majority judge",
+          "role_description": "Majority judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E8",
+          "raw_role": "Majority judge",
+          "role_description": "Majority judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E9",
+          "raw_role": "Majority judge",
+          "role_description": "Majority judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E10",
+          "raw_role": "Majority judge",
+          "role_description": "Majority judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E11",
+          "raw_role": "Majority judge",
+          "role_description": "Majority judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F27",
+      "fact_type": "DECISION",
+      "description": "By a majority, the Court held that the judges did not cease to hold office.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "did not cease to hold office in terms of Article 165(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "JUDGES_DID_NOT_CEASE_OFFICE",
+        "description": "Judges did not cease office"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Persons who kept office",
+          "role_description": "Persons who kept office"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E22",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Author of leading judgment",
+          "role_description": "Author of leading judgment"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F28",
+      "fact_type": "CONTENTION",
+      "description": "The judges' letter of 9 September was a considered opinion of the Supreme Court that bound everyone, including the President.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "was a considered opinion of the Supreme Court on a constitutional matter"
+      },
+      "predicate": {
+        "raw_predicate": "LETTER_BINDING_OPINION",
+        "description": "Letter binding opinion"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E18",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E29",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Person said to be bound",
+          "role_description": "Person said to be bound"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F29",
+      "fact_type": "DECISION",
+      "description": "The Chief Justice held that the letter gave only the personal opinions of the judges.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "expressed an opinion which was personal to each of us"
+      },
+      "predicate": {
+        "raw_predicate": "LETTER_ONLY_PERSONAL_OPINION",
+        "description": "Letter only personal opinion"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E29",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Writers",
+          "role_description": "Writers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F30",
+      "fact_type": "DECISION",
+      "description": "The Chief Justice held that a month means a calendar month and that neither side's final date was correct.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "I now find that neither side was correct"
+      },
+      "predicate": {
+        "raw_predicate": "CALENDAR_MONTH",
+        "description": "Calendar month"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E35",
+          "raw_role": "Definition applied",
+          "role_description": "Definition applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F31",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. did not decide the final date for the oath, because it was not necessary.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 37,
+        "evidence_text": "I do not propose to determine that question as it is not necessary"
+      },
+      "predicate": {
+        "raw_predicate": "FINAL_DATE_NOT_DECIDED",
+        "description": "Final date not decided"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F32",
+      "fact_type": "CONTENTION",
+      "description": "The two-month limit in Article 126(5) is mandatory, and even the Court's fault is no excuse.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "submitted that this provision was mandatory so that even a fault of the Court is no excuse"
+      },
+      "predicate": {
+        "raw_predicate": "TWO_MONTHS_MANDATORY",
+        "description": "Two months mandatory"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E23",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F33",
+      "fact_type": "DECISION",
+      "description": "By a majority, the Court held that the two-month limit in Article 126(5) is directory and not mandatory.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "the provisions of Article 126(5) are directory and not mandatory"
+      },
+      "predicate": {
+        "raw_predicate": "TWO_MONTHS_DIRECTORY",
+        "description": "Two months directory"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E23",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Author of leading judgment",
+          "role_description": "Author of leading judgment"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F34",
+      "fact_type": "DECISION",
+      "description": "Any other reading would deprive a citizen of a fundamental right through no fault of the citizen.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "construction would deprive a citizen of his fundamental right for no fault of his"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHT_NOT_LOST_BY_COURT_DELAY",
+        "description": "Right not lost by court delay"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E23",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F35",
+      "fact_type": "CONTENTION",
+      "description": "The judges accepted fresh appointments and are estopped from denying that they act under them.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "the Judges are estopped from denying that they now function on a fresh appointment"
+      },
+      "predicate": {
+        "raw_predicate": "JUDGES_ESTOPPED",
+        "description": "Judges estopped"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Persons said to be estopped",
+          "role_description": "Persons said to be estopped"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E28",
+          "raw_role": "Letters accepted",
+          "role_description": "Letters accepted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F36",
+      "fact_type": "CONTENTION",
+      "description": "Estoppel cannot operate because the judges had been locked out and had no choice.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "because the Judges had no choice as they had been locked out"
+      },
+      "predicate": {
+        "raw_predicate": "NO_CHOICE_NO_ESTOPPEL",
+        "description": "No choice no estoppel"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E18",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Persons locked out",
+          "role_description": "Persons locked out"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F37",
+      "fact_type": "DECISION",
+      "description": "The Chief Justice held that the plea is really an estoppel against the Supreme Court and would deny its exclusive constitutional jurisdiction.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "What is pleaded as an estoppel against the Judges is in reality an estoppel against the Supreme Court"
+      },
+      "predicate": {
+        "raw_predicate": "ESTOPPEL_AGAINST_COURT_REJECTED",
+        "description": "Estoppel against court rejected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Judges",
+          "role_description": "Judges"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F38",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that estoppel has no place where constitutional provisions are concerned.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 36,
+        "evidence_text": "is out of place in the area of constitutional provisions"
+      },
+      "predicate": {
+        "raw_predicate": "NO_ESTOPPEL_AGAINST_CONSTITUTION",
+        "description": "No estoppel against constitution"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E17",
+          "raw_role": "Advocate who raised estoppel",
+          "role_description": "Advocate who raised estoppel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F39",
+      "fact_type": "DECISION",
+      "description": "Security of tenure for judges exists as a matter of public policy and not only for their individual benefit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 35,
+        "evidence_text": "they have been put there as a matter of public policy"
+      },
+      "predicate": {
+        "raw_predicate": "TENURE_IS_PUBLIC_POLICY",
+        "description": "Tenure is public policy"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Judges protected",
+          "role_description": "Judges protected"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F40",
+      "fact_type": "DECISION",
+      "description": "The new letters of appointment do not replace the original letters.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 36,
+        "evidence_text": "do not supersede the original letters of appointment"
+      },
+      "predicate": {
+        "raw_predicate": "ORIGINAL_APPOINTMENTS_CONTINUE",
+        "description": "Original appointments continue"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E28",
+          "raw_role": "New letters",
+          "role_description": "New letters"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Judges",
+          "role_description": "Judges"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F41",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that the judges continued as de jure judges without any break.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "continued to function with all legitimacy as Judges de jure of the respective courts"
+      },
+      "predicate": {
+        "raw_predicate": "JUDGES_DE_JURE_THROUGHOUT",
+        "description": "Judges de jure throughout"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "De jure judges",
+          "role_description": "De jure judges"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F42",
+      "fact_type": "CONTENTION",
+      "description": "Under Article 35 the Court cannot question the official acts of the President.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 38,
+        "evidence_text": "this Court is precluded from directly or indirectly calling in question"
+      },
+      "predicate": {
+        "raw_predicate": "PRESIDENT_ACTS_NOT_QUESTIONABLE",
+        "description": "President acts not questionable"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E25",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Person whose acts are in issue",
+          "role_description": "Person whose acts are in issue"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F43",
+      "fact_type": "DECISION",
+      "description": "Sharvananda, J. held that the actions of the executive are not above the law and can be questioned in court.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 38,
+        "evidence_text": "Actions of the executive are not above the law and can certainly be questioned in a Court of Law"
+      },
+      "predicate": {
+        "raw_predicate": "EXECUTIVE_ACTS_REVIEWABLE",
+        "description": "Executive acts reviewable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Executive",
+          "role_description": "Executive"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F44",
+      "fact_type": "DECISION",
+      "description": "Article 35 gives the President only personal immunity, and a party who relies on the President's acts must show that they are lawful.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 39,
+        "evidence_text": "will have to bear the burden of demonstrating that such acts of the President are warranted by law"
+      },
+      "predicate": {
+        "raw_predicate": "IMMUNITY_IS_PERSONAL",
+        "description": "Immunity is personal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E25",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Person with immunity",
+          "role_description": "Person with immunity"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F45",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that Article 165(1) does not deal with a person who has already entered upon the duties of the office.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 43,
+        "evidence_text": "does not purport to deal with the case of a person who had already entered upon the functions and duties of his office"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_165_NOT_FOR_SITTING_JUDGES",
+        "description": "Article 165 not for sitting judges"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Sitting judges",
+          "role_description": "Sitting judges"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F46",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that even a wilful refusal to take the oath would only be a ground for disciplinary action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 47,
+        "evidence_text": "but could only provide a ground for disciplinary action"
+      },
+      "predicate": {
+        "raw_predicate": "WILFUL_REFUSAL_ONLY_DISCIPLINARY",
+        "description": "Wilful refusal only disciplinary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E26",
+          "raw_role": "Oath",
+          "role_description": "Oath"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F47",
+      "fact_type": "DECISION",
+      "description": "Wimalaratne, J. found that the failure to take the oath before the President was not deliberate.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 54,
+        "evidence_text": "was not deliberate but due to"
+      },
+      "predicate": {
+        "raw_predicate": "OMISSION_NOT_DELIBERATE",
+        "description": "Omission not deliberate"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Judges",
+          "role_description": "Judges"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F48",
+      "fact_type": "CONTENTION",
+      "description": "The proceedings of 9 September were valid because the judges were then de facto judges.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 52,
+        "evidence_text": "could be treated as valid on the principle of de facto judges"
+      },
+      "predicate": {
+        "raw_predicate": "DE_FACTO_JUDGES",
+        "description": "De facto judges"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "De facto judges",
+          "role_description": "De facto judges"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F49",
+      "fact_type": "DECISION",
+      "description": "Abdul Cader, J. held that the Court's duty to decide the issue comes before the question of the capacity in which the judges hold office.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 91,
+        "evidence_text": "the capacity in which the Judges hold office gives way to the duty of the Court to decide the issue"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_MUST_DECIDE",
+        "description": "Court must decide"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F50",
+      "fact_type": "DECISION",
+      "description": "In dissent, Ranasinghe, J. held that the oath before the President is imperative and must be strictly complied with.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 74,
+        "evidence_text": "before the President of the Republic - is imperative, and must be strictly complied with"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_OATH_IMPERATIVE",
+        "description": "Dissent oath imperative"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E12",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Person before whom oath is taken",
+          "role_description": "Person before whom oath is taken"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F51",
+      "fact_type": "DECISION",
+      "description": "In dissent, Ranasinghe, J. held that the judges were only de facto judges on 9 September and not even that after midnight.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 83,
+        "evidence_text": "the judges had ceased to be de facto judges as well"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_DE_FACTO_ENDED",
+        "description": "Dissent de facto ended"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E12",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Judges",
+          "role_description": "Judges"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F52",
+      "fact_type": "DECISION",
+      "description": "In dissent, Ranasinghe, J. held that the Sixth Amendment added a new ground on which a judge ceases to hold office.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 89,
+        "evidence_text": "provided an additional ground upon which a judge would cease to hold office"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_NEW_GROUND_FOR_LOSS",
+        "description": "Dissent new ground for loss"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E12",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E20",
+          "raw_role": "Amendment",
+          "role_description": "Amendment"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E24",
+          "raw_role": "Provision compared",
+          "role_description": "Provision compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F53",
+      "fact_type": "DECISION",
+      "description": "In dissent, Ranasinghe, J. held that the two-month limit in Article 126(5) is imperative.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 79,
+        "evidence_text": "an imperative provision and must be strictly complied with"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_TWO_MONTHS_IMPERATIVE",
+        "description": "Dissent two months imperative"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E12",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E23",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F54",
+      "fact_type": "DECISION",
+      "description": "Ranasinghe, J. held that the proceedings of 8 and 9 September 1983 are valid, as both counsel agreed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 89,
+        "evidence_text": "The proceedings of both 8th and 9th September,1983 are valid"
+      },
+      "predicate": {
+        "raw_predicate": "PROCEEDINGS_VALID",
+        "description": "Proceedings valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E12",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E17",
+          "raw_role": "Agreeing counsel",
+          "role_description": "Agreeing counsel"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E18",
+          "raw_role": "Agreeing counsel",
+          "role_description": "Agreeing counsel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F55",
+      "fact_type": "STATE",
+      "description": "The President put the judges' letter before the Cabinet, which left the matter to the President.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 97,
+        "evidence_text": "The Cabinet left the matter in the hands of the President"
+      },
+      "predicate": {
+        "raw_predicate": "CABINET_LEFT_MATTER",
+        "description": "Cabinet left matter"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E15",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E34",
+          "raw_role": "Body consulted",
+          "role_description": "Body consulted"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E29",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F56",
+      "fact_type": "DECISION",
+      "description": "In dissent, Rodrigo, J. held that the judges ceased to hold office on 9 September.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "ceased to hold office on 9th September"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_JUDGES_CEASED_OFFICE",
+        "description": "Dissent judges ceased office"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E13",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E14",
+          "raw_role": "Judges",
+          "role_description": "Judges"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F57",
+      "fact_type": "DECISION",
+      "description": "In dissent, Rodrigo, J. held that the two-month limit is mandatory and that the Court can no longer hear the application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 102,
+        "evidence_text": "we have no jurisdiction to entertain this application any longer"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_NO_JURISDICTION_LEFT",
+        "description": "Dissent no jurisdiction left"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E13",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E23",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F58",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. held that a bench of these judges nominated by the Chief Justice can hear and decide the application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 54,
+        "evidence_text": "hear and dispose of this application for relief"
+      },
+      "predicate": {
+        "raw_predicate": "HEARING_MAY_CONTINUE",
+        "description": "Hearing may continue"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E5",
+          "raw_role": "Nominating authority",
+          "role_description": "Nominating authority"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V1-002_F59",
+      "fact_type": "DECISION",
+      "description": "The preliminary objections were overruled.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 102,
+        "evidence_text": "Preliminary objections overruled"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTIONS_OVERRULED",
+        "description": "Objections overruled"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V1-002_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V1-002_E17",
+          "raw_role": "Party who raised objections",
+          "role_description": "Party who raised objections"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F2",
+      "target_fact_id": "SLLR-1983-V1-002_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "AMENDMENT_THEN_OATH",
+      "description": "The oath was taken after the Sixth Amendment was brought in.",
+      "evidence_text": "took the oath set out in the Seventh Schedule to the Bill"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F1",
+      "target_fact_id": "SLLR-1983-V1-002_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FILING_THEN_HEARING",
+      "description": "The hearing began after the application was filed.",
+      "evidence_text": "This application was taken up for hearing"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F3",
+      "target_fact_id": "SLLR-1983-V1-002_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "UNKNOWN_REQUIREMENT_FOUND",
+      "description": "The judges learned of the added requirement only when they read the Act during the hearing.",
+      "evidence_text": "reading a copy of the Act"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F7",
+      "target_fact_id": "SLLR-1983-V1-002_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DISCOVERY_THEN_LETTER",
+      "description": "The judges wrote to the President after they found the requirement.",
+      "evidence_text": "considered this matter and wrote to the"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F8",
+      "target_fact_id": "SLLR-1983-V1-002_F55",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "LETTER_TO_CABINET",
+      "description": "The President put the judges' letter before the Cabinet.",
+      "evidence_text": "constitutionally by putting it before the Cabinet"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F9",
+      "target_fact_id": "SLLR-1983-V1-002_F11",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ADVICE_THEN_APPOINTMENTS",
+      "description": "The President issued fresh appointments on the advice that the judges had ceased to hold office.",
+      "evidence_text": "that the President decided to re-appoint the same Judges on fresh warrants"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F10",
+      "target_fact_id": "SLLR-1983-V1-002_F11",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LOCKOUT_THEN_APPOINTMENTS",
+      "description": "The lock-out came before the fresh appointments.",
+      "evidence_text": "On the 15th September all Judges of the Court of Appeal and Supreme Court received fresh letters"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F11",
+      "target_fact_id": "SLLR-1983-V1-002_F13",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPOINTMENTS_THEN_REFERENCE",
+      "description": "The points were referred to the Full Bench after the fresh appointments.",
+      "evidence_text": "I considered this a matter of the greatest importance"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F14",
+      "target_fact_id": "SLLR-1983-V1-002_F26",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MANDATORY_ARGUMENT_REJECTED",
+      "description": "The majority rejected the argument that the requirement is mandatory.",
+      "evidence_text": "It was not mandatory for a Judge to take the oath in terms of the Sixth Amendment before the President"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F15",
+      "target_fact_id": "SLLR-1983-V1-002_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DIRECTORY_ARGUMENT_ACCEPTED",
+      "description": "The majority accepted the petitioners' argument that the requirement is directory.",
+      "evidence_text": "is directory and not mandatory and a default thereof does not attract the sanction"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F19",
+      "target_fact_id": "SLLR-1983-V1-002_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MUTATION_ANSWERED",
+      "description": "The Chief Justice rejected the proposed changes to Article 165(1).",
+      "evidence_text": "I cannot agree. This is not a mutation"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F20",
+      "target_fact_id": "SLLR-1983-V1-002_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PROPER_READING_LIMITS_SANCTION",
+      "description": "The proper reading of Article 165 leaves the person before whom the oath is taken outside the sanction.",
+      "evidence_text": "finds no place in the provisions of Article 165(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F21",
+      "target_fact_id": "SLLR-1983-V1-002_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_SANCTION_MEANS_DIRECTORY",
+      "description": "The absence of a sanction shows that the requirement is directory.",
+      "evidence_text": "To my mind-this is a clear indication"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F22",
+      "target_fact_id": "SLLR-1983-V1-002_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ALLEGIANCE_ARGUMENT_REJECTED",
+      "description": "The Chief Justice rejected the argument on allegiance.",
+      "evidence_text": "I cannot therefore accept this reasoning of the Deputy Solicitor General"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F24",
+      "target_fact_id": "SLLR-1983-V1-002_F25",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "JP_ARGUMENT_REJECTED",
+      "description": "The Chief Justice rejected the argument about Justices of the Peace.",
+      "evidence_text": "not correct to state that Constitutional oaths are never administered by J.Ps"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F25",
+      "target_fact_id": "SLLR-1983-V1-002_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VALID_OATH_KEEPS_OFFICE",
+      "description": "Because the oath was valid, the judges did not cease to hold office.",
+      "evidence_text": "In the result I hold that the Judges of the Court of Appeal and Supreme Court did not cease to hold office"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F26",
+      "target_fact_id": "SLLR-1983-V1-002_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DIRECTORY_RULE_KEEPS_OFFICE",
+      "description": "Because the requirement is directory, the failure did not end the judges' office.",
+      "evidence_text": "their failure to take their said oath before the President did not result in their ceasing to hold office"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F5",
+      "target_fact_id": "SLLR-1983-V1-002_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TIMELY_OATH_KEEPS_OFFICE",
+      "description": "The timely oath supports the finding that the judges did not cease to hold office.",
+      "evidence_text": "they did not cease to hold office by reason of their failure to take the oath before the President"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F45",
+      "target_fact_id": "SLLR-1983-V1-002_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARTICLE_165_INADEQUATE",
+      "description": "The limited scope of Article 165(1) is a further reason that the judges kept their office.",
+      "evidence_text": "is inadequate to catch up the present situation"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F28",
+      "target_fact_id": "SLLR-1983-V1-002_F29",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "BINDING_OPINION_REJECTED",
+      "description": "The Chief Justice rejected the claim that the letter was binding.",
+      "evidence_text": "We did not sit as the Supreme Court to consider and decide a disputed constitutional issue"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F32",
+      "target_fact_id": "SLLR-1983-V1-002_F33",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "TIME_ARGUMENT_REJECTED",
+      "description": "The majority rejected the argument that the two-month limit is mandatory.",
+      "evidence_text": "It has provided no sanction of any"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F34",
+      "target_fact_id": "SLLR-1983-V1-002_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CITIZEN_PROTECTED",
+      "description": "The need to protect the citizen's right supports the reading that the limit is directory.",
+      "evidence_text": "construction would deprive a citizen of his fundamental right"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F35",
+      "target_fact_id": "SLLR-1983-V1-002_F37",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ESTOPPEL_REJECTED_BY_CHIEF_JUSTICE",
+      "description": "The Chief Justice rejected the plea of estoppel.",
+      "evidence_text": "there is no estoppel against a Statute"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F35",
+      "target_fact_id": "SLLR-1983-V1-002_F38",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ESTOPPEL_REJECTED_BY_SHARVANANDA",
+      "description": "Sharvananda, J. rejected the plea of estoppel.",
+      "evidence_text": "not by operation -of any rule of estoppel"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F39",
+      "target_fact_id": "SLLR-1983-V1-002_F38",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PUBLIC_INTEREST_BARS_ESTOPPEL",
+      "description": "The public interest in security of tenure means that estoppel cannot apply.",
+      "evidence_text": "The interest of the public, despite any rule of evidence"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F27",
+      "target_fact_id": "SLLR-1983-V1-002_F40",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OFFICE_KEPT_SO_LETTERS_VALID",
+      "description": "Because the judges kept their office, their original letters remain valid.",
+      "evidence_text": "their original letters of appointment continue to be valid"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F42",
+      "target_fact_id": "SLLR-1983-V1-002_F43",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARTICLE_35_OBJECTION_REJECTED",
+      "description": "Sharvananda, J. rejected the objection based on Article 35.",
+      "evidence_text": "cannot subscribe to this wide proposition"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F44",
+      "target_fact_id": "SLLR-1983-V1-002_F43",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PERSONAL_IMMUNITY_ONLY",
+      "description": "The personal nature of the immunity supports the view that the President's acts can be examined.",
+      "evidence_text": "a far cry from saying that the President's acts cannot be examined by a Court of Law"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F48",
+      "target_fact_id": "SLLR-1983-V1-002_F51",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DE_FACTO_ARGUMENT_ACCEPTED_IN_DISSENT",
+      "description": "Ranasinghe, J. accepted the argument that the judges were de facto judges on 9 September.",
+      "evidence_text": "had ceased to be de jure judges and were only de facto judges"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F50",
+      "target_fact_id": "SLLR-1983-V1-002_F51",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "IMPERATIVE_OATH_ENDED_OFFICE",
+      "description": "The dissenting view on the oath supports the view that the judges were no longer de jure judges.",
+      "evidence_text": "regarding both the mandatory nature of the second of the three requirements"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F50",
+      "target_fact_id": "SLLR-1983-V1-002_F26",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "DISSENT_ON_OATH",
+      "description": "The dissent of Ranasinghe, J. contradicts the majority on the oath.",
+      "evidence_text": "I find myself in respectful disagreement with the"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F53",
+      "target_fact_id": "SLLR-1983-V1-002_F33",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "DISSENT_ON_TIME_LIMIT",
+      "description": "The dissent of Ranasinghe, J. contradicts the majority on the time limit.",
+      "evidence_text": "being imperative, an Order delivered after the expiration of the said period will, in law, be invalid"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F56",
+      "target_fact_id": "SLLR-1983-V1-002_F27",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "DISSENT_ON_OFFICE",
+      "description": "The dissent of Rodrigo, J. contradicts the majority on whether the judges kept their office.",
+      "evidence_text": "In the result I reached the view that the Judges"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F41",
+      "target_fact_id": "SLLR-1983-V1-002_F58",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DE_JURE_JUDGES_MAY_HEAR",
+      "description": "Because the judges remained de jure judges, they can hear the application.",
+      "evidence_text": "from the inception of the hearing of this case until now without any break"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F37",
+      "target_fact_id": "SLLR-1983-V1-002_F59",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "ESTOPPEL_FAILURE_TO_ORDER",
+      "description": "The rejection of estoppel resulted in the objections being overruled.",
+      "evidence_text": "I have no hesitation in"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V1-002_F43",
+      "target_fact_id": "SLLR-1983-V1-002_F59",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REVIEWABILITY_SUPPORTS_ORDER",
+      "description": "The finding that executive acts are reviewable supports overruling the objections.",
+      "evidence_text": "have given cogent reasons for overruling"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AIR-1952-CALCUTTA-184",
+      "cited_case_title": "Ramhari v. Nilmoni Das A.I.R. 1952 Calcutta 184",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "in Ramhari vs.Nilmoni Das"
+    },
+    {
+      "cited_case_id": "AIR-1961-SC-765",
+      "cited_case_title": "State of U.P. v. Babu Ram A.I.R. 1961 (S.C.) 765",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "in the case of State of U.P. vs. Babu Ram"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Touriel v. Minister of Internal Affairs, Southern Rhodesia (1946) S.A.L.R. (A.D.) 535",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "See Touriel v. Internal Affairs Southern Rhodesia"
+    },
+    {
+      "cited_case_id": "AIR-1951-NAGPUR-224",
+      "cited_case_title": "Motilal v. Commissioner of Income Tax A.I.R. 1951 Nagpur 224",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "See Motilal v. Commissioner of Income Tax"
+    },
+    {
+      "cited_case_id": "AIR-1953-PUNJAB-300",
+      "cited_case_title": "Kushi Ram Raghunath Sahai v. Commissioner of Income Tax A.I.R. 1953 Punjab 300",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "decided by the Punjab High Court is the most helpful"
+    },
+    {
+      "cited_case_id": "NLR-21-195",
+      "cited_case_title": "Burne v. Munisamy 21 N.L.R. 195",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Burne vs. Hunisamy"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "The Highland Tea Company of Ceylon Ltd. v. Jinadasa 35 C.L.W. 47",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Highland Tea Company of Ceylon Ltd. Vs. Jinadasa"
+    },
+    {
+      "cited_case_id": "ALLER-1981-2-609",
+      "cited_case_title": "Dodds v. Walker [1981] 2 All E.R. 609",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the judgment of the House of Lords in Dodds vs. Walker"
+    },
+    {
+      "cited_case_id": "AC-1940-412",
+      "cited_case_title": "Lissenden v. Bosch Ltd. [1940] A.C. 412",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Lord Atkin in Lissenden Vs. Bosch Ltd"
+    },
+    {
+      "cited_case_id": "ALLER-1937-2-646",
+      "cited_case_title": "Evans v. Bartlam [1937] 2 All E.R. 646",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Lord Russel in Evans"
+    },
+    {
+      "cited_case_id": "LLLR-1935-51-147",
+      "cited_case_title": "Nippon Menkwa Kabushiki Kaisha v. Dawson's Bank Ltd. [1935] 1 Ll.L.R. 147",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Per Lord Russel in Nippon Monkwa Kabushiki"
+    },
+    {
+      "cited_case_id": "KB-1908-2-208",
+      "cited_case_title": "Bank of England v. Cutler [1903] 2 K.B. 208",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "of England vs, Cufler"
+    },
+    {
+      "cited_case_id": "AC-1937-610",
+      "cited_case_title": "Maritime Electric Co. Ltd. v. General Dairies Ltd. [1937] A.C. 610",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "See Maritime Electric"
+    },
+    {
+      "cited_case_id": "ALLER-1961-1-46",
+      "cited_case_title": "Southend-on-Sea Corporation v. Hodgson Ltd. [1961] 1 All E.R. 46; [1962] 1 Q.B. 416",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Corporation vs. Hodgson"
+    },
+    {
+      "cited_case_id": "ALLER-1978-3-37",
+      "cited_case_title": "Johnson v. Moreton [1978] 3 All E.R. 37",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Johnson vs. Morston"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Hunt v. Hunt (1862) 31 L.J. Ch. 161",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "It was pointed out by Lord Westbury in Hunt vs. Hunt"
+    },
+    {
+      "cited_case_id": "ALLER-1972-1-641",
+      "cited_case_title": "National Westminster Bank Ltd. v. Halesowen Press Works Ltd. [1972] 1 All E.R. 641",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "as Lord Simon of Glaisdale pointed out in national Westminister Bank Ltd"
+    },
+    {
+      "cited_case_id": "US-195-205",
+      "cited_case_title": "Burton v. United States 195 US 205",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Burton vs. United States"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Customs & Excise Commissioner v. Hebson Ltd. [1953] 2 Lloyd's Rep. 382",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Customs & Excise Commissioner vs, Hebson Ltd"
+    },
+    {
+      "cited_case_id": "ALLER-1960-1-317",
+      "cited_case_title": "Society of Medical Officers of Health v. Hope [1960] 1 All E.R. 317",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Society of Medical Officers of Health vs,Hope"
+    },
+    {
+      "cited_case_id": "ALLER-1963-3-442",
+      "cited_case_title": "N.W. Gas Board v. Manchester Corporation [1963] 3 All E.R. 442",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "N.W. Gas Board"
+    },
+    {
+      "cited_case_id": "KB-1950-1-455",
+      "cited_case_title": "Welch v. Nagy [1950] 1 K.B. 455",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Welch vs. Nagy"
+    },
+    {
+      "cited_case_id": "AIR-1959-SC-149",
+      "cited_case_title": "Basheshar Nath v. Commissioner of Income Tax A.I.R. 1959 S.C. 149",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "The leading Indian case on the subject is Basheshar Nath"
+    },
+    {
+      "cited_case_id": "AIR-1969-ALLAHABAD-278",
+      "cited_case_title": "Ram Gopal v. National Housing Corporation A.I.R. 1969 Allahabad 278",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Ram Gopal vs. National Housing Corporation"
+    },
+    {
+      "cited_case_id": "AIR-1962-ORISSA-167",
+      "cited_case_title": "Bhaskar Moharana v. Arjun Moharana A.I.R. 1962 Orissa 167",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Arjun Moharana"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "The Liverpool Borough Bank v. Turner (1860) 30 L.J. Ch. 379",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "formulated the test to be adopted in regard to this question"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "In re C.P. Motor Spirit Act 1939 A.I.R. 4 Fed. Ct. p. 193",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In re Motor Spirit Act"
+    },
+    {
+      "cited_case_id": "NLR-54-36",
+      "cited_case_title": "Kunasingham v. Ponnambalam 54 N.L.R. 36",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "a view, which is sound both in principle and in law and should be followed"
+    },
+    {
+      "cited_case_id": "NLR-25-327",
+      "cited_case_title": "Imperial Tea Company Ltd. v. Aramady 25 N.L.R. 327",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Tea Company Lid. vs . A r mady"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Scadding v. Lorant (1851) 3 H.L.C. 418; 10 E.R. 164",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the case ot Scadding"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "R. v. Bedford Level Corporation (1805) 6 East 356",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Bedford Level Corporation (33)"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Bhaskara Pillai v. The State of Travancore-Cochin 5 D.L.R. (Trav-Cochin) 382 (1950)",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "is cited as a good illustration"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "De Bussche v. Alt (1878) 8 Ch. D. 286",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "in the case of De Bussche vs. Alt"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "R. v. Loxdale",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "as Lord Mansfield said in R. v"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Bearse v. Morrice",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Bearse v. Morrice"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Re a Bankruptcy Notice (1924) 2 Ch. 76",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "(1924) 2 Ch. 76 at 97"
+    },
+    {
+      "cited_case_id": "AC-1936-578",
+      "cited_case_title": "James v. Commonwealth of Australia 1936 A.C. 578",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "1936 AC 578"
+    },
+    {
+      "cited_case_id": "ALLER-1950-2-549",
+      "cited_case_title": "Unnamed case reported in (1950) 2 A.E.R. 549",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "(1950) 2 A.E.R. 549 at 552"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Unnamed case reported in 1908, 6 Com. L.R. 469",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "6 Com. L.R.469"
+    }
+  ]
+}

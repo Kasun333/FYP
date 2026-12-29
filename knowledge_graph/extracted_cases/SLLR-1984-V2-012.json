@@ -1,0 +1,2332 @@
+{
+  "case_id": "SLLR-1984-V2-012",
+  "case_title": "JAYANETTI V. THE LAND REFORM COMMISSION AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1984-07-13",
+    "case_number": "S.C. APPLICATION No. 15/84"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1984-V2-012_E1",
+      "name": "Jayanetti",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who has a rubber factory in the Kalutara District."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E2",
+      "name": "Land Reform Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent, a statutory corporation that holds and alienates land."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E3",
+      "name": "Minister of Agricultural Development, Research and Co-operatives",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who approved the alienation."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E4",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E5",
+      "name": "Mrs. Dassanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourth added respondent, who received 50 acres."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E6",
+      "name": "J. D. Weerasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fifth added respondent, a brother-in-law of the Member of Parliament."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E7",
+      "name": "Reginald Wijegooneratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The sixth added respondent, the former Member of Parliament."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E8",
+      "name": "Ranjan Wijeratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chairman of the Land Reform Commission."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that allowed the application."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E10",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E11",
+      "name": "Sharvananda, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E12",
+      "name": "Wimalaratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E13",
+      "name": "Colin-Thome, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E14",
+      "name": "Abdul Cader, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E15",
+      "name": "H. L. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E16",
+      "name": "Mark Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first respondent."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E17",
+      "name": "A. J. I. Tilakawardena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the fourth added respondent."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E18",
+      "name": "Mount Pearl Estate",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "An agricultural estate in the Matugama electorate that was available for alienation."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E19",
+      "name": "Sri Lanka Insurance Corporation",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The state corporation that employed Mrs. Dassanayake."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E20",
+      "name": "Seneviratne's children",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Other applicants for the same land."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E21",
+      "name": "Land Reform Law, No. 1 of 1972",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law that limits land ownership and set up the Commission."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E22",
+      "name": "Section 22 of the Land Reform Law",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on the purposes of alienation and on who should receive land."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E23",
+      "name": "Section 23 of the Land Reform Law",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that bars alienation to employees of the Government and state corporations."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E24",
+      "name": "Section 26 of the Land Reform Law",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on notice of an alienation in the Gazette."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E25",
+      "name": "Section 47 of the Land Reform Law",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that lets the Minister give directions."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E26",
+      "name": "Section 24 of the Land Reform Law",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that gives the power to alienate."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E27",
+      "name": "Article 12 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of equality."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E28",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on the remedy for violations of fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E29",
+      "name": "Article 17 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to apply to the Supreme Court."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E30",
+      "name": "Article 4 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that uses the words executive power."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E31",
+      "name": "Rule 65(1)(b) of the Supreme Court Rules 1978",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on who must be named in a petition."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E32",
+      "name": "Deed of transfer No. 1125",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The deed of 2 February 1984 in favour of Mrs. Dassanayake."
+    },
+    {
+      "entity_id": "SLLR-1984-V2-012_E33",
+      "name": "Gramodaya Mandalayas",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Local bodies in the area that protested against the alienation."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1984-V2-012_F1",
+      "fact_type": "STATE",
+      "description": "Mount Pearl Estate, of about 83 acres, was vested in the Commission and was available for alienation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was available for alienation under the Land Reform Law"
+      },
+      "predicate": {
+        "raw_predicate": "LAND_AVAILABLE",
+        "description": "Land available"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E18",
+          "raw_role": "Land",
+          "role_description": "Land"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Owner",
+          "role_description": "Owner"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E21",
+          "raw_role": "Law",
+          "role_description": "Law"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F2",
+      "fact_type": "ACTION",
+      "description": "The petitioner applied to buy 50 acres and attached a letter of recommendation from the Member of Parliament.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "made an application for the purchase of an extent of 50 acres"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_APPLIED_FOR_LAND",
+        "description": "Petitioner applied for land"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E18",
+          "raw_role": "Land",
+          "role_description": "Land"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E7",
+          "raw_role": "Person who recommended",
+          "role_description": "Person who recommended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F3",
+      "fact_type": "STATE",
+      "description": "Although the Commission denied a formal application, a written application was made and considered.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "it is clear that a written application had been made and was entertained and considered by the Commission"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_WAS_CONSIDERED",
+        "description": "Application was considered"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body that considered it",
+          "role_description": "Body that considered it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F4",
+      "fact_type": "DECISION",
+      "description": "On 4 March 1982 the Commission refused the request because the Member of Parliament had withdrawn the recommendation after local objections.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "informed the petitioner that his request for the 50 acres of land cannot be granted"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_REFUSED",
+        "description": "Petitioner refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Applicant refused",
+          "role_description": "Applicant refused"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E7",
+          "raw_role": "Person who withdrew support",
+          "role_description": "Person who withdrew support"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F5",
+      "fact_type": "ACTION",
+      "description": "The Member of Parliament told the petitioner that the land would be given to local villagers and not to one or two people.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "would be distributed among the local villagers"
+      },
+      "predicate": {
+        "raw_predicate": "MP_SAID_LAND_FOR_VILLAGERS",
+        "description": "Mp said land for villagers"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E7",
+          "raw_role": "Speaker",
+          "role_description": "Speaker"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Person told",
+          "role_description": "Person told"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F6",
+      "fact_type": "ACTION",
+      "description": "A few months later the Member of Parliament recommended 50 acres for Mrs. Dassanayake and 33 acres for a brother-in-law, Weerasinghe.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "he is found recommending the alienation of 50 acres of this estate to Mrs. Dassanayake"
+      },
+      "predicate": {
+        "raw_predicate": "MP_RECOMMENDED_OTHERS",
+        "description": "Mp recommended others"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E7",
+          "raw_role": "Person recommending",
+          "role_description": "Person recommending"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Person recommended",
+          "role_description": "Person recommended"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E6",
+          "raw_role": "Person recommended",
+          "role_description": "Person recommended"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E18",
+          "raw_role": "Land",
+          "role_description": "Land"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F7",
+      "fact_type": "EVENT",
+      "description": "The petitioner showed material that local Gramodaya Mandalayas had protested against the alienation.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "all the Gramodaya Mandalayas in that area had protested"
+      },
+      "predicate": {
+        "raw_predicate": "LOCAL_BODIES_PROTESTED",
+        "description": "Local bodies protested"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E33",
+          "raw_role": "Persons protesting",
+          "role_description": "Persons protesting"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Proposed recipient",
+          "role_description": "Proposed recipient"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Party producing the material",
+          "role_description": "Party producing the material"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F8",
+      "fact_type": "DECISION",
+      "description": "The Minister approved the alienation to Mrs. Dassanayake on the Commission's recommendation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "then approved this alienation to Mrs. Dassanayake"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_APPROVED",
+        "description": "Minister approved"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E3",
+          "raw_role": "Person approving",
+          "role_description": "Person approving"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body recommending",
+          "role_description": "Body recommending"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E25",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F9",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner believed that Mrs. Dassanayake, who lived in Colombo and whose husband worked for a ministry, had used official or political influence.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "she may have brought to bear some official or political influence on the Commission"
+      },
+      "predicate": {
+        "raw_predicate": "INFLUENCE_SUSPECTED",
+        "description": "Influence suspected"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Person claiming",
+          "role_description": "Person claiming"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body influenced",
+          "role_description": "Body influenced"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F10",
+      "fact_type": "ACTION",
+      "description": "The Chairman thought that the complaint had some basis and proposed 25 acres each for the petitioner and Mrs. Dassanayake.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "He suggested a compromise"
+      },
+      "predicate": {
+        "raw_predicate": "CHAIRMAN_PROPOSED_COMPROMISE",
+        "description": "Chairman proposed compromise"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E8",
+          "raw_role": "Person proposing",
+          "role_description": "Person proposing"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Proposed recipient",
+          "role_description": "Proposed recipient"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Proposed recipient",
+          "role_description": "Proposed recipient"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E3",
+          "raw_role": "Person asked to decide",
+          "role_description": "Person asked to decide"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F11",
+      "fact_type": "DECISION",
+      "description": "The Minister kept to the earlier decision, after Mrs. Dassanayake had paid over 3 lakhs and another application had been refused.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the Minister chose to abide by his earlier decision"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_KEPT_DECISION",
+        "description": "Minister kept decision"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E20",
+          "raw_role": "Applicants refused",
+          "role_description": "Applicants refused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F12",
+      "fact_type": "STATE",
+      "description": "The Minister and the Chairman acted in good faith, and the claims against them are unfair and have no basis.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "We have no doubts about the bonafides of both the Minister and Mr. Wijeratne"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_AND_CHAIRMAN_IN_GOOD_FAITH",
+        "description": "Minister and chairman in good faith"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E3",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E8",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F13",
+      "fact_type": "LEGAL_ACTION",
+      "description": "A deed of transfer to Mrs. Dassanayake was dated 2 February 1984.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "the deed of transfer to Mrs. Dassanayake No. 1125 dated 2nd February 1984"
+      },
+      "predicate": {
+        "raw_predicate": "DEED_EXECUTED",
+        "description": "Deed executed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E32",
+          "raw_role": "Deed",
+          "role_description": "Deed"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Transferor",
+          "role_description": "Transferor"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F14",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 10 February 1984 the petitioner filed an application under Article 126 for a violation of equal protection.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The petitioner had filed this application on 10th February 1984"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E3",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E4",
+          "raw_role": "Third respondent",
+          "role_description": "Third respondent"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E27",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E28",
+          "raw_role": "Jurisdiction",
+          "role_description": "Jurisdiction"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F15",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 13 March 1984 the Chairman told the Court that Mrs. Dassanayake and Weerasinghe would be affected by an order made in their absence.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "would be vitally interested in these proceedings and would be adversely affected"
+      },
+      "predicate": {
+        "raw_predicate": "CHAIRMAN_NAMED_INTERESTED_PERSONS",
+        "description": "Chairman named interested persons"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E8",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Interested person",
+          "role_description": "Interested person"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E6",
+          "raw_role": "Interested person",
+          "role_description": "Interested person"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F16",
+      "fact_type": "CONTENTION",
+      "description": "Mrs. Dassanayake hid from the Commission that they worked for the Sri Lanka Insurance Corporation and were disqualified.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "has concealed from the Commission the fact that she was employed in the Sri Lanka Insurance Corporation"
+      },
+      "predicate": {
+        "raw_predicate": "EMPLOYMENT_CONCEALED",
+        "description": "Employment concealed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Person claiming",
+          "role_description": "Person claiming"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E19",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E23",
+          "raw_role": "Disqualification",
+          "role_description": "Disqualification"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body misled",
+          "role_description": "Body misled"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F17",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that Rule 65(1)(b) does not allow new parties to be added.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "which they said debarred the addition of new parties"
+      },
+      "predicate": {
+        "raw_predicate": "NO_NEW_PARTIES",
+        "description": "No new parties"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E3",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E31",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F18",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Court directed that Mrs. Dassanayake, Wijegooneratne and Weerasinghe be added as parties.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "we directed that Mrs. Dassanayake, Mr. Wijegooneratne and Mr. Weerasinghe be added as parties"
+      },
+      "predicate": {
+        "raw_predicate": "PARTIES_ADDED",
+        "description": "Parties added"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Added party",
+          "role_description": "Added party"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E7",
+          "raw_role": "Added party",
+          "role_description": "Added party"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E6",
+          "raw_role": "Added party",
+          "role_description": "Added party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F19",
+      "fact_type": "STATE",
+      "description": "The rules give only a bare outline of procedure and are secondary to Articles 17 and 126.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "any procedural rules must be considered secondary to these constitutional guarantees"
+      },
+      "predicate": {
+        "raw_predicate": "RULES_ARE_SECONDARY",
+        "description": "Rules are secondary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E31",
+          "raw_role": "Rule",
+          "role_description": "Rule"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E29",
+          "raw_role": "Central provision",
+          "role_description": "Central provision"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E28",
+          "raw_role": "Central provision",
+          "role_description": "Central provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F20",
+      "fact_type": "DECISION",
+      "description": "The jurisdiction under Article 126 includes the power to make interim orders and to add people who are needed to decide the questions fully.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "to add persons without whose presence questions in issue cannot be completely and effectually decided"
+      },
+      "predicate": {
+        "raw_predicate": "POWER_TO_ADD_PARTIES",
+        "description": "Power to add parties"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F21",
+      "fact_type": "STATE",
+      "description": "The Court could not make a fair order without considering the claims against these persons, who would be prejudiced without a full hearing.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "they would be prejudiced if they are not given a full and complete hearing"
+      },
+      "predicate": {
+        "raw_predicate": "ADDED_PARTIES_NEEDED_HEARING",
+        "description": "Added parties needed hearing"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Added party",
+          "role_description": "Added party"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E6",
+          "raw_role": "Added party",
+          "role_description": "Added party"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E7",
+          "raw_role": "Added party",
+          "role_description": "Added party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F22",
+      "fact_type": "STATE",
+      "description": "Mrs. Dassanayake did not deny the claim and, as an employee of a state corporation, was disqualified from receiving the land.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "was disqualified from obtaining an alienation from the Commission"
+      },
+      "predicate": {
+        "raw_predicate": "RECIPIENT_WAS_DISQUALIFIED",
+        "description": "Recipient was disqualified"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Disqualified person",
+          "role_description": "Disqualified person"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E23",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E19",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body unaware of this",
+          "role_description": "Body unaware of this"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F23",
+      "fact_type": "STATE",
+      "description": "Mrs. Dassanayake had no connection with the administrative district of the land.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "she is a person without any connection with the administrative district"
+      },
+      "predicate": {
+        "raw_predicate": "RECIPIENT_HAD_NO_LOCAL_CONNECTION",
+        "description": "Recipient had no local connection"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E22",
+          "raw_role": "Provision considered",
+          "role_description": "Provision considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F24",
+      "fact_type": "STATE",
+      "description": "The Commission dealt with Mrs. Dassanayake's application in a careless way.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "dealt with in a most cursory and perfunctory manner"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_HANDLED_CARELESSLY",
+        "description": "Application handled carelessly"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body criticised",
+          "role_description": "Body criticised"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F25",
+      "fact_type": "STATE",
+      "description": "Notice of the proposed alienation was not published in the Gazette.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "notice of the proposed alienation has hot been published in the Gazette"
+      },
+      "predicate": {
+        "raw_predicate": "NO_GAZETTE_NOTICE",
+        "description": "No gazette notice"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body responsible",
+          "role_description": "Body responsible"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E24",
+          "raw_role": "Provision not followed",
+          "role_description": "Provision not followed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F26",
+      "fact_type": "CONTENTION",
+      "description": "Publication in the Gazette is optional because section 26 uses the word may.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "sought to argue that the publication in the Gazette is discretionary"
+      },
+      "predicate": {
+        "raw_predicate": "GAZETTE_NOTICE_OPTIONAL",
+        "description": "Gazette notice optional"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F27",
+      "fact_type": "DECISION",
+      "description": "Notice in the Gazette is mandatory and is meant to ensure fair dealing and equality.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "is designed to ensure fair dealing and equality"
+      },
+      "predicate": {
+        "raw_predicate": "GAZETTE_NOTICE_MANDATORY",
+        "description": "Gazette notice mandatory"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F28",
+      "fact_type": "CONTENTION",
+      "description": "The words the law in Article 12(1) mean legislation and not executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "refers to legislation and not to executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "LAW_MEANS_LEGISLATION",
+        "description": "Law means legislation"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E27",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F29",
+      "fact_type": "DECISION",
+      "description": "Article 12 is not limited to legislation and covers every kind of act done by or for the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "It was not confined only to legislation, but extended to every class and category of acts"
+      },
+      "predicate": {
+        "raw_predicate": "EQUALITY_COVERS_EXECUTIVE_ACTION",
+        "description": "Equality covers executive action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E27",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F30",
+      "fact_type": "CONTENTION",
+      "description": "The word executive in Article 126 has the same meaning as in Article 4.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "given the same meaning as indicated in Article 4"
+      },
+      "predicate": {
+        "raw_predicate": "EXECUTIVE_HAS_ARTICLE_4_MEANING",
+        "description": "Executive has article 4 meaning"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E30",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F31",
+      "fact_type": "DECISION",
+      "description": "The words of Article 4 do not control the meaning of Article 126, because the two expressions are different.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the wording in Article 4 cannot have a controlling effect on the interpretation of Article 126"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_4_DOES_NOT_CONTROL",
+        "description": "Article 4 does not control"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E30",
+          "raw_role": "Provision compared",
+          "role_description": "Provision compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F32",
+      "fact_type": "DECISION",
+      "description": "Article 126 gives the only remedy, and the fastest one, for violations of fundamental rights by executive or administrative action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "provides not only the sole and exclusive remedy"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_126_SOLE_REMEDY",
+        "description": "Article 126 sole remedy"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F33",
+      "fact_type": "CONTENTION",
+      "description": "The Commission is not an agency of the State, and its acts are not executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "does not constitute an agency or instrumentality of the State"
+      },
+      "predicate": {
+        "raw_predicate": "COMMISSION_NOT_STATE_AGENCY",
+        "description": "Commission not state agency"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body concerned",
+          "role_description": "Body concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F34",
+      "fact_type": "STATE",
+      "description": "The Commission manages nationalised land under State policy, with ministerial control, State money and mostly State officers.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "All activity of the Commission is subsumed under overriding policy considerations"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_CONTROLS_COMMISSION",
+        "description": "State controls commission"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body considered",
+          "role_description": "Body considered"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E21",
+          "raw_role": "Law",
+          "role_description": "Law"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E25",
+          "raw_role": "Provision on control",
+          "role_description": "Provision on control"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F35",
+      "fact_type": "CONTENTION",
+      "description": "Outside section 22 the Commission has an absolute power over its lands.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "the Commission has an absolute power over its lands"
+      },
+      "predicate": {
+        "raw_predicate": "COMMISSION_HAS_ABSOLUTE_POWER",
+        "description": "Commission has absolute power"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E16",
+          "raw_role": "Advocate in support",
+          "role_description": "Advocate in support"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body concerned",
+          "role_description": "Body concerned"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E22",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E24",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F36",
+      "fact_type": "DECISION",
+      "description": "Sections 22 to 26 form one scheme, and the power to alienate is in section 24 alone.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "the empowering power as regards alienation is contained in section 24 alone"
+      },
+      "predicate": {
+        "raw_predicate": "SECTIONS_READ_TOGETHER",
+        "description": "Sections read together"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E26",
+          "raw_role": "Source of the power",
+          "role_description": "Source of the power"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E22",
+          "raw_role": "Purposes",
+          "role_description": "Purposes"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E23",
+          "raw_role": "Qualifications",
+          "role_description": "Qualifications"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E24",
+          "raw_role": "Procedure",
+          "role_description": "Procedure"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F37",
+      "fact_type": "CONTENTION",
+      "description": "The Commission wrongly required a Member of Parliament's recommendation and gave up its decision to the Minister.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "It had also surrendered its decision making power to the Minister"
+      },
+      "predicate": {
+        "raw_predicate": "COMMISSION_GAVE_UP_POWER",
+        "description": "Commission gave up power"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body criticised",
+          "role_description": "Body criticised"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E3",
+          "raw_role": "Person criticised",
+          "role_description": "Person criticised"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E7",
+          "raw_role": "Person whose support was needed",
+          "role_description": "Person whose support was needed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F38",
+      "fact_type": "DECISION",
+      "description": "The requirement of the Minister's approval was lawful, because the Commission itself made the decision.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "I can find nothing illegal in this arrangement"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_APPROVAL_VALID",
+        "description": "Minister approval valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E3",
+          "raw_role": "Person approving",
+          "role_description": "Person approving"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E25",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F39",
+      "fact_type": "DECISION",
+      "description": "The Minister's approval gives this alienation an executive or administrative character, whether or not the Commission is an agent of the Government.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "thereby giving it an executive or administrative character"
+      },
+      "predicate": {
+        "raw_predicate": "ALIENATION_IS_EXECUTIVE_ACTION",
+        "description": "Alienation is executive action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E3",
+          "raw_role": "Person approving",
+          "role_description": "Person approving"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body concerned",
+          "role_description": "Body concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F40",
+      "fact_type": "CONTENTION",
+      "description": "A mistake by an officer is not a violation by the State, because there must be an intentional act.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "there should be an intentional or purposeful act by or at the instance of the State"
+      },
+      "predicate": {
+        "raw_predicate": "MERE_MISTAKE_NOT_ENOUGH",
+        "description": "Mere mistake not enough"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F41",
+      "fact_type": "CONTENTION",
+      "description": "The secret way of dealing with land, the missing notice and the unchecked applications led to discrimination.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "induced or facilitated the discrimination complained of by the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "PROCEDURE_CAUSED_DISCRIMINATION",
+        "description": "Procedure caused discrimination"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body criticised",
+          "role_description": "Body criticised"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Person affected",
+          "role_description": "Person affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F42",
+      "fact_type": "DECISION",
+      "description": "A Member of Parliament's recommendation cannot be a condition or a veto, because that would defeat the law and give up the Commission's powers.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "to abdicate the powers vested in the Commission"
+      },
+      "predicate": {
+        "raw_predicate": "MP_RECOMMENDATION_NOT_CONDITION",
+        "description": "Mp recommendation not condition"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body concerned",
+          "role_description": "Body concerned"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E7",
+          "raw_role": "Person whose support was needed",
+          "role_description": "Person whose support was needed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F43",
+      "fact_type": "STATE",
+      "description": "The submissions show more than an error by one officer and are closer to an administrative policy that led to the discrimination.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "These submissions show something more than an error or mistake"
+      },
+      "predicate": {
+        "raw_predicate": "MORE_THAN_A_MISTAKE",
+        "description": "More than a mistake"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body concerned",
+          "role_description": "Body concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F44",
+      "fact_type": "DECISION",
+      "description": "The Commission disregarded the classification in section 23 and preferred a disqualified person, which is the clearest example of discrimination.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "The disregarding of a valid classification is the clearest example of discrimination"
+      },
+      "predicate": {
+        "raw_predicate": "CLASSIFICATION_DISREGARDED",
+        "description": "Classification disregarded"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body responsible",
+          "role_description": "Body responsible"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E23",
+          "raw_role": "Classification",
+          "role_description": "Classification"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Person preferred",
+          "role_description": "Person preferred"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Person disadvantaged",
+          "role_description": "Person disadvantaged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F45",
+      "fact_type": "DECISION",
+      "description": "The Commission violated the petitioner's right to equality under Article 12.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "there has been a violation by the Commission of the fundamental right of the petitioner guaranteed by Article 12"
+      },
+      "predicate": {
+        "raw_predicate": "EQUALITY_VIOLATED",
+        "description": "Equality violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body responsible",
+          "role_description": "Body responsible"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E27",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F46",
+      "fact_type": "CONTENTION",
+      "description": "The Court has no jurisdiction after two months under Article 126.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "this Court would have no jurisdiction to hear and determine this matter after the lapse of a period of two months"
+      },
+      "predicate": {
+        "raw_predicate": "TWO_MONTH_LIMIT_PASSED",
+        "description": "Two month limit passed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E28",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court concerned",
+          "role_description": "Court concerned"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F47",
+      "fact_type": "DECISION",
+      "description": "The two-month limit is directory, so it is not applied strictly when delay is needed for justice or is beyond the Court's control.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "the time limit imposed by the provision will not be strictly applied to defeat the interests of justice"
+      },
+      "predicate": {
+        "raw_predicate": "TWO_MONTH_LIMIT_DIRECTORY",
+        "description": "Two month limit directory"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F48",
+      "fact_type": "CONTENTION",
+      "description": "The Court cannot proceed against the fourth respondent, who was added after the time limit.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "we cannot proceed against the 4th respondent outside the initial time limit"
+      },
+      "predicate": {
+        "raw_predicate": "ADDED_PARTY_OUT_OF_TIME",
+        "description": "Added party out of time"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Party represented",
+          "role_description": "Party represented"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E28",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F49",
+      "fact_type": "DECISION",
+      "description": "The fourth respondent was properly added to a case that was filed in time against the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "the 4th respondent has been impleaded to an action filed within the prescribed time limit"
+      },
+      "predicate": {
+        "raw_predicate": "ADDED_PARTY_IN_TIME",
+        "description": "Added party in time"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Added party",
+          "role_description": "Added party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F50",
+      "fact_type": "DECISION",
+      "description": "The Court allowed the application and declared the deed to Mrs. Dassanayake and all proceedings on the alienation null and void.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "all proceedings in connection with the alienation of the 84 acres of this land are null and void"
+      },
+      "predicate": {
+        "raw_predicate": "DEED_DECLARED_VOID",
+        "description": "Deed declared void"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E32",
+          "raw_role": "Deed declared void",
+          "role_description": "Deed declared void"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E5",
+          "raw_role": "Party who loses the land",
+          "role_description": "Party who loses the land"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E1",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E18",
+          "raw_role": "Land",
+          "role_description": "Land"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E10",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E11",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E12",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E13",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E14",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1984-V2-012_F51",
+      "fact_type": "DECISION",
+      "description": "The Court left the Commission free to deal with the land according to law, and each party pays its own costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "We leave it open to the Commission to take whatever action in accordance with the Law"
+      },
+      "predicate": {
+        "raw_predicate": "COMMISSION_FREE_TO_ACT",
+        "description": "Commission free to act"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1984-V2-012_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E2",
+          "raw_role": "Body free to act",
+          "role_description": "Body free to act"
+        },
+        {
+          "entity_id": "SLLR-1984-V2-012_E18",
+          "raw_role": "Land",
+          "role_description": "Land"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F2",
+      "target_fact_id": "SLLR-1984-V2-012_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REQUEST_THEN_REFUSAL",
+      "description": "The Commission refused the petitioner's earlier request.",
+      "evidence_text": "By letter dated 4th March 1982"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F4",
+      "target_fact_id": "SLLR-1984-V2-012_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REFUSAL_THEN_OTHER_RECOMMENDATION",
+      "description": "The other recommendations were made a few months after the refusal.",
+      "evidence_text": "But, a few months later the Member of Parliament was singing a different tune"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F6",
+      "target_fact_id": "SLLR-1984-V2-012_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RECOMMENDATION_THEN_APPROVAL",
+      "description": "The recommended application was approved later.",
+      "evidence_text": "the application was sent up to the Minister for his approval"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F8",
+      "target_fact_id": "SLLR-1984-V2-012_F10",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPROVAL_TO_COMPROMISE",
+      "description": "The compromise was proposed after the approval and the petitioner's complaint.",
+      "evidence_text": "since the Minister had already approved the alienation of 50 acres"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F10",
+      "target_fact_id": "SLLR-1984-V2-012_F11",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "COMPROMISE_THEN_DECISION",
+      "description": "The Minister kept to the earlier decision after the proposal.",
+      "evidence_text": "Faced with these facts the Minister chose to abide by his earlier decision"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F15",
+      "target_fact_id": "SLLR-1984-V2-012_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INTEREST_TO_ADDITION",
+      "description": "The interest of these persons is a reason for adding them.",
+      "evidence_text": "has himself stated that these added parties are vitally interested"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F17",
+      "target_fact_id": "SLLR-1984-V2-012_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "RULE_OBJECTION_REJECTED",
+      "description": "The Court rejected the objection to new parties.",
+      "evidence_text": "Far from there being any legal bar to their addition as parties"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F19",
+      "target_fact_id": "SLLR-1984-V2-012_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SECONDARY_RULES_TO_POWER",
+      "description": "The power comes from the Constitution, so the rules do not limit it.",
+      "evidence_text": "it carries with it all implied powers that are necessary"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F20",
+      "target_fact_id": "SLLR-1984-V2-012_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POWER_USED_TO_ADD_PARTIES",
+      "description": "The Court used this power to add the three parties.",
+      "evidence_text": "it was the only course any court could have followed in this matter"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F21",
+      "target_fact_id": "SLLR-1984-V2-012_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAIRNESS_TO_ADDITION",
+      "description": "The need for a fair hearing is a reason for adding them.",
+      "evidence_text": "acting in the interests of justice of necessity had to join them as parties"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F16",
+      "target_fact_id": "SLLR-1984-V2-012_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONCEALMENT_NOT_DENIED",
+      "description": "The claim was not denied, and the Court accepted the disqualification.",
+      "evidence_text": "Mrs. Dassanayake has not denied this allegation"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F26",
+      "target_fact_id": "SLLR-1984-V2-012_F27",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OPTIONAL_NOTICE_REJECTED",
+      "description": "The Court rejected the argument that the notice is optional.",
+      "evidence_text": "These submissions do not bear examination"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F28",
+      "target_fact_id": "SLLR-1984-V2-012_F29",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NARROW_EQUALITY_REJECTED",
+      "description": "The Court rejected the narrow meaning of the law.",
+      "evidence_text": "would result in emasculating the equality clause"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F30",
+      "target_fact_id": "SLLR-1984-V2-012_F31",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NARROW_EXECUTIVE_REJECTED",
+      "description": "The Court rejected the use of Article 4 to narrow Article 126.",
+      "evidence_text": "This is not the first time such an argument has been raised before us"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F33",
+      "target_fact_id": "SLLR-1984-V2-012_F39",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NOT_STATE_ACTION_REJECTED",
+      "description": "The Court held that this alienation is executive or administrative action.",
+      "evidence_text": "It is superfluous therefore to decide in this context the larger question"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F8",
+      "target_fact_id": "SLLR-1984-V2-012_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "APPROVAL_TO_EXECUTIVE_ACTION",
+      "description": "The Minister's approval makes the alienation executive action.",
+      "evidence_text": "The need for the Minister"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F35",
+      "target_fact_id": "SLLR-1984-V2-012_F36",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ABSOLUTE_POWER_REJECTED",
+      "description": "The Court rejected the claim of an absolute power.",
+      "evidence_text": "These provisions hang together as a part of a coherent scheme"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F37",
+      "target_fact_id": "SLLR-1984-V2-012_F38",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MINISTER_CRITICISM_REJECTED",
+      "description": "The Court rejected the criticism of the Minister's part.",
+      "evidence_text": "I do not think that this criticism of the Minister is justified"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F37",
+      "target_fact_id": "SLLR-1984-V2-012_F42",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MP_CRITICISM_ACCEPTED",
+      "description": "The Court agreed that the recommendation should not be a condition.",
+      "evidence_text": "There was the unwarranted requirement of having a recommendation from the local Member of Parliament"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F40",
+      "target_fact_id": "SLLR-1984-V2-012_F43",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MISTAKE_ARGUMENT_REJECTED",
+      "description": "The Court found more than a mistake by one officer.",
+      "evidence_text": "on the part of an individual or isolated officer administering the Law"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F41",
+      "target_fact_id": "SLLR-1984-V2-012_F43",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PROCEDURE_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted that the procedures led to the discrimination.",
+      "evidence_text": "This is more akin to the existence of an administrative policy"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F22",
+      "target_fact_id": "SLLR-1984-V2-012_F44",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISQUALIFICATION_TO_DISCRIMINATION",
+      "description": "The land went to a disqualified person.",
+      "evidence_text": "has suffered in preference to the case of a person who is disqualified by Law"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F43",
+      "target_fact_id": "SLLR-1984-V2-012_F45",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POLICY_TO_VIOLATION",
+      "description": "The administrative policy supports the finding of a violation.",
+      "evidence_text": "it could amount to a violation by the executive or administrative authorities themselves"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F44",
+      "target_fact_id": "SLLR-1984-V2-012_F45",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "DISCRIMINATION_TO_VIOLATION",
+      "description": "The discrimination is a violation of Article 12.",
+      "evidence_text": "In the above circumstances I am of the view that there has been a violation"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F46",
+      "target_fact_id": "SLLR-1984-V2-012_F47",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "TIME_LIMIT_OBJECTION_REJECTED",
+      "description": "The Court rejected the objection about the two months.",
+      "evidence_text": "which held that this provision is directory"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F48",
+      "target_fact_id": "SLLR-1984-V2-012_F49",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LATE_ADDITION_OBJECTION_REJECTED",
+      "description": "The Court rejected the objection of the fourth respondent.",
+      "evidence_text": "is equally untenable"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F45",
+      "target_fact_id": "SLLR-1984-V2-012_F50",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_VOID_DEED",
+      "description": "The deed was declared void after the finding of unequal treatment.",
+      "evidence_text": "In the exercise of our powers under Article 126 (4) we would declare"
+    },
+    {
+      "source_fact_id": "SLLR-1984-V2-012_F13",
+      "target_fact_id": "SLLR-1984-V2-012_F14",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DEED_THEN_APPLICATION",
+      "description": "The deed was signed a few days before the application was filed.",
+      "evidence_text": "on 10th February 1984 the petitioner filed this application"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AIR-1955-SC-725",
+      "cited_case_title": "K. K. Kochunni v. State of Madras AIR 1955 SC 725",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "the Supreme Court of India, dealing with Art. 32 the corresponding Article in the Indian Constitution"
+    },
+    {
+      "cited_case_id": "AC-1979-385",
+      "cited_case_title": "Maharaj v. A. G. of Trinidad and Tobago [1979] AC 385",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "vide Maharaj v. A. G. of Trinidad and Tobago"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V1-046",
+      "cited_case_title": "Vivienne Goonewardene v. Hector Perera, S.C. No. 6/83, S.C. Minutes of 7.2.84",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "It would be interesting to contrast this case with the facts of the case of Vivienne Goonewardene v. Hector Perera"
+    },
+    {
+      "cited_case_id": "AIR-1951-ALLAHABAD-674",
+      "cited_case_title": "Raja Suryapalasingh v. U.P. Govt. AIR 1951 Allahabad 674",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Raja Suryapalasingh v. U.P. Govt"
+    },
+    {
+      "cited_case_id": "AIR-1960-SC-1125",
+      "cited_case_title": "State of U.P. v. Deoman AIR 1960 SC 1125",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "the Indian Supreme Court defined those expressions as follows"
+    },
+    {
+      "cited_case_id": "SLLR-1982-V1-001",
+      "cited_case_title": "Wijetunga v. Insurance Corporation [1982] 1 SLR 1",
+      "citation_treatment": "APPROVED",
+      "evidence_text": "I would refer with approval to the judgments of my brother Sharvananda, J., in Wijetunga v. Insurance Corporation"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V1-001",
+      "cited_case_title": "Wijeratne v. People's Bank [1984] 1 SLR 1",
+      "citation_treatment": "APPROVED",
+      "evidence_text": "I would refer with approval to the judgments of my brother Sharvananda, J."
+    },
+    {
+      "cited_case_id": "AIR-1979-SC-1628",
+      "cited_case_title": "Ramana v. I. A. Authority of India AIR 1979 SC 1628",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "in his very lucid judgment in Ramana v. I. A. Authority of India"
+    },
+    {
+      "cited_case_id": "US-419-345",
+      "cited_case_title": "Jackson v. Metropolitan Edition Co. (1974) 419 U.S. 363",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "in Jackson v. Metropolitan Edition Co"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-006",
+      "cited_case_title": "Gnanatilleke v. Attorney-General [1978-79] 1 SLR 37",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "These submissions show something more than an error or mistake on the part of an individual"
+    },
+    {
+      "cited_case_id": "AIR-1951-BOMBAY-133",
+      "cited_case_title": "Dhanraj Mills Ltd. v. Kocker AIR 1951 Bombay 133",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "But this view is not without its critics"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V1-002",
+      "cited_case_title": "Karthigesu Visuvalingam and Others v. Don John Francis Liyanage and Others, S.C. No. 47/83, S.C. Minutes of 19.10.1983",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "we are bound by the decision in Karthigesu"
+    }
+  ]
+}

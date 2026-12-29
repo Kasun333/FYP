@@ -1,0 +1,1023 @@
+{
+  "case_id": "SLLR-1995-V2-034",
+  "case_title": "BANDARA V. WICKRAMASINGHE",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1995-07-21",
+    "case_number": "S.C. 190/94"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1995-V2-034_E1",
+      "name": "Bandara",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a 17-year-old student and school prefect."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E2",
+      "name": "Wickremasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The respondent named in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Deputy Principal, in charge of the school that day."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Vice Principal, who admitted slapping the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E5",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A teacher said to have kicked the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E6",
+      "name": "Petitioner's father",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A member of the School Development Society."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E7",
+      "name": "Petitioner's mother",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who complained to the police on 4 May 1994."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E8",
+      "name": "Former Principal of the school",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who wrote letter P7 valuing the father's views."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E9",
+      "name": "Dr. D. R. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The psychiatrist who recorded the petitioner's condition."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E10",
+      "name": "Secretary, Ministry of Education and Higher Education",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer told to see that the money is paid and to report."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E11",
+      "name": "Battaramulla Sri Subhuthi Madhya Maha Vidyalaya",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The petitioner's school."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E12",
+      "name": "Mulleriyawa Mental Hospital",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The hospital where the petitioner was treated for a month."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E13",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E14",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E15",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E16",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Justice, who agreed."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E17",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E18",
+      "name": "R. K. W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first to third respondents."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E19",
+      "name": "Certificate P6",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The Principal's certificate on the petitioner's good conduct and posts."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E20",
+      "name": "Medical records",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Records of the petitioner's injuries and anxiety illness."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-034_E21",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to suffer torture or cruel, inhuman or degrading treatment."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1995-V2-034_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner was a school prefect, held several school posts and had a certificate of good conduct.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "He was a person of good conduct and character"
+      },
+      "predicate": {
+        "raw_predicate": "GOOD_STUDENT",
+        "description": "Good student"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E1",
+          "raw_role": "Student",
+          "role_description": "Student"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E11",
+          "raw_role": "School",
+          "role_description": "School"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E19",
+          "raw_role": "Certificate",
+          "role_description": "Certificate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F2",
+      "fact_type": "EVENT",
+      "description": "On 3 May 1994 the second respondent sent the petitioner back to class, doubting that the petitioner was looking for the class teacher, and spoke to the petitioner in a way that the petitioner resented.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the 2nd respondent had addressed the petitioner using the word “Thamuse\" (you) to which the petitioner had taken exception"
+      },
+      "predicate": {
+        "raw_predicate": "QUARREL_WITH_VICE_PRINCIPAL",
+        "description": "Quarrel with vice principal"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E4",
+          "raw_role": "Speaker",
+          "role_description": "Speaker"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E1",
+          "raw_role": "Student",
+          "role_description": "Student"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E11",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the three respondents assaulted the petitioner in the Principal's office; the second respondent struck near the eye and the third respondent kicked.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The 2nd respondent struck him close to his eye while the 3rd respondent kicked him"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_IN_OFFICE",
+        "description": "Assaulted in office"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E4",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E5",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E11",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F4",
+      "fact_type": "CONTENTION",
+      "description": "The respondents denied the assault, but admitted that the second respondent slapped the petitioner once and said that the petitioner slapped back.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "admit the 2nd respondent having slapped the petitioner once"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_ONE_SLAP",
+        "description": "Only one slap"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E3",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E4",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E5",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E1",
+          "raw_role": "Person said to have slapped back",
+          "role_description": "Person said to have slapped back"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F5",
+      "fact_type": "ACTION",
+      "description": "The next day the school's Disciplinary Committee approved the petitioner's suspension.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "approved the suspension of the petitioner for the alleged assault by him"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_SUSPENDED",
+        "description": "Petitioner suspended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E11",
+          "raw_role": "School",
+          "role_description": "School"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E1",
+          "raw_role": "Student suspended",
+          "role_description": "Student suspended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F6",
+      "fact_type": "EVENT",
+      "description": "The petitioner was in the Mulleriyawa Mental Hospital from 4 May to 2 June 1994 with injuries, fear and sleeplessness, diagnosed as phobic anxiety.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner had been admitted to Mulleriyawa Mental Hospital on 04.05.94"
+      },
+      "predicate": {
+        "raw_predicate": "TREATED_IN_MENTAL_HOSPITAL",
+        "description": "Treated in mental hospital"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E12",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E9",
+          "raw_role": "Doctor",
+          "role_description": "Doctor"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E20",
+          "raw_role": "Records",
+          "role_description": "Records"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F7",
+      "fact_type": "ACTION",
+      "description": "The petitioner's mother complained to the police on 4 May 1994, but no prosecution followed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the complaint made to the police by the petitioner’s mother on 04.05.94"
+      },
+      "predicate": {
+        "raw_predicate": "MOTHER_COMPLAINED_TO_POLICE",
+        "description": "Mother complained to police"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E7",
+          "raw_role": "Person complaining",
+          "role_description": "Person complaining"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained to the Supreme Court that the respondents violated Article 11.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "by such conduct the respondents have infringed his rights under Article 11 of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E2",
+          "raw_role": "Respondent named in the title",
+          "role_description": "Respondent named in the title"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F9",
+      "fact_type": "CONTENTION",
+      "description": "The respondents said that the petitioner's father started this case out of malice, because the school had not employed the father as a watcher.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner has filed this application on the instigation of his father, out of malice and vengeance"
+      },
+      "predicate": {
+        "raw_predicate": "FATHER_ACTED_OUT_OF_MALICE",
+        "description": "Father acted out of malice"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E3",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E4",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E5",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E6",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F10",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the assault was a private act, as teachers have no coercive power of the State, and so is not executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "was a purely individual private act not involving the use of the coercive power of the State"
+      },
+      "predicate": {
+        "raw_predicate": "PRIVATE_ACT_NOT_STATE_ACTION",
+        "description": "Private act not state action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E18",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E3",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E4",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E5",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F11",
+      "fact_type": "DECISION",
+      "description": "Teachers who claim to keep discipline act under the cover of their office; if they go beyond their power, it can be executive or administrative action that violates rights.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "whenever they purport to maintain discipline, they act under the colour of office"
+      },
+      "predicate": {
+        "raw_predicate": "TEACHERS_ACT_UNDER_COLOUR_OF_OFFICE",
+        "description": "Teachers act under colour of office"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F12",
+      "fact_type": "STATE",
+      "description": "The Court held that the medical evidence supports the petitioner, that one slap could not cause these injuries, and that the humiliation caused the illness.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The injuries found on him cannot be attributed to a single slap"
+      },
+      "predicate": {
+        "raw_predicate": "INJURIES_NOT_FROM_ONE_SLAP",
+        "description": "Injuries not from one slap"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E1",
+          "raw_role": "Injured person",
+          "role_description": "Injured person"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E20",
+          "raw_role": "Evidence relied on",
+          "role_description": "Evidence relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F13",
+      "fact_type": "STATE",
+      "description": "The Court rejected the claim against the father, because of the former Principal's letter.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "I reject the allegation against the petitioner’s father that he instigated this application out of malice or vengeance"
+      },
+      "predicate": {
+        "raw_predicate": "MALICE_CLAIM_REJECTED",
+        "description": "Malice claim rejected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E6",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E8",
+          "raw_role": "Writer of the letter",
+          "role_description": "Writer of the letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that the assault went beyond disciplinary power, even if the petitioner had slapped back.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "such conduct would be in excess of disciplinary power, and violative of rights under Article 11"
+      },
+      "predicate": {
+        "raw_predicate": "BEYOND_DISCIPLINARY_POWER",
+        "description": "Beyond disciplinary power"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E3",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E4",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E5",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that the first, second and third respondents violated Article 11 by a cruel and degrading assault.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the 1st, 2nd and 3rd respondents have infringed the petitioner’s rights under Article 11 by assaulting him"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_VIOLATED",
+        "description": "Article 11 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E4",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E5",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E21",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F16",
+      "fact_type": "STATE",
+      "description": "The Court held that the relief must restore the student's dignity and help the student's future mental health.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the humiliation inflicted on him has been removed, and his dignity is restored"
+      },
+      "predicate": {
+        "raw_predicate": "DIGNITY_MUST_BE_RESTORED",
+        "description": "Dignity must be restored"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E1",
+          "raw_role": "Student",
+          "role_description": "Student"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F17",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay Rs. 50,000, and the first, second and third respondents to pay Rs. 4,000, Rs. 4,000 and Rs. 2,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the petitioner be paid compensation in a sum of Rs. 50,000/- by the State"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS_ORDERED",
+        "description": "Compensation and costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E13",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E3",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E4",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E5",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-034_F18",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Secretary to see that the money is paid, keep a record, take action and report by 31 August 1995.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "to report to this Court compliance with this judgment, on or before 31.08.1995"
+      },
+      "predicate": {
+        "raw_predicate": "SECRETARY_TO_ACT_AND_REPORT",
+        "description": "Secretary to act and report"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-034_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-034_E10",
+          "raw_role": "Officer ordered",
+          "role_description": "Officer ordered"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F2",
+      "target_fact_id": "SLLR-1995-V2-034_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "QUARREL_THEN_ASSAULT",
+      "description": "The petitioner was called to the office after the quarrel.",
+      "evidence_text": "sent for him and when he went up to the Principal's office"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F3",
+      "target_fact_id": "SLLR-1995-V2-034_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ASSAULT_THEN_SUSPENSION",
+      "description": "The suspension came the next day.",
+      "evidence_text": "On 04.05.94 the respondents caused the Principal to summon the Disciplinary Committee"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F3",
+      "target_fact_id": "SLLR-1995-V2-034_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_ILLNESS",
+      "description": "The illness began after the assault.",
+      "evidence_text": "He was apparently well until 03.05.94"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F3",
+      "target_fact_id": "SLLR-1995-V2-034_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_COMPLAINT",
+      "description": "The complaint was about the assault.",
+      "evidence_text": "His version given to the police is also supported in every detail by the statement of his mother"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F3",
+      "target_fact_id": "SLLR-1995-V2-034_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_APPLICATION",
+      "description": "The application is about the assault.",
+      "evidence_text": "he was assaulted during school hours by the 1st, 2nd and 3rd respondents"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F10",
+      "target_fact_id": "SLLR-1995-V2-034_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PRIVATE_ACT_ARGUMENT_REJECTED",
+      "description": "The Court rejected this argument.",
+      "evidence_text": "I reject the preliminary objection raised by Counsel for the 1st to 3rd respondents"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F4",
+      "target_fact_id": "SLLR-1995-V2-034_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ONE_SLAP_CLAIM_REJECTED",
+      "description": "The injuries do not fit this claim.",
+      "evidence_text": "The medical evidence supports the petitioner's version"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F6",
+      "target_fact_id": "SLLR-1995-V2-034_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HOSPITAL_RECORDS_TO_CAUSE",
+      "description": "The records show injuries and sudden illness.",
+      "evidence_text": "He had no history of psychiatric illness"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F1",
+      "target_fact_id": "SLLR-1995-V2-034_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GOOD_NAME_TO_HUMILIATION",
+      "description": "A respected student was more likely to feel humiliated.",
+      "evidence_text": "he must have enjoyed a high reputation at the school"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F9",
+      "target_fact_id": "SLLR-1995-V2-034_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "FATHER_CLAIM_REJECTED",
+      "description": "The letter shows that the school valued the father.",
+      "evidence_text": "particularly having regard to the former Principal’s letter (P7) addressed to him"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F11",
+      "target_fact_id": "SLLR-1995-V2-034_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OFFICE_RULE_APPLIED",
+      "description": "The respondents acted as school authorities.",
+      "evidence_text": "the facts clearly show that the respondents were acting under the"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F12",
+      "target_fact_id": "SLLR-1995-V2-034_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INJURIES_TO_VIOLATION",
+      "description": "The injuries prove the assault.",
+      "evidence_text": "I am of the view that the impugned assault was both cruel and degrading"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F13",
+      "target_fact_id": "SLLR-1995-V2-034_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_MALICE_TO_BELIEF",
+      "description": "There is no reason to doubt the petitioner.",
+      "evidence_text": "I accept the petitioner’s version"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F14",
+      "target_fact_id": "SLLR-1995-V2-034_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXCESS_TO_VIOLATION",
+      "description": "Discipline does not excuse the assault.",
+      "evidence_text": "I am unable to accept the claim of the respondents that the impugned acts involved disciplinary action"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F15",
+      "target_fact_id": "SLLR-1995-V2-034_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The payment is for the violation.",
+      "evidence_text": "They are personally responsible for the violation"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F16",
+      "target_fact_id": "SLLR-1995-V2-034_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DIGNITY_TO_AMOUNT",
+      "description": "The Court considered this in the relief.",
+      "evidence_text": "This Court must by granting appropriate relief reassure the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-034_F17",
+      "target_fact_id": "SLLR-1995-V2-034_F18",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "PAYMENT_TO_REPORT",
+      "description": "The report must cover the payment.",
+      "evidence_text": "the compensation and costs ordered herein are expeditiously paid"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1978-V1-015",
+      "cited_case_title": "Thadchanamoorthi v. Attorney-General FRD (1) 129",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "the reference there was to acts of police officers in the course of law enforcement"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V1-038",
+      "cited_case_title": "Velmurugu v. Attorney-General FRD (1) 180",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "the reference there was to acts of police officers in the course of law enforcement"
+    },
+    {
+      "cited_case_id": "SLLR-1990-V1-037",
+      "cited_case_title": "Samanthilaka v. Perera 1990 1 SLR 318",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "the reference there was to acts of police officers in the course of law enforcement"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V1-003",
+      "cited_case_title": "Vivienne Goonewardena v. Perera FRD (11) 426 at 438",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "infringements of fundamental rights committed under colour of office by police officers must result in liability being cast on the State"
+    }
+  ]
+}

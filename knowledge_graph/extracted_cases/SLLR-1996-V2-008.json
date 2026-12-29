@@ -1,0 +1,699 @@
+{
+  "case_id": "SLLR-1996-V2-008",
+  "case_title": "ARIYASINGHE v. STATE TIMBER CORPORTAION AND 6 OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1994-09-22",
+    "case_number": "S.C.283/1993 (FR)"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1996-V2-008_E1",
+      "name": "Ariyasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, an officer who was not promoted."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-008_E2",
+      "name": "State Timber Corporation",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent, the employer."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-008_E3",
+      "name": "Ninth and tenth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The two officers promoted to the grade (1) post."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-008_E4",
+      "name": "Interview board",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The board that interviewed the candidates."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-008_E5",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-008_E6",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-008_E7",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-008_E8",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-008_E9",
+      "name": "Jayampathy Wickremaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-008_E10",
+      "name": "Scheme of promotion",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The scheme of marks used for the promotion."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-008_E11",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1996-V2-008_F1",
+      "fact_type": "ACTION",
+      "description": "The ninth and tenth respondents were appointed to a grade (1) post and the petitioner was not.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "by the appointment of the 9th and 10th Respondents to a grade (1) post in the 1st Respondent's service, overlooking him"
+      },
+      "predicate": {
+        "raw_predicate": "TWO_OTHERS_PROMOTED",
+        "description": "Two others promoted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E3",
+          "raw_role": "Persons appointed",
+          "role_description": "Persons appointed"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E1",
+          "raw_role": "Person not appointed",
+          "role_description": "Person not appointed"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F2",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that these appointments violated Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The Petitioner complains that his fundamental right under Article 12"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E3",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E11",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F3",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that only 20% of the marks were for seniority, when it should have been about half.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "learned counsel submits that seniority should have been given about half the weightage"
+      },
+      "predicate": {
+        "raw_predicate": "TOO_FEW_MARKS_FOR_SENIORITY",
+        "description": "Too few marks for seniority"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E10",
+          "raw_role": "Scheme challenged",
+          "role_description": "Scheme challenged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F4",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that 30% for the interview was too high, and relied on Indian decisions.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "30% of the marks were allocated for interview performance, and that was quite excessive"
+      },
+      "predicate": {
+        "raw_predicate": "TOO_MANY_MARKS_FOR_INTERVIEW",
+        "description": "Too many marks for interview"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E10",
+          "raw_role": "Scheme challenged",
+          "role_description": "Scheme challenged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F5",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner claimed ten marks for experience but got only three.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he should have been given ten marks for experience but was only given three"
+      },
+      "predicate": {
+        "raw_predicate": "EXPERIENCE_MARKS_TOO_LOW",
+        "description": "Experience marks too low"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E10",
+          "raw_role": "Scheme applied",
+          "role_description": "Scheme applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F6",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the interview lasted only four minutes, with four questions and none on past service, and gave only six marks out of 30.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the interview was very cursory and lasted only 4 minutes"
+      },
+      "predicate": {
+        "raw_predicate": "INTERVIEW_TOO_SHORT",
+        "description": "Interview too short"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E4",
+          "raw_role": "Board concerned",
+          "role_description": "Board concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F7",
+      "fact_type": "CONTENTION",
+      "description": "A member of the interview board said that the board examined documents on the petitioner's past service; the petitioner admitted producing them.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he referred to the examination of several documents produced by the Petitioner relevant to the quality of his past service"
+      },
+      "predicate": {
+        "raw_predicate": "BOARD_LOOKED_AT_DOCUMENTS",
+        "description": "Board looked at documents"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E4",
+          "raw_role": "Board whose member made the statement",
+          "role_description": "Board whose member made the statement"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E1",
+          "raw_role": "Person who produced the documents",
+          "role_description": "Person who produced the documents"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F8",
+      "fact_type": "STATE",
+      "description": "The Court held that, with 20% more for experience, 40% of the marks were in effect for seniority, which is not too low.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "This cannot be regarded as unreasonably low"
+      },
+      "predicate": {
+        "raw_predicate": "SENIORITY_MARKS_REASONABLE",
+        "description": "Seniority marks reasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E10",
+          "raw_role": "Scheme",
+          "role_description": "Scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F9",
+      "fact_type": "DECISION",
+      "description": "The weight given to seniority and merit can change with the responsibilities and skills that a post needs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the weightage given to seniority vis-a-vis merit can vary depending on the responsibilities, skills and aptitudes required"
+      },
+      "predicate": {
+        "raw_predicate": "SENIORITY_WEIGHT_CAN_VARY",
+        "description": "Seniority weight can vary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F10",
+      "fact_type": "DECISION",
+      "description": "An interview is relevant for promotion to a senior post; the Indian decisions are different, as they deal with written examinations, university admission and recruitment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "an interview would be relevant in assessing the candidate's suitability for post in question"
+      },
+      "predicate": {
+        "raw_predicate": "INTERVIEW_FITS_SENIOR_POST",
+        "description": "Interview fits senior post"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F11",
+      "fact_type": "STATE",
+      "description": "The Court held that the scheme was not shown to be arbitrary, unreasonable or discriminatory.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the Petitioner has failed to establish that the scheme of promotion was arbitrary, unreasonable or discriminatory"
+      },
+      "predicate": {
+        "raw_predicate": "SCHEME_NOT_ARBITRARY",
+        "description": "Scheme not arbitrary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E10",
+          "raw_role": "Scheme",
+          "role_description": "Scheme"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E1",
+          "raw_role": "Person who failed to prove",
+          "role_description": "Person who failed to prove"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F12",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner had only three years of relevant experience, so three marks were correct.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he did not have ten years' relevant experience but only three"
+      },
+      "predicate": {
+        "raw_predicate": "EXPERIENCE_MARKS_CORRECT",
+        "description": "Experience marks correct"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the interview was not superficial and the board did not act unreasonably.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "there is no justification whatever for the submission that the interview board acted unreasonably or capriciously"
+      },
+      "predicate": {
+        "raw_predicate": "INTERVIEW_WAS_FAIR",
+        "description": "Interview was fair"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that any error made no difference, as the successful candidates had eight and nine marks more.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the two successful candidates obtained eight and nine marks more than the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "ERROR_WOULD_NOT_MATTER",
+        "description": "Error would not matter"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E3",
+          "raw_role": "Successful candidates",
+          "role_description": "Successful candidates"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-008_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that no violation of Article 12 was proved and dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The Petitioner has failed to prove any violation of Article 12. The application is dismissed without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-008_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E7",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E1",
+          "raw_role": "Person who lost",
+          "role_description": "Person who lost"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-008_E11",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F1",
+      "target_fact_id": "SLLR-1996-V2-008_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "PROMOTION_TO_APPLICATION",
+      "description": "The petitioner challenged the promotions.",
+      "evidence_text": "has been violated by the appointment of the 9th and 10th Respondents"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F3",
+      "target_fact_id": "SLLR-1996-V2-008_F8",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SENIORITY_ARGUMENT_REJECTED",
+      "description": "Experience also counts towards seniority.",
+      "evidence_text": "in effect 40% of the marks were allocated for seniority and criteria related to seniority"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F4",
+      "target_fact_id": "SLLR-1996-V2-008_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "INTERVIEW_ARGUMENT_REJECTED",
+      "description": "The Indian decisions do not fit this case.",
+      "evidence_text": "those decisions are distinguishable for at least two reasons"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F8",
+      "target_fact_id": "SLLR-1996-V2-008_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SENIORITY_TO_FAIR_SCHEME",
+      "description": "The seniority marks were reasonable.",
+      "evidence_text": "We therefore hold"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F9",
+      "target_fact_id": "SLLR-1996-V2-008_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WEIGHT_RULE_TO_FAIR_SCHEME",
+      "description": "The employer may choose the weight.",
+      "evidence_text": "although \"seniority and merit\" are the specified criteria"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F10",
+      "target_fact_id": "SLLR-1996-V2-008_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INTERVIEW_TO_FAIR_SCHEME",
+      "description": "The interview marks were reasonable.",
+      "evidence_text": "this case relates to promotion to a senior post"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F5",
+      "target_fact_id": "SLLR-1996-V2-008_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EXPERIENCE_CLAIM_REJECTED",
+      "description": "The petitioner's own documents show three years.",
+      "evidence_text": "the allocation of marks was perfectly proper"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F6",
+      "target_fact_id": "SLLR-1996-V2-008_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SHORT_INTERVIEW_CLAIM_REJECTED",
+      "description": "The board looked at past service.",
+      "evidence_text": "the interview was not superficial as claimed by the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F7",
+      "target_fact_id": "SLLR-1996-V2-008_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DOCUMENTS_SHOW_FAIR_INTERVIEW",
+      "description": "The petitioner admitted that the documents were produced.",
+      "evidence_text": "In his counter affidavit the Petitioner admitted the production of these documents"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F11",
+      "target_fact_id": "SLLR-1996-V2-008_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAIR_SCHEME_TO_DISMISSAL",
+      "description": "The first argument failed.",
+      "evidence_text": "The Petitioner has failed to prove any violation of Article 12"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F12",
+      "target_fact_id": "SLLR-1996-V2-008_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CORRECT_MARKS_TO_DISMISSAL",
+      "description": "The scheme was properly applied.",
+      "evidence_text": "The Petitioner has failed to prove any violation"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F13",
+      "target_fact_id": "SLLR-1996-V2-008_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAIR_INTERVIEW_TO_DISMISSAL",
+      "description": "The second argument failed.",
+      "evidence_text": "The application is dismissed"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-008_F14",
+      "target_fact_id": "SLLR-1996-V2-008_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_DIFFERENCE_TO_DISMISSAL",
+      "description": "The result would be the same.",
+      "evidence_text": "any error in assessment really made no difference"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1993-V1-003",
+      "cited_case_title": "Perera v. Ranatunga S.C. 121/91 SCM 27.5.92 [1993] 1 SLR 39",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the weightage given to seniority vis-a-vis merit can vary depending on the responsibilities, skills and aptitudes required"
+    }
+  ]
+}

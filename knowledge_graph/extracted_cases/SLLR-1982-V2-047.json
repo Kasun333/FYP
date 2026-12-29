@@ -1,0 +1,1144 @@
+{
+  "case_id": "SLLR-1982-V2-047",
+  "case_title": "MALALGODA v. ATTORNEY GENERAL AND ANOTHER",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1982-12-02",
+    "case_number": "S.C. APPLICATION NO . 95/82"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1982-V2-047_E1",
+      "name": "Malalgoda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The applicant, a writer and poet of over 40 years' standing."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E2",
+      "name": "Attorney-General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E3",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who did not return the seized books."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E4",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that dismissed the application."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E5",
+      "name": "Soza, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E6",
+      "name": "Sharvananda, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E7",
+      "name": "Colin-Thome, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E8",
+      "name": "Nuthana Devadaththa",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The applicant's anthology of poems."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E9",
+      "name": "Inspector Mohan Jayasuriya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The police officer who led the seizure from the booksellers."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E10",
+      "name": "Criminal Investigation Department",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The police department that seized copies from the press."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E11",
+      "name": "Veyangoda Press",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The press that printed the cover of the book."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E12",
+      "name": "Godage Brothers",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "A bookseller that received six hundred copies."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E13",
+      "name": "McCallum Book Depot",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "A bookseller that received four hundred copies."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E14",
+      "name": "Article 14(1)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of freedom of speech and expression including publication."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E15",
+      "name": "Article 15(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that allows restrictions by law on freedom of speech."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E16",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that gives the Supreme Court jurisdiction over fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E17",
+      "name": "Article 93 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that the applicant said was contravened in relation to elections."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E18",
+      "name": "First Amendment to the Constitution of the United States",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The American guarantee of freedom of speech."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E19",
+      "name": "Article 19 of the Indian Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Indian guarantee of freedom of speech and its permitted restrictions."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E20",
+      "name": "President and Prime Minister of Sri Lanka",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Public figures who were defamed in the book."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E21",
+      "name": "Counsel for the applicant",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The advocate who presented the applicant's argument."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E22",
+      "name": "J.R. Jayewardene",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A candidate at the Presidential elections."
+    },
+    {
+      "entity_id": "SLLR-1982-V2-047_E23",
+      "name": "Sri Lanka Police",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The police service whose officers seized the book."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1982-V2-047_F1",
+      "fact_type": "EVENT",
+      "description": "The applicant had the anthology Nuthana Devadaththa published on 17 September 1982.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "On 17th September 1982 he caused to be published"
+      },
+      "predicate": {
+        "raw_predicate": "BOOK_PUBLISHED",
+        "description": "Book published"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E1",
+          "raw_role": "Author",
+          "role_description": "Author"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E8",
+          "raw_role": "Book published",
+          "role_description": "Book published"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F2",
+      "fact_type": "ACTION",
+      "description": "The applicant gave six hundred copies to Godage Brothers and four hundred to McCallum Book Depot for sale.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the applicant distributed six hundred copies of this anthology"
+      },
+      "predicate": {
+        "raw_predicate": "BOOK_DISTRIBUTED",
+        "description": "Book distributed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E1",
+          "raw_role": "Distributor",
+          "role_description": "Distributor"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E8",
+          "raw_role": "Book",
+          "role_description": "Book"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E12",
+          "raw_role": "Bookseller",
+          "role_description": "Bookseller"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E13",
+          "raw_role": "Bookseller",
+          "role_description": "Bookseller"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F3",
+      "fact_type": "ACTION",
+      "description": "On or about 24 September 1982 the Criminal Investigation Department seized the remaining copies at the Veyangoda Press.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "On or about 24th September 1982 police officers of the Criminal Investigation Department had seized"
+      },
+      "predicate": {
+        "raw_predicate": "SEIZED_FROM_PRESS",
+        "description": "Seized from press"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E10",
+          "raw_role": "Seizing authority",
+          "role_description": "Seizing authority"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E8",
+          "raw_role": "Item seized",
+          "role_description": "Item seized"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E11",
+          "raw_role": "Place of seizure",
+          "role_description": "Place of seizure"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F4",
+      "fact_type": "ACTION",
+      "description": "The applicant was questioned at Police Headquarters the next day and made a long statement.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "On the next day the applicant was interrogated at the fifth floor of Police Headquarters"
+      },
+      "predicate": {
+        "raw_predicate": "INTERROGATED",
+        "description": "Interrogated"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E1",
+          "raw_role": "Person questioned",
+          "role_description": "Person questioned"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E23",
+          "raw_role": "Questioning authority",
+          "role_description": "Questioning authority"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F5",
+      "fact_type": "ACTION",
+      "description": "The Police led by Inspector Mohan Jayasuriya took the copies held by the booksellers and the writer of the foreword.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "seized and removed the copies that were with the booksellers"
+      },
+      "predicate": {
+        "raw_predicate": "SEIZED_FROM_BOOKSELLERS",
+        "description": "Seized from booksellers"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E9",
+          "raw_role": "Officer in charge",
+          "role_description": "Officer in charge"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E8",
+          "raw_role": "Item seized",
+          "role_description": "Item seized"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E12",
+          "raw_role": "Bookseller",
+          "role_description": "Bookseller"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E13",
+          "raw_role": "Bookseller",
+          "role_description": "Bookseller"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E23",
+          "raw_role": "Seizing authority",
+          "role_description": "Seizing authority"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F6",
+      "fact_type": "EVENT",
+      "description": "Inspector Jayasuriya refused to return the books, and the Inspector-General neither returned them nor gave a reason.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The applicant requested the return of the books but Inspector Mohan Jayasuriya refused"
+      },
+      "predicate": {
+        "raw_predicate": "RETURN_REFUSED",
+        "description": "Return refused"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E1",
+          "raw_role": "Person asking for return",
+          "role_description": "Person asking for return"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E9",
+          "raw_role": "Officer refusing",
+          "role_description": "Officer refusing"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E3",
+          "raw_role": "Officer who did not return books",
+          "role_description": "Officer who did not return books"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F7",
+      "fact_type": "CONTENTION",
+      "description": "The Inspector-General acted to interfere with the Presidential elections and to help the candidature of Mr. J.R. Jayewardene.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "impartial conduct of the Presidential elections and to further the candidature of"
+      },
+      "predicate": {
+        "raw_predicate": "ELECTION_MOTIVE",
+        "description": "Election motive"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E1",
+          "raw_role": "Person alleging",
+          "role_description": "Person alleging"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E22",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E17",
+          "raw_role": "Provision allegedly contravened",
+          "role_description": "Provision allegedly contravened"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The applicant applied to the Supreme Court under Article 126 over the alleged infringement of freedom of speech by the Police.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "invokes the jurisdiction vested in this Court by Article 126 of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_TO_COURT",
+        "description": "Applied to court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E16",
+          "raw_role": "Provision invoked",
+          "role_description": "Provision invoked"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E14",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F9",
+      "fact_type": "CONTENTION",
+      "description": "The seizure violated the applicant's freedom of speech and expression including publication.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "right to freedom of speech and expression including publication guaranteed to him by Article 14"
+      },
+      "predicate": {
+        "raw_predicate": "SEIZURE_VIOLATES_FREEDOM",
+        "description": "Seizure violates freedom"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E3",
+          "raw_role": "Alleged infringer",
+          "role_description": "Alleged infringer"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E14",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F10",
+      "fact_type": "STATE",
+      "description": "The book is full of diatribes that defame the President, the Prime Minister and other public figures.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "is replete with scurrilous diatribes defamatory"
+      },
+      "predicate": {
+        "raw_predicate": "BOOK_DEFAMATORY",
+        "description": "Book defamatory"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E8",
+          "raw_role": "Defamatory book",
+          "role_description": "Defamatory book"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E20",
+          "raw_role": "Persons defamed",
+          "role_description": "Persons defamed"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F11",
+      "fact_type": "STATE",
+      "description": "At the hearing the applicant did not dispute that the book was defamatory.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it is important to observe it was not sought to dispute that the publication"
+      },
+      "predicate": {
+        "raw_predicate": "DEFAMATION_NOT_DISPUTED",
+        "description": "Defamation not disputed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E8",
+          "raw_role": "Book",
+          "role_description": "Book"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F12",
+      "fact_type": "CONTENTION",
+      "description": "The freedom to publish cannot be abridged by restraints upon publication.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "cannot be abridged by restraints upon publication"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RESTRAINT_ON_PUBLICATION",
+        "description": "No restraint on publication"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E21",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E14",
+          "raw_role": "Right relied on",
+          "role_description": "Right relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F13",
+      "fact_type": "CONTENTION",
+      "description": "A book cannot be seized even after publication, although defamation can be punished.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The book cannot be seized even after publication though the offence of defamation"
+      },
+      "predicate": {
+        "raw_predicate": "PUNISH_BUT_NOT_SEIZE",
+        "description": "Punish but not seize"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E21",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E8",
+          "raw_role": "Book",
+          "role_description": "Book"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F14",
+      "fact_type": "CONTENTION",
+      "description": "Counsel relied on the American case of Cohen v. California to support the argument.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "sought to derive support for his proposition from the American case of Cohen v California"
+      },
+      "predicate": {
+        "raw_predicate": "COHEN_RELIED_ON",
+        "description": "Cohen relied on"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E21",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F15",
+      "fact_type": "DECISION",
+      "description": "American decisions give very limited guidance because the American provisions on free speech are worded very differently.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "Hence the American decisions afford very limited guidance to us"
+      },
+      "predicate": {
+        "raw_predicate": "AMERICAN_CASES_LIMITED",
+        "description": "American cases limited"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E18",
+          "raw_role": "Provision compared",
+          "role_description": "Provision compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F16",
+      "fact_type": "STATE",
+      "description": "The First Amendment is an absolute prohibition that sets out no restrictions, so the courts had to develop them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "This Amendment enacts an absolute prohibition"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_AMENDMENT_ABSOLUTE",
+        "description": "First amendment absolute"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E18",
+          "raw_role": "Provision described",
+          "role_description": "Provision described"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F17",
+      "fact_type": "STATE",
+      "description": "Indian freedom of speech is subject to reasonable restrictions imposed by law.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "as the law may have imposed or may impose under the sub-heads"
+      },
+      "predicate": {
+        "raw_predicate": "INDIAN_RESTRICTIONS_REASONABLE",
+        "description": "Indian restrictions reasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E19",
+          "raw_role": "Provision described",
+          "role_description": "Provision described"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F18",
+      "fact_type": "DECISION",
+      "description": "The limits on freedom of speech in Sri Lanka are more absolute than in India and are not qualified by a test of reasonableness.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "not qualified by any test of reasonableness"
+      },
+      "predicate": {
+        "raw_predicate": "SRI_LANKAN_LIMITS_MORE_ABSOLUTE",
+        "description": "Sri lankan limits more absolute"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E15",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E19",
+          "raw_role": "Provision compared",
+          "role_description": "Provision compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F19",
+      "fact_type": "DECISION",
+      "description": "Neither the validity nor the reasonableness of a law that imposes such restrictions can be questioned in Sri Lanka.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "Neither the validity nor the reasonableness of the law imposing restrictions is open to question"
+      },
+      "predicate": {
+        "raw_predicate": "LAW_NOT_OPEN_TO_QUESTION",
+        "description": "Law not open to question"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E15",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F20",
+      "fact_type": "DECISION",
+      "description": "Freedom of speech can be exercised only within the restrictions prescribed under Article 15(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "there can be no transgression of the restrictions prescribed in Article 15(2)"
+      },
+      "predicate": {
+        "raw_predicate": "SPEECH_SUBJECT_TO_LIMITS",
+        "description": "Speech subject to limits"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E14",
+          "raw_role": "Right limited",
+          "role_description": "Right limited"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E15",
+          "raw_role": "Limiting provision",
+          "role_description": "Limiting provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F21",
+      "fact_type": "DECISION",
+      "description": "Freedom of publication covers whatever does not expose the applicant to a prosecution or civil action for defamation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the applicant may publish whatever will not expose him to a prosecution or a civil action for defamation"
+      },
+      "predicate": {
+        "raw_predicate": "MEANING_OF_FREEDOM_TO_PUBLISH",
+        "description": "Meaning of freedom to publish"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E14",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F22",
+      "fact_type": "DECISION",
+      "description": "Freedom of publication does not include a licence to defame and vilify others.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "The freedom of publication does not include the licence to defame and vilify others"
+      },
+      "predicate": {
+        "raw_predicate": "NO_LICENCE_TO_DEFAME",
+        "description": "No licence to defame"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E14",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F23",
+      "fact_type": "DECISION",
+      "description": "The complaint that the seizure infringed the applicant's fundamental rights has no merit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the complaint that the applicant's fundamental rights have"
+      },
+      "predicate": {
+        "raw_predicate": "NO_INFRINGEMENT",
+        "description": "No infringement"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E8",
+          "raw_role": "Book seized",
+          "role_description": "Book seized"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E23",
+          "raw_role": "Seizing authority",
+          "role_description": "Seizing authority"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1982-V2-047_F24",
+      "fact_type": "DECISION",
+      "description": "The application was dismissed with costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "The application is accordingly dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1982-V2-047_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E5",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E6",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1982-V2-047_E7",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F1",
+      "target_fact_id": "SLLR-1982-V2-047_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PUBLICATION_THEN_SEIZURE",
+      "description": "The first seizure took place about a week after publication.",
+      "evidence_text": "On or about 24th September 1982 police officers"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F3",
+      "target_fact_id": "SLLR-1982-V2-047_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SEIZURE_THEN_QUESTIONING",
+      "description": "The applicant was questioned the day after the first seizure.",
+      "evidence_text": "On the next day the applicant was interrogated"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F5",
+      "target_fact_id": "SLLR-1982-V2-047_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SEIZURE_THEN_REFUSAL",
+      "description": "The applicant asked for the books after they were seized.",
+      "evidence_text": "The applicant then requested the Inspector-General of Police"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F5",
+      "target_fact_id": "SLLR-1982-V2-047_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEIZURE_AS_GROUND",
+      "description": "The applicant relies on the police action as the violation.",
+      "evidence_text": "that the action of the 2nd respondent and his subordinates constitutes a violation"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F9",
+      "target_fact_id": "SLLR-1982-V2-047_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CLAIM_TO_APPLICATION",
+      "description": "The alleged infringement is the reason for the application.",
+      "evidence_text": "a question relating to the alleged infringement by the Police"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F14",
+      "target_fact_id": "SLLR-1982-V2-047_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COHEN_FOR_ARGUMENT",
+      "description": "Counsel used Cohen to support the argument against seizure.",
+      "evidence_text": "sought to derive support for his proposition"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F14",
+      "target_fact_id": "SLLR-1982-V2-047_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "COHEN_LIMITED_VALUE",
+      "description": "The Court found American decisions of little help.",
+      "evidence_text": "in regard to freedom of speech in America are couched in terms very different from ours"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F16",
+      "target_fact_id": "SLLR-1982-V2-047_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DIFFERENT_WORDING",
+      "description": "The absolute wording of the First Amendment explains why American cases give little guidance.",
+      "evidence_text": "It sets out no restrictions"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F17",
+      "target_fact_id": "SLLR-1982-V2-047_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COMPARISON_WITH_INDIA",
+      "description": "The comparison with India shows that Sri Lankan limits have no test of reasonableness.",
+      "evidence_text": "prescribed in more absolute terms than in India"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F18",
+      "target_fact_id": "SLLR-1982-V2-047_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMITS_BIND_SPEECH",
+      "description": "The absolute terms of the limits support the view that speech must stay within them.",
+      "evidence_text": "therefore is subject to such restrictions as the law may impose under the heads mentioned in Article 15(2)"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F20",
+      "target_fact_id": "SLLR-1982-V2-047_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMITS_DEFINE_FREEDOM",
+      "description": "The limits in Article 15(2) define what may be published.",
+      "evidence_text": "he cannot shake off the"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F12",
+      "target_fact_id": "SLLR-1982-V2-047_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ABSOLUTE_FREEDOM_REJECTED",
+      "description": "The Court rejected the argument that publication cannot be restrained.",
+      "evidence_text": "can only be exercised subject to the limitation"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F22",
+      "target_fact_id": "SLLR-1982-V2-047_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DEFAMATION_NOT_PROTECTED",
+      "description": "Because defamation is not protected, the complaint has no merit.",
+      "evidence_text": "The freedom of publication does not include the licence to defame and vilify others"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F10",
+      "target_fact_id": "SLLR-1982-V2-047_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DEFAMATORY_CONTENT",
+      "description": "The defamatory content of the book supports the finding of no infringement.",
+      "evidence_text": "is replete with scurrilous diatribes defamatory"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F11",
+      "target_fact_id": "SLLR-1982-V2-047_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOT_DISPUTED",
+      "description": "The applicant's silence on the point supports the finding that the book is defamatory.",
+      "evidence_text": "it was not sought to dispute that the publication"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F9",
+      "target_fact_id": "SLLR-1982-V2-047_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "VIOLATION_REJECTED",
+      "description": "The Court rejected the claim that the seizure violated freedom of speech.",
+      "evidence_text": "the complaint that the applicant's fundamental rights have"
+    },
+    {
+      "source_fact_id": "SLLR-1982-V2-047_F23",
+      "target_fact_id": "SLLR-1982-V2-047_F24",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_MERIT_TO_DISMISSAL",
+      "description": "The application was dismissed because the complaint had no merit.",
+      "evidence_text": "The application is accordingly dismissed"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "LED2D-29-248",
+      "cited_case_title": "Cohen v. California 29 L.Ed. 2nd 248",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "Hence the American decisions afford very limited guidance to us"
+    },
+    {
+      "cited_case_id": "US-249-47",
+      "cited_case_title": "Schenck v. United States (1919) 249 U.S. 47",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "drew it in the case of Schenck v United States"
+    },
+    {
+      "cited_case_id": "US-337-1",
+      "cited_case_title": "Terminiello v. Chicago (1949) 337 U.S. 1",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In a notable dissent in the case of Terminiello v Chicago"
+    },
+    {
+      "cited_case_id": "AC-1917-406",
+      "cited_case_title": "Bowman v. Secular Society Ltd. (1917) A.C. 406",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "celebrated dictum in the House of Lords decision in Bowman v Secular Society"
+    },
+    {
+      "cited_case_id": "AIR-1961-SC-884",
+      "cited_case_title": "Babulal Parate v. Maharashtra (1961) A.I.R. S.C. 884",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "was rejected by the Supreme Court of India in the case of Babulal Parate v Maharashtra"
+    },
+    {
+      "cited_case_id": "AIR-1951-PEPSU-59",
+      "cited_case_title": "Jang Bahadur v. Principal, Mohindra College (1951) A.I.R. Pep 59",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "refers to the case of Jang Bahadur v Principal"
+    },
+    {
+      "cited_case_id": "AC-1950-227",
+      "cited_case_title": "Akistan Apena of Iporo v. Akinwande Thomas (1950) A.C. 227",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Privy Council case of Akistan Apena of Iporo v. Akinwande Thomas"
+    },
+    {
+      "cited_case_id": "AC-1951-555",
+      "cited_case_title": "Smith v. London Transport Executive (1951) A.C. 555",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In the case of Smith v London Transport"
+    }
+  ]
+}

@@ -1,0 +1,1955 @@
+{
+  "case_id": "SLLR-1990-V1-036",
+  "case_title": "WIJENAIKE v. AIR LANKA LIMITED AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1990-03-14",
+    "case_number": "S.C. APPLICATION No. 223/88"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1990-V1-036_E1",
+      "name": "Wijenaike",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a First Officer (pilot) of Air Lanka."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E2",
+      "name": "Air Lanka Limited",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, the airline that employed the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E3",
+      "name": "Chairman, Air Lanka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who refused to employ the petitioner again."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E4",
+      "name": "Chief Operating Officer, Air Lanka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E5",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourth respondent, who did not take part in the case."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E6",
+      "name": "Gulf Air",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The foreign airline that the petitioner went to for employment."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E7",
+      "name": "President of the Pilots Guild",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who sent the petitioner's request to Air Lanka with a recommendation."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E8",
+      "name": "Labour Tribunal",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The tribunal where the petitioner asked to be given the job back."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E10",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E11",
+      "name": "H.A.G. de Silva, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E12",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E13",
+      "name": "R. K. W. Gunasekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E14",
+      "name": "L. C. Seneviratne, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first to third respondents and the added respondents."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E15",
+      "name": "Letter dated 06.05.88 (P6)",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Air Lanka's letter saying that the petitioner had vacated the employment."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E16",
+      "name": "Letter dated 08.11.88 (P6A)",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The Chairman's letter refusing to employ the petitioner again."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E17",
+      "name": "Conditions of service of Air Lanka",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The terms for First Officers, including clauses 7.2, 12.2 and 15."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E18",
+      "name": "Establishments Code",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The rules for public officers that the petitioner relied on."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E19",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection of the law."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E20",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power in fundamental rights cases and the one-month limit."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E21",
+      "name": "Section 31B of the Industrial Disputes Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision for applications to the Labour Tribunal."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E22",
+      "name": "Companies Ordinance",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law under which Air Lanka was formed."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E23",
+      "name": "Chief Pilot",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who the petitioner said gave an assurance about annual leave."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E24",
+      "name": "Public officers",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Employees of the State, whose rights come from constitutional or statutory provisions."
+    },
+    {
+      "entity_id": "SLLR-1990-V1-036_E25",
+      "name": "Roman Dutch Law",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The common law of Sri Lanka, applied to vacation of employment."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1990-V1-036_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner joined Air Lanka as a Cadet Pilot on 10 June 1980 and became a First Officer on 22 June 1984.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "He was appointed as a First Officer with effect from 22.06.84"
+      },
+      "predicate": {
+        "raw_predicate": "JOINED_AIR_LANKA",
+        "description": "Joined air lanka"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F2",
+      "fact_type": "ACTION",
+      "description": "On 19 December 1987 the petitioner applied for three years' no pay leave to work for Gulf Air.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "having made an application on 19.12.87 (P1) for 3 years no pay leave for that purpose"
+      },
+      "predicate": {
+        "raw_predicate": "NO_PAY_LEAVE_REQUESTED",
+        "description": "No pay leave requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E6",
+          "raw_role": "New employer",
+          "role_description": "New employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F3",
+      "fact_type": "EVENT",
+      "description": "On 22 December 1987 the petitioner left the country with a view to employment with Gulf Air.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "He left the country on 22.12.87 with a view to employment with Gulf Air"
+      },
+      "predicate": {
+        "raw_predicate": "LEFT_THE_COUNTRY",
+        "description": "Left the country"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E6",
+          "raw_role": "New employer",
+          "role_description": "New employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F4",
+      "fact_type": "STATE",
+      "description": "The petitioner claimed to have been allowed 55 days of annual leave while waiting for the no pay leave.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "pending approval of no pay leave he had been allowed annual leave for 55 days"
+      },
+      "predicate": {
+        "raw_predicate": "ANNUAL_LEAVE_ALLOWED",
+        "description": "Annual leave allowed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F5",
+      "fact_type": "CONTENTION",
+      "description": "The respondents denied that annual leave had been allowed.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "However, the respondents deny this"
+      },
+      "predicate": {
+        "raw_predicate": "ANNUAL_LEAVE_DENIED",
+        "description": "Annual leave denied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Party denying",
+          "role_description": "Party denying"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E3",
+          "raw_role": "Party denying",
+          "role_description": "Party denying"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E4",
+          "raw_role": "Party denying",
+          "role_description": "Party denying"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F6",
+      "fact_type": "ACTION",
+      "description": "Air Lanka did not approve the no pay leave and was considering whether to end the petitioner's services.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The petitioner's application for no pay leave was not approved"
+      },
+      "predicate": {
+        "raw_predicate": "NO_PAY_LEAVE_NOT_APPROVED",
+        "description": "No pay leave not approved"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E6",
+          "raw_role": "New employer",
+          "role_description": "New employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F7",
+      "fact_type": "EVENT",
+      "description": "On 4 February 1988 the petitioner returned and asked to be put on the duty roster, but this was not allowed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner returned from abroad on 04.02.88 before the expiry of his annual leave and applied to be rostered for duty"
+      },
+      "predicate": {
+        "raw_predicate": "RETURNED_AND_ASKED_FOR_DUTY",
+        "description": "Returned and asked for duty"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F8",
+      "fact_type": "ACTION",
+      "description": "The petitioner wrote on 22 February 1988 asking for duty, and the President of the Pilots Guild sent the request to Air Lanka on 7 March 1988 with a recommendation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "forwarded to the Manager Personnel Air Lanka by the President of the Pilots Guild on 07.03.88 with his recommendation"
+      },
+      "predicate": {
+        "raw_predicate": "WRITTEN_REQUEST_FOR_DUTY",
+        "description": "Written request for duty"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E7",
+          "raw_role": "Person who recommended",
+          "role_description": "Person who recommended"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F9",
+      "fact_type": "ACTION",
+      "description": "On 6 May 1988 Air Lanka informed the petitioner that the petitioner had vacated the employment on 23 December 1987 by joining Gulf Air without permission and being absent without leave.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "informed the petitioner that he had vacated his employment with Air Lanka on 23.12.87 by becoming an employee of Gulf Air without permission"
+      },
+      "predicate": {
+        "raw_predicate": "VACATION_OF_EMPLOYMENT_NOTICE",
+        "description": "Vacation of employment notice"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E15",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E6",
+          "raw_role": "New employer",
+          "role_description": "New employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F10",
+      "fact_type": "ACTION",
+      "description": "On 15 August 1988 the petitioner wrote to the Chairman and the Board against the notice and asked to be given the job back.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "By his letter dated 15.08.88 (P7) the petitioner made representations to the Chairman and the Board of Directors"
+      },
+      "predicate": {
+        "raw_predicate": "REPRESENTATIONS_TO_BOARD",
+        "description": "Representations to board"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E3",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F11",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the petitioner only looked for foreign work, used annual leave with the Chief Pilot's assurance and returned before it ended.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "left with the assurance of the Chief Pilot that it would be allowed; that he returned before the expiry of annual leave"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_LOOKED_FOR_WORK",
+        "description": "Only looked for work"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E23",
+          "raw_role": "Person said to have given the assurance",
+          "role_description": "Person said to have given the assurance"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F12",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that other officers who looked for foreign employment were treated better.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "received favourable treatment even though their conduct had been culpable in some aspects"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_TREATED_BETTER",
+        "description": "Others treated better"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F13",
+      "fact_type": "ACTION",
+      "description": "On 23 August 1988 the Chairman replied that the grievances would be looked into.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "informed him that his grievances will be looked into and a reply will be sent as early as possible"
+      },
+      "predicate": {
+        "raw_predicate": "CHAIRMAN_PROMISED_REPLY",
+        "description": "Chairman promised reply"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E3",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F14",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 1 November 1988 the petitioner applied to the Labour Tribunal for the job and back wages.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "by an application dated 01.11.88 under S. 31B of the Industrial Disputes Act addressed to the Labour Tribunal"
+      },
+      "predicate": {
+        "raw_predicate": "LABOUR_TRIBUNAL_APPLICATION",
+        "description": "Labour tribunal application"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E8",
+          "raw_role": "Tribunal",
+          "role_description": "Tribunal"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E21",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F15",
+      "fact_type": "ACTION",
+      "description": "On 8 November 1988 the Chairman informed the petitioner that Air Lanka could not employ the petitioner again.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the Chairman informed the petitioner that they were unable to re-employ him for the reasons set out in the letter dated 06.05.88"
+      },
+      "predicate": {
+        "raw_predicate": "REEMPLOYMENT_REFUSED",
+        "description": "Reemployment refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E3",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Person refused",
+          "role_description": "Person refused"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E16",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F16",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 6 December 1988 the petitioner applied to the Supreme Court under Article 12(1), asking for a declaration and Two Million Rupees as compensation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "he invoked the jurisdiction of this Court by filing this application on 06.12.88"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F17",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the notice of 6 May 1988 was not final and that time runs from the letter of 8 November 1988.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the relevant date for computing time is 08.11.88 which is the date of the letter of the Chairman"
+      },
+      "predicate": {
+        "raw_predicate": "TIME_RUNS_FROM_FINAL_REFUSAL",
+        "description": "Time runs from final refusal"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E15",
+          "raw_role": "Earlier notice",
+          "role_description": "Earlier notice"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E16",
+          "raw_role": "Final letter",
+          "role_description": "Final letter"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E20",
+          "raw_role": "Time limit",
+          "role_description": "Time limit"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F18",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner relied on the Establishments Code, which lets an officer explain and appeal after an order of vacation.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the administrative process for the termination of his services was completed only on 08.11.88"
+      },
+      "predicate": {
+        "raw_predicate": "ESTABLISHMENTS_CODE_RELIED_ON",
+        "description": "Establishments code relied on"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E18",
+          "raw_role": "Rules relied on",
+          "role_description": "Rules relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F19",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the petitioner knew of the violation from 4 February 1988 and certainly by 6 May 1988, so the application was late.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the petitioner became aware of the infringement of his rights from 04.02.88 and certainly by 06.05.88"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_TOO_LATE",
+        "description": "Application too late"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E20",
+          "raw_role": "Time limit",
+          "role_description": "Time limit"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F20",
+      "fact_type": "CONTENTION",
+      "description": "The third respondent said that the Establishments Code does not apply to Air Lanka employees, who are not in the Public Service.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the Establishments Code does not apply to employees of Air Lanka which is a company incorporated under the Companies Ordinance"
+      },
+      "predicate": {
+        "raw_predicate": "CODE_DOES_NOT_APPLY",
+        "description": "Code does not apply"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E4",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E18",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Company",
+          "role_description": "Company"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E22",
+          "raw_role": "Law under which it was formed",
+          "role_description": "Law under which it was formed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F21",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that the remedy arises from a breach of contract and not from constitutional or statutory rights, so Article 126 cannot be used.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the remedy sought by the petitioner arises from an alleged breach of contract not involving constitutional or statutory rights"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_CONTRACT_DISPUTE",
+        "description": "Only contract dispute"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E20",
+          "raw_role": "Provision in issue",
+          "role_description": "Provision in issue"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E19",
+          "raw_role": "Provision in issue",
+          "role_description": "Provision in issue"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F22",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that, on the facts, there was no unequal treatment.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "he has not been subjected to any unequal treatment in violation of his rights under Article 12 (1)"
+      },
+      "predicate": {
+        "raw_predicate": "NO_UNEQUAL_TREATMENT",
+        "description": "No unequal treatment"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E19",
+          "raw_role": "Right in issue",
+          "role_description": "Right in issue"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F23",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that Air Lanka is a government agency, and that Article 12(1) covers all its administrative action even without a statutory base.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "fairness of the principle of equality must apply to all administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "EQUALITY_COVERS_ALL_ADMINISTRATIVE_ACTION",
+        "description": "Equality covers all administrative action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Government agency",
+          "role_description": "Government agency"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F24",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the contracts of a public body fall within public law only if statutory provisions support them.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "It is only if those contracts are underpinned by statutory provisions that they could be regarded as falling within the ambit of public law"
+      },
+      "predicate": {
+        "raw_predicate": "PUBLIC_LAW_NEEDS_STATUTORY_BASE",
+        "description": "Public law needs statutory base"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F25",
+      "fact_type": "STATE",
+      "description": "The Court went on the basis that the Establishments Code does not apply to Air Lanka employees, because the petitioner gave no material to show that it does.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "The petitioner has not placed any material which would establish the applicability of the Establishments Code to employees of Air Lanka"
+      },
+      "predicate": {
+        "raw_predicate": "CODE_NOT_SHOWN_TO_APPLY",
+        "description": "Code not shown to apply"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E18",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F26",
+      "fact_type": "DECISION",
+      "description": "Under Roman Dutch Law an employee's absence does not end the contract automatically, but only lets the employer end it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "In Roman Dutch Law, the contract of employment is not automatically terminated by the servant's absence"
+      },
+      "predicate": {
+        "raw_predicate": "ABSENCE_DOES_NOT_END_CONTRACT",
+        "description": "Absence does not end contract"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E25",
+          "raw_role": "Law applied",
+          "role_description": "Law applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F27",
+      "fact_type": "DECISION",
+      "description": "The Court held that under Air Lanka's conditions of service, employment does not end automatically even for a breach of clause 15.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "There is thus no automatic termination of services even for a breach of Cl. '15"
+      },
+      "predicate": {
+        "raw_predicate": "NO_AUTOMATIC_TERMINATION",
+        "description": "No automatic termination"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E17",
+          "raw_role": "Terms interpreted",
+          "role_description": "Terms interpreted"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F28",
+      "fact_type": "DECISION",
+      "description": "An employee has a right to give an explanation before the employer finally decides to end the contract.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "necessarily imply a right in the employee to give his explanation before a final decision is taken to repudiate or revoke the contract"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHT_TO_EXPLAIN",
+        "description": "Right to explain"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Employee with the right",
+          "role_description": "Employee with the right"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E25",
+          "raw_role": "Law applied",
+          "role_description": "Law applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F29",
+      "fact_type": "DECISION",
+      "description": "The Court held that any violation arose on the final decision of 8 November 1988.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the infringement of the petitioner’s rights would arise upon the final decision dated 08.11.88"
+      },
+      "predicate": {
+        "raw_predicate": "VIOLATION_DATE_IS_FINAL_DECISION",
+        "description": "Violation date is final decision"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E16",
+          "raw_role": "Final decision",
+          "role_description": "Final decision"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E20",
+          "raw_role": "Time limit",
+          "role_description": "Time limit"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F30",
+      "fact_type": "DECISION",
+      "description": "The Court held that the application was filed in time and rejected the objection.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "I hold that the petitioner has filed his application within time and reject the preliminary objection"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_IN_TIME",
+        "description": "Application in time"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E20",
+          "raw_role": "Time limit",
+          "role_description": "Time limit"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F31",
+      "fact_type": "DECISION",
+      "description": "Public officers have a status based on constitutional or statutory provisions, so they can use Article 12(1) for their employment rights.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "public officers enjoy a status and the rights and liabilities of their employment arise from constitutional or statutory provisions"
+      },
+      "predicate": {
+        "raw_predicate": "PUBLIC_OFFICERS_HAVE_STATUS",
+        "description": "Public officers have status"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E24",
+          "raw_role": "Persons with the status",
+          "role_description": "Persons with the status"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E19",
+          "raw_role": "Right available",
+          "role_description": "Right available"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F32",
+      "fact_type": "DECISION",
+      "description": "A breach of contract by a public corporation that is a government agency does not by itself fall under Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "a breach of contract between an employee and the agency would not perse attract the provisions of Article 12 (1)"
+      },
+      "predicate": {
+        "raw_predicate": "AGENCY_CONTRACT_BREACH_NOT_ENOUGH",
+        "description": "Agency contract breach not enough"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F33",
+      "fact_type": "DECISION",
+      "description": "An employee of a government agency can use Article 12(1) only if statutory provisions impose the rights and duties in the contract.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "only if the rights and obligations under the contract of employment are imposed by statutory provisions"
+      },
+      "predicate": {
+        "raw_predicate": "STATUTORY_TERMS_NEEDED",
+        "description": "Statutory terms needed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F34",
+      "fact_type": "DECISION",
+      "description": "If the remedy arises only from a contract, Articles 12(1) and 126 do not apply, even if discrimination is alleged.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "If the remedy sought arises purely from the contract based on the consent of parties Articles 12 (1) and 126 have no application"
+      },
+      "predicate": {
+        "raw_predicate": "PRIVATE_LAW_FOR_PURE_CONTRACT",
+        "description": "Private law for pure contract"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E20",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F35",
+      "fact_type": "STATE",
+      "description": "The Court found no statutory provision that governs the petitioner's contract with Air Lanka, which is a company under the Companies Ordinance.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "Even though it may be a government agency, Air Lanka is a company duly incorporated under the Companies Ordinance"
+      },
+      "predicate": {
+        "raw_predicate": "NO_STATUTE_GOVERNS_CONTRACT",
+        "description": "No statute governs contract"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Company",
+          "role_description": "Company"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E22",
+          "raw_role": "Law considered",
+          "role_description": "Law considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F36",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner's grievance must be settled by a private law remedy, such as the Labour Tribunal application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner's grievance has to be resolved by a private law remedy such as the application he has already made to the Labour Tribunal"
+      },
+      "predicate": {
+        "raw_predicate": "PRIVATE_LAW_REMEDY",
+        "description": "Private law remedy"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E8",
+          "raw_role": "Tribunal",
+          "role_description": "Tribunal"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F37",
+      "fact_type": "DECISION",
+      "description": "The Court held that reading the word 'law' in Article 12(1) to include any scheme or administrative action is too wide.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "such a construction is far too wide and is not supported by the relevant provisions of the Constitution or authority"
+      },
+      "predicate": {
+        "raw_predicate": "WIDE_MEANING_OF_LAW_REJECTED",
+        "description": "Wide meaning of law rejected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E13",
+          "raw_role": "Advocate whose argument failed",
+          "role_description": "Advocate whose argument failed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F38",
+      "fact_type": "DECISION",
+      "description": "The Court held that it has no jurisdiction to decide the application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "this Court has no jurisdiction to hear and determine the petitioner’s application"
+      },
+      "predicate": {
+        "raw_predicate": "NO_JURISDICTION",
+        "description": "No jurisdiction"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E20",
+          "raw_role": "Source of jurisdiction",
+          "role_description": "Source of jurisdiction"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F39",
+      "fact_type": "STATE",
+      "description": "The Court did not decide if the termination was discriminatory, because an opinion could harm a party before the Labour Tribunal.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "I do not propose to consider the question whether the termination of the petitioner’s employment with Air Lanka is discriminatory"
+      },
+      "predicate": {
+        "raw_predicate": "DISCRIMINATION_NOT_DECIDED",
+        "description": "Discrimination not decided"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E8",
+          "raw_role": "Tribunal",
+          "role_description": "Tribunal"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V1-036_F40",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application and ordered the petitioner to pay Rs. 1,575 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "I dismiss the petitioner’s application with costs which I fix at Rs. 1575/="
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V1-036_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E2",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E3",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1990-V1-036_E4",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F1",
+      "target_fact_id": "SLLR-1990-V1-036_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "JOINING_THEN_LEAVE_REQUEST",
+      "description": "The leave request came years after joining.",
+      "evidence_text": "The petitioner joined the 1 st respondent company"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F2",
+      "target_fact_id": "SLLR-1990-V1-036_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REQUEST_THEN_DEPARTURE",
+      "description": "The petitioner left three days after the request.",
+      "evidence_text": "having made an application on 19.12.87"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F3",
+      "target_fact_id": "SLLR-1990-V1-036_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DEPARTURE_THEN_REFUSAL",
+      "description": "Air Lanka considered ending the services while the petitioner was abroad.",
+      "evidence_text": "whether his services should be terminated for joining Gulf Air without obtaining approval therefor"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F6",
+      "target_fact_id": "SLLR-1990-V1-036_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REFUSAL_THEN_RETURN",
+      "description": "The petitioner returned at this stage.",
+      "evidence_text": "At this stage, the petitioner returned from abroad"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F7",
+      "target_fact_id": "SLLR-1990-V1-036_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RETURN_THEN_WRITTEN_REQUEST",
+      "description": "The written request came after duty was refused.",
+      "evidence_text": "This was not allowed. Thereafter despite the petitioner's request dated 22.02.88"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F8",
+      "target_fact_id": "SLLR-1990-V1-036_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REQUEST_THEN_NOTICE",
+      "description": "The notice was the reply to the request.",
+      "evidence_text": "in reply to which Air Lanka informed him by their letter dated 06.05.88"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F9",
+      "target_fact_id": "SLLR-1990-V1-036_F10",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NOTICE_TO_REPRESENTATIONS",
+      "description": "The petitioner wrote against the notice.",
+      "evidence_text": "against the notice of vacation of employment"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F10",
+      "target_fact_id": "SLLR-1990-V1-036_F13",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REPRESENTATIONS_TO_REPLY",
+      "description": "The Chairman acknowledged the representations.",
+      "evidence_text": "acknowledged the petitioner's representations"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F13",
+      "target_fact_id": "SLLR-1990-V1-036_F14",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REPLY_THEN_TRIBUNAL",
+      "description": "The Labour Tribunal application was made after the first reply.",
+      "evidence_text": "The petitioner sought to challenge the termination of his services firstly"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F14",
+      "target_fact_id": "SLLR-1990-V1-036_F15",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "TRIBUNAL_THEN_REFUSAL",
+      "description": "The final refusal came one week later.",
+      "evidence_text": "Thereafter by letter dated 08.11.88 (P6A)"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F15",
+      "target_fact_id": "SLLR-1990-V1-036_F16",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_APPLICATION",
+      "description": "The petitioner came to the Supreme Court after the refusal.",
+      "evidence_text": "by reason of the action taken against him"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F5",
+      "target_fact_id": "SLLR-1990-V1-036_F4",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "LEAVE_CLAIM_DENIED",
+      "description": "The respondents denied this claim.",
+      "evidence_text": "However, the respondents deny this"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F20",
+      "target_fact_id": "SLLR-1990-V1-036_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CODE_ARGUMENT_ACCEPTED",
+      "description": "The Court went on the basis stated by the third respondent.",
+      "evidence_text": "I shall proceed to consider the preliminary objection on the footing that the Establishments Code does not apply to them"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F18",
+      "target_fact_id": "SLLR-1990-V1-036_F25",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CODE_CLAIM_NOT_PROVED",
+      "description": "The petitioner did not show that the Code applies.",
+      "evidence_text": "The petitioner has not placed any material"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F26",
+      "target_fact_id": "SLLR-1990-V1-036_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COMMON_LAW_RULE_APPLIED",
+      "description": "The contract did not remove the common law rule.",
+      "evidence_text": "The above principle of Roman Dutch Law has not been excluded by the petitioner's contract of employment"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F26",
+      "target_fact_id": "SLLR-1990-V1-036_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RULE_TO_RIGHT_TO_EXPLAIN",
+      "description": "The right to explain follows from this rule.",
+      "evidence_text": "The principle of Roman Dutch Law which only entitles the employer to repudiate the contract"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F28",
+      "target_fact_id": "SLLR-1990-V1-036_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RIGHT_TO_EXPLAIN_TO_FINAL_DATE",
+      "description": "The decision was final only after the representations were considered.",
+      "evidence_text": "refusing to re-employ him after considering his representations"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F27",
+      "target_fact_id": "SLLR-1990-V1-036_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_AUTOMATIC_END_TO_FINAL_DATE",
+      "description": "The employment did not end automatically with the absence.",
+      "evidence_text": "It follows that the termination of employment by vacation is not automatic"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F17",
+      "target_fact_id": "SLLR-1990-V1-036_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TIME_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted that time runs from the final letter.",
+      "evidence_text": "Accordingly, I hold that the petitioner has filed his application within time"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F29",
+      "target_fact_id": "SLLR-1990-V1-036_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FINAL_DATE_TO_IN_TIME",
+      "description": "The application was filed within one month of the final decision.",
+      "evidence_text": "Accordingly, I hold that the petitioner has filed his application within time"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F19",
+      "target_fact_id": "SLLR-1990-V1-036_F30",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "TIME_OBJECTION_REJECTED",
+      "description": "The Court rejected the objection.",
+      "evidence_text": "reject the preliminary objection raised in that regard"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F24",
+      "target_fact_id": "SLLR-1990-V1-036_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATUTORY_BASE_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted that a statutory base is needed.",
+      "evidence_text": "The forgoing authorities establish"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F32",
+      "target_fact_id": "SLLR-1990-V1-036_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTRACT_RULE_TO_STATUTORY_NEED",
+      "description": "A breach of contract alone is not enough.",
+      "evidence_text": "Such an employee can complain of a violation of that Article only if"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F33",
+      "target_fact_id": "SLLR-1990-V1-036_F36",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RULE_APPLIED_TO_PETITIONER",
+      "description": "The petitioner's contract did not meet this condition.",
+      "evidence_text": "nor have I been able to discover any such provision"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F34",
+      "target_fact_id": "SLLR-1990-V1-036_F36",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTRACT_REMEDY_RULE_APPLIED",
+      "description": "A purely contractual dispute goes to private law.",
+      "evidence_text": "the dispute must be resolved by an ordinary suit provided by private law"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F35",
+      "target_fact_id": "SLLR-1990-V1-036_F36",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_STATUTE_TO_PRIVATE_LAW",
+      "description": "There was no statute for this contract, so private law applies.",
+      "evidence_text": "I am, therefore, of the view that the petitioner's grievance has to be resolved by a private law remedy"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F21",
+      "target_fact_id": "SLLR-1990-V1-036_F38",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTRACT_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted the second objection.",
+      "evidence_text": "In view of my findings above, this Court has no jurisdiction"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F23",
+      "target_fact_id": "SLLR-1990-V1-036_F37",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "WIDE_ARGUMENT_REJECTED",
+      "description": "The Court did not agree with counsel's argument.",
+      "evidence_text": "I do not agree with the submission of the learned Counsel for the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F36",
+      "target_fact_id": "SLLR-1990-V1-036_F38",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRIVATE_REMEDY_TO_NO_JURISDICTION",
+      "description": "The dispute belongs in another forum.",
+      "evidence_text": "In view of my findings above, this Court has no jurisdiction"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F37",
+      "target_fact_id": "SLLR-1990-V1-036_F38",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NARROW_LAW_TO_NO_JURISDICTION",
+      "description": "Article 12(1) does not cover this complaint.",
+      "evidence_text": "In view of my findings above, this Court has no jurisdiction"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F38",
+      "target_fact_id": "SLLR-1990-V1-036_F39",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NO_JURISDICTION_TO_NOT_DECIDED",
+      "description": "The Court did not go into the merits.",
+      "evidence_text": "As such, I do not propose to consider the question"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V1-036_F38",
+      "target_fact_id": "SLLR-1990-V1-036_F40",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_JURISDICTION_TO_DISMISSAL",
+      "description": "The application was dismissed for lack of jurisdiction.",
+      "evidence_text": "Accordingly, I dismiss the petitioner’s application"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1986-V2-004",
+      "cited_case_title": "Roberts and Another v. Ratnayake and Others [1986] 2 Sri LR 36",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "In Roberts and Another v. Ratnayake and Others (1) this Court heard an application arising from the termination of a lease"
+    },
+    {
+      "cited_case_id": "SLLR-1988-V1-036",
+      "cited_case_title": "Gamaethige v. Siriwardena [1988] 1 Sri LR 384",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "the decision in Gamaethige v. Siriwardena (2) has no application to the facts and circumstances of this case"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "The Lanka Estate Workers' Union v. The Superintendent, Hewagama Estate 13 LTR/1212",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "cites the order of the Labour Tribunal in The Lanka Estate Workers' Union v. The Superintendent"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Jayawardena v. Attorney-General FRD (1) 175",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "The decisions cited by the learned President's Counsel do not raise the kind of issue which arises here and have no application to the case before us"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Gunawardena and Others v. E. L. Senanayake and Others FRD (1) 178",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "The decisions cited by the learned President's Counsel do not raise the kind of issue which arises here and have no application to the case before us"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-015",
+      "cited_case_title": "Rajaratne v. Air Lanka Limited [1987] 2 Sri LR 128",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "it has been so held in Rajaratne v. Air Lanka Limited"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-010",
+      "cited_case_title": "Palihawadana v. Attorney-General and Others FRD (1) page 1",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "would not support the wide meaning which Mr. Gunasekera seeks to give to the word 'law' in Article 12 of the Constitution"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V1-P0285",
+      "cited_case_title": "Elmore Perera v. Major Montague Jayawickrema and Others [1985] 1 Sri LR 285",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "These passages which have relation to public officers who enjoy constitutional rights"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "Perera v. University Grants Commission FRD (1) 103",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "As such it does not advance the construction which Mr. Gunasekera seeks to place on Article 12 (1)"
+    },
+    {
+      "cited_case_id": "SLLR-1982-V1-012",
+      "cited_case_title": "Eheliyagoda v. Janatha Estates Development Board and Others FRD (1) 243",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "this decision also is of no assistance in determining the specific issue raised before us"
+    },
+    {
+      "cited_case_id": "AIR-1967-SC-1427",
+      "cited_case_title": "Jayasinghani v. Union of India AIR 1967 SC 1427",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "At the same time the two decisions cited, Jayasinghani v. Union of India"
+    },
+    {
+      "cited_case_id": "AIR-1968-SC-346",
+      "cited_case_title": "State of Mysore v. S. R. Jayaram AIR 1968 SC 34",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "State of Mysore v. S.R. Jayaram"
+    },
+    {
+      "cited_case_id": "AIR-1975-HP-30",
+      "cited_case_title": "Bal Krishnan Vaid v. The State of Himachal Pradesh and Others AIR 1975 Himachal Pradesh 30",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "He cited Bal Krishnan Vaid v. The State of Himachal Preadesh and Others"
+    },
+    {
+      "cited_case_id": "SCR-1965-2-713",
+      "cited_case_title": "Prabhakar Ram Krishna Jodh v. A. L. Pande (1965) 2 SCR 713",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "By way of illustration Pathak, C.J. cited Prabhakar Ram Krishna Jodh v. A.L. Pande"
+    },
+    {
+      "cited_case_id": "AIR-1959-SC-490",
+      "cited_case_title": "C. K. Achutan v. State of Kerala AIR 1959 S.C. 490",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "as was observed by the Supreme Court in C.K.Achutan"
+    },
+    {
+      "cited_case_id": "AIR-1977-SC-1496",
+      "cited_case_title": "Radhakrishna Agrawal and Others v. State of Bihar and Others AIR 1977 S.C. 1496",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "The next case cited is Radhakrishna Agrawal and Others v. State of Bihar and Others"
+    },
+    {
+      "cited_case_id": "ALLER-1984-3-425",
+      "cited_case_title": "R. v. Berkshire Health Authority, ex parte Walsh 1984 3 All ER 425",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "is very instructive on some aspects which are relevant even in the field of fundamental rights"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Ratnakar Visvanath Joshi and Others v. Life Insurance Corporation of India and Others 1975 Lab. I.C.",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Life Insurance Corporation of India and Others (18) Delhi High Court"
+    },
+    {
+      "cited_case_id": "SLLR-1986-V1-011",
+      "cited_case_title": "Abeywickrema v. Pathirana and Others [1986] 1 Sri LR 120",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In Abeywickrema v. Pathirana and Others (19) the validity of the election"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V2-006",
+      "cited_case_title": "Nanayakkara v. The Institute of Chartered Accountants of Sri Lanka and Others [1981] 2 Sri LR 52",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In Nanayakkara v. The Institute of Chartered Accountants of Sri Lanka and Others (20)"
+    },
+    {
+      "cited_case_id": "AIR-1971-ORISSA-207",
+      "cited_case_title": "Akbar Ahad v. State of Orissa AIR 1971 Orissa 207",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In Akbar Ahad v. State of Orissa (21) where the government terminated the lease"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Unger v. Preston Corporation",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "automatically terminates the contract on the ground of frustration - Unger v. Preston Corporation"
+    }
+  ]
+}

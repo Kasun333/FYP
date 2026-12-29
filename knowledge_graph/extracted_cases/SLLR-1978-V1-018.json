@@ -1,0 +1,1835 @@
+{
+  "case_id": "SLLR-1978-V1-018",
+  "case_title": "SAMARASINGHE v. THE BANK OF CEYLON LTD",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1980-12-10",
+    "case_number": "S.C. APPLICATION NO: 95/80"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1978-V1-018_E1",
+      "name": "Samarasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a graduate and directly recruited Sub-Manager of the Bank of Ceylon."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E2",
+      "name": "The Bank of Ceylon Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent and the petitioner's employer."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E3",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard and dismissed the application."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E4",
+      "name": "Weeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E5",
+      "name": "Sharvananda, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E6",
+      "name": "Wimalaratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E7",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of equality that the petitioner relied on."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E8",
+      "name": "Article 12(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "A provision named in the petition but not pursued."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E9",
+      "name": "Article 126(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision under which leave to proceed was sought."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E10",
+      "name": "Board of Directors of the Bank of Ceylon",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The body that approved the promotion scheme and changed the confirmation condition."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E11",
+      "name": "Part I of the Institute of Bankers' Examination (London) or its local equivalent",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The banking examination required of direct recruits for promotion."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E12",
+      "name": "Scheme of Promotion, Circular No. 74/77 (P2)",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Bank's circular on promotion to its various grades."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E13",
+      "name": "Addendum to the Scheme of Promotion (P2A)",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The circular on confirmation and promotion of directly recruited Sub-Managers."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E14",
+      "name": "Directly recruited Sub-Managers",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Graduates appointed from outside at the level of Sub-Manager."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E15",
+      "name": "Promoted Sub-Managers",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Sub-Managers who rose within the Bank from the grade of clerk."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E16",
+      "name": "Assistant Manager grade",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The next senior grade, to which the petitioner sought promotion."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E17",
+      "name": "Assistant General Manager (Staff) of the Bank of Ceylon",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who gave the Bank's counter affidavit."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E18",
+      "name": "Bank Employees' Union",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The union that accepted the criterion of special merit and adequate experience."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E19",
+      "name": "Staff Officers' Association",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The association of which the petitioner was a member up to July 1979."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E20",
+      "name": "Industrial Court Award I D16",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "An award that arose from a dispute about promotions in the Bank."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E21",
+      "name": "Supreme Court of India",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that decided the Kosha case."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E22",
+      "name": "Chandrachud, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who gave the leading judgment in the Kosha case."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E23",
+      "name": "University of Sri Lanka",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The university from which the petitioner graduated."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E24",
+      "name": "Institute of Bankers' Examination, Part II",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The further examination in which promotees had to pass two subjects."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E25",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The advocate who presented the petitioner's submissions."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E26",
+      "name": "Counsel for the respondent Bank",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The advocate who presented the Bank's submissions."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-018_E27",
+      "name": "Article 14 of the Constitution of India",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Indian provision that corresponds to Article 12(1)."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1978-V1-018_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner joined the respondent Bank in 1970 as a senior clerk.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "joined the Respondent Bank in 1970 as a senior clerk"
+      },
+      "predicate": {
+        "raw_predicate": "JOINED_BANK",
+        "description": "Joined bank"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner graduated from the University of Sri Lanka in 1973 while working in the Bank.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "whilst working in the Bank graduated from the University of Sri Lanka in 1973"
+      },
+      "predicate": {
+        "raw_predicate": "GRADUATED",
+        "description": "Graduated"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Graduate",
+          "role_description": "Graduate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E23",
+          "raw_role": "University",
+          "role_description": "University"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F3",
+      "fact_type": "EVENT",
+      "description": "In 1975 the petitioner was appointed Staff Assistant Class I and placed on three years probation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "In 1975 he was appointed Staff Assistant Class I, and placed on three years probation"
+      },
+      "predicate": {
+        "raw_predicate": "APPOINTED_ON_PROBATION",
+        "description": "Appointed on probation"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Appointee",
+          "role_description": "Appointee"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F4",
+      "fact_type": "STATE",
+      "description": "The petitioner's confirmation first depended on completing Part I of the Institute of Bankers' Examination (London) or the Intermediate Examination of the Bankers' Training Institute (Ceylon).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "his confirmation was dependent in ter-a / ia upon his completing Part I of the Institute of Bankers' Examination (London) or the Intermediate Examination of Bankers' Training Institute (Ceylon)"
+      },
+      "predicate": {
+        "raw_predicate": "CONFIRMATION_CONDITION",
+        "description": "Confirmation condition"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Probationer",
+          "role_description": "Probationer"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E11",
+          "raw_role": "Required examination",
+          "role_description": "Required examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F5",
+      "fact_type": "ACTION",
+      "description": "On 16 November 1977 the Board of Directors deleted the examination condition for confirmation and increased the probation period by one year.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "This condition however was deleted by the Board of Directors on 16.11.77 and instead the period of probation was increased by one year"
+      },
+      "predicate": {
+        "raw_predicate": "CONDITION_DELETED",
+        "description": "Condition deleted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E10",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Affected officer",
+          "role_description": "Affected officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F6",
+      "fact_type": "EVENT",
+      "description": "The petitioner was then confirmed as Staff Assistant, a post designated Sub-Manager.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner was thereafter confirmed in his post of Staff Assistant which was designated Sub-Manager"
+      },
+      "predicate": {
+        "raw_predicate": "CONFIRMED_IN_POST",
+        "description": "Confirmed in post"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Confirmed officer",
+          "role_description": "Confirmed officer"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F7",
+      "fact_type": "ACTION",
+      "description": "The petitioner was notified that promotion to the next senior grade depended on passing Part I of the Institute of Bankers' Examination (London) or its local equivalent.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he was notified that his promotion however to the next senior grade was to be dependent on his passing Part I of the Institute of Bankers' Examination (London) or its local equivalent"
+      },
+      "predicate": {
+        "raw_predicate": "NOTIFIED_OF_PROMOTION_CONDITION",
+        "description": "Notified of promotion condition"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Officer notified",
+          "role_description": "Officer notified"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E11",
+          "raw_role": "Required examination",
+          "role_description": "Required examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F8",
+      "fact_type": "ACTION",
+      "description": "In 1980 applications for the grade of Assistant Manager were called for from Sub-Managers who had passed the Job Test.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "sometime in 1980 applications for the grade of assistant managers were called for from among the staff assistants Class I"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_CALLED",
+        "description": "Applications called"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E16",
+          "raw_role": "Grade offered",
+          "role_description": "Grade offered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F9",
+      "fact_type": "ACTION",
+      "description": "The petitioner, having passed the Job Test, applied for the post of Assistant Manager.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petitioner regarded himself as qualified and applied for the post, having passed the relevant Job Test"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_FOR_POST",
+        "description": "Applied for post"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E16",
+          "raw_role": "Post applied for",
+          "role_description": "Post applied for"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F10",
+      "fact_type": "DECISION",
+      "description": "By letter dated 11 August 1980 the petitioner was told that his application was rejected because he had not passed Part I of the Institute of Bankers' Examination or its local equivalent.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "by letter (P4) dated 11.8.1980 he was informed that his application was rejected on the ground that he had not passed Part I of the Institute of Bankers' Examination (or its local equivalent)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_REJECTED",
+        "description": "Application rejected"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Rejected applicant",
+          "role_description": "Rejected applicant"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E11",
+          "raw_role": "Examination not passed",
+          "role_description": "Examination not passed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F11",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner sought leave to proceed under Article 126(2) and a determination that the examination requirement for promotion was discriminatory.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The Petitioner in this application prays that this Court grants him leave to proceed with his application under Section 126(2) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_TO_COURT",
+        "description": "Applied to court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E9",
+          "raw_role": "Provision invoked",
+          "role_description": "Provision invoked"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F12",
+      "fact_type": "CONTENTION",
+      "description": "Promoted Sub-Managers who are not graduates may apply for Assistant Manager after about six years service, but a graduate direct recruit with over seven or eight years service is barred without the examination pass.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "whilst promoted staff assistants (or sub-managers) who are not graduates are entitled to apply and be interviewed for the said post after about 6 years service, a graduate direct recruit"
+      },
+      "predicate": {
+        "raw_predicate": "UNEQUAL_TREATMENT",
+        "description": "Unequal treatment"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Complainant",
+          "role_description": "Complainant"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E15",
+          "raw_role": "Favoured group",
+          "role_description": "Favoured group"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E14",
+          "raw_role": "Disadvantaged group",
+          "role_description": "Disadvantaged group"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E16",
+          "raw_role": "Post",
+          "role_description": "Post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F13",
+      "fact_type": "CONTENTION",
+      "description": "The Bank infringed the petitioner's fundamental right of equality under Article 12(1).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the Petitioner states that the Respondent Bank had infringed on his fundamental rights of equality under Article 12(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "EQUALITY_INFRINGED",
+        "description": "Equality infringed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Alleged infringer",
+          "role_description": "Alleged infringer"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E7",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F14",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The petitioner did not pursue the claim that Article 12(2) was also infringed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner did not pursue his averment in the petition that the Article 12(2) was also infringed"
+      },
+      "predicate": {
+        "raw_predicate": "GROUND_NOT_PURSUED",
+        "description": "Ground not pursued"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E8",
+          "raw_role": "Ground abandoned",
+          "role_description": "Ground abandoned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F15",
+      "fact_type": "STATE",
+      "description": "Direct recruits and promoted Sub-Managers did the same type of work.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Admittedly they were both doing the same type of work"
+      },
+      "predicate": {
+        "raw_predicate": "SAME_WORK",
+        "description": "Same work"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E14",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E15",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F16",
+      "fact_type": "CONTENTION",
+      "description": "The Bank cannot stipulate special conditions for a particular class of officers.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "His Counsel submitted that the Bank cannot stipulate special conditions for a particular class"
+      },
+      "predicate": {
+        "raw_predicate": "NO_SPECIAL_CONDITIONS",
+        "description": "No special conditions"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E25",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F17",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner did not pass the examination because he was posted from 1975 in remote areas where no classes were available.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he had been posted in remote areas far from Colombo where no facilities to follow any classes were available for the examination"
+      },
+      "predicate": {
+        "raw_predicate": "NO_CLASSES_AVAILABLE",
+        "description": "No classes available"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Officer posted",
+          "role_description": "Officer posted"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E11",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F18",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner had spent three of his five years in the staff grade at stations of his choice close to Colombo.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he had spent three years in stations of his choice in close proximity to Colombo"
+      },
+      "predicate": {
+        "raw_predicate": "SERVED_NEAR_COLOMBO",
+        "description": "Served near colombo"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E17",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Officer posted",
+          "role_description": "Officer posted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F19",
+      "fact_type": "CONTENTION",
+      "description": "Sixteen direct recruits who joined on the same day as the petitioner and served in outstation branches had passed the examination.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Of these 16 who joined with the Petitioner on the same day and who were serving in outstation branches have passed the relevant examination"
+      },
+      "predicate": {
+        "raw_predicate": "COLLEAGUES_PASSED",
+        "description": "Colleagues passed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E14",
+          "raw_role": "Officers who passed",
+          "role_description": "Officers who passed"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E11",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Officer compared",
+          "role_description": "Officer compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F20",
+      "fact_type": "STATE",
+      "description": "Classes for the examination were also conducted by correspondence, which the petitioner did not dispute.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "classes for the said examination are conducted by correspondence courses as well. This has not been controverted by the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "CORRESPONDENCE_COURSES",
+        "description": "Correspondence courses"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E17",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E11",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Party not disputing",
+          "role_description": "Party not disputing"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F21",
+      "fact_type": "ACTION",
+      "description": "The Board of Directors approved the promotion circulars on the recommendations of the Deputy General Manager.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "These circulars were approved by the Board of Directors of the Bank upon recommendations made by the Deputy General Manager"
+      },
+      "predicate": {
+        "raw_predicate": "SCHEME_APPROVED",
+        "description": "Scheme approved"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E10",
+          "raw_role": "Approving body",
+          "role_description": "Approving body"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E12",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E13",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F22",
+      "fact_type": "STATE",
+      "description": "A clerk needs at least nine years of banking experience to rise to Sub-Manager.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "to rise from grade of clerk to sub-manager, he requires to have a minimum of nine years of banking experience"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTEE_EXPERIENCE",
+        "description": "Promotee experience"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E15",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E12",
+          "raw_role": "Governing scheme",
+          "role_description": "Governing scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F23",
+      "fact_type": "STATE",
+      "description": "A clerk rising to Sub-Manager must also have Part I and two subjects of Part II of the Institute of Bankers' Examination.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "In addition he must have Part I and two subjects of Part II of the Institute of Bankers' Examination"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTEE_EXAMINATIONS",
+        "description": "Promotee examinations"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E15",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E11",
+          "raw_role": "Required examination",
+          "role_description": "Required examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E24",
+          "raw_role": "Required examination",
+          "role_description": "Required examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F24",
+      "fact_type": "STATE",
+      "description": "A clerk without the examination qualification can become a Sub-Manager only through special merit and adequate experience.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "In the absence of the examinaton qualification he can rise to the post sub-manager only upon satisfying the requirement of \"Special Merit and Adequate Experience.\""
+      },
+      "predicate": {
+        "raw_predicate": "SPECIAL_MERIT_ROUTE",
+        "description": "Special merit route"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E15",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E12",
+          "raw_role": "Governing scheme",
+          "role_description": "Governing scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F25",
+      "fact_type": "STATE",
+      "description": "Direct recruits join as Sub-Managers because they are graduates and need no banking experience.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "They are appointed direct because they are graduates. They need not have any banking experience"
+      },
+      "predicate": {
+        "raw_predicate": "DIRECT_APPOINTMENT",
+        "description": "Direct appointment"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E14",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F26",
+      "fact_type": "STATE",
+      "description": "The Part I requirement for a direct recruit's confirmation as Sub-Manager was meant to make up for the lack of experience.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "This requirement for confirmation as a sub-manager of Part I of the Institute of Bankers' Examination or the local equivalent Was to. make-up for the lack of experience"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATES_FOR_INEXPERIENCE",
+        "description": "Compensates for inexperience"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E14",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E11",
+          "raw_role": "Required examination",
+          "role_description": "Required examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F27",
+      "fact_type": "STATE",
+      "description": "Circular P2A still makes a direct recruit's promotion to the next grade depend on passing Part I or its local equivalent.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "stipulates that their promotion to the next higher grade will be dependent on their passing Part) of the Institute of Bankers' Examination or its local equivalent"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTION_STILL_CONDITIONAL",
+        "description": "Promotion still conditional"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E13",
+          "raw_role": "Governing circular",
+          "role_description": "Governing circular"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E14",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E11",
+          "raw_role": "Required examination",
+          "role_description": "Required examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F28",
+      "fact_type": "DECISION",
+      "description": "Sub-Managers are made up of three different categories, and direct recruits and promotees are not equals.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "They are thus not equals. - Thus the cadre of sub-managers is made up of three categories, each being different from the others"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_EQUALS",
+        "description": "Not equals"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E14",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E15",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F29",
+      "fact_type": "CONTENTION",
+      "description": "It is discriminatory that promotees appointed on special merit are eligible for promotion without the banking examination while direct recruits need it.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "promotees who have been appointed sub-managers on the basis of \"special merit\" do not possess the banking examination, and thus there is discrimination"
+      },
+      "predicate": {
+        "raw_predicate": "SPECIAL_MERIT_DISCRIMINATION",
+        "description": "Special merit discrimination"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E15",
+          "raw_role": "Favoured group",
+          "role_description": "Favoured group"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E14",
+          "raw_role": "Disadvantaged group",
+          "role_description": "Disadvantaged group"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F30",
+      "fact_type": "STATE",
+      "description": "Promotees with special merit but no banking examination lose 10 marks in selection for Assistant Manager.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "they will lose 10 marks in the criteria for selection to the grade of assistant managers by reason of examination qualification"
+      },
+      "predicate": {
+        "raw_predicate": "MARKS_LOST",
+        "description": "Marks lost"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E15",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E12",
+          "raw_role": "Governing scheme",
+          "role_description": "Governing scheme"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E16",
+          "raw_role": "Grade",
+          "role_description": "Grade"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F31",
+      "fact_type": "DECISION",
+      "description": "The promotion scheme has checks and balances and combines academic qualifications with experience.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The scheme of promotion therefore has checks and balances and combines both academic qualifications and experience"
+      },
+      "predicate": {
+        "raw_predicate": "SCHEME_BALANCED",
+        "description": "Scheme balanced"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E12",
+          "raw_role": "Scheme assessed",
+          "role_description": "Scheme assessed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F32",
+      "fact_type": "CONTENTION",
+      "description": "The terms special merit and adequate experience were formulated after discussions with the Bank Employees Union following an Industrial Court award.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "was stated to have been formulated after discussions with the Bank Employees Union pursuant to an industrial Court Award I D16"
+      },
+      "predicate": {
+        "raw_predicate": "CRITERION_FORMULATED",
+        "description": "Criterion formulated"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E18",
+          "raw_role": "Union consulted",
+          "role_description": "Union consulted"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E20",
+          "raw_role": "Award",
+          "role_description": "Award"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F33",
+      "fact_type": "STATE",
+      "description": "The Bank Employees' Union and the Staff Officers' Association accepted special merit and adequate experience as a criterion.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "has been accepted as a criterion by the Bank Employees' Union and the Staff Officers Association and neither of these bodies have disputed this"
+      },
+      "predicate": {
+        "raw_predicate": "CRITERION_ACCEPTED",
+        "description": "Criterion accepted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E18",
+          "raw_role": "Accepting body",
+          "role_description": "Accepting body"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E19",
+          "raw_role": "Accepting body",
+          "role_description": "Accepting body"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F34",
+      "fact_type": "STATE",
+      "description": "The petitioner was a member of the Staff Officers' Association up to 15 July 1979.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the petitioner was a member of the Staff Officers' Association up to the 15th July, 1979"
+      },
+      "predicate": {
+        "raw_predicate": "ASSOCIATION_MEMBERSHIP",
+        "description": "Association membership"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Member",
+          "role_description": "Member"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E19",
+          "raw_role": "Association",
+          "role_description": "Association"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F35",
+      "fact_type": "CONTENTION",
+      "description": "The scheme does not discriminate among equals, because promotees and direct recruits were not considered equals although they did the same work.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "does not amount to discrimination amongst equals, although the submanagers consisting of promotees and direct recruits did the same work, since they were not considered equals"
+      },
+      "predicate": {
+        "raw_predicate": "NO_DISCRIMINATION_AMONG_EQUALS",
+        "description": "No discrimination among equals"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E26",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E12",
+          "raw_role": "Scheme defended",
+          "role_description": "Scheme defended"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E14",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E15",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F36",
+      "fact_type": "CONTENTION",
+      "description": "Promotees are particularly qualified to be Assistant Managers because of their experience and earlier tests.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "Counsel submitted that consequently the promotees (i.e. bank clerks etc.) are particularly qualified, to be assistant managers from sub-managers"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTEES_MORE_QUALIFIED",
+        "description": "Promotees more qualified"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E26",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E15",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E16",
+          "raw_role": "Grade",
+          "role_description": "Grade"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F37",
+      "fact_type": "DECISION",
+      "description": "In the Kosha case the Supreme Court held that limiting promotion to Executive Engineer to degree holders was permissible classification, not discrimination.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "The Supreme Court held .that this was not discrimination; it was permissible classification"
+      },
+      "predicate": {
+        "raw_predicate": "DEGREE_CLASSIFICATION_VALID",
+        "description": "Degree classification valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E21",
+          "raw_role": "Deciding court",
+          "role_description": "Deciding court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F38",
+      "fact_type": "DECISION",
+      "description": "The Kosha judgment stated that a party who attacks a rule as discriminatory must plead and prove the infirmity.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the burden is on him to plead and prove the infirmity"
+      },
+      "predicate": {
+        "raw_predicate": "BURDEN_ON_CHALLENGER",
+        "description": "Burden on challenger"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E21",
+          "raw_role": "Deciding court",
+          "role_description": "Deciding court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E27",
+          "raw_role": "Provision considered",
+          "role_description": "Provision considered"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E7",
+          "raw_role": "Corresponding provision",
+          "role_description": "Corresponding provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F39",
+      "fact_type": "DECISION",
+      "description": "Chandrachud, J. stated that judicial scrutiny extends only to whether a classification has a reasonable basis and a nexus with its object.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "Judicial scrutiny can therefore extend only to the consideration whether the classification rests on a reasonable basis and whether it bears a nexus with the object in view"
+      },
+      "predicate": {
+        "raw_predicate": "LIMITS_OF_SCRUTINY",
+        "description": "Limits of scrutiny"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E22",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F40",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner strongly relied on Roshan Lal's case.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "Counsel for the Petitioner strongly relied on Roshan La/'s case"
+      },
+      "predicate": {
+        "raw_predicate": "RELIED_ON_PRECEDENT",
+        "description": "Relied on precedent"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E25",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F41",
+      "fact_type": "DECISION",
+      "description": "Chandrachud, J. stated that Roshan Lal's case does not prevent classifying integrated employees for promotion on a basis other than their source of recruitment.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "is no authority for the proposition that if direct recruits and promotees are integrated into one class, they cannot be classifed for the purposes of promotion on a basis other than the one that they were drawn from different sources"
+      },
+      "predicate": {
+        "raw_predicate": "PRECEDENT_LIMITED",
+        "description": "Precedent limited"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E22",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F42",
+      "fact_type": "DECISION",
+      "description": "The petitioner did not discharge the burden of setting out facts to support the plea of discrimination.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the petitioner has not displaced the burden which is upon him to set out facts required to support the plea of discrimination"
+      },
+      "predicate": {
+        "raw_predicate": "BURDEN_NOT_DISCHARGED",
+        "description": "Burden not discharged"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Party with burden",
+          "role_description": "Party with burden"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F43",
+      "fact_type": "DECISION",
+      "description": "The petitioner placed no cogent and convincing evidence of discrimination before the Court.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "He has not placed any cogent and convincing evidence to establish discrimination"
+      },
+      "predicate": {
+        "raw_predicate": "NO_COGENT_EVIDENCE",
+        "description": "No cogent evidence"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Party with burden",
+          "role_description": "Party with burden"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F44",
+      "fact_type": "DECISION",
+      "description": "The Bank did not violate Article 12(1) of the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "we are satisfied that the respondent Bank has not violated Article 12{1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "NO_VIOLATION",
+        "description": "No violation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Respondent cleared",
+          "role_description": "Respondent cleared"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E7",
+          "raw_role": "Provision considered",
+          "role_description": "Provision considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F45",
+      "fact_type": "CONTENTION",
+      "description": "The Bank objected that it is not an organ of the Government and does not exercise executive or administrative power of the State.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the first Respondent is not an organ of the Government, nor does it exercise the executive or administrative power of the State"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_STATE_ORGAN",
+        "description": "Not state organ"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Objecting party",
+          "role_description": "Objecting party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F46",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Court did not go into the preliminary objection and gave no opinion on it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "was not gone into and hence no opinion is expressed on the validity of that objection"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTION_NOT_DECIDED",
+        "description": "Objection not decided"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E2",
+          "raw_role": "Objecting party",
+          "role_description": "Objecting party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-018_F47",
+      "fact_type": "DECISION",
+      "description": "The application was dismissed without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "The application of the petitioner is for the above reasons dismissed without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-018_E3",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E4",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E5",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-018_E6",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F1",
+      "target_fact_id": "SLLR-1978-V1-018_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "JOINED_BEFORE_GRADUATING",
+      "description": "The petitioner joined the Bank before graduating.",
+      "evidence_text": "joined the Respondent Bank in 1970 as a senior clerk and whilst working in the Bank graduated from the University of Sri Lanka in 1973"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F2",
+      "target_fact_id": "SLLR-1978-V1-018_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "GRADUATED_BEFORE_APPOINTMENT",
+      "description": "Graduation in 1973 came before the 1975 appointment.",
+      "evidence_text": "In 1975 he was appointed Staff Assistant Class I"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F3",
+      "target_fact_id": "SLLR-1978-V1-018_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PROBATION_THEN_CHANGE",
+      "description": "The appointment on probation came before the Board changed its terms.",
+      "evidence_text": "instead the period of probation was increased by one year"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F5",
+      "target_fact_id": "SLLR-1978-V1-018_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CHANGE_THEN_CONFIRMATION",
+      "description": "The petitioner was confirmed after the condition was deleted.",
+      "evidence_text": "The petitioner was thereafter confirmed in his post of Staff Assistant"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F8",
+      "target_fact_id": "SLLR-1978-V1-018_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CALL_THEN_APPLICATION",
+      "description": "The petitioner applied after applications were called for.",
+      "evidence_text": "The petitioner regarded himself as qualified and applied for the post"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F9",
+      "target_fact_id": "SLLR-1978-V1-018_F10",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPLICATION_THEN_REJECTION",
+      "description": "The petitioner's application was rejected by letter.",
+      "evidence_text": "However by letter (P4) dated 11.8.1980 he was informed that his application was rejected"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F10",
+      "target_fact_id": "SLLR-1978-V1-018_F11",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REJECTION_THEN_PETITION",
+      "description": "The rejection came before the application to the Court.",
+      "evidence_text": "by letter (P4) dated 11.8.1980 he was informed that his application was rejected"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F12",
+      "target_fact_id": "SLLR-1978-V1-018_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GROUND_OF_CLAIM",
+      "description": "The unequal eligibility rules are the ground for the claimed infringement.",
+      "evidence_text": "In the light of what has been set out above the Petitioner states that the Respondent Bank had infringed on his fundamental rights of equality"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F15",
+      "target_fact_id": "SLLR-1978-V1-018_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SAME_WORK_ARGUMENT",
+      "description": "Counsel used the shared work to argue against special conditions.",
+      "evidence_text": "Counsel submitted that they both flow into the same stream"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F17",
+      "target_fact_id": "SLLR-1978-V1-018_F18",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "POSTING_DISPUTED",
+      "description": "The Bank's affidavit disputes the claim of remote postings.",
+      "evidence_text": "he had spent three years in stations of his choice in close proximity to Colombo"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F17",
+      "target_fact_id": "SLLR-1978-V1-018_F19",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OTHERS_PASSED",
+      "description": "The passes by colleagues at outstations answer the petitioner's excuse.",
+      "evidence_text": "who were serving in outstation branches have passed the relevant examination"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F17",
+      "target_fact_id": "SLLR-1978-V1-018_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "COURSES_AVAILABLE",
+      "description": "Correspondence courses answer the claim that no classes were available.",
+      "evidence_text": "classes for the said examination are conducted by correspondence courses as well"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F22",
+      "target_fact_id": "SLLR-1978-V1-018_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXPERIENCE_DIFFERENCE",
+      "description": "The promotees' longer experience shows that the groups are not equal.",
+      "evidence_text": "The direct recruits do not have the years of experience the promotees have"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F23",
+      "target_fact_id": "SLLR-1978-V1-018_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXAMINATION_DIFFERENCE",
+      "description": "The promotees' examinations show that the groups are not equal.",
+      "evidence_text": "nor do they have the Part I and two subjects of Part II of the Institute of Bankers' Examination"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F25",
+      "target_fact_id": "SLLR-1978-V1-018_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ENTRY_DIFFERENCE",
+      "description": "The entry of graduates without experience shows that the groups are not equal.",
+      "evidence_text": "The direct recruits do not have the years of experience the promotees have"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F29",
+      "target_fact_id": "SLLR-1978-V1-018_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FURTHER_GROUND",
+      "description": "The special merit route is a further ground for the discrimination claim.",
+      "evidence_text": "thus there is discrimination when such officers are considered eligible for promotions as assistant managers"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F30",
+      "target_fact_id": "SLLR-1978-V1-018_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MARKS_AS_BALANCE",
+      "description": "The loss of marks is one of the balances in the scheme.",
+      "evidence_text": "The scheme of promotion therefore has checks and balances"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F36",
+      "target_fact_id": "SLLR-1978-V1-018_F35",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "QUALIFICATION_ARGUMENT",
+      "description": "The promotees' stronger qualifications support the Bank's case that the groups are not equals.",
+      "evidence_text": "The direct recruits would not be equal for the reason that the clerk had more years of banking experience"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F40",
+      "target_fact_id": "SLLR-1978-V1-018_F41",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "RELIANCE_ANSWERED",
+      "description": "The Court answered the reliance on Roshan Lal's case with the limits stated by Chandrachud, J.",
+      "evidence_text": "Counsel for the Petitioner strongly relied on Roshan La/'s case*3*. In this connection Chandrachud, J. states"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F38",
+      "target_fact_id": "SLLR-1978-V1-018_F42",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BURDEN_APPLIED",
+      "description": "The rule on the burden of proof was applied to the petitioner.",
+      "evidence_text": "In the present matter the petitioner has not displaced the burden which is upon him"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F43",
+      "target_fact_id": "SLLR-1978-V1-018_F42",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EVIDENCE_LACKING",
+      "description": "The lack of cogent evidence supports the finding on the burden.",
+      "evidence_text": "He has not placed any cogent and convincing evidence to establish discrimination"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F37",
+      "target_fact_id": "SLLR-1978-V1-018_F44",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRECEDENT_APPLIED",
+      "description": "The Kosha ruling on classification supports the finding of no violation.",
+      "evidence_text": "they could validly be classified for promotion to the cadre of Executive Engineers on the basis of education qualification without violating Articles 14 and 16"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F13",
+      "target_fact_id": "SLLR-1978-V1-018_F44",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CLAIM_REJECTED",
+      "description": "The Court rejected the claim that Article 12(1) was infringed.",
+      "evidence_text": "we are satisfied that the respondent Bank has not violated Article 12{1) of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F45",
+      "target_fact_id": "SLLR-1978-V1-018_F46",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OBJECTION_LEFT_OPEN",
+      "description": "The Bank's preliminary objection was left undecided.",
+      "evidence_text": "was not gone into and hence no opinion is expressed on the validity of that objection"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-018_F44",
+      "target_fact_id": "SLLR-1978-V1-018_F47",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "FINDING_TO_DISMISSAL",
+      "description": "The finding of no violation resulted in dismissal.",
+      "evidence_text": "The application of the petitioner is for the above reasons dismissed without costs"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AIR-1974-SC-1",
+      "cited_case_title": "State of Jammu and Kashmir v. T. N. Kosha, (1974) A.I.R. Vol. 61 Supreme Court, 1",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "The five Judges in the Indian Supreme Court case cited above"
+    },
+    {
+      "cited_case_id": "SCR-1964-6-679",
+      "cited_case_title": "State of Uttar Pradesh v. Kartar Singh, (1964) Vol. 6 S.C.R. 679",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "State of Uttar Pradesh v. Kartar Singhe"
+    },
+    {
+      "cited_case_id": "AIR-1967-SC-1889",
+      "cited_case_title": "Roshan Lal v. Union, (1968) Vol. 1 S.C.R. 185",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Counsel for the Petitioner strongly relied on Roshan La/'s case"
+    }
+  ]
+}

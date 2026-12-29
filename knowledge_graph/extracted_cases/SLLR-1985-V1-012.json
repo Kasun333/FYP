@@ -1,0 +1,2069 @@
+{
+  "case_id": "SLLR-1985-V1-012",
+  "case_title": "EDIRISURIYA V. NAVARATNAM AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1985-01-15",
+    "case_number": "S.C. APPLICATION No. 109/84."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1985-V1-012_E1",
+      "name": "Tennyson Edirisooriya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, an attorney-at-law and former Member of Parliament."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E2",
+      "name": "A. Navaratnam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, Deputy Inspector-General of Police, Southern Range."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E3",
+      "name": "Officer-in-charge of the Tissamaharama Police Station",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who took the petitioner into custody."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E4",
+      "name": "Officer-in-charge of the Galle Police Station",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent, who held the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E5",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A respondent represented by the Additional Solicitor-General."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E6",
+      "name": "Petitioner's wife",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who visited the petitioner and applied for Habeas Corpus."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E7",
+      "name": "Sarath Wijesinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An attorney-at-law who visited the petitioner in detention."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E8",
+      "name": "K. Gamini",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A suspect whose statement implicated the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E9",
+      "name": "L. Prematilaka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A suspect whose statement implicated the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E10",
+      "name": "Additional Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the second, third and fourth respondents."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E11",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that dismissed the application."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E12",
+      "name": "Court of Appeal",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that issued notice in the Habeas Corpus application."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E13",
+      "name": "Ranasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the main judgment."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E14",
+      "name": "Sharvananda, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E15",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the order for partly different reasons."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E16",
+      "name": "Tissamaharama Magistrate's Court",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court building that was burnt."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E17",
+      "name": "Petitioner's residence at Hambantota",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The house that was searched."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E18",
+      "name": "Old Police Station, Galle",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the petitioner was detained."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E19",
+      "name": "Detention Order 3R1",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The order of 21 July 1984, also marked A."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E20",
+      "name": "Notes of visits 2R6 to 2R18",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Police notes made during visits to the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E21",
+      "name": "Statements 2R1A and 2R2A",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The statements of the two suspects."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E22",
+      "name": "Regulation 18(1) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to search, detain for search or arrest without warrant."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E23",
+      "name": "Regulation 19(1) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that sections 36, 37 and 38 of the Code do not apply."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E24",
+      "name": "Regulation 19(2) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on detention for up to ninety days."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E25",
+      "name": "Sections 36, 37 and 38 of the Code of Criminal Procedure Act No. 15 of 1979",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rules on bringing an arrested person before a Magistrate."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E26",
+      "name": "Section 8 of the Public Security Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision relied on to say that the order cannot be reviewed."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E27",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom from arbitrary arrest."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E28",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom from arbitrary detention."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E29",
+      "name": "Article 12(1) and (2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E30",
+      "name": "Article 126(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The one-month time limit for applications."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E31",
+      "name": "Article 126(4) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to grant relief."
+    },
+    {
+      "entity_id": "SLLR-1985-V1-012_E32",
+      "name": "Article 15(7) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that allows restrictions on fundamental rights."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1985-V1-012_F1",
+      "fact_type": "EVENT",
+      "description": "The Tissamaharama Magistrate's Court was burnt on 29 June 1984.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the burning of the Tissamaharama Magistrate's Court, (which had taken place on 29.6.84)"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_BUILDING_BURNT",
+        "description": "Court building burnt"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E16",
+          "raw_role": "Building burnt",
+          "role_description": "Building burnt"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F2",
+      "fact_type": "EVENT",
+      "description": "In statements of July 1984 two suspects said that the petitioner had engaged them to set fire to the court building.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "the suspects implicate the petitioner as having engaged them to set fire"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPECTS_IMPLICATED_PETITIONER",
+        "description": "Suspects implicated petitioner"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E8",
+          "raw_role": "Suspect",
+          "role_description": "Suspect"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E9",
+          "raw_role": "Suspect",
+          "role_description": "Suspect"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person implicated",
+          "role_description": "Person implicated"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E21",
+          "raw_role": "Statements",
+          "role_description": "Statements"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E16",
+          "raw_role": "Building",
+          "role_description": "Building"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F3",
+      "fact_type": "ACTION",
+      "description": "The second respondent consulted superior officers and acted only after directions from the first respondent.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "had, nevertheless, decided to consult his superior officers"
+      },
+      "predicate": {
+        "raw_predicate": "SUPERIOR_CONSULTED",
+        "description": "Superior consulted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E2",
+          "raw_role": "Superior officer",
+          "role_description": "Superior officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F4",
+      "fact_type": "EVENT",
+      "description": "The petitioner stated that on 20 July 1984 the second respondent searched the house, took books and journals, and took the petitioner away.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "thereafter took him away from his house stating that he was wanted by the Deputy Inspector-General of Police"
+      },
+      "predicate": {
+        "raw_predicate": "HOUSE_SEARCHED_AND_TAKEN_AWAY",
+        "description": "House searched and taken away"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person taken",
+          "role_description": "Person taken"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E17",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E2",
+          "raw_role": "Officer who wanted the petitioner",
+          "role_description": "Officer who wanted the petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F5",
+      "fact_type": "EVENT",
+      "description": "The petitioner was taken to the old Police Station at Galle at about 8 p.m.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "was taken to the old Police Station at Galle at about 8p.m."
+      },
+      "predicate": {
+        "raw_predicate": "TAKEN_TO_GALLE",
+        "description": "Taken to galle"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person taken",
+          "role_description": "Person taken"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E18",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 21 July 1984 the first respondent ordered detention at the old Police Station, Galle, from 20 July to 17 October 1984.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "in his custody at Old Police Station Galle from 20.7.84 to 17.10.84"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_ORDER_ISSUED",
+        "description": "Detention order issued"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E2",
+          "raw_role": "Maker of the order",
+          "role_description": "Maker of the order"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E19",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Detainee",
+          "role_description": "Detainee"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E4",
+          "raw_role": "Officer with custody",
+          "role_description": "Officer with custody"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E18",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E24",
+          "raw_role": "Power stated",
+          "role_description": "Power stated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner stated that family and lawyers could not visit for several days, and that later visitors were told not to discuss the case.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "expressly directed 'not to discuss about the case'"
+      },
+      "predicate": {
+        "raw_predicate": "VISITS_RESTRICTED",
+        "description": "Visits restricted"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Detainee",
+          "role_description": "Detainee"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E6",
+          "raw_role": "Visitor",
+          "role_description": "Visitor"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F8",
+      "fact_type": "EVENT",
+      "description": "The petitioner stated that the police questioned them about the fire up to about 26 July 1984.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner was questioned, up to about 2 6 .7 .8 4"
+      },
+      "predicate": {
+        "raw_predicate": "QUESTIONED_ABOUT_FIRE",
+        "description": "Questioned about fire"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person questioned",
+          "role_description": "Person questioned"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E16",
+          "raw_role": "Building burnt",
+          "role_description": "Building burnt"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner's wife applied for Habeas Corpus, and the Court of Appeal issued notice at about 28 August 1984.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the Court of Appeal issued notice of an application for Habeas Corpus made by the petitioner's wife"
+      },
+      "predicate": {
+        "raw_predicate": "HABEAS_CORPUS_APPLICATION",
+        "description": "Habeas corpus application"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E6",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Detainee",
+          "role_description": "Detainee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F10",
+      "fact_type": "EVENT",
+      "description": "The petitioner was released on 30 August 1984.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "until he was released on 30.8.84"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_RELEASED",
+        "description": "Petitioner released"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F11",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner filed the application on 20 September 1984 and complained of violations of Articles 13(1), 13(2), 12(1) and 12(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "has been lodged in this Court only on the 20th September 1984"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E3",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E4",
+          "raw_role": "Third respondent",
+          "role_description": "Third respondent"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E5",
+          "raw_role": "Fourth respondent",
+          "role_description": "Fourth respondent"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E27",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E28",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E29",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E30",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F12",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner stated that they were never told that they were under arrest or why.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "at no.time.was the petitioner informed by the respondents that he was under arrest"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_TOLD_OF_ARREST",
+        "description": "Not told of arrest"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E27",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F13",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner stated that the police acted in bad faith because the petitioner belongs to an opposition party.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "belongs to a political party opposed to the party now in power"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_ACTED_IN_BAD_FAITH",
+        "description": "Police acted in bad faith"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person claiming",
+          "role_description": "Person claiming"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F14",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent had no power to make the order, because Regulation 19(2) does not give such a power.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "had no power to have made such an Order"
+      },
+      "predicate": {
+        "raw_predicate": "NO_POWER_FOR_DETENTION_ORDER",
+        "description": "No power for detention order"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E2",
+          "raw_role": "Maker of the order",
+          "role_description": "Maker of the order"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E19",
+          "raw_role": "Order challenged",
+          "role_description": "Order challenged"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F15",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent stated that the arrest was made on suspicion of the offence and that the reason was explained.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "explained to the petitioner the reason for such arrest"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_EXPLAINED",
+        "description": "Arrest explained"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E3",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F16",
+      "fact_type": "CONTENTION",
+      "description": "The respondents stated that a 12 bore cartridge was found, for which the petitioner had no licence.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "a 12 bore cartridge for the possession of which the petitioner had no licence"
+      },
+      "predicate": {
+        "raw_predicate": "CARTRIDGE_FOUND",
+        "description": "Cartridge found"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person who had it",
+          "role_description": "Person who had it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F17",
+      "fact_type": "CONTENTION",
+      "description": "The complaint about the arrest is out of time, because it was filed more than one month after 20 July 1984.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the said application has not been made within the time limit of one month"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_OUT_OF_TIME",
+        "description": "Application out of time"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E30",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Party who was late",
+          "role_description": "Party who was late"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F18",
+      "fact_type": "CONTENTION",
+      "description": "Under section 8 of the Public Security Ordinance the Court cannot review the detention order.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "is not subject to review, by this Court"
+      },
+      "predicate": {
+        "raw_predicate": "ORDER_NOT_REVIEWABLE",
+        "description": "Order not reviewable"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E26",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E19",
+          "raw_role": "Order concerned",
+          "role_description": "Order concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F19",
+      "fact_type": "CONTENTION",
+      "description": "Emergency regulations can override the Code and also Article 13(1) and (2).",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "overriding, amending or suspending the operation"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATIONS_OVERRIDE_ARTICLE_13",
+        "description": "Regulations override article 13"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E32",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E25",
+          "raw_role": "Provisions overridden",
+          "role_description": "Provisions overridden"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E27",
+          "raw_role": "Provision overridden",
+          "role_description": "Provision overridden"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E28",
+          "raw_role": "Provision overridden",
+          "role_description": "Provision overridden"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F20",
+      "fact_type": "CONTENTION",
+      "description": "Time did not run, because the petitioner was not told of the arrest and could not give instructions while in detention.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the limitation in regard to time would not run against the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "TIME_DID_NOT_RUN",
+        "description": "Time did not run"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E30",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E31",
+          "raw_role": "Provision relied on for relief",
+          "role_description": "Provision relied on for relief"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F21",
+      "fact_type": "DECISION",
+      "description": "The one-month limit in Article 126(2) is mandatory, but the Court may accept a late application if there is an adequate excuse.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "must provide an adequate excuse for the delay in presenting the petition"
+      },
+      "predicate": {
+        "raw_predicate": "TIME_LIMIT_MANDATORY",
+        "description": "Time limit mandatory"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E30",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F22",
+      "fact_type": "STATE",
+      "description": "The Additional Solicitor-General accepted that time does not run while a person is held without contact with relations or lawyers.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "conceded that, if the petitioner had, after he was taken into custody by the Police, been held"
+      },
+      "predicate": {
+        "raw_predicate": "TIME_EXCLUDED_IF_INCOMMUNICADO",
+        "description": "Time excluded if incommunicado"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E30",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F23",
+      "fact_type": "STATE",
+      "description": "The police notes show that at times the petitioner spoke freely, gave the detention order to the wife and discussed the case with a lawyer.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "at other times the petitioner had had no such constraint imposed upon him"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_COULD_ACT",
+        "description": "Petitioner could act"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Detainee",
+          "role_description": "Detainee"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E6",
+          "raw_role": "Person given the order",
+          "role_description": "Person given the order"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E7",
+          "raw_role": "Lawyer",
+          "role_description": "Lawyer"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E20",
+          "raw_role": "Evidence",
+          "role_description": "Evidence"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F24",
+      "fact_type": "STATE",
+      "description": "The petitioner was in fact arrested on 20 July 1984 and would have known it by 27 July 1984.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "would have realised, at least by the 27th July 1984, that he had in fact been arrested"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_WAS_ARRESTED",
+        "description": "Petitioner was arrested"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E3",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F25",
+      "fact_type": "STATE",
+      "description": "The petition gave no excuse or explanation for the delay.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "Nor has he pleaded any excuse or explanation"
+      },
+      "predicate": {
+        "raw_predicate": "NO_EXCUSE_PLEADED",
+        "description": "No excuse pleaded"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F26",
+      "fact_type": "DECISION",
+      "description": "The objection that the complaint under Article 13(1) is out of time was upheld.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "set out in Article 1 3(1) of the Constitution - must be upheld"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_COMPLAINT_OUT_OF_TIME",
+        "description": "Arrest complaint out of time"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E27",
+          "raw_role": "Right concerned",
+          "role_description": "Right concerned"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E30",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F27",
+      "fact_type": "DECISION",
+      "description": "The Court can examine orders made under emergency regulations, so the objection under section 8 fails.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "this objection must fail"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_CAN_REVIEW_ORDER",
+        "description": "Court can review order"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E26",
+          "raw_role": "Provision considered",
+          "role_description": "Provision considered"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E19",
+          "raw_role": "Order concerned",
+          "role_description": "Order concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F28",
+      "fact_type": "DECISION",
+      "description": "A person detained for search or arrested under Regulation 18 can be held for up to ninety days in a place authorised by the Inspector-General or a Deputy Inspector-General of Police.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "then that person, if he is detained in a place authorized by the Inspector-General of Police"
+      },
+      "predicate": {
+        "raw_predicate": "NINETY_DAY_DETENTION_ALLOWED",
+        "description": "Ninety day detention allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F29",
+      "fact_type": "DECISION",
+      "description": "Regulation 19(2) is enough to let the Inspector-General or a Deputy Inspector-General of Police authorise a place of detention.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "to authorize a place of detention admits of no doubt"
+      },
+      "predicate": {
+        "raw_predicate": "PLACE_OF_DETENTION_POWER",
+        "description": "Place of detention power"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E2",
+          "raw_role": "Officer concerned",
+          "role_description": "Officer concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F30",
+      "fact_type": "DECISION",
+      "description": "The Court can intervene only if no reasonable person could have acted in that way in the circumstances.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "substitute its own opinion for that of the person who has been vested with the power"
+      },
+      "predicate": {
+        "raw_predicate": "REASONABLE_MAN_TEST",
+        "description": "Reasonable man test"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E22",
+          "raw_role": "Power under review",
+          "role_description": "Power under review"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F31",
+      "fact_type": "STATE",
+      "description": "The second respondent knew the facts and decided independently that the petitioner had to be taken into custody.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "he was himself aware of all the relevant facts and circumstances"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICER_USED_OWN_JUDGMENT",
+        "description": "Officer used own judgment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F32",
+      "fact_type": "EVENT",
+      "description": "In affidavits of 24 October 1984 the two suspects withdrew their statements and said that the second respondent had instigated them.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "these two persons retract their earlier statements"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPECTS_RETRACTED",
+        "description": "Suspects retracted"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E8",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E9",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E21",
+          "raw_role": "Statements withdrawn",
+          "role_description": "Statements withdrawn"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F33",
+      "fact_type": "STATE",
+      "description": "The Court could not decide whether the retractions are true, because they were filed too late for a reply, and it used the material available in July 1984.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "it is not possible, upon the material before this Court, to pronounce upon the truth or falsity"
+      },
+      "predicate": {
+        "raw_predicate": "RETRACTION_NOT_DECIDED",
+        "description": "Retraction not decided"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E8",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E9",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F34",
+      "fact_type": "CONTENTION",
+      "description": "The release a few hours after the Court of Appeal issued notice is an admission that the detention could not be supported.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "amounts to an admission that such detention could not be supported"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASE_IS_ADMISSION",
+        "description": "Release is admission"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E2",
+          "raw_role": "Officer who ordered the release",
+          "role_description": "Officer who ordered the release"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E12",
+          "raw_role": "Court that issued notice",
+          "role_description": "Court that issued notice"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F35",
+      "fact_type": "STATE",
+      "description": "No adverse inference should be drawn from the release, because the first respondent had no notice and the reason is unknown.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "would only be a matter for conjecture"
+      },
+      "predicate": {
+        "raw_predicate": "NO_ADVERSE_INFERENCE",
+        "description": "No adverse inference"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E2",
+          "raw_role": "Officer concerned",
+          "role_description": "Officer concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F36",
+      "fact_type": "DECISION",
+      "description": "The detention order has no retrospective effect and works only from the start of 21 July 1984.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "cannot, in law, have any retrospective effect"
+      },
+      "predicate": {
+        "raw_predicate": "ORDER_NOT_RETROSPECTIVE",
+        "description": "Order not retrospective"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E19",
+          "raw_role": "Order interpreted",
+          "role_description": "Order interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F37",
+      "fact_type": "DECISION",
+      "description": "The rules in sections 36, 37 and 38 of the Code do not apply to people arrested under Regulation 18.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "not applicable in relation to persons arrested under Regulation 18"
+      },
+      "predicate": {
+        "raw_predicate": "MAGISTRATE_RULES_NOT_APPLICABLE",
+        "description": "Magistrate rules not applicable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E23",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E25",
+          "raw_role": "Provisions excluded",
+          "role_description": "Provisions excluded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F38",
+      "fact_type": "DECISION",
+      "description": "The detention from 20 July to 30 August 1984 did not violate Article 13(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "did not constitute an infringement of the petitioner's Fundamental Rights declared and recognised in Article 13(2)"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_NOT_VIOLATION",
+        "description": "Detention not violation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Detainee",
+          "role_description": "Detainee"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E28",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F39",
+      "fact_type": "DECISION",
+      "description": "The material in the petition is not enough to prove a violation of Article 12(1) and (2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "is insufficient to establish the claim put forward under the said Article"
+      },
+      "predicate": {
+        "raw_predicate": "EQUALITY_NOT_PROVED",
+        "description": "Equality not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E29",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F40",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "The application is accordingly dismissed, but without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E13",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E14",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E15",
+          "raw_role": "Judge who agreed with the order",
+          "role_description": "Judge who agreed with the order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F41",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Wanasundera, J. found that the police probably acted in a way that made it unclear whether this was an arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "conducted themselves in such a manner as to make it equivocal and ambiguous"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_ARREST_WAS_AMBIGUOUS",
+        "description": "Separate arrest was ambiguous"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E3",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F42",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Wanasundera, J. found that the petitioner did not have even the minimum facilities to discuss the case and instruct counsel.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "even the minimum standards expected in such a situation have been met"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NO_REAL_OPPORTUNITY",
+        "description": "Separate no real opportunity"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Detainee",
+          "role_description": "Detainee"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E20",
+          "raw_role": "Evidence",
+          "role_description": "Evidence"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E7",
+          "raw_role": "Lawyer",
+          "role_description": "Lawyer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F43",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Wanasundera, J. would overrule both preliminary objections, including the one about time.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "I would therefore overrule both the preliminary objections"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_OBJECTIONS_OVERRULED",
+        "description": "Separate objections overruled"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E30",
+          "raw_role": "Provision concerned",
+          "role_description": "Provision concerned"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E26",
+          "raw_role": "Provision concerned",
+          "role_description": "Provision concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F44",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Wanasundera, J. agreed that Regulation 18 allowed the arrest and that there was enough material to justify it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "at the time of the arrest there was sufficient material to justify such arrest"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_ARREST_JUSTIFIED",
+        "description": "Separate arrest justified"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E22",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F45",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Wanasundera, J. held that a detained person must still be brought before a Magistrate, because Article 13(2) cannot be restricted without a specific reference to it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "cannot be restricted without a specific reference to it"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_PRODUCTION_STILL_REQUIRED",
+        "description": "Separate production still required"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E23",
+          "raw_role": "Regulation considered",
+          "role_description": "Regulation considered"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E25",
+          "raw_role": "Provisions excluded",
+          "role_description": "Provisions excluded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1985-V1-012_F46",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Wanasundera, J. found that the omission did not harm the petitioner in a substantial way, so an order against the respondents is not justified.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "I feel that an order .against the respondents would not be justified"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NO_SUBSTANTIAL_PREJUDICE",
+        "description": "Separate no substantial prejudice"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1985-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1985-V1-012_E1",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F1",
+      "target_fact_id": "SLLR-1985-V1-012_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FIRE_THEN_STATEMENTS",
+      "description": "The statements were recorded during the investigation of the fire.",
+      "evidence_text": "recorded in the course of the police investigations into the burning"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F2",
+      "target_fact_id": "SLLR-1985-V1-012_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "STATEMENTS_THEN_CONSULTATION",
+      "description": "The officer consulted superior officers after the statements.",
+      "evidence_text": "It was only thereafter, on the 20th July, 1984"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F3",
+      "target_fact_id": "SLLR-1985-V1-012_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DIRECTIONS_THEN_CUSTODY",
+      "description": "The officer went to the house after receiving directions.",
+      "evidence_text": "had proceeded to the petitioner's home and taken him into custody"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F4",
+      "target_fact_id": "SLLR-1985-V1-012_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "HOUSE_THEN_GALLE",
+      "description": "The petitioner was driven to Galle after leaving the house.",
+      "evidence_text": "the petitioner was driven away in a police vehicle"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F5",
+      "target_fact_id": "SLLR-1985-V1-012_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CUSTODY_THEN_ORDER",
+      "description": "The detention order was served on the following night.",
+      "evidence_text": "on the night of the following day, 21.7.84"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F9",
+      "target_fact_id": "SLLR-1985-V1-012_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "NOTICE_THEN_RELEASE",
+      "description": "The release came a few hours after the notice from the Court of Appeal.",
+      "evidence_text": "a few hours after the Court of Appeal directed the issue of notice"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F10",
+      "target_fact_id": "SLLR-1985-V1-012_F11",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RELEASE_THEN_APPLICATION",
+      "description": "The application was filed after the release.",
+      "evidence_text": "lodged in this Court only on the 20th September 1984"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F12",
+      "target_fact_id": "SLLR-1985-V1-012_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REASON_DISPUTED",
+      "description": "The second respondent stated that the reason was explained.",
+      "evidence_text": "explained to the petitioner the reason for such arrest"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F2",
+      "target_fact_id": "SLLR-1985-V1-012_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATEMENTS_TO_SUSPICION",
+      "description": "The second respondent relied on the statements for the suspicion.",
+      "evidence_text": "in consequence of certain statements which had been recorded"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F17",
+      "target_fact_id": "SLLR-1985-V1-012_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TIME_OBJECTION_ACCEPTED",
+      "description": "The Court accepted the objection about time.",
+      "evidence_text": "the objection raised on behalf of the respondents"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F20",
+      "target_fact_id": "SLLR-1985-V1-012_F26",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "TIME_ARGUMENT_REJECTED",
+      "description": "The Court rejected the argument that time did not run.",
+      "evidence_text": "On a consideration of the foregoing"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F21",
+      "target_fact_id": "SLLR-1985-V1-012_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TIME_RULE_APPLIED",
+      "description": "The mandatory limit was applied to the complaint.",
+      "evidence_text": "This Court has consistently proceeded on the basis that the time limit of one month"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F23",
+      "target_fact_id": "SLLR-1985-V1-012_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OPPORTUNITY_TO_LATE",
+      "description": "The petitioner had chances to act within the time limit.",
+      "evidence_text": "without any hindrance"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F24",
+      "target_fact_id": "SLLR-1985-V1-012_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "KNOWLEDGE_OF_ARREST_TO_LATE",
+      "description": "The petitioner knew of the arrest in time to apply.",
+      "evidence_text": "was being detained upon the basis of the Detention Order"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F25",
+      "target_fact_id": "SLLR-1985-V1-012_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_EXCUSE_TO_LATE",
+      "description": "The missing excuse supports the result on time.",
+      "evidence_text": "On a consideration of the foregoing"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F18",
+      "target_fact_id": "SLLR-1985-V1-012_F27",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REVIEW_OBJECTION_REJECTED",
+      "description": "The Court rejected the objection to review.",
+      "evidence_text": "Having regard to the principles set out in the said Judgments"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F14",
+      "target_fact_id": "SLLR-1985-V1-012_F29",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_POWER_ARGUMENT_REJECTED",
+      "description": "The Court rejected the argument about the power to make the order.",
+      "evidence_text": "is sufficient to empower the Inspector-General of Police"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F32",
+      "target_fact_id": "SLLR-1985-V1-012_F33",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RETRACTION_THEN_NOT_DECIDED",
+      "description": "The Court considered the late affidavits and did not decide on them.",
+      "evidence_text": "were filed in this Court only on 21.11.84"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F34",
+      "target_fact_id": "SLLR-1985-V1-012_F35",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ADMISSION_ARGUMENT_REJECTED",
+      "description": "The Court did not treat the release as an admission.",
+      "evidence_text": "This submission made on behalf of the respondents should, in my opinion, be accepted"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F28",
+      "target_fact_id": "SLLR-1985-V1-012_F38",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NINETY_DAYS_TO_NO_VIOLATION",
+      "description": "The regulations allow this detention.",
+      "evidence_text": "In this view of the matter, I am of opinion that the detention of the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F29",
+      "target_fact_id": "SLLR-1985-V1-012_F38",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AUTHORISED_PLACE_TO_NO_VIOLATION",
+      "description": "The place of detention was authorised.",
+      "evidence_text": "In this view of the matter, I am of opinion that the detention of the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F37",
+      "target_fact_id": "SLLR-1985-V1-012_F38",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXCLUDED_RULES_TO_NO_VIOLATION",
+      "description": "The duty to go to a Magistrate did not apply.",
+      "evidence_text": "will hot apply in regard to those arrested under the said Regulation 18"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F26",
+      "target_fact_id": "SLLR-1985-V1-012_F40",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "LATE_COMPLAINT_TO_DISMISSAL",
+      "description": "The claim under Article 13(1) failed because it was late.",
+      "evidence_text": "For these reasons. I am of opinion that the petitioner's claim must fail"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F38",
+      "target_fact_id": "SLLR-1985-V1-012_F40",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "LAWFUL_DETENTION_TO_DISMISSAL",
+      "description": "The claim under Article 13(2) failed.",
+      "evidence_text": "For these reasons. I am of opinion that the petitioner's claim must fail"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F39",
+      "target_fact_id": "SLLR-1985-V1-012_F40",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "EQUALITY_CLAIM_TO_DISMISSAL",
+      "description": "The claim under Article 12 failed.",
+      "evidence_text": "For these reasons. I am of opinion that the petitioner's claim must fail"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F42",
+      "target_fact_id": "SLLR-1985-V1-012_F43",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_NO_OPPORTUNITY_TO_RESULT",
+      "description": "The lack of a real opportunity excuses the delay.",
+      "evidence_text": "I am unable to say that even the minimum standards"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F43",
+      "target_fact_id": "SLLR-1985-V1-012_F26",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "SEPARATE_VIEW_ON_TIME",
+      "description": "Wanasundera, J. disagreed that the complaint is out of time.",
+      "evidence_text": "I would therefore overrule both the preliminary objections"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F45",
+      "target_fact_id": "SLLR-1985-V1-012_F37",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "SEPARATE_VIEW_ON_MAGISTRATE",
+      "description": "Wanasundera, J. held that production before a Magistrate is still needed.",
+      "evidence_text": "the requirement for production of an arrested person before a Magistrate remains untouched"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F44",
+      "target_fact_id": "SLLR-1985-V1-012_F40",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_ARREST_TO_DISMISSAL",
+      "description": "The lawful arrest and detention support the dismissal.",
+      "evidence_text": "They are not made to depend on a magisterial order"
+    },
+    {
+      "source_fact_id": "SLLR-1985-V1-012_F46",
+      "target_fact_id": "SLLR-1985-V1-012_F40",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_NO_PREJUDICE_TO_DISMISSAL",
+      "description": "Wanasundera, J. would dismiss because there was no substantial harm.",
+      "evidence_text": "In these circumstances I feel that an order"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1978-V1-015",
+      "cited_case_title": "Vadivel Mahenthiran v. A.G. et al, S.C. Application No. 66 of 1980, S.C. Minutes of 5.8.1980",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the time limit of one month set out in Article 126 (2) of the Constitution, is mandatory"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "B. M. Jayawardena v. A.G. et al, S.C. Application No. 4 of 1981, S.C. Minutes of 6.3.1981",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the time limit of one month set out in Article 126 (2) of the Constitution, is mandatory"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Gunawardena et al v. E. L. Senanayake et al, S.C. Minutes of 8.4.1981",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Gunawardena etal v. E. L. Senanayake"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Hewakuruppu v. G. A. de Silva, Tea Commissioner et al, S.C. Application No. 118/84, S.C. Minutes of 10.11.1984",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Hewakuruppu v. G. A. de Silva, Tea Commissioner et al"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-012",
+      "cited_case_title": "Janatha Finance and Investments Ltd. v. D. J. F. Liyanage, S.C. Application No. 127 of 82",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Janatha Finance and Investments Ltd. v. D. J"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Yasapala v. Ranil Wickremasinghe et al, S.C. Application No. 103 of 1980, S.C. Minutes of 8.12.80",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Yasapala v. Ranil Wickremasinghe"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-008",
+      "cited_case_title": "Kumaranatunga v. Samarasinghe and Others, S.C. Application No. 121 of 1982, S.C. Minutes of 3.2.1983",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Kumaranatunga v. Samarasinghe and Others"
+    },
+    {
+      "cited_case_id": "AIR-1964-AP-416",
+      "cited_case_title": "Venkata Ramiah v. State of Andhra Pradesh AIR 1964 Andh. Pr. 416",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Venkata Ramiah v. State"
+    },
+    {
+      "cited_case_id": "NLR-65-457",
+      "cited_case_title": "Peiris v. Commissioner of Inland Revenue (1963) 65 NLR 457",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Peiris v. Commissioner of Inland Revenue"
+    },
+    {
+      "cited_case_id": "AIR-1969-BOMBAY-163",
+      "cited_case_title": "Deviprasad Khandelwal and Sons Ltd. v. Union of India AIR 1969 Bom. 163",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Sons Ltd. v. Union of India"
+    }
+  ]
+}

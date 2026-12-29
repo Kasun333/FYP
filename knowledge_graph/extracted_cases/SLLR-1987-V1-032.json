@@ -1,0 +1,1178 @@
+{
+  "case_id": "SLLR-1987-V1-032",
+  "case_title": "NALLANAYAGAM v. DELGODA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1985-11-22",
+    "case_number": "S.C. APPLICATION No. 95/85."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1987-V1-032_E1",
+      "name": "Nallanayagam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who was detained and later charged under the Emergency Regulations."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E2",
+      "name": "Delgoda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E3",
+      "name": "Commissioner of Prisons",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E4",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourth respondent."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E5",
+      "name": "Fifth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person whom the petitioner blamed for the production before the Magistrate."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E6",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who decided to indict the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E7",
+      "name": "Seneviratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Assistant Superintendent of Police who appeared for the prosecution."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E8",
+      "name": "Magistrate, Colombo Fort",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who made the remand order."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E9",
+      "name": "Magistrate's Court, Colombo Fort",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court nearest to the place of detention."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E10",
+      "name": "High Court of Colombo",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court chosen for the trial."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E11",
+      "name": "High Court of Batticaloa",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court where the indictment was first filed."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E12",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that dismissed the application."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E13",
+      "name": "Court of Appeal",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that may release on bail in exceptional circumstances."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E14",
+      "name": "Colin-Thome, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E15",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E16",
+      "name": "Atukorale, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E17",
+      "name": "Nimal Senanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "President's Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E18",
+      "name": "Slave Island Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The first place of detention."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E19",
+      "name": "Magazine Gaol",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The prison where the petitioner was kept from 26 July 1985."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E20",
+      "name": "Kalmunai",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the offences are said to have been committed."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E21",
+      "name": "Warrant of detention 1R1",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Magistrate's remand order of 26 July 1985."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E22",
+      "name": "Regulation 19(2) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on detention for up to ninety days."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E23",
+      "name": "Regulation 19(3) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on detention in the custody of the Fiscal."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E24",
+      "name": "Regulation 20 of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on custody for three months."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E25",
+      "name": "Regulation 57(1) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on which court has jurisdiction."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E26",
+      "name": "Regulation 59 of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on remand by the High Court until the end of the trial."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E27",
+      "name": "Regulation 64 of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on bail."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E28",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be brought before a judge."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E29",
+      "name": "Article 13(4) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on detention during investigation or trial."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E30",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E31",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom from arbitrary arrest."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E32",
+      "name": "Articles 3 and 4(d) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "Provisions on sovereignty and respect for fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1987-V1-032_E33",
+      "name": "Article 15(7) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that allows restrictions for national security."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1987-V1-032_F1",
+      "fact_type": "EVENT",
+      "description": "On 26 July 1985 the petitioner was taken before the Magistrate, Colombo Fort, and then to the Magazine Gaol.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he was taken from the Slave Island Police Station before the Magistrate, Colombo Fort"
+      },
+      "predicate": {
+        "raw_predicate": "PRODUCED_AND_SENT_TO_PRISON",
+        "description": "Produced and sent to prison"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E18",
+          "raw_role": "First place of detention",
+          "role_description": "First place of detention"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E8",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E19",
+          "raw_role": "Prison",
+          "role_description": "Prison"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F2",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The Magistrate remanded the petitioner until 20 September 1985 under Regulation 19(3).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "remanding the petitioner till 20th September, 1985"
+      },
+      "predicate": {
+        "raw_predicate": "REMAND_ORDERED",
+        "description": "Remand ordered"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E8",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E21",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E23",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E3",
+          "raw_role": "Officer with custody",
+          "role_description": "Officer with custody"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F3",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 30 July 1985 an indictment for offences under the Emergency Regulations was filed in the High Court of Batticaloa.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "on 30.7.85 an indictment charging the petitioner with committing offences under the Emergency Regulations"
+      },
+      "predicate": {
+        "raw_predicate": "INDICTMENT_IN_BATTICALOA",
+        "description": "Indictment in batticaloa"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E1",
+          "raw_role": "Accused",
+          "role_description": "Accused"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F4",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 2 September 1985 the petitioner applied for release, a declaration and compensation, and claimed that the detention from 1 August 1985 violates Articles 12(1), 13(1), 13(2) and 13(4).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "have been infringed by his continued detention on or after 1.8.85"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E2",
+          "raw_role": "Respondent named in the title",
+          "role_description": "Respondent named in the title"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E3",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E4",
+          "raw_role": "Fourth respondent",
+          "role_description": "Fourth respondent"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E5",
+          "raw_role": "Fifth respondent",
+          "role_description": "Fifth respondent"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E30",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E31",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E28",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E29",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "In September 1985 the indictment was filed in the High Court of Colombo, and the petitioner was released on bail with the Attorney-General's consent.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "enlarged the petitioner on bail with the consent of the Attorney-General"
+      },
+      "predicate": {
+        "raw_predicate": "TRIAL_MOVED_AND_BAIL_GRANTED",
+        "description": "Trial moved and bail granted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E1",
+          "raw_role": "Accused",
+          "role_description": "Accused"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E6",
+          "raw_role": "Officer who consented",
+          "role_description": "Officer who consented"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F6",
+      "fact_type": "STATE",
+      "description": "The Inspector-General of Police stated that on about 25 July 1985 the investigation had ended and the Attorney-General had decided to indict the petitioner.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "there was sufficient material to indict the petitioner on charges of contravening provisions of the Emergency Regulations"
+      },
+      "predicate": {
+        "raw_predicate": "INVESTIGATION_ENDED",
+        "description": "Investigation ended"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E4",
+          "raw_role": "Person stating",
+          "role_description": "Person stating"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E6",
+          "raw_role": "Officer who decided",
+          "role_description": "Officer who decided"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E1",
+          "raw_role": "Accused",
+          "role_description": "Accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner claimed that the Emergency Regulations are ultra vires and do not apply to this case.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "is under the authority of Emergency Regulations which are ultra vires and illegal"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATIONS_ILLEGAL",
+        "description": "Regulations illegal"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E1",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the warrant was not issued by a competent court, because the competent court is the one with jurisdiction in Kalmunai.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was not issued by a Court of"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_WITHOUT_JURISDICTION",
+        "description": "Court without jurisdiction"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E21",
+          "raw_role": "Warrant challenged",
+          "role_description": "Warrant challenged"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E20",
+          "raw_role": "Place of the offences",
+          "role_description": "Place of the offences"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E23",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F9",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that no regulation allows detention pending trial, and that the Magistrate had no material about a pending trial.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "there was no regulation authorising detention pending trial"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RULE_FOR_DETENTION_BEFORE_TRIAL",
+        "description": "No rule for detention before trial"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E29",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E8",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F10",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that Regulations 19 and 20 conflict with Articles 3 and 4(d) of the Constitution.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "are in conflict with Articles 3 and 4(d) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATIONS_CONFLICT_WITH_CONSTITUTION",
+        "description": "Regulations conflict with constitution"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E24",
+          "raw_role": "Provision challenged",
+          "role_description": "Provision challenged"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E32",
+          "raw_role": "Provisions relied on",
+          "role_description": "Provisions relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F11",
+      "fact_type": "DECISION",
+      "description": "Under Regulation 57(1) jurisdiction depends on where the suspect is kept and not on where the offence was committed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "has given way under the Emergency Regulations to the place where the suspect is being kept for the time being"
+      },
+      "predicate": {
+        "raw_predicate": "JURISDICTION_FOLLOWS_SUSPECT",
+        "description": "Jurisdiction follows suspect"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E25",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F12",
+      "fact_type": "DECISION",
+      "description": "The court meant by these regulations is the Magistrate's Court.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "makes it clear that the court contemplated is the Magistrate's Court"
+      },
+      "predicate": {
+        "raw_predicate": "MAGISTRATE_COURT_IS_COMPETENT",
+        "description": "Magistrate court is competent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E23",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E27",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F13",
+      "fact_type": "DECISION",
+      "description": "The order of the Magistrate, Colombo Fort, was lawful, and the petitioner was in lawful custody on 2 September 1985.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "has been lawfully made by a Magistrate having jurisdiction"
+      },
+      "predicate": {
+        "raw_predicate": "WARRANT_WAS_LAWFUL",
+        "description": "Warrant was lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E8",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E21",
+          "raw_role": "Warrant",
+          "role_description": "Warrant"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E9",
+          "raw_role": "Nearest court",
+          "role_description": "Nearest court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E1",
+          "raw_role": "Person in custody",
+          "role_description": "Person in custody"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E28",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F14",
+      "fact_type": "STATE",
+      "description": "An investigation continues in law until the Attorney-General is satisfied that nothing more is needed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "Investigations will continue until the Attorney-General is satisfied that no further investigations are necessary"
+      },
+      "predicate": {
+        "raw_predicate": "INVESTIGATION_LASTS_UNTIL_AG_SATISFIED",
+        "description": "Investigation lasts until ag satisfied"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E6",
+          "raw_role": "Officer who decides",
+          "role_description": "Officer who decides"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F15",
+      "fact_type": "DECISION",
+      "description": "Under Article 13(4) detention is not a punishment if it is for further investigation or a trial is pending.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "Article 13(4) clearly implies that detention does not constitute a punishment provided"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_PENDING_TRIAL_NOT_PUNISHMENT",
+        "description": "Detention pending trial not punishment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E29",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F16",
+      "fact_type": "DECISION",
+      "description": "If no trial is planned when the investigation ends, the person must be released without waiting for ninety days.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "should be released from detention without waiting for the duration of ninety days to be over"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASE_IF_NO_TRIAL",
+        "description": "Release if no trial"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E29",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F17",
+      "fact_type": "DECISION",
+      "description": "If a trial is planned, police custody must be changed to custody of the Fiscal for three months, and the High Court remands after the indictment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "his detention in police custody must be converted to fiscal custody"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_CUSTODY_BECOMES_FISCAL_CUSTODY",
+        "description": "Police custody becomes fiscal custody"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E23",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E24",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E26",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E27",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F18",
+      "fact_type": "STATE",
+      "description": "For three months bail needs the Attorney-General's consent, which is not unreasonable in an emergency.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "we do not consider this unreasonable"
+      },
+      "predicate": {
+        "raw_predicate": "BAIL_LIMIT_REASONABLE",
+        "description": "Bail limit reasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E27",
+          "raw_role": "Provision considered",
+          "role_description": "Provision considered"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E6",
+          "raw_role": "Officer who consents",
+          "role_description": "Officer who consents"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F19",
+      "fact_type": "STATE",
+      "description": "After three months a Magistrate may usually grant bail unless the Attorney-General directs otherwise, and the Court of Appeal may do so in exceptional circumstances.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the ultimate power of release on bail is found reposed in a judicial tribunal"
+      },
+      "predicate": {
+        "raw_predicate": "BAIL_AFTER_THREE_MONTHS",
+        "description": "Bail after three months"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E27",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E13",
+          "raw_role": "Court with final power",
+          "role_description": "Court with final power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F20",
+      "fact_type": "STATE",
+      "description": "The Magistrate had material about a pending trial, because Seneviratne said that the Attorney-General had given instructions to file an indictment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "There was, therefore, material before the Magistrate of a pending trial"
+      },
+      "predicate": {
+        "raw_predicate": "MAGISTRATE_KNEW_OF_PENDING_TRIAL",
+        "description": "Magistrate knew of pending trial"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E8",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E7",
+          "raw_role": "Officer who informed the court",
+          "role_description": "Officer who informed the court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E6",
+          "raw_role": "Officer who gave instructions",
+          "role_description": "Officer who gave instructions"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F21",
+      "fact_type": "DECISION",
+      "description": "Under Article 15(7) emergency regulations may change the law on arrest and detention in the interests of national security.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "may be modified under the Emergency Regulations in force at the time in the interests of national security"
+      },
+      "predicate": {
+        "raw_predicate": "EMERGENCY_LAW_MAY_MODIFY_DETENTION",
+        "description": "Emergency law may modify detention"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E33",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E32",
+          "raw_role": "Provisions read with it",
+          "role_description": "Provisions read with it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V1-032_F22",
+      "fact_type": "DECISION",
+      "description": "The Court held that no violation of a fundamental right was proved and dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the petitioner has failed to establish a contravention of any fundamental right"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V1-032_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E14",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E15",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1987-V1-032_E16",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F6",
+      "target_fact_id": "SLLR-1987-V1-032_F1",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DECISION_TO_PRODUCTION",
+      "description": "The petitioner was produced after the decision to indict.",
+      "evidence_text": "Accordingly the petitioner was produced on 26.7.85"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F1",
+      "target_fact_id": "SLLR-1987-V1-032_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PRODUCTION_THEN_REMAND",
+      "description": "The Magistrate made the order when the petitioner was produced.",
+      "evidence_text": "The Magistrate made order under Regulation"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F2",
+      "target_fact_id": "SLLR-1987-V1-032_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMAND_THEN_INDICTMENT",
+      "description": "The indictment was filed a few days after the remand.",
+      "evidence_text": "It has been brought to our notice that on 30.7.85"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F3",
+      "target_fact_id": "SLLR-1987-V1-032_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "INDICTMENT_THEN_APPLICATION",
+      "description": "The application was filed after the first indictment.",
+      "evidence_text": "This application filed on 2.9.85"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F4",
+      "target_fact_id": "SLLR-1987-V1-032_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_BAIL",
+      "description": "Bail was granted after the application was filed.",
+      "evidence_text": "Thereafter, the Attorney-General has designated the High Court of Colombo"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F8",
+      "target_fact_id": "SLLR-1987-V1-032_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PLACE_ARGUMENT_REJECTED",
+      "description": "The Court rejected the argument that the place of the offence decides jurisdiction.",
+      "evidence_text": "the appropriate court is the court having jurisdiction over the place where the suspect is"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F11",
+      "target_fact_id": "SLLR-1987-V1-032_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RULE_TO_LAWFUL_WARRANT",
+      "description": "The petitioner was kept in the area of this court.",
+      "evidence_text": "the nearest court having jurisdiction over such place was the Magistrate's Court, Colombo Fort"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F12",
+      "target_fact_id": "SLLR-1987-V1-032_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COMPETENT_COURT_TO_LAWFUL_WARRANT",
+      "description": "A Magistrate's Court is the competent court.",
+      "evidence_text": "has to be read with Article 13(2) of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F9",
+      "target_fact_id": "SLLR-1987-V1-032_F17",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_RULE_ARGUMENT_REJECTED",
+      "description": "The Court held that the regulations provide for custody when a trial is planned.",
+      "evidence_text": "When a trial of the detenu is contemplated at the end of the investigation"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F9",
+      "target_fact_id": "SLLR-1987-V1-032_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_MATERIAL_ARGUMENT_REJECTED",
+      "description": "The Court found that the Magistrate had material about a trial.",
+      "evidence_text": "He had also been instructed by the Attorney-General to file indictment"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F15",
+      "target_fact_id": "SLLR-1987-V1-032_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PURPOSE_TO_RELEASE",
+      "description": "Detention needs an investigation or a pending trial.",
+      "evidence_text": "At the end of investigations if no trial of a person is contemplated"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F10",
+      "target_fact_id": "SLLR-1987-V1-032_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CONFLICT_ARGUMENT_REJECTED",
+      "description": "The Court read these articles with Article 15(7).",
+      "evidence_text": "These articles have to be read with Article 15(7) of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F13",
+      "target_fact_id": "SLLR-1987-V1-032_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAWFUL_CUSTODY_TO_DISMISSAL",
+      "description": "The custody was lawful.",
+      "evidence_text": "For the reasons stated in this judgment"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F17",
+      "target_fact_id": "SLLR-1987-V1-032_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FISCAL_CUSTODY_TO_DISMISSAL",
+      "description": "The regulations allowed the custody pending trial.",
+      "evidence_text": "For the reasons stated in this judgment"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F20",
+      "target_fact_id": "SLLR-1987-V1-032_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PENDING_TRIAL_TO_DISMISSAL",
+      "description": "A trial was pending, so the detention was not a punishment.",
+      "evidence_text": "For the reasons stated in this judgment"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V1-032_F21",
+      "target_fact_id": "SLLR-1987-V1-032_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VALID_REGULATIONS_TO_DISMISSAL",
+      "description": "The regulations do not conflict with the Constitution.",
+      "evidence_text": "For the reasons stated in this judgment"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1985-V2-038",
+      "cited_case_title": "Yasapalitha Nanayakkara v. Henry Perera, SC Appeal No 19/85, SC minutes of 9.8.1985",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "a trial of the suspect was never contemplated"
+    }
+  ]
+}

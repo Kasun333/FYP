@@ -1,0 +1,831 @@
+{
+  "case_id": "SLLR-1995-V2-058",
+  "case_title": "WILBERT GODAWELA V. S. D. CHANDRADASA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1995-12-07",
+    "case_number": "S.C. APPLICATION NO. 208/95/FR"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1995-V2-058_E1",
+      "name": "Wilbert Godawela",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, Government Agent of Trincomalee until retirement."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E2",
+      "name": "S. D. Chandradasa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, the next Government Agent of Trincomalee."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E3",
+      "name": "Secretary, Ministry of Public Administration",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourth respondent."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E4",
+      "name": "Third to thirteenth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The respondents held to have violated the petitioner's rights."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E5",
+      "name": "Leelasena Galappaththy",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who sent a petition against the petitioner to the Prime Minister."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E6",
+      "name": "Public Service Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body said to have ordered the petitioner's retirement under Section 12."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E7",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay the pension and costs."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E9",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E10",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E11",
+      "name": "Silva, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E12",
+      "name": "Volume 2 of the petitioner's Personal File",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The missing file given as the first reason for not paying the pension."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E13",
+      "name": "Section 12(1) of the Minutes on Pensions",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to withhold or reduce a pension in certain cases."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E14",
+      "name": "Section 43A of the Minutes on Pensions",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "A provision under which the State's rights were kept open."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E15",
+      "name": "Public Administration Circular No. 29/90",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The circular on paying pensions quickly and on how to use Section 12."
+    },
+    {
+      "entity_id": "SLLR-1995-V2-058_E16",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1995-V2-058_F1",
+      "fact_type": "EVENT",
+      "description": "On 6 October 1994 the petitioner, a public servant since 1956, was told of an immediate transfer and asked for leave before retirement on 22 November 1994.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "informing him that he was with immediate effect transferred to the Ministry"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFERRED_BEFORE_RETIREMENT",
+        "description": "Transferred before retirement"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Officer transferred",
+          "role_description": "Officer transferred"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E3",
+          "raw_role": "Officer who informed",
+          "role_description": "Officer who informed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F2",
+      "fact_type": "ACTION",
+      "description": "The first respondent did not process the pension, saying that the petitioner had a volume of the personal file; the petitioner denied this and gave the information.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the matter of the pension could not be proceeded with since volume 2 of the Petitioner’s Personal File was with the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "PENSION_NOT_PAID_BECAUSE_OF_FILE",
+        "description": "Pension not paid because of file"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E2",
+          "raw_role": "Officer who refused",
+          "role_description": "Officer who refused"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Pensioner",
+          "role_description": "Pensioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E12",
+          "raw_role": "File",
+          "role_description": "File"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F3",
+      "fact_type": "STATE",
+      "description": "The Circular says that 70% of the pension is to be paid within one month of retirement and the full pension within three months.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "a temporary pension of 70% of the full pension will be paid within one month from the date of retirement of an officer"
+      },
+      "predicate": {
+        "raw_predicate": "CIRCULAR_PROMISES_FAST_PAYMENT",
+        "description": "Circular promises fast payment"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E15",
+          "raw_role": "Circular",
+          "role_description": "Circular"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E3",
+          "raw_role": "Issuing officer",
+          "role_description": "Issuing officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F4",
+      "fact_type": "ACTION",
+      "description": "In June 1995 the petitioner was told that the pension was held back because of disciplinary proceedings and that the Public Service Commission had ordered retirement under Section 12.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was being delayed on account of disciplinary proceedings which had been commenced against the Petitioner shortly before his retirement"
+      },
+      "predicate": {
+        "raw_predicate": "DISCIPLINARY_REASON_GIVEN",
+        "description": "Disciplinary reason given"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E3",
+          "raw_role": "Officer who gave the reason",
+          "role_description": "Officer who gave the reason"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E2",
+          "raw_role": "Officer informed",
+          "role_description": "Officer informed"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Pensioner",
+          "role_description": "Pensioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E6",
+          "raw_role": "Body said to have ordered it",
+          "role_description": "Body said to have ordered it"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E13",
+          "raw_role": "Provision named",
+          "role_description": "Provision named"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 30 June 1995 the petitioner complained to the Supreme Court of a violation of Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "On 30th June 1995, the Petitioner filed an application in this Court"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E4",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F6",
+      "fact_type": "DECISION",
+      "description": "On 27 July 1995 the Court ordered the payment of 70% of the pension for the time being.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the interim relief prayed for was granted on 27th July 1995"
+      },
+      "predicate": {
+        "raw_predicate": "INTERIM_PAYMENT_ORDERED",
+        "description": "Interim payment ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E15",
+          "raw_role": "Circular applied",
+          "role_description": "Circular applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F7",
+      "fact_type": "EVENT",
+      "description": "A charge sheet was given to the petitioner only on 31 August 1995, two months after the case began.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "was served two months after proceedings had been commenced in this Court"
+      },
+      "predicate": {
+        "raw_predicate": "CHARGE_SHEET_AFTER_CASE",
+        "description": "Charge sheet after case"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Person charged",
+          "role_description": "Person charged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F8",
+      "fact_type": "DECISION",
+      "description": "Section 12(1) does not allow anyone to be retired; it is only about withholding or reducing a pension, and the petitioner retired automatically by age.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "there is no provision for retiring a person under Section 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "SECTION_12_DOES_NOT_RETIRE",
+        "description": "Section 12 does not retire"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E13",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Officer who retired",
+          "role_description": "Officer who retired"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F9",
+      "fact_type": "DECISION",
+      "description": "A pension can be withheld or reduced only if disciplinary proceedings were pending or planned at retirement and the officer's explanation was not satisfactory.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "a pension could in terms of Section 12(1) be withheld or reduced only where"
+      },
+      "predicate": {
+        "raw_predicate": "CONDITIONS_FOR_WITHHOLDING",
+        "description": "Conditions for withholding"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E13",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that no disciplinary proceedings were pending or planned at retirement; there was only a petition by Leelasena Galappaththy that was not acted on.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "there were no disciplinary proceedings pending at the time of retirement. Nor were such proceedings contemplated"
+      },
+      "predicate": {
+        "raw_predicate": "NO_PROCEEDINGS_AT_RETIREMENT",
+        "description": "No proceedings at retirement"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Pensioner",
+          "role_description": "Pensioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E5",
+          "raw_role": "Person who sent the petition",
+          "role_description": "Person who sent the petition"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F11",
+      "fact_type": "STATE",
+      "description": "The Court held that nobody claimed that the petitioner's explanation was called for and rejected before the pension was withheld.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "It has not been suggested that in compliance with the provisions of Section 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "NO_EXPLANATION_ASKED_FOR",
+        "description": "No explanation asked for"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Pensioner",
+          "role_description": "Pensioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E13",
+          "raw_role": "Rule not followed",
+          "role_description": "Rule not followed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F12",
+      "fact_type": "STATE",
+      "description": "The Court held that the pension was withheld arbitrarily, against the Minutes on Pensions and the Circular.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the Petitioner's pension has been withheld in an arbitrary manner"
+      },
+      "predicate": {
+        "raw_predicate": "PENSION_WITHHELD_ARBITRARILY",
+        "description": "Pension withheld arbitrarily"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Pensioner",
+          "role_description": "Pensioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E13",
+          "raw_role": "Rule not followed",
+          "role_description": "Rule not followed"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E15",
+          "raw_role": "Rule not followed",
+          "role_description": "Rule not followed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F13",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the third to thirteenth respondents violated Article 12(1), as the written law was not applied to the petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the 3rd - 13th Respondents have violated Article 12(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E4",
+          "raw_role": "Violators",
+          "role_description": "Violators"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E16",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F14",
+      "fact_type": "DECISION",
+      "description": "The Court set aside the decisions to withhold or reduce the pension, without affecting the State's other legal rights.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "setting aside the decisions and directions made by any or several of the Respondents to withhold or reduce the pension"
+      },
+      "predicate": {
+        "raw_predicate": "DECISIONS_SET_ASIDE",
+        "description": "Decisions set aside"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Pensioner",
+          "role_description": "Pensioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E14",
+          "raw_role": "Rights kept open",
+          "role_description": "Rights kept open"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V2-058_F15",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the pension arrears from the date of retirement within one month and Rs. 15,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "I direct the State to pay within one month the Petitioner his arrears of pension from the date of his retirement"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_TO_PAY_PENSION_AND_COSTS",
+        "description": "State to pay pension and costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V2-058_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E7",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V2-058_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F1",
+      "target_fact_id": "SLLR-1995-V2-058_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RETIREMENT_THEN_REFUSAL",
+      "description": "The petitioner asked for the pension around retirement.",
+      "evidence_text": "requested that the processing and payment of his pension should be expedited"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F2",
+      "target_fact_id": "SLLR-1995-V2-058_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FILE_REASON_THEN_NEW_REASON",
+      "description": "The second reason came months later.",
+      "evidence_text": "On 2nd June 1995, the Petitioner received a copy of a letter dated 27th May 1995"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F4",
+      "target_fact_id": "SLLR-1995-V2-058_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NEW_REASON_TO_APPLICATION",
+      "description": "The petitioner then came to the Court.",
+      "evidence_text": "praying, inter alia, that the Court should grant him leave to proceed"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F5",
+      "target_fact_id": "SLLR-1995-V2-058_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPLICATION_TO_INTERIM_ORDER",
+      "description": "The interim order was asked for in the application.",
+      "evidence_text": "directing the payment of 70% of his pension"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F6",
+      "target_fact_id": "SLLR-1995-V2-058_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "INTERIM_ORDER_THEN_CHARGES",
+      "description": "The charge sheet came after the interim order.",
+      "evidence_text": "A charge Sheet dated 31, August 1995"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F4",
+      "target_fact_id": "SLLR-1995-V2-058_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DISCIPLINARY_REASON_REJECTED",
+      "description": "The Court did not accept this reason.",
+      "evidence_text": "it is difficult to understand why that reason was not given in the first place"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F2",
+      "target_fact_id": "SLLR-1995-V2-058_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FILE_REASON_SHOWS_NO_PROCEEDINGS",
+      "description": "The first reason given was only the missing file.",
+      "evidence_text": "the failure to pay the pension was persistently attributed to the loss of volume 2"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F7",
+      "target_fact_id": "SLLR-1995-V2-058_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LATE_CHARGES_SHOW_NO_PROCEEDINGS",
+      "description": "The charges came long after retirement.",
+      "evidence_text": "was based on Section 12(1) of the Minutes on Pensions only on 2 June 1995"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F8",
+      "target_fact_id": "SLLR-1995-V2-058_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WRONG_USE_OF_SECTION_12",
+      "description": "Section 12 was used for something that it does not cover.",
+      "evidence_text": "was supposed to have been retired in terms of Section 12(1) of the Minutes on Pensions"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F9",
+      "target_fact_id": "SLLR-1995-V2-058_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONDITIONS_NOT_MET",
+      "description": "The conditions for withholding were not met.",
+      "evidence_text": "neither the provisions of Section 12 of the Pensions Minute nor the procedures laid down"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F10",
+      "target_fact_id": "SLLR-1995-V2-058_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_PROCEEDINGS_TO_ARBITRARY",
+      "description": "The first condition was missing.",
+      "evidence_text": "acted upon in a manner which was indicative of the fact that disciplinary proceedings against the Petitioner were envisaged or likely"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F11",
+      "target_fact_id": "SLLR-1995-V2-058_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_EXPLANATION_TO_ARBITRARY",
+      "description": "The second condition was missing.",
+      "evidence_text": "the decision to withhold the pension was made after the Petitioner's explanation had been called for"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F3",
+      "target_fact_id": "SLLR-1995-V2-058_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CIRCULAR_NOT_FOLLOWED",
+      "description": "The petitioner was not paid as the Circular says.",
+      "evidence_text": "in Public Administration Circular. No. 29/90 have been observed"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F12",
+      "target_fact_id": "SLLR-1995-V2-058_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARBITRARY_TO_VIOLATION",
+      "description": "The law was not applied to the petitioner.",
+      "evidence_text": "he has been denied the equal protection of the law guaranteed by the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F13",
+      "target_fact_id": "SLLR-1995-V2-058_F14",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_SETTING_ASIDE",
+      "description": "The decisions fell because of the violation.",
+      "evidence_text": "For the reasons set out in my judgment"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V2-058_F13",
+      "target_fact_id": "SLLR-1995-V2-058_F15",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The petitioner must get the pension.",
+      "evidence_text": "including any sums withheld as a result of complying with the order of this Court"
+    }
+  ],
+  "citations": []
+}

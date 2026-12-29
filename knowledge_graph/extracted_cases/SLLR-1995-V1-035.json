@@ -1,0 +1,2001 @@
+{
+  "case_id": "SLLR-1995-V1-035",
+  "case_title": "FAIZ v. ATTORNEY GENERAL AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1993-11-19",
+    "case_number": "SC APPLICATION NO. 89/91"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1995-V1-035_E1",
+      "name": "Faiz",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Wildlife Ranger of the Department of Wild Life Conservation."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E2",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The respondent named first in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E3",
+      "name": "A. C. Jayasekera, Headquarters Inspector, Polonnaruwa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, in charge at the police station."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E4",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A police constable who arrested the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E5",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A reserve police constable who was present at the assault."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E6",
+      "name": "H. G. P. Nelson",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fifth respondent, a Member of Parliament and State Minister."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E7",
+      "name": "C. S. Sooriyaratchi",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The sixth respondent, a Member of Parliament for the Polonnaruwa District."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E8",
+      "name": "Keerthiratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The seventh respondent, a Provincial Councillor of the North Central Province."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E9",
+      "name": "Suspects arrested for felling trees",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Persons whom the petitioner arrested in the reserve and who later pleaded guilty."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E10",
+      "name": "Assistant Director of Wild Life",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who applied for the petitioner's bail."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E11",
+      "name": "Medical officer of the Welikanda Hospital",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor who examined the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E12",
+      "name": "Inspector General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer asked to instruct police stations."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E13",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation and costs."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E14",
+      "name": "Acting Magistrate of Polonnaruwa",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that remanded the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E15",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E16",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the main judgment."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E17",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed and gave further reasons."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E18",
+      "name": "Goonewardena, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed except on Article 13(2)."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E19",
+      "name": "R. K. W. Goonasekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E20",
+      "name": "Upawansa Yapa, P.C., Additional Solicitor General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first to fourth respondents."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E21",
+      "name": "L. C. Seneviratne, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the fifth and sixth respondents."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E22",
+      "name": "Minneriya - Giritale Nature Reserve",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The reserve where trees were cut illegally."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E23",
+      "name": "Deke Ela",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the sixth respondent stopped the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E24",
+      "name": "Polonnaruwa Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The police station where the petitioner was arrested and assaulted."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E25",
+      "name": "Iron rod",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The petitioner's rod, used to hit the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E26",
+      "name": "Section 109 of the Criminal Procedure Code",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The duty of the police to record a complaint and look into it."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E27",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to suffer torture or cruel, inhuman or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E28",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E29",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be arrested only by lawful procedure and to be told the reason."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E30",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be brought before a judge."
+    },
+    {
+      "entity_id": "SLLR-1995-V1-035_E31",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power over violations by executive or administrative action."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1995-V1-035_F1",
+      "fact_type": "ACTION",
+      "description": "On 26 April 1991 the petitioner arrested several persons who were cutting trees in the reserve and took their carts and a tractor with timber.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "he had arrested four persons who were felling trees and had taken into his custody a hand tractor loaded with timber"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPECTS_ARRESTED_IN_RESERVE",
+        "description": "Suspects arrested in reserve"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Officer who arrested",
+          "role_description": "Officer who arrested"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E9",
+          "raw_role": "Persons arrested",
+          "role_description": "Persons arrested"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E22",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F2",
+      "fact_type": "EVENT",
+      "description": "The sixth respondent stopped the petitioner and asked for the suspects to be released, but the petitioner refused.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "requested him to release them if there was a possibility"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASE_OF_SUSPECTS_REQUESTED",
+        "description": "Release of suspects requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Person who refused",
+          "role_description": "Person who refused"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E9",
+          "raw_role": "Suspects",
+          "role_description": "Suspects"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E23",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the sixth respondent then hit the petitioner with the petitioner's own iron rod, and that the seventh respondent and others joined in.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "the 6th respondent had grabbed the iron rod which he had, and hit the petitioner several times with it"
+      },
+      "predicate": {
+        "raw_predicate": "ATTACKED_ON_THE_ROAD",
+        "description": "Attacked on the road"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E8",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E25",
+          "raw_role": "Weapon",
+          "role_description": "Weapon"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E23",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F4",
+      "fact_type": "CONTENTION",
+      "description": "The sixth respondent said that the suspects had only collected firewood, and that the petitioner was drunk and tried to hit and stab the sixth respondent.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "lunged at him with the iron rod"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ATTACKED_FIRST",
+        "description": "Petitioner attacked first"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E25",
+          "raw_role": "Object",
+          "role_description": "Object"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F5",
+      "fact_type": "EVENT",
+      "description": "The petitioner came to the Polonnaruwa Police Station with bleeding injuries, but the petitioner's complaint was not recorded there.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "he had come to the Polonnaruwa police station with bleeding injuries on the day in question for the purpose of lodging a complaint"
+      },
+      "predicate": {
+        "raw_predicate": "CAME_TO_POLICE_TO_COMPLAIN",
+        "description": "Came to police to complain"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Person who came to complain",
+          "role_description": "Person who came to complain"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E24",
+          "raw_role": "Police station",
+          "role_description": "Police station"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Officer on duty",
+          "role_description": "Officer on duty"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F6",
+      "fact_type": "EVENT",
+      "description": "The third respondent arrested the petitioner at the station on the sixth respondent's complaint.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "He had arrested the petitioner on the complaint made by the 6th respondent having explained the charge to him"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ARRESTED",
+        "description": "Petitioner arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Officer who arrested",
+          "role_description": "Officer who arrested"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Person who complained",
+          "role_description": "Person who complained"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E24",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F7",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the fifth, sixth and seventh respondents beat the petitioner in the charge room while the third and fourth respondents watched.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "had assaulted the petitioner with the iron rod while the 6th and 7th respondents and the 6th respondent’s brother assaulted the petitioner with hands and feet"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_IN_CHARGE_ROOM",
+        "description": "Assaulted in charge room"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E6",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E8",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Officer present",
+          "role_description": "Officer present"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E5",
+          "raw_role": "Officer present",
+          "role_description": "Officer present"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E25",
+          "raw_role": "Weapon",
+          "role_description": "Weapon"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E24",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F8",
+      "fact_type": "EVENT",
+      "description": "A medical officer examined the petitioner that night and found no smell of liquor.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "According to the medical officer the petitioner was not even smelling of liquor"
+      },
+      "predicate": {
+        "raw_predicate": "EXAMINED_BY_DOCTOR",
+        "description": "Examined by doctor"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E11",
+          "raw_role": "Doctor",
+          "role_description": "Doctor"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Person examined",
+          "role_description": "Person examined"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F9",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 27 April 1991 the police brought the petitioner before the Acting Magistrate, who remanded the petitioner until 3 May.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "The Magistrate however made an order for remand up to the 3rd of May 1991"
+      },
+      "predicate": {
+        "raw_predicate": "REMANDED",
+        "description": "Remanded"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E14",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E3",
+          "raw_role": "Officer responsible",
+          "role_description": "Officer responsible"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F10",
+      "fact_type": "EVENT",
+      "description": "On 29 April 1991 the petitioner was released on bail on the Assistant Director's application, and complained at Police Headquarters the next day.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "On the 29th of April 1991 on an application made by the Assistant Director of Wild Life the petitioner was released on bail"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASED_ON_BAIL",
+        "description": "Released on bail"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E10",
+          "raw_role": "Officer who applied",
+          "role_description": "Officer who applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F11",
+      "fact_type": "EVENT",
+      "description": "The persons whom the petitioner had arrested pleaded guilty to entering the reserve, cutting trees and escaping from custody.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "all the accused had pleaded guilty to the charges in the Magistrate Court of Polonnaruwa"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPECTS_PLEADED_GUILTY",
+        "description": "Suspects pleaded guilty"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E9",
+          "raw_role": "Persons who pleaded guilty",
+          "role_description": "Persons who pleaded guilty"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Officer who charged them",
+          "role_description": "Officer who charged them"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F12",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner claimed violations of Articles 11, 12, 13(1) and 13(2) by the second to seventh respondents.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "the alleged infringement of his Fundamental Rights guaranteed by Articles 11, 12, 13(1) and 13(2) of the Constitution by the 2nd to 7th respondents"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E6",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E8",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E27",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E28",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E29",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E30",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E31",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F13",
+      "fact_type": "CONTENTION",
+      "description": "The Additional Solicitor General argued that the arrest was lawful and that the assault was unexpected and stopped at once.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "it was an unexpected and unforeseen incident and the 3rd and 4th respondents had immediately taken preventive action"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_ACTED_LAWFULLY",
+        "description": "Police acted lawfully"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E20",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E3",
+          "raw_role": "Officer defended",
+          "role_description": "Officer defended"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Officer defended",
+          "role_description": "Officer defended"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E5",
+          "raw_role": "Officer defended",
+          "role_description": "Officer defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F14",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the fifth and sixth respondents argued that the event in the charge room was only a skirmish and that nothing links them to what the police did.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "There was no evidence to connect the 5th, 6th and 7th respondents with the acts of commission or omission on the part of the police"
+      },
+      "predicate": {
+        "raw_predicate": "POLITICIANS_NOT_LIABLE_FOR_POLICE",
+        "description": "Politicians not liable for police"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E21",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E6",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E8",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F15",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that the second to seventh respondents acted together in the arrest, detention and assault.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "they have together and in concert with one another illegally arrested the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_AND_POLITICIANS_ACTED_TOGETHER",
+        "description": "Police and politicians acted together"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E5",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E6",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E8",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F16",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Fernando, J. held that the petitioner's account is more probable, as the suspects had timber and pleaded guilty and the other accounts do not agree.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the petitioner’s version is more probable than that of the 5th and 6th respondents"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_PETITIONERS_VERSION_MORE_PROBABLE",
+        "description": "Separate petitioners version more probable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E17",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Person believed",
+          "role_description": "Person believed"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E6",
+          "raw_role": "Person not believed",
+          "role_description": "Person not believed"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Person not believed",
+          "role_description": "Person not believed"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E9",
+          "raw_role": "Suspects",
+          "role_description": "Suspects"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F17",
+      "fact_type": "STATE",
+      "description": "The Court held that the police were indifferent or hostile to the petitioner from the start and acted for improper reasons.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "adopted an indifferent if not a hostile attitude towards the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_HOSTILE_TO_PETITIONER",
+        "description": "Police hostile to petitioner"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E3",
+          "raw_role": "Officer at fault",
+          "role_description": "Officer at fault"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Officer at fault",
+          "role_description": "Officer at fault"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E5",
+          "raw_role": "Officer at fault",
+          "role_description": "Officer at fault"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F18",
+      "fact_type": "DECISION",
+      "description": "Section 109 of the Criminal Procedure Code obliges the police to record information about an offence.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "makes it mandatory for a police officer to record any information relating to the commission of an offence in the Information Book"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_MUST_RECORD_COMPLAINTS",
+        "description": "Police must record complaints"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E26",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F19",
+      "fact_type": "STATE",
+      "description": "The Court held that the arrest was unlawful and that the petitioner was not told the charge; recording the petitioner's complaint would have shown that there was no need for an arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "the arrest of the petitioner by the 3rd respondent on 26.04.91 was unlawful"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_UNLAWFUL_WITHOUT_REASON",
+        "description": "Arrest unlawful without reason"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Officer who arrested",
+          "role_description": "Officer who arrested"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F20",
+      "fact_type": "STATE",
+      "description": "The Court held that the second respondent knowingly accepted the unlawful arrest by not releasing the petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "he himself had deliberately acquiesced and condoned the illegal arrest and detention of the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "SECOND_RESPONDENT_ACCEPTED_ARREST",
+        "description": "Second respondent accepted arrest"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E3",
+          "raw_role": "Officer at fault",
+          "role_description": "Officer at fault"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F21",
+      "fact_type": "DECISION",
+      "description": "The Court held that the arrest and detention by the second and third respondents violated Articles 13(1) and 13(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "the arrest and the subsequent detention of the petitioner from 26.04.91 to 27.04.91 by the 2nd and 3rd respondents was unwarranted in law"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLES_13_1_AND_13_2_VIOLATED",
+        "description": "Articles 13 1 and 13 2 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E29",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E30",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F22",
+      "fact_type": "STATE",
+      "description": "The Court held that the fifth, sixth and seventh respondents assaulted the petitioner in the charge room, as the police officers' own affidavits admit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "the 5th, 6th and 7th respondents with certain others had assaulted the petitioner while he was seated in the charge room"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULT_IN_CUSTODY_PROVED",
+        "description": "Assault in custody proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E6",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E8",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Officer who admitted it",
+          "role_description": "Officer who admitted it"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E5",
+          "raw_role": "Officer who admitted it",
+          "role_description": "Officer who admitted it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F23",
+      "fact_type": "DECISION",
+      "description": "The Court held that Article 11 was violated by the third to seventh respondents, because the third and fourth respondents allowed the assault by doing nothing.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "by their strange and inexplicable inaction permitted the 5th, 6th and 7th respondents to subject the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_VIOLATED",
+        "description": "Article 11 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E5",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E6",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E8",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E27",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F24",
+      "fact_type": "DECISION",
+      "description": "The failure of officials to act can also deny a person the equal protection of the law.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "The view that culpable official state inaction may also constitute a denial of equal protection"
+      },
+      "predicate": {
+        "raw_predicate": "INACTION_CAN_DENY_EQUAL_PROTECTION",
+        "description": "Inaction can deny equal protection"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E28",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F25",
+      "fact_type": "DECISION",
+      "description": "The Court held that the second and third respondents violated Article 12(1), as they arrested the petitioner at once but took no action against the attackers.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "his fundamental right guaranteed by Article 12(1) of the Constitution has been infringed by the 2nd and 3rd respondents"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E28",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F26",
+      "fact_type": "DECISION",
+      "description": "A person without official status is also responsible under Article 126 if that person improperly takes part with officials in violating rights.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "responsibility under Article 126 would extend to any respondent who has no executive status but is proved to be guilty of impropriety, connivance or any such similar conduct with the executive"
+      },
+      "predicate": {
+        "raw_predicate": "PRIVATE_PERSONS_CAN_BE_RESPONSIBLE",
+        "description": "Private persons can be responsible"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E31",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F27",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Fernando, J. held that a private act becomes executive action if officials approve it, help it or fail to stop it when they must, and that a person who causes officials to violate rights is also responsible.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The act of a private individual would be executive if such act is done with the authority of the executive"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_PRIVATE_ACT_CAN_BE_EXECUTIVE",
+        "description": "Separate private act can be executive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E17",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E31",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F28",
+      "fact_type": "STATE",
+      "description": "The Court held that the police acted under the strong influence of the fifth, sixth and seventh respondents, who are responsible for the arrest and detention too.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "was heavily influenced by the overbearing presence and participation of the 5th, 6th and 7th respondents"
+      },
+      "predicate": {
+        "raw_predicate": "POLITICIANS_INFLUENCED_POLICE",
+        "description": "Politicians influenced police"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E6",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E8",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E3",
+          "raw_role": "Officer influenced",
+          "role_description": "Officer influenced"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Officer influenced",
+          "role_description": "Officer influenced"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E5",
+          "raw_role": "Officer influenced",
+          "role_description": "Officer influenced"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F29",
+      "fact_type": "DECISION",
+      "description": "In dissent on this point, Goonewardena, J. held that Article 13(2) was not violated, because the petitioner was brought before the Magistrate within the time allowed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "I would therefore hold that there has been no violation of Article 13(2) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_ARTICLE_13_2_NOT_VIOLATED",
+        "description": "Dissent article 13 2 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E30",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E14",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F30",
+      "fact_type": "STATE",
+      "description": "The Court held that this happened to the petitioner only for doing an official duty fairly, and that public servants must be encouraged to do so.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 33,
+        "evidence_text": "entirely attributable to his endeavour to perform his official functions without fear or favour"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_WAS_DOING_DUTY",
+        "description": "Petitioner was doing duty"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Public officer",
+          "role_description": "Public officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F31",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay Rs. 10,000 and Rs. 5,000 as costs, and the fifth, sixth and seventh respondents to pay Rs. 10,000 each.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "the 5th - 7th respondents are each ordered to pay compensation in a sum of Rs. 10,000/-"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_AND_POLITICIANS_TO_PAY",
+        "description": "State and politicians to pay"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E13",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E6",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E7",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E8",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F32",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the second respondent to pay Rs. 4,000, the third respondent Rs. 4,000 in all and the fourth respondent Rs. 2,000.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "the 3rd and 4th respondents are each ordered to pay compensation in a sum of Rs. 2,000/-"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_OFFICERS_TO_PAY",
+        "description": "Police officers to pay"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E3",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E4",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E5",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1995-V1-035_F33",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Fernando, J. trusted that the Inspector General of Police will tell police stations to treat visitors with care and courtesy.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "I trust that the Inspector General of Police will give appropriate instructions to Officers-in-Charge of Police stations"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_IGP_SHOULD_INSTRUCT",
+        "description": "Separate igp should instruct"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1995-V1-035_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E17",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1995-V1-035_E12",
+          "raw_role": "Officer asked to act",
+          "role_description": "Officer asked to act"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F1",
+      "target_fact_id": "SLLR-1995-V1-035_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ARRESTS_TO_REQUEST",
+      "description": "The sixth respondent came because of these arrests.",
+      "evidence_text": "he was requested to intervene with the authorities on their behalf"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F2",
+      "target_fact_id": "SLLR-1995-V1-035_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_ATTACK",
+      "description": "The petitioner said that the attack followed the refusal.",
+      "evidence_text": "angry that the petitioner had resisted his improper efforts to secure the release of the suspects"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F3",
+      "target_fact_id": "SLLR-1995-V1-035_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ATTACK_TO_COMPLAINT",
+      "description": "The petitioner went to the police about this attack.",
+      "evidence_text": "to complain of an assault on him that day"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F5",
+      "target_fact_id": "SLLR-1995-V1-035_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "COMPLAINT_THEN_ARREST",
+      "description": "The petitioner was arrested while waiting to complain.",
+      "evidence_text": "While he was recording this complaint the petitioner had walked into the Police station"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F6",
+      "target_fact_id": "SLLR-1995-V1-035_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_ASSAULT",
+      "description": "The petitioner said that the assault came after the arrest.",
+      "evidence_text": "There after the 5th respondent arrived at the Police station"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F7",
+      "target_fact_id": "SLLR-1995-V1-035_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ASSAULT_THEN_EXAMINATION",
+      "description": "The petitioner was taken to a doctor later that night.",
+      "evidence_text": "Around 8.30 p.m. that night the petitioner had been taken to the medical officer"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F8",
+      "target_fact_id": "SLLR-1995-V1-035_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EXAMINATION_THEN_REMAND",
+      "description": "The petitioner was remanded the next evening.",
+      "evidence_text": "Some time in the evening of 27.04.91"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F9",
+      "target_fact_id": "SLLR-1995-V1-035_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMAND_THEN_BAIL",
+      "description": "The petitioner got bail two days later.",
+      "evidence_text": "with instructions to appear in the Polonnaruwa Magistrate’s Court on 03.05.91"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F4",
+      "target_fact_id": "SLLR-1995-V1-035_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ATTACK_STORY_REJECTED",
+      "description": "The sixth respondent's account was not believed.",
+      "evidence_text": "the 6th respondent gives inconsistent explanations for the petitioner’s injuries"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F11",
+      "target_fact_id": "SLLR-1995-V1-035_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GUILTY_PLEAS_TO_BELIEF",
+      "description": "The pleas show that the petitioner's arrests were right.",
+      "evidence_text": "This tends to support the petitioner's version"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F13",
+      "target_fact_id": "SLLR-1995-V1-035_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LAWFUL_ARREST_ARGUMENT_REJECTED",
+      "description": "The Court rejected this argument.",
+      "evidence_text": "I regret that I am unable to accept this submission"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F18",
+      "target_fact_id": "SLLR-1995-V1-035_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RECORDING_DUTY_NOT_DONE",
+      "description": "The police did not follow this duty.",
+      "evidence_text": "had the 2nd respondent complied with the provisions of Section 109"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F11",
+      "target_fact_id": "SLLR-1995-V1-035_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GUILTY_PLEAS_TO_UNLAWFUL_ARREST",
+      "description": "The petitioner was only doing an official duty.",
+      "evidence_text": "the petitioner was merely discharging his duties as a public officer"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F19",
+      "target_fact_id": "SLLR-1995-V1-035_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNLAWFUL_ARREST_TO_VIOLATION",
+      "description": "The unlawful arrest is the basis of the violation.",
+      "evidence_text": "I therefore hold that the arrest and the subsequent detention"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F20",
+      "target_fact_id": "SLLR-1995-V1-035_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ACCEPTANCE_TO_VIOLATION",
+      "description": "The second respondent is responsible for this reason.",
+      "evidence_text": "The fact that he had not forthwith taken steps to release the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F7",
+      "target_fact_id": "SLLR-1995-V1-035_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ASSAULT_CLAIM_ACCEPTED",
+      "description": "The Court accepted this claim.",
+      "evidence_text": "has also in my view been established"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F14",
+      "target_fact_id": "SLLR-1995-V1-035_F28",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_LINK_ARGUMENT_REJECTED",
+      "description": "The Court rejected this argument.",
+      "evidence_text": "having regard to the totality of the evidence in this case"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F15",
+      "target_fact_id": "SLLR-1995-V1-035_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ACTED_TOGETHER_ACCEPTED",
+      "description": "The Court accepted this argument.",
+      "evidence_text": "I am of the view that there is merit in this submission of counsel"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F22",
+      "target_fact_id": "SLLR-1995-V1-035_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ASSAULT_TO_VIOLATION",
+      "description": "The assault in custody violates Article 11.",
+      "evidence_text": "to cruel and degrading treatment and thereby infringed the fundamental right of the petitioner guaranteed by Article 11"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F17",
+      "target_fact_id": "SLLR-1995-V1-035_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HOSTILITY_TO_VIOLATION",
+      "description": "The police treated the two sides differently.",
+      "evidence_text": "the police officers have acted with some degree of indifference if not hostility towards him"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F24",
+      "target_fact_id": "SLLR-1995-V1-035_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INACTION_RULE_APPLIED",
+      "description": "The police did nothing about the attackers.",
+      "evidence_text": "deliberately refrained from apprehending the suspects as they were entitled to do in law"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F26",
+      "target_fact_id": "SLLR-1995-V1-035_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRIVATE_RESPONSIBILITY_TO_PAYMENT",
+      "description": "The politicians can therefore be ordered to pay.",
+      "evidence_text": "this Court very wide powers in this regard"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F27",
+      "target_fact_id": "SLLR-1995-V1-035_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FURTHER_REASONS_FOR_RULE",
+      "description": "These further reasons support the same result.",
+      "evidence_text": "It is for these reasons that I agree that the 3rd - 7th respondents are liable for the assault on the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F28",
+      "target_fact_id": "SLLR-1995-V1-035_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INFLUENCE_TO_PAYMENT",
+      "description": "They caused the violations by the police.",
+      "evidence_text": "The violation was induced or instigated by the 5th to 7th respondents"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F29",
+      "target_fact_id": "SLLR-1995-V1-035_F21",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "DISSENT_ON_DETENTION",
+      "description": "One judge did not agree on Article 13(2).",
+      "evidence_text": "I do not see it as a necessary legal consequence"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F21",
+      "target_fact_id": "SLLR-1995-V1-035_F32",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "DETENTION_TO_PAYMENT",
+      "description": "The payment covers this violation.",
+      "evidence_text": "In respect of the violation of the petitioner’s right under Articles 12(1), 13(1), and 13(2)"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F23",
+      "target_fact_id": "SLLR-1995-V1-035_F31",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "ASSAULT_TO_PAYMENT",
+      "description": "The payment covers this violation.",
+      "evidence_text": "In respect of the violation of the petitioner’s rights under Articles 11, 12(1), 13(1) and 13(2)"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F23",
+      "target_fact_id": "SLLR-1995-V1-035_F32",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "INACTION_TO_PAYMENT",
+      "description": "The two constables pay for allowing the assault.",
+      "evidence_text": "In respect of the violation of the petitioner’s right under Article 11"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F25",
+      "target_fact_id": "SLLR-1995-V1-035_F32",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "UNEQUAL_TREATMENT_TO_PAYMENT",
+      "description": "The payment covers this violation.",
+      "evidence_text": "the 2nd respondent is ordered to pay compensation in a sum of Rs. 4,000/-"
+    },
+    {
+      "source_fact_id": "SLLR-1995-V1-035_F30",
+      "target_fact_id": "SLLR-1995-V1-035_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DUTY_TO_AMOUNT",
+      "description": "The Court considered this in the relief.",
+      "evidence_text": "In considering the relief to be granted in this case"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1991-V1-002",
+      "cited_case_title": "Ramupillai v. Perera (1991) 1 Sri LR 11, 74-75",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "delegated legislation is appropriately termed administrative, although it has both legislative and executive features"
+    },
+    {
+      "cited_case_id": "SLLR-1992-V2-015",
+      "cited_case_title": "Jayathevan v. A.G. S.C. Application 192/91",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "delegated legislation is appropriately termed administrative, although it has both legislative and executive features"
+    },
+    {
+      "cited_case_id": "NLR-64-313",
+      "cited_case_title": "R. v. Liyanage (1962) 64 NLR 313",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "either intrinsically or upon the application of a historical test"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Alwis v. Raymond S.C. Application No. 145/87",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "see the examples suggested in Alwis v. Raymond"
+    },
+    {
+      "cited_case_id": "SLLR-1990-V1-015",
+      "cited_case_title": "Shaul Hameed v. Ranasinghe (1990) 1 Sri LR 104",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "this court has the power to make an appropriate order even against a respondent who has no executive status"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Wimalaguna v. Widanegama S.C. Application No. 11/90",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "acts done by virtue of authority conferred in any other manner"
+    },
+    {
+      "cited_case_id": "SLLR-1990-V2-009",
+      "cited_case_title": "Somawathie v. Weerasinghe (1990) 2 Sri LR 121, 128-129",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "That jurisdiction cannot be expanded by twisting, stretching or perverting the Constitutional provisions"
+    },
+    {
+      "cited_case_id": "KB-1948-1-223",
+      "cited_case_title": "Associated Provincial Picture Houses Ltd. v. Wednesbury Corporation (1948) 1 KB 223, 229",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "mala fide is interchangeable with unreasonableness and extraneous consideration"
+    },
+    {
+      "cited_case_id": "AC-1947-573",
+      "cited_case_title": "Christy v. Leachinsky (1947) AC 573, 588",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "he has the opportunity of giving an explanation of any misunderstanding"
+    },
+    {
+      "cited_case_id": "ALLER-1944-1-326",
+      "cited_case_title": "Dumbell v. Roberts (1944) 1 All ER 326, 329",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "every man should be presumed innocent until he is found guilty applies also to the police function of arrest"
+    },
+    {
+      "cited_case_id": "NLR-52-324",
+      "cited_case_title": "Muthusamy v. Kannangara (1951) 52 NLR 324, 330",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "every man should be presumed innocent until he is found guilty applies also to the police function of arrest"
+    },
+    {
+      "cited_case_id": "US-345-715",
+      "cited_case_title": "Burton v. Wilmington Parking Authority et al (1961) 345 US 715",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "by its inaction the Authority and through it the state"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Lynch v. USA 189 F 2nd 476 (5th CIR 1951)",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "the law now is that culpable official inaction may also constitute a denial of equal protection"
+    }
+  ]
+}

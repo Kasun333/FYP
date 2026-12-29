@@ -1,0 +1,2335 @@
+{
+  "case_id": "SLLR-1983-V2-012",
+  "case_title": "JANATHA FINANCE AND INVESTMENTS LTD V. LIYANAGE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1983-02-14",
+    "case_number": "S.C. APPLICATION NO. 127 OF 1982"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1983-V2-012_E1",
+      "name": "Janatha Finance and Investments Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The petitioner, a private company that ran the J.F. & I. Printers."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E2",
+      "name": "Don John Francis Douglas Liyanage",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, Secretary to the Ministry of State and the Competent Authority."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E3",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, whose officers sealed the press."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E4",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that dismissed the application."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E5",
+      "name": "Ranasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E6",
+      "name": "Sharvananda, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E7",
+      "name": "Victor Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E8",
+      "name": "Dr. Neville Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chairman of the petitioner's Board of Directors and an active politician."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E9",
+      "name": "Naomal Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The General Manager of the petitioner and son of Dr. Fernando."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E10",
+      "name": "President Jayewardene",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The President of Sri Lanka, who declared the emergency."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E11",
+      "name": "Mrs. Bandaranaike",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The president of the Sri Lanka Freedom Party."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E12",
+      "name": "H.S.R. Kobbekaduwa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Sri Lanka Freedom Party candidate for President."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E13",
+      "name": "Sri Lanka Freedom Party",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The opposition party that Dr. Fernando joined in 1982."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E14",
+      "name": "United National Party",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The party that expelled Dr. Fernando in 1981."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E15",
+      "name": "Criminal Investigation Department",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The police department that searched the press and gave information."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E16",
+      "name": "P.B.G. Aluvihare",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Acting Director of the Criminal Investigation Department, who gave an affidavit."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E17",
+      "name": "National Security Council",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "One of the official sources named by the first respondent."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E18",
+      "name": "Ministry of Defence officials",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Two officials named as official sources."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E19",
+      "name": "Nihal Jayawickrema",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E20",
+      "name": "Deputy Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "M.S. Aziz, counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E21",
+      "name": "Petitioner's printing press at Kalapaluwawa",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The printing press that was sealed."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E22",
+      "name": "Order P1",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The first sealing order, dated 3 November 1982."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E23",
+      "name": "Order P2",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The second sealing order, dated 20 November 1982."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E24",
+      "name": "Document X1",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The report of 3 November 1982 by the Director of the Criminal Investigation Department."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E25",
+      "name": "Spurious rice ration book",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The false ration book taken from the press premises."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E26",
+      "name": "Regulation 14(7) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that allows the Competent Authority to close a printing press."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E27",
+      "name": "Emergency (Miscellaneous Provisions and Powers) Regulations No. 2 and No. 3 of 1982",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The emergency regulations made in October and November 1982."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E28",
+      "name": "Public Security Ordinance",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The Ordinance under which the emergency was declared."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E29",
+      "name": "Interpretation Ordinance",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The Ordinance whose section 22 limits court review."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E30",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E31",
+      "name": "Article 12(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee against discrimination on political opinion."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E32",
+      "name": "Article 15(7) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that allows restrictions prescribed by law."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E33",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that gives the Court jurisdiction."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E34",
+      "name": "Article 155(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on the power to make emergency regulations."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E35",
+      "name": "Supreme Court Rules 1978",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The rules that set time limits for affidavits."
+    },
+    {
+      "entity_id": "SLLR-1983-V2-012_E36",
+      "name": "Other printing presses named in X1",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The three other presses that received similar orders."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1983-V2-012_F1",
+      "fact_type": "EVENT",
+      "description": "On 20 October 1982 the President declared a state of emergency and made Emergency Regulations No. 2 of 1982.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "declared, around 6 p.m.. a state of public emergency in Sri Lanka"
+      },
+      "predicate": {
+        "raw_predicate": "EMERGENCY_DECLARED",
+        "description": "Emergency declared"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E10",
+          "raw_role": "Declaring authority",
+          "role_description": "Declaring authority"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E28",
+          "raw_role": "Ordinance used",
+          "role_description": "Ordinance used"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E27",
+          "raw_role": "Regulations made",
+          "role_description": "Regulations made"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F2",
+      "fact_type": "EVENT",
+      "description": "The President appointed the first respondent as the Competent Authority for Regulation 14.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "appoint the 1st Respondent to be the Competent Authority for the purpose of Regulation 14"
+      },
+      "predicate": {
+        "raw_predicate": "COMPETENT_AUTHORITY_APPOINTED",
+        "description": "Competent authority appointed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E10",
+          "raw_role": "Appointing authority",
+          "role_description": "Appointing authority"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Appointee",
+          "role_description": "Appointee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F3",
+      "fact_type": "EVENT",
+      "description": "On 3 November 1982 the first respondent made order P1, and the police took possession of the press and sealed it.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "took possession of and sealed up the aforesaid premises"
+      },
+      "predicate": {
+        "raw_predicate": "ORDER_P1_AND_SEALING",
+        "description": "Order p1 and sealing"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Maker of order",
+          "role_description": "Maker of order"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E22",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E3",
+          "raw_role": "Officer enforcing",
+          "role_description": "Officer enforcing"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E21",
+          "raw_role": "Premises sealed",
+          "role_description": "Premises sealed"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Owner",
+          "role_description": "Owner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F4",
+      "fact_type": "EVENT",
+      "description": "On 20 November 1982 the President extended the emergency and Regulations No. 3 of 1982 were made.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the President made a further proclamation extending the said state of emergency"
+      },
+      "predicate": {
+        "raw_predicate": "EMERGENCY_EXTENDED",
+        "description": "Emergency extended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E10",
+          "raw_role": "Proclaiming authority",
+          "role_description": "Proclaiming authority"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E27",
+          "raw_role": "Regulations made",
+          "role_description": "Regulations made"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F5",
+      "fact_type": "EVENT",
+      "description": "On 20 November 1982 the first respondent made order P2, which said that the press was likely to be used for documents that would prejudice national security.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "is likely to be used for the production of documents containing matter which is in my opinion calculated to prejudice the interests of national security"
+      },
+      "predicate": {
+        "raw_predicate": "ORDER_P2_MADE",
+        "description": "Order p2 made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Maker of order",
+          "role_description": "Maker of order"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E23",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E21",
+          "raw_role": "Press concerned",
+          "role_description": "Press concerned"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E3",
+          "raw_role": "Officer authorised",
+          "role_description": "Officer authorised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F6",
+      "fact_type": "EVENT",
+      "description": "The premises were handed back to the petitioner on 3 January 1983.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the said premises were handed back to the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "PREMISES_RETURNED",
+        "description": "Premises returned"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E3",
+          "raw_role": "Officer in possession",
+          "role_description": "Officer in possession"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Owner",
+          "role_description": "Owner"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E21",
+          "raw_role": "Premises",
+          "role_description": "Premises"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner asked for a declaration that order P2 was void for infringing Article 12(1) and (2), for return of the press and for Rs. 30,000 a day.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "is null and void for the reason that it constitutes an infringement"
+      },
+      "predicate": {
+        "raw_predicate": "PROCEEDINGS_FILED",
+        "description": "Proceedings filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E3",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E23",
+          "raw_role": "Order challenged",
+          "role_description": "Order challenged"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E30",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E31",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F8",
+      "fact_type": "STATE",
+      "description": "Dr. Fernando was expelled from the United National Party in December 1981 after differences with President Jayewardene.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "Dr. Fernando was expelled from the United National Party"
+      },
+      "predicate": {
+        "raw_predicate": "EXPELLED_FROM_UNP",
+        "description": "Expelled from unp"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E8",
+          "raw_role": "Person expelled",
+          "role_description": "Person expelled"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E14",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E10",
+          "raw_role": "Person with differences",
+          "role_description": "Person with differences"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F9",
+      "fact_type": "STATE",
+      "description": "Dr. Fernando joined the Sri Lanka Freedom Party in 1982, campaigned for its presidential candidate and criticised President Jayewardene.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "was particularly critical of the leadership of President Jayewardene"
+      },
+      "predicate": {
+        "raw_predicate": "CAMPAIGNED_FOR_SLFP",
+        "description": "Campaigned for slfp"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E8",
+          "raw_role": "Campaigner",
+          "role_description": "Campaigner"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E13",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E11",
+          "raw_role": "Party president",
+          "role_description": "Party president"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E12",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E10",
+          "raw_role": "Person criticised",
+          "role_description": "Person criticised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F10",
+      "fact_type": "ACTION",
+      "description": "The petitioner printed pamphlets, a poster and portraits that were the main propaganda for the Sri Lanka Freedom Party candidate.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "were the principal propaganda material published on behalf of the Sri Lanka Freedom Party candidate"
+      },
+      "predicate": {
+        "raw_predicate": "PRINTED_PROPAGANDA",
+        "description": "Printed propaganda"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Printer",
+          "role_description": "Printer"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E13",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E12",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E11",
+          "raw_role": "Person shown",
+          "role_description": "Person shown"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F11",
+      "fact_type": "EVENT",
+      "description": "On 27 October 1982 President Jayewardene announced a Referendum on extending the life of Parliament by six years.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "to extend the life of the Parliament for a further period of 6 years"
+      },
+      "predicate": {
+        "raw_predicate": "REFERENDUM_ANNOUNCED",
+        "description": "Referendum announced"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E10",
+          "raw_role": "Person announcing",
+          "role_description": "Person announcing"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F12",
+      "fact_type": "CONTENTION",
+      "description": "The Government arrested Sri Lanka Freedom Party members, searched its headquarters and closed presses to harass the Opposition.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "with a view to harassing the Opposition and thereby impeding its campaign"
+      },
+      "predicate": {
+        "raw_predicate": "OPPOSITION_HARASSED",
+        "description": "Opposition harassed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E13",
+          "raw_role": "Party harassed",
+          "role_description": "Party harassed"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E10",
+          "raw_role": "Head of the Government",
+          "role_description": "Head of the Government"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F13",
+      "fact_type": "EVENT",
+      "description": "On 31 October 1982 the Criminal Investigation Department searched the press and took a spurious rice ration book from Naomal Fernando.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "taken charge of from Naom al Fernando"
+      },
+      "predicate": {
+        "raw_predicate": "PRESS_SEARCHED",
+        "description": "Press searched"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E15",
+          "raw_role": "Searching officers",
+          "role_description": "Searching officers"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E21",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E9",
+          "raw_role": "Person giving the book",
+          "role_description": "Person giving the book"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E25",
+          "raw_role": "Item taken",
+          "role_description": "Item taken"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F14",
+      "fact_type": "EVENT",
+      "description": "On 1 November 1982 the same department questioned Dr. Fernando.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "Dr. Fernando him self had also been question ed by these officers"
+      },
+      "predicate": {
+        "raw_predicate": "CHAIRMAN_QUESTIONED",
+        "description": "Chairman questioned"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E15",
+          "raw_role": "Questioning officers",
+          "role_description": "Questioning officers"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E8",
+          "raw_role": "Person questioned",
+          "role_description": "Person questioned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F15",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner did not print the pamphlet in the form of a rice ration book.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the Petitioner neither printed nor undertook the printing of the said pamphlet"
+      },
+      "predicate": {
+        "raw_predicate": "RATION_BOOK_NOT_PRINTED",
+        "description": "Ration book not printed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Printer denying",
+          "role_description": "Printer denying"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E25",
+          "raw_role": "Item",
+          "role_description": "Item"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F16",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent made the orders to punish Dr. Fernando for opposing the Government and to stop further campaigning.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "to victimise, punish and /or take revenge on Dr. Fernando"
+      },
+      "predicate": {
+        "raw_predicate": "ULTERIOR_PURPOSE",
+        "description": "Ulterior purpose"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E8",
+          "raw_role": "Target",
+          "role_description": "Target"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Company affected",
+          "role_description": "Company affected"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E22",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E23",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F17",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent acted maliciously and under the dictation of President Jayewardene.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "has also acted under the dictation of President Jayewardene"
+      },
+      "predicate": {
+        "raw_predicate": "ACTED_UNDER_DICTATION",
+        "description": "Acted under dictation"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E10",
+          "raw_role": "Person said to have dictated",
+          "role_description": "Person said to have dictated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F18",
+      "fact_type": "CONTENTION",
+      "description": "No similar ban was placed on other commercial printers.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "has not imposed a prohibition similar to that imposed on the Petitioner on any of the other companies"
+      },
+      "predicate": {
+        "raw_predicate": "SINGLED_OUT",
+        "description": "Singled out"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Company affected",
+          "role_description": "Company affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F19",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent denied acting from malice, for an ulterior purpose or at the dictation of another.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "been actuated by malice and that he had done so at the dictation of another"
+      },
+      "predicate": {
+        "raw_predicate": "MALICE_DENIED",
+        "description": "Malice denied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F20",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent had credible information that the press printed material likely to cause racial disharmony and violence, and spurious rice ration books.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "were calculated to cause racial disharmony between the Sinhala and Tamil communities"
+      },
+      "predicate": {
+        "raw_predicate": "CREDIBLE_INFORMATION",
+        "description": "Credible information"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E21",
+          "raw_role": "Press",
+          "role_description": "Press"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E25",
+          "raw_role": "Item",
+          "role_description": "Item"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F21",
+      "fact_type": "CONTENTION",
+      "description": "Section 8 of the Public Security Ordinance and section 22 of the Interpretation Ordinance do not exclude the Court's jurisdiction under Article 126.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "do not exclude the jurisdiction of this Court"
+      },
+      "predicate": {
+        "raw_predicate": "JURISDICTION_NOT_EXCLUDED",
+        "description": "Jurisdiction not excluded"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E28",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E29",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E33",
+          "raw_role": "Jurisdiction",
+          "role_description": "Jurisdiction"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F22",
+      "fact_type": "CONTENTION",
+      "description": "The Court cannot question the validity of the Emergency Regulations or orders made under them.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "this Court cannot question the validity and the legality of the said Orders"
+      },
+      "predicate": {
+        "raw_predicate": "ORDERS_NOT_JUSTICIABLE",
+        "description": "Orders not justiciable"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E20",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E27",
+          "raw_role": "Regulations",
+          "role_description": "Regulations"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F23",
+      "fact_type": "DECISION",
+      "description": "The provisions that exclude review apply only to acts done in good faith that are regular on their face and not tainted by malice or abuse of power.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "such exclusion would be operative only in respect of acts done in good faith"
+      },
+      "predicate": {
+        "raw_predicate": "OUSTER_ONLY_FOR_GOOD_FAITH",
+        "description": "Ouster only for good faith"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E29",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F24",
+      "fact_type": "DECISION",
+      "description": "The Court can decide challenges to Regulation 14(7) and orders under it on the grounds of ultra vires and good faith.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "this Court can entertain and determine an application"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_CAN_REVIEW",
+        "description": "Court can review"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E26",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E23",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F25",
+      "fact_type": "CONTENTION",
+      "description": "Regulation 14(7) is ultra vires Article 15(7), because it lets an officer restrict rights and allows their complete denial.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "is ultra vires Article 1 5(7) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATION_ULTRA_VIRES",
+        "description": "Regulation ultra vires"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E26",
+          "raw_role": "Provision challenged",
+          "role_description": "Provision challenged"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E32",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F26",
+      "fact_type": "DECISION",
+      "description": "Regulation 14(7) is accessible and precise enough, and does not totally deny the rights in Article 12.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "would not amount to a total denial of any of the rights"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATION_PRECISE_NOT_TOTAL_DENIAL",
+        "description": "Regulation precise not total denial"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E26",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E30",
+          "raw_role": "Right",
+          "role_description": "Right"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E31",
+          "raw_role": "Right",
+          "role_description": "Right"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F27",
+      "fact_type": "DECISION",
+      "description": "An emergency regulation counts as law for the purpose of Article 15(7).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "an emergency regulation made under the provisions of the Public Security Ordinance"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATION_IS_LAW",
+        "description": "Regulation is law"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E32",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E28",
+          "raw_role": "Source of regulations",
+          "role_description": "Source of regulations"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F28",
+      "fact_type": "DECISION",
+      "description": "The President is the sole judge of the need for emergency regulations, unless there is bad faith or an ulterior motive.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "He is the sole judge of the necessity for the regulations"
+      },
+      "predicate": {
+        "raw_predicate": "PRESIDENT_SOLE_JUDGE",
+        "description": "President sole judge"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E10",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E28",
+          "raw_role": "Ordinance",
+          "role_description": "Ordinance"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E34",
+          "raw_role": "Provision that limits the power",
+          "role_description": "Provision that limits the power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F29",
+      "fact_type": "DECISION",
+      "description": "The petitioner's challenge to the validity of Regulation 14(7) fails.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "in regard to the validity of the said Regulation 14 (7) must fail"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATION_14_7_VALID",
+        "description": "Regulation 14 7 valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E26",
+          "raw_role": "Provision upheld",
+          "role_description": "Provision upheld"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F30",
+      "fact_type": "CONTENTION",
+      "description": "The power in Regulation 14(7) is in subjective terms, so the Court cannot intervene unless there is bad faith.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "in the absence of bad faith, this Court cannot and must not intervene"
+      },
+      "predicate": {
+        "raw_predicate": "SUBJECTIVE_POWER",
+        "description": "Subjective power"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E20",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E26",
+          "raw_role": "Provision",
+          "role_description": "Provision"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Holder of power",
+          "role_description": "Holder of power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F31",
+      "fact_type": "DECISION",
+      "description": "Courts will look past subjective wording if an action seems to be outside the scope of the power.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "the Court would still disregard"
+      },
+      "predicate": {
+        "raw_predicate": "SUBJECTIVE_WORDS_NOT_FINAL",
+        "description": "Subjective words not final"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F32",
+      "fact_type": "DECISION",
+      "description": "The opinion in orders P1 and P2 was subjective, because it concerned what the press was likely to be used for.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "in terms of the judgment in the Aththa case, a subjective opinion"
+      },
+      "predicate": {
+        "raw_predicate": "OPINION_IN_ORDERS_SUBJECTIVE",
+        "description": "Opinion in orders subjective"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E22",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E23",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Person forming opinion",
+          "role_description": "Person forming opinion"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F33",
+      "fact_type": "DECISION",
+      "description": "All discretion must be used reasonably, in good faith and on proper grounds, even where it is partly subjective.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "must be exercised reasonably, and in good faith and upon proper grounds"
+      },
+      "predicate": {
+        "raw_predicate": "DISCRETION_MUST_BE_REASONABLE",
+        "description": "Discretion must be reasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F34",
+      "fact_type": "DECISION",
+      "description": "If a decision is within the bounds of reasonableness, the Court does not look further into its merits.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "it is no part of the Courts function to look further in to the merits"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_DOES_NOT_REPLACE_DECISION",
+        "description": "Court does not replace decision"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F35",
+      "fact_type": "DECISION",
+      "description": "When an order regular on its face is produced, the petitioner has the burden of rebutting the presumption that it is valid.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "the burden is on the petitioner to re but the presumption"
+      },
+      "predicate": {
+        "raw_predicate": "BURDEN_ON_PETITIONER",
+        "description": "Burden on petitioner"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Party with burden",
+          "role_description": "Party with burden"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E23",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F36",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "After a query from the Court, the respondents produced document X1 and a further affidavit of the first respondent dated 26 January 1983.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "in answer to a query addressed by this Court"
+      },
+      "predicate": {
+        "raw_predicate": "FURTHER_AFFIDAVIT_FILED",
+        "description": "Further affidavit filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E20",
+          "raw_role": "Person tendering",
+          "role_description": "Person tendering"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E24",
+          "raw_role": "Document",
+          "role_description": "Document"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F37",
+      "fact_type": "CONTENTION",
+      "description": "Counsel objected that the further affidavit was late under the Rules and would prejudice the petitioner.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "that acceptance of it would cause prejudice to the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "LATE_AFFIDAVIT_OBJECTION",
+        "description": "Late affidavit objection"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E35",
+          "raw_role": "Rules relied on",
+          "role_description": "Rules relied on"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Party affected",
+          "role_description": "Party affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F38",
+      "fact_type": "DECISION",
+      "description": "The time limits in the Rules bind the parties and do not limit the Court's inherent power to clarify a matter in the interests of justice.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "They do not detract in any way from the inherent power of the Court to probe further any matter"
+      },
+      "predicate": {
+        "raw_predicate": "LATE_AFFIDAVIT_ALLOWED",
+        "description": "Late affidavit allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E35",
+          "raw_role": "Rules interpreted",
+          "role_description": "Rules interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F39",
+      "fact_type": "CONTENTION",
+      "description": "The Acting Director stated that details of confidential information about the press were given to the first respondent before order P1.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "were communicated to the 1st Respondent by the Director before the first Order"
+      },
+      "predicate": {
+        "raw_predicate": "INFORMATION_GIVEN_BEFORE_P1",
+        "description": "Information given before p1"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E16",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E15",
+          "raw_role": "Source",
+          "role_description": "Source"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E22",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F40",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent named the official sources as members of the National Security Council and two officials of the Ministry of Defence.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "the members of the National Security Council, and"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICIAL_SOURCES_NAMED",
+        "description": "Official sources named"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E17",
+          "raw_role": "Source",
+          "role_description": "Source"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E18",
+          "raw_role": "Source",
+          "role_description": "Source"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F41",
+      "fact_type": "STATE",
+      "description": "The ration book was taken from the premises during a search, and the first respondent could take that into account.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "It is a circumstance that the 1st Respondent was entitled to take into consideration"
+      },
+      "predicate": {
+        "raw_predicate": "RATION_BOOK_RELEVANT",
+        "description": "Ration book relevant"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E25",
+          "raw_role": "Item",
+          "role_description": "Item"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E21",
+          "raw_role": "Place found",
+          "role_description": "Place found"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F42",
+      "fact_type": "STATE",
+      "description": "The first respondent considered document X1 before making order P1 on the same day.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "taken in to consideration by the 1st Respondent before he made the Order P1 on the same day"
+      },
+      "predicate": {
+        "raw_predicate": "X1_CONSIDERED_BEFORE_P1",
+        "description": "X1 considered before p1"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E24",
+          "raw_role": "Document",
+          "role_description": "Document"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E22",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F43",
+      "fact_type": "STATE",
+      "description": "Similar orders were made against the three other presses named in X1, so the petitioner was not singled out.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "It is not as if the Petitioner alone, out of the four named in XI, had been singled out"
+      },
+      "predicate": {
+        "raw_predicate": "OTHER_PRESSES_ALSO_CLOSED",
+        "description": "Other presses also closed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E36",
+          "raw_role": "Presses with similar orders",
+          "role_description": "Presses with similar orders"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E24",
+          "raw_role": "Document",
+          "role_description": "Document"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F44",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent should have contacted the Archives and the Registrar of Publications to see the printed documents.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "should have contacted the Archives and the Registrar of Publications"
+      },
+      "predicate": {
+        "raw_predicate": "SHOULD_HAVE_CHECKED_ARCHIVES",
+        "description": "Should have checked archives"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Person criticised",
+          "role_description": "Person criticised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F45",
+      "fact_type": "DECISION",
+      "description": "Failing to contact these officials does not count against the first respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "be counted against the 1st Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "ARCHIVES_CHECK_NOT_NEEDED",
+        "description": "Archives check not needed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F46",
+      "fact_type": "STATE",
+      "description": "The two weeks between the start of the emergency and the order do not fit the claim of improper motives.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "would be a comparatively long period for such a person as the 1st Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "DELAY_AGAINST_IMPROPER_MOTIVE",
+        "description": "Delay against improper motive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F47",
+      "fact_type": "DECISION",
+      "description": "The first respondent did not do something that no reasonable person would have done in the circumstances.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "cannot be said to have done what no reasonable person would have ever done"
+      },
+      "predicate": {
+        "raw_predicate": "DECISION_NOT_UNREASONABLE",
+        "description": "Decision not unreasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F48",
+      "fact_type": "DECISION",
+      "description": "The attacks on the first respondent's good faith did not succeed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "and partiality has not been shaken"
+      },
+      "predicate": {
+        "raw_predicate": "GOOD_FAITH_NOT_SHAKEN",
+        "description": "Good faith not shaken"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F49",
+      "fact_type": "DECISION",
+      "description": "Orders P1 and P2 are valid.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "I am of opinion that the Order P2 (and also P 1) is valid"
+      },
+      "predicate": {
+        "raw_predicate": "ORDERS_VALID",
+        "description": "Orders valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E22",
+          "raw_role": "Order upheld",
+          "role_description": "Order upheld"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E23",
+          "raw_role": "Order upheld",
+          "role_description": "Order upheld"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F50",
+      "fact_type": "DECISION",
+      "description": "The petitioner did not prove an infringement of Article 12(1) or (2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "of either of the Petitioner's Fundamental Rights recognized in Article 12(1) and (2) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_NOT_VIOLATED",
+        "description": "Article 12 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Party with burden",
+          "role_description": "Party with burden"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E30",
+          "raw_role": "Right not infringed",
+          "role_description": "Right not infringed"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E31",
+          "raw_role": "Right not infringed",
+          "role_description": "Right not infringed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1983-V2-012_F51",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "I make order dismissing the Petitioner's application, but without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1983-V2-012_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E5",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E6",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1983-V2-012_E7",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F1",
+      "target_fact_id": "SLLR-1983-V2-012_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EMERGENCY_THEN_APPOINTMENT",
+      "description": "The first respondent was appointed after the emergency regulations were made.",
+      "evidence_text": "acting in terms of Regulation 2 of the said Emergency Regulations"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F2",
+      "target_fact_id": "SLLR-1983-V2-012_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPOINTMENT_THEN_ORDER",
+      "description": "The first respondent made order P1 after being appointed.",
+      "evidence_text": "the Order P1 was made by the 1st Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F13",
+      "target_fact_id": "SLLR-1983-V2-012_F14",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SEARCH_THEN_QUESTIONING",
+      "description": "Dr. Fernando was questioned the day after the search.",
+      "evidence_text": "Dr. Fernando him self had also been question ed"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F14",
+      "target_fact_id": "SLLR-1983-V2-012_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "QUESTIONING_THEN_SEALING",
+      "description": "The press was sealed after the questioning.",
+      "evidence_text": "thereafter, on 3 .1 1 .8 2 , the Order P1 was made"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F3",
+      "target_fact_id": "SLLR-1983-V2-012_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FIRST_ORDER_THEN_SECOND",
+      "description": "Order P2 followed order P1.",
+      "evidence_text": "a second order, P2, was also made thereafter"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F4",
+      "target_fact_id": "SLLR-1983-V2-012_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EXTENSION_THEN_SECOND_ORDER",
+      "description": "Order P2 was made on the day the emergency was extended.",
+      "evidence_text": "On the same day the Order P2"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F5",
+      "target_fact_id": "SLLR-1983-V2-012_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SECOND_ORDER_THEN_RETURN",
+      "description": "The premises were returned after order P2.",
+      "evidence_text": "continued to be in possession of the Petitioner's said premises until"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F9",
+      "target_fact_id": "SLLR-1983-V2-012_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POLITICS_BEHIND_CLAIM",
+      "description": "Dr. Fernando's campaign is given as the reason for the claimed revenge.",
+      "evidence_text": "for actively campaigning against and publicly criticising President Jayewardene"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F10",
+      "target_fact_id": "SLLR-1983-V2-012_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRINTING_BEHIND_CLAIM",
+      "description": "The printing for the Sri Lanka Freedom Party is also given as a reason for the claimed revenge.",
+      "evidence_text": "for printing literature for and on behalf of the S.L.F.P"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F16",
+      "target_fact_id": "SLLR-1983-V2-012_F19",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PURPOSE_DISPUTED",
+      "description": "The first respondent denied an ulterior purpose.",
+      "evidence_text": "repudiating the Petitioner's allegation"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F17",
+      "target_fact_id": "SLLR-1983-V2-012_F19",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DICTATION_DISPUTED",
+      "description": "The first respondent denied acting at the dictation of another.",
+      "evidence_text": "repudiating the Petitioner's allegation"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F22",
+      "target_fact_id": "SLLR-1983-V2-012_F24",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "JURISDICTION_OBJECTION_REJECTED",
+      "description": "The Court rejected the argument that the orders cannot be questioned.",
+      "evidence_text": "leads me to the view that this Court can entertain"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F21",
+      "target_fact_id": "SLLR-1983-V2-012_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JURISDICTION_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted that its jurisdiction was not fully excluded.",
+      "evidence_text": "operate to oust fully and finally the jurisdiction of the Courts"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F23",
+      "target_fact_id": "SLLR-1983-V2-012_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMITED_OUSTER_ALLOWS_REVIEW",
+      "description": "The limits on the ouster provisions allow the Court to review the orders.",
+      "evidence_text": "A consideration of the aforementioned Articles of the Constitution and the authorities"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F25",
+      "target_fact_id": "SLLR-1983-V2-012_F29",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ULTRA_VIRES_ARGUMENT_REJECTED",
+      "description": "The Court rejected the challenge to the regulation.",
+      "evidence_text": "the Petitioner's submission in regard to the validity"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F26",
+      "target_fact_id": "SLLR-1983-V2-012_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REQUIREMENTS_MET",
+      "description": "The regulation meets the requirements of accessibility and precision.",
+      "evidence_text": "the first and second requirements referred to above are already satisfied"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F27",
+      "target_fact_id": "SLLR-1983-V2-012_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REGULATION_IS_LAW_SO_VALID",
+      "description": "Because the regulation is law, it meets Article 15(7).",
+      "evidence_text": "does not detract from its validity"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F28",
+      "target_fact_id": "SLLR-1983-V2-012_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRESIDENT_JUDGES_NEED",
+      "description": "The President's power to judge the need supports the regulation's validity.",
+      "evidence_text": "is conclusive of their necessity"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F30",
+      "target_fact_id": "SLLR-1983-V2-012_F31",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_REVIEW_ARGUMENT_ANSWERED",
+      "description": "The Court held that subjective wording does not exclude all review.",
+      "evidence_text": "the theory of uncontrolled and unfettered discretion free from judicial review no longer holds sway"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F37",
+      "target_fact_id": "SLLR-1983-V2-012_F38",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "AFFIDAVIT_OBJECTION_REJECTED",
+      "description": "The Court rejected the objection to the further affidavit.",
+      "evidence_text": "There is no merit in the objection"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F18",
+      "target_fact_id": "SLLR-1983-V2-012_F43",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SINGLED_OUT_CLAIM_REJECTED",
+      "description": "The Court found that similar orders were made against other presses.",
+      "evidence_text": "have also been made against the other three printing -presses"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F44",
+      "target_fact_id": "SLLR-1983-V2-012_F45",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ARCHIVES_ARGUMENT_REJECTED",
+      "description": "The Court did not accept that these checks were needed.",
+      "evidence_text": "The failure to contact these officials cannot"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F33",
+      "target_fact_id": "SLLR-1983-V2-012_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASONABLENESS_TEST_APPLIED",
+      "description": "The Court applied the reasonableness test to the decision.",
+      "evidence_text": "Was it reasonable for the 1 st Respondent to have decided to do what he did"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F34",
+      "target_fact_id": "SLLR-1983-V2-012_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMITED_REVIEW_APPLIED",
+      "description": "The Court asked only whether the decision was one that no reasonable person would make.",
+      "evidence_text": "Maybe another would have not done what the 1st Respondent did"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F41",
+      "target_fact_id": "SLLR-1983-V2-012_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RATION_BOOK_SUPPORTS_DECISION",
+      "description": "The ration book was part of the material that made the decision reasonable.",
+      "evidence_text": "also in regard to the spurious rice ration -book"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F42",
+      "target_fact_id": "SLLR-1983-V2-012_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REPORT_SUPPORTS_DECISION",
+      "description": "The report X1 was part of the material that made the decision reasonable.",
+      "evidence_text": "the information supplied by the Police in the form of. at least, the document XI"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F40",
+      "target_fact_id": "SLLR-1983-V2-012_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OFFICIAL_ADVICE_SUPPORTS_DECISION",
+      "description": "The information from official sources was part of the material before the first respondent.",
+      "evidence_text": "the communications made to him by the"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F16",
+      "target_fact_id": "SLLR-1983-V2-012_F48",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "REVENGE_CLAIM_REJECTED",
+      "description": "The Court rejected the claim of political revenge.",
+      "evidence_text": "though attacked on the grounds of political vengeance"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F17",
+      "target_fact_id": "SLLR-1983-V2-012_F48",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DICTATION_CLAIM_REJECTED",
+      "description": "The Court rejected the claim of dictation.",
+      "evidence_text": "acting on the dictation of the President"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F46",
+      "target_fact_id": "SLLR-1983-V2-012_F48",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DELAY_SUPPORTS_GOOD_FAITH",
+      "description": "The delay of two weeks weighs against improper motives.",
+      "evidence_text": "was prompted by such improper motives as are alleged in the petition"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F47",
+      "target_fact_id": "SLLR-1983-V2-012_F49",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASONABLE_SO_VALID",
+      "description": "The orders are valid because the decision was not unreasonable.",
+      "evidence_text": "In this view of the matter"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F48",
+      "target_fact_id": "SLLR-1983-V2-012_F49",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GOOD_FAITH_SO_VALID",
+      "description": "The orders are valid because good faith was not disproved.",
+      "evidence_text": "In this view of the matter"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F29",
+      "target_fact_id": "SLLR-1983-V2-012_F49",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VALID_REGULATION_SUPPORTS_ORDERS",
+      "description": "The orders depend on the validity of Regulation 14(7).",
+      "evidence_text": "By virtue of the powers vested in me by Regulation 14(7)"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F49",
+      "target_fact_id": "SLLR-1983-V2-012_F50",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VALID_ORDERS_NO_INFRINGEMENT",
+      "description": "No infringement was proved because the orders are valid.",
+      "evidence_text": "The Petitioner has, in my opinion , failed to establish"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F43",
+      "target_fact_id": "SLLR-1983-V2-012_F50",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_UNEQUAL_TREATMENT",
+      "description": "The similar orders against other presses support the finding of no discrimination.",
+      "evidence_text": "It is not as if the Petitioner alone"
+    },
+    {
+      "source_fact_id": "SLLR-1983-V2-012_F50",
+      "target_fact_id": "SLLR-1983-V2-012_F51",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_INFRINGEMENT_TO_DISMISSAL",
+      "description": "The application was dismissed because no infringement was proved.",
+      "evidence_text": "For the reasons set out above"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AC-1969-2-147",
+      "cited_case_title": "Anisminic Ltd. v. The Foreign Compensation Commission (1969) 1 All ER 208",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "vide the decision of the House of Lords in the case of Anisminic"
+    },
+    {
+      "cited_case_id": "NLR-75-67",
+      "cited_case_title": "Hirdaramani v. Ratnavale 75 NLR 67",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "the decisions of the Supreme Court in Hirdaramani"
+    },
+    {
+      "cited_case_id": "NLR-75-246",
+      "cited_case_title": "Gunasekera v. De Fonseka 76 NLR 246",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Gunasekera vs. De Fonseka"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Bandulla et al, S.C. APN/GEN/6-20/74, H.C. V/1/74, S.C.M. 3.9.1974",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "S.C. APN/GEN/6-20/74"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-018",
+      "cited_case_title": "Siriwardena v. Liyanage, S.C. Application No. 120/80, S.C.M. 27.1.83",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "also furnishes the answer to the submissions made by learned Counsel for the Petitioner"
+    },
+    {
+      "cited_case_id": "AC-1942-206",
+      "cited_case_title": "Liversidge v. Anderson (1942) AC 206",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the majority decision in the English case of Liversidge v. Anderson"
+    },
+    {
+      "cited_case_id": "ALLER-1963-2-66",
+      "cited_case_title": "Ridge v. Baldwin (1963) 2 All ER 66",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "referred to by Lord Reid in Ridge v. Baldwin"
+    },
+    {
+      "cited_case_id": "ALLER-1980-1-80",
+      "cited_case_title": "IRC v. Rossminster Ltd. (1980) 1 All ER 80",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "IRC v. Roseminster Ltd"
+    },
+    {
+      "cited_case_id": "ALLER-1972-2-949",
+      "cited_case_title": "Secretary of State v. ASLEF (No. 2) (1972) 2 All ER 949",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Secretary of State v. ASLEF"
+    },
+    {
+      "cited_case_id": "ALLER-1979-3-129",
+      "cited_case_title": "A.G. of Saint Christopher v. Reynolds (1979) 3 All ER 129 (P.C.)",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "AG of Saint Christopher v. Reynolds"
+    },
+    {
+      "cited_case_id": "AC-1977-1014",
+      "cited_case_title": "Secretary of State for Education and Science v. Tameside Metropolitan Borough Council (1976) 3 WLR 641",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Secretary of State for Education and Science v . Tameside Metropolitan Borough Council"
+    },
+    {
+      "cited_case_id": "AC-1925-578",
+      "cited_case_title": "Roberts v. Hopwood (1925) AC 578",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In the case of Roberts v. Hopwood"
+    },
+    {
+      "cited_case_id": "ALLER-1968-1-694",
+      "cited_case_title": "Padfield v. Minister of Agriculture, Fisheries and Food (1968) 1 All ER 694",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In the case of Padfield v. Minister of Agriculture"
+    },
+    {
+      "cited_case_id": "AC-1971-682",
+      "cited_case_title": "In re W. (An Infant) (1971) AC 682",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "what Lord Hailsham observed in the case of In Re W. (An Infant)"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Lock's appeal",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "refers to the American case of Lock's appeal"
+    }
+  ]
+}

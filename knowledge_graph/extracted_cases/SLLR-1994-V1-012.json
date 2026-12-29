@@ -1,0 +1,871 @@
+{
+  "case_id": "SLLR-1994-V1-012",
+  "case_title": "LUCAS APPUHAMY v. MATURATA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1994-11-07",
+    "case_number": "S.C. APPLICATION NO. 87/94"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1994-V1-012_E1",
+      "name": "Lucas Appuhamy",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a bus conductor."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E2",
+      "name": "Maturata",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer in charge of the Negombo Police Station."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E4",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A police officer whom the petitioner had assaulted."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E5",
+      "name": "Sixth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A police officer in the party that arrested the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E6",
+      "name": "Second, fourth and fifth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Police officers in the party that arrested the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E7",
+      "name": "Weeraratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A person who joined the petitioner in the assault."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E8",
+      "name": "District Medical Officer, Negombo",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor who examined the petitioner on the Court's directions."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E9",
+      "name": "Medical officer who first examined the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor who saw the petitioner soon after the arrest."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E10",
+      "name": "Two officers of the Road Transport Service",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Officers to whom the petitioner was handed over after release on bail."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E11",
+      "name": "Peoplised Road Transport Service of Negombo",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The petitioner's employer."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E12",
+      "name": "Negombo Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The police station where the complaint was made."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E13",
+      "name": "Magistrates Court of Negombo",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court where an earlier case against the petitioner was pending."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E14",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E15",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E16",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E17",
+      "name": "Dheeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E18",
+      "name": "Photographs of the petitioner",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Photographs said to show the injuries."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E19",
+      "name": "Code of Criminal Procedure",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law on arrest without a warrant."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E20",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to suffer torture or cruel, inhuman or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1994-V1-012_E21",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be arrested only by lawful procedure and to be told the reason."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1994-V1-012_F1",
+      "fact_type": "EVENT",
+      "description": "On 22 February 1994 the petitioner and Weeraratne assaulted the third respondent, a police officer, on a bus.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "There was sufficient evidence to establish the fact that the petitioner assaulted the third respondent"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ASSAULTED_OFFICER",
+        "description": "Petitioner assaulted officer"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E7",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E4",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F2",
+      "fact_type": "STATE",
+      "description": "The petitioner was drunk and angry because the third respondent had arrested the petitioner before, in a case still pending.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "had been provoked at the sight of the third respondent who had sometime before arrested the petitioner on a complaint of mischief"
+      },
+      "predicate": {
+        "raw_predicate": "ANGRY_OVER_EARLIER_ARREST",
+        "description": "Angry over earlier arrest"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Attacker",
+          "role_description": "Attacker"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E4",
+          "raw_role": "Officer who made the earlier arrest",
+          "role_description": "Officer who made the earlier arrest"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E13",
+          "raw_role": "Court of the pending case",
+          "role_description": "Court of the pending case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F3",
+      "fact_type": "ACTION",
+      "description": "The third respondent complained at the Negombo Police Station and was found to have a contusion.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the District Medical Officer who certified that the third respondent had a contusion"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICER_COMPLAINED",
+        "description": "Officer complained"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E4",
+          "raw_role": "Person complaining",
+          "role_description": "Person complaining"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E3",
+          "raw_role": "Officer who received the complaint",
+          "role_description": "Officer who received the complaint"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E12",
+          "raw_role": "Police station",
+          "role_description": "Police station"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F4",
+      "fact_type": "EVENT",
+      "description": "The first respondent ordered the arrest, and the second, fourth, fifth and sixth respondents arrested the petitioner without a warrant.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The arrest was made by a police party comprising"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ARRESTED",
+        "description": "Petitioner arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E3",
+          "raw_role": "Officer who ordered the arrest",
+          "role_description": "Officer who ordered the arrest"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E6",
+          "raw_role": "Officers who arrested",
+          "role_description": "Officers who arrested"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E5",
+          "raw_role": "Officer who arrested",
+          "role_description": "Officer who arrested"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F5",
+      "fact_type": "EVENT",
+      "description": "When told that the police had come, the petitioner tried to run away and fell into a pit about four feet deep.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner attempted to flee and in doing so stumbled against a coconut stump and fell into a pit which was about four feet deep"
+      },
+      "predicate": {
+        "raw_predicate": "FELL_WHILE_FLEEING",
+        "description": "Fell while fleeing"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Person who fell",
+          "role_description": "Person who fell"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E5",
+          "raw_role": "Officer who spoke to the petitioner",
+          "role_description": "Officer who spoke to the petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F6",
+      "fact_type": "EVENT",
+      "description": "The petitioner resisted and the police used force to control the petitioner.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner offered resistance and “minimum force\" had to be used to bring him under control"
+      },
+      "predicate": {
+        "raw_predicate": "FORCE_USED_IN_ARREST",
+        "description": "Force used in arrest"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Person who resisted",
+          "role_description": "Person who resisted"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E6",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E5",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F7",
+      "fact_type": "EVENT",
+      "description": "The first doctor found abrasions and that the petitioner was drunk; the District Medical Officer also found a simple fracture of the left arm.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he reported the existence of “a simple fracture of the radius and ulna left side\""
+      },
+      "predicate": {
+        "raw_predicate": "MEDICAL_EXAMINATIONS",
+        "description": "Medical examinations"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E9",
+          "raw_role": "First doctor",
+          "role_description": "First doctor"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E8",
+          "raw_role": "Second doctor",
+          "role_description": "Second doctor"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Person examined",
+          "role_description": "Person examined"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F8",
+      "fact_type": "EVENT",
+      "description": "The petitioner claimed several brutal assaults, and said that the police removed the petitioner's sarong and poured hot tea on the petitioner.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the several sessions of brutal assault alleged by him"
+      },
+      "predicate": {
+        "raw_predicate": "BRUTAL_ASSAULT_CLAIMED",
+        "description": "Brutal assault claimed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E6",
+          "raw_role": "Officers accused",
+          "role_description": "Officers accused"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E5",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E18",
+          "raw_role": "Photographs filed",
+          "role_description": "Photographs filed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 31 March 1994 the Court gave the petitioner leave to proceed under Articles 11 and 13(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "this Court granted the petitioner leave to proceed in respect of the alleged infringement of Articles 11 and 13(1)"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_GRANTED",
+        "description": "Leave granted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E6",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F10",
+      "fact_type": "DECISION",
+      "description": "The Court held that there were enough grounds to suspect an offence, so the arrest without a warrant followed the lawful procedure.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "his arrest without a warrant was in accordance with the procedure prescribed by the Criminal Procedure Code"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_WAS_LAWFUL",
+        "description": "Arrest was lawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E19",
+          "raw_role": "Law followed",
+          "role_description": "Law followed"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E21",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F11",
+      "fact_type": "STATE",
+      "description": "The Court held that the photographs prove nothing, as the marks were not explained and the photographs were not authenticated.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the photographs have not been authenticated, and, therefore they are of no probative value"
+      },
+      "predicate": {
+        "raw_predicate": "PHOTOGRAPHS_HAVE_NO_VALUE",
+        "description": "Photographs have no value"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E18",
+          "raw_role": "Evidence rejected",
+          "role_description": "Evidence rejected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F12",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner exaggerated, as neither the medical evidence nor the statements of two co-workers support the story.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The petitioner was obviously exaggerating and reduced the credibility of his version of his injuries"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_EXAGGERATED",
+        "description": "Petitioner exaggerated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Person not believed",
+          "role_description": "Person not believed"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E10",
+          "raw_role": "Persons who did not mention an assault",
+          "role_description": "Persons who did not mention an assault"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E11",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the injuries came from the fall or from reasonable force used in the arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner has simply sustained certain injuries in the process of the use of reasonable force in making the arrest"
+      },
+      "predicate": {
+        "raw_predicate": "INJURIES_FROM_REASONABLE_FORCE",
+        "description": "Injuries from reasonable force"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Injured person",
+          "role_description": "Injured person"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F14",
+      "fact_type": "DECISION",
+      "description": "The Court declared that Articles 11 and 13(1) were not violated.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "I declare that there has been no violation of Article 13(1) or 11 of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "NO_VIOLATION",
+        "description": "No violation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E20",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E21",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V1-012_F15",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "and therefore dismiss the application"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V1-012_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V1-012_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F2",
+      "target_fact_id": "SLLR-1994-V1-012_F1",
+      "relationship_type": "CAUSES",
+      "raw_relationship": "ANGER_TO_ASSAULT",
+      "description": "The earlier arrest was the reason for the assault.",
+      "evidence_text": "The reason for the assault was that the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F1",
+      "target_fact_id": "SLLR-1994-V1-012_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_COMPLAINT",
+      "description": "The third respondent complained after the assault.",
+      "evidence_text": "the third respondent complained of the incident to two police officers"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F3",
+      "target_fact_id": "SLLR-1994-V1-012_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "COMPLAINT_TO_ARREST",
+      "description": "The arrest was based on the complaint.",
+      "evidence_text": "on the basis of the complaint made by the third respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F5",
+      "target_fact_id": "SLLR-1994-V1-012_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FALL_THEN_FORCE",
+      "description": "The police took hold of the petitioner after the fall.",
+      "evidence_text": "When the police party \"pounced on him\""
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F4",
+      "target_fact_id": "SLLR-1994-V1-012_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_EXAMINATION",
+      "description": "The petitioner was examined after the arrest.",
+      "evidence_text": "He was soon afterwards produced before a medical officer"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F7",
+      "target_fact_id": "SLLR-1994-V1-012_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EXAMINATION_THEN_LEAVE",
+      "description": "Leave was given later.",
+      "evidence_text": "examined the petitioner on 23rd February 1994"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F1",
+      "target_fact_id": "SLLR-1994-V1-012_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ASSAULT_TO_LAWFUL_ARREST",
+      "description": "The assault gave grounds for the arrest.",
+      "evidence_text": "Since there were sufficient grounds for suspecting that a cognizable offence had been committed by the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F8",
+      "target_fact_id": "SLLR-1994-V1-012_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ASSAULT_CLAIM_REJECTED",
+      "description": "The Court did not believe this account.",
+      "evidence_text": "is not borne out by the medical evidence"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F5",
+      "target_fact_id": "SLLR-1994-V1-012_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FALL_EXPLAINS_INJURIES",
+      "description": "The injuries fit the fall.",
+      "evidence_text": "The injuries reported are more consistent with the fall into the pit"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F6",
+      "target_fact_id": "SLLR-1994-V1-012_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FORCE_EXPLAINS_INJURIES",
+      "description": "The injuries also fit the force used in the arrest.",
+      "evidence_text": "the use of minimum force to effect the arrest"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F7",
+      "target_fact_id": "SLLR-1994-V1-012_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MEDICAL_EVIDENCE_TO_CAUSE",
+      "description": "The Court relied on the reported injuries.",
+      "evidence_text": "The injuries reported are more consistent"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F10",
+      "target_fact_id": "SLLR-1994-V1-012_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAWFUL_ARREST_TO_NO_VIOLATION",
+      "description": "A lawful arrest does not violate Article 13(1).",
+      "evidence_text": "was therefore, not in violation of Article 13(1) of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F11",
+      "target_fact_id": "SLLR-1994-V1-012_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PHOTOGRAPHS_TO_NO_VIOLATION",
+      "description": "The photographs did not prove the claim.",
+      "evidence_text": "the marks depicted in the photograph have not been interpreted"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F12",
+      "target_fact_id": "SLLR-1994-V1-012_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXAGGERATION_TO_NO_VIOLATION",
+      "description": "The claim was not believed.",
+      "evidence_text": "he has failed to establish that his rights under Article 11 of the Constitution were violated"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F13",
+      "target_fact_id": "SLLR-1994-V1-012_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REASONABLE_FORCE_TO_NO_VIOLATION",
+      "description": "Reasonable force in an arrest does not violate Article 11.",
+      "evidence_text": "in the process of the use of reasonable force in making the arrest"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V1-012_F14",
+      "target_fact_id": "SLLR-1994-V1-012_F15",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_VIOLATION_TO_DISMISSAL",
+      "description": "The application failed.",
+      "evidence_text": "For the reasons explained in my judgment"
+    }
+  ],
+  "citations": []
+}

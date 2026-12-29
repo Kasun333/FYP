@@ -1,0 +1,2372 @@
+{
+  "case_id": "SLLR-1978-V1-017",
+  "case_title": "SENEVIRATNE AND ANOTHER v. UNIVERSITY GRANTS COMMISSION AND ANO",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1980-10-27",
+    "case_number": "S.C. APPLICATION NO. 88/1980."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1978-V1-017_E1",
+      "name": "Seneviratne (2nd petitioner)",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A minor who sought admission to a medical course and challenged the district quota."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E2",
+      "name": "Seneviratne (1st petitioner)",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The guardian and next friend through whom the 2nd petitioner applied."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E3",
+      "name": "University Grants Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent, which set the criteria for University admission."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E4",
+      "name": "Attorney-General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The second respondent, who was not represented."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E5",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard and dismissed the application."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E6",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E7",
+      "name": "Samarawickrema, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E8",
+      "name": "Weeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E9",
+      "name": "Mr. Pullenayegam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E10",
+      "name": "Mr. Choksy",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the University Grants Commission."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E11",
+      "name": "Mr. Kalpage",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The deponent of the Commission's affidavit and its Chairman."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E12",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of equality that the petitioner relied on."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E13",
+      "name": "Article 27(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Directive Principles on social justice and equal access to education."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E14",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision under which the application was filed."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E15",
+      "name": "Directive Principles of State Policy",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The principles in Chapter VI of the Constitution."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E16",
+      "name": "Article 14 of the Indian Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Indian equality provision equivalent to Article 12(1)."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E17",
+      "name": "Article 15(4) of the Indian Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The 1951 amendment that allows special provision for backward classes."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E18",
+      "name": "Supreme Court of India",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that decided most of the Indian authorities examined."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E19",
+      "name": "United States Supreme Court",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that decided the Bakke, Brown and Weber cases."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E20",
+      "name": "55% district allocation",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "Places divided among 24 revenue districts by population."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E21",
+      "name": "30% merit allocation",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "Places filled on merit across the island."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E22",
+      "name": "15% under-privileged district allocation",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "Places given to revenue districts considered under-privileged."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E23",
+      "name": "G.C.E. (Advanced Level) Examination",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The public examination whose results were used for University admission."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E24",
+      "name": "Royal College, Colombo",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The secondary school to which the petitioner gained admission."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E25",
+      "name": "Rahula Vidyalaya, Matara",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The school the petitioner entered on a scholarship."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E26",
+      "name": "Vidyodaya University",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The university where the petitioner first qualified for a place in biological science."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E27",
+      "name": "Sectoral Committee on Social Overheads, Mass Media and Transport",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The committee that considered University admission and proposed a 70% merit scheme."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E28",
+      "name": "Cabinet of Ministers",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that modified the Sectoral Committee's recommendations."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E29",
+      "name": "Committee of Experts",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The committee that reviewed the Sectoral Committee's recommendations in 1976."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E30",
+      "name": "Ministerial Committee",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The committee that decided on the 30%, 55% and 15% scheme."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E31",
+      "name": "Puttalam",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The district added to the under-privileged list for 1980."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E32",
+      "name": "Rural students",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Students in rural areas and provinces with poorer school facilities."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E33",
+      "name": "City and town students",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Students with better secondary school facilities because of where they live."
+    },
+    {
+      "entity_id": "SLLR-1978-V1-017_E34",
+      "name": "State of Madras",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The state whose district-wise allocation was struck down in Rajendran's case."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1978-V1-017_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner won a Navodaya Scholarship in 1972 and was admitted to Rahula Vidyalaya, Matara.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "Winning this scholarship, the petitioner chose and was admitted to the Rahula Vidyalaya, Matara"
+      },
+      "predicate": {
+        "raw_predicate": "WON_SCHOLARSHIP",
+        "description": "Won scholarship"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Scholar",
+          "role_description": "Scholar"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E25",
+          "raw_role": "School",
+          "role_description": "School"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F2",
+      "fact_type": "EVENT",
+      "description": "After the G.C.E. (Ordinary Level) Examination in 1975 the petitioner secured a place at Royal College.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he was able to secure a place at the premier secondary school in Colombo, namely Royal College"
+      },
+      "predicate": {
+        "raw_predicate": "ENTERED_ROYAL_COLLEGE",
+        "description": "Entered royal college"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Student",
+          "role_description": "Student"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E24",
+          "raw_role": "School",
+          "role_description": "School"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F3",
+      "fact_type": "EVENT",
+      "description": "In April 1978 the petitioner sat the Advanced Level Examination and obtained three C grades and a pass.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "obtained 'C' grades in Zoology, Botany and Physics, and a pass in Chemistry"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_ADVANCED_LEVEL",
+        "description": "First advanced level"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E23",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F4",
+      "fact_type": "ACTION",
+      "description": "The petitioner gave up a place in biological science at Vidyodaya University because he wanted to study medicine.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "since the petitioner's ambition was to pursue a course of medical studies, he decided to forego this opportunity"
+      },
+      "predicate": {
+        "raw_predicate": "GAVE_UP_PLACE",
+        "description": "Gave up place"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Student",
+          "role_description": "Student"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E26",
+          "raw_role": "University",
+          "role_description": "University"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F5",
+      "fact_type": "EVENT",
+      "description": "In April 1979 the petitioner sat again and obtained an A grade in Botany and C grades in three subjects.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "obtained a 'A' grade in Botany and 'C' grades in Physics, Chemistry and Zoology"
+      },
+      "predicate": {
+        "raw_predicate": "SECOND_ADVANCED_LEVEL",
+        "description": "Second advanced level"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E23",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F6",
+      "fact_type": "STATE",
+      "description": "The petitioner secured an aggregate of 245 marks, above the required 160, and this was not denied.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he not only obtained the required qualifying marks of 160 for admission to the University, but also secured an aggregate of 245 marks"
+      },
+      "predicate": {
+        "raw_predicate": "AGGREGATE_MARKS",
+        "description": "Aggregate marks"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E23",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F7",
+      "fact_type": "STATE",
+      "description": "Only 400 places were available for the medical course.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "It is common ground that there are only 400 places available for students in the medical course"
+      },
+      "predicate": {
+        "raw_predicate": "LIMITED_MEDICAL_PLACES",
+        "description": "Limited medical places"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Admitting authority",
+          "role_description": "Admitting authority"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F8",
+      "fact_type": "DECISION",
+      "description": "The University Grants Commission set the 1980 admissions at 30% on merit, 55% by district population and 15% for under-privileged districts.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The University Grants Commission had determined that admission to the Universities for the year 1980"
+      },
+      "predicate": {
+        "raw_predicate": "ADMISSION_CRITERIA_SET",
+        "description": "Admission criteria set"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E20",
+          "raw_role": "Criterion",
+          "role_description": "Criterion"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E21",
+          "raw_role": "Criterion",
+          "role_description": "Criterion"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E22",
+          "raw_role": "Criterion",
+          "role_description": "Criterion"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The 2nd petitioner, through his guardian, filed an application under Article 126 challenging one of the admission criteria.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "has filed this application under Article 126 of the Constitution challenging one of the criteria laid down by the University Grants Commission"
+      },
+      "predicate": {
+        "raw_predicate": "FILED_APPLICATION",
+        "description": "Filed application"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E2",
+          "raw_role": "Guardian",
+          "role_description": "Guardian"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E14",
+          "raw_role": "Provision invoked",
+          "role_description": "Provision invoked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F10",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner believed he would rank among the first 340 and gain a medical place if merit applied without the district allocation.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The petitioner believes that he would be placed among the first 340 in the order of merit"
+      },
+      "predicate": {
+        "raw_predicate": "WOULD_GAIN_PLACE",
+        "description": "Would gain place"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E20",
+          "raw_role": "Criterion opposed",
+          "role_description": "Criterion opposed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F11",
+      "fact_type": "CONTENTION",
+      "description": "The 55% district allocation is discriminatory and violates the right to equality before the law.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "challenges the application of the 55% districtwise allocation as being discriminatory and violative of the fundamental right of equality before the law"
+      },
+      "predicate": {
+        "raw_predicate": "DISTRICT_QUOTA_DISCRIMINATORY",
+        "description": "District quota discriminatory"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E20",
+          "raw_role": "Criterion challenged",
+          "role_description": "Criterion challenged"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E12",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F12",
+      "fact_type": "CONTENTION",
+      "description": "The 55% district reservation departs from the merit principle, which should govern admission.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "is a departure from the merit principle which should be the governing principle in this matter"
+      },
+      "predicate": {
+        "raw_predicate": "MERIT_SHOULD_GOVERN",
+        "description": "Merit should govern"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E20",
+          "raw_role": "Criterion challenged",
+          "role_description": "Criterion challenged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F13",
+      "fact_type": "CONTENTION",
+      "description": "Allocating places by general population is arbitrary and has no rational relation to admitting the best talent.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "is unreasonable and arbitrary and bears no rational relation to the primary object of selection, which is to secure the admission of the best talent"
+      },
+      "predicate": {
+        "raw_predicate": "POPULATION_BASIS_ARBITRARY",
+        "description": "Population basis arbitrary"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E20",
+          "raw_role": "Criterion challenged",
+          "role_description": "Criterion challenged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F14",
+      "fact_type": "DECISION",
+      "description": "The Supreme Court earlier struck down the 7:3 ratio between the two 1979 examinations as violating equal protection.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the Supreme Court struck down the imposition of the ratio as being violative of the equal protection clause"
+      },
+      "predicate": {
+        "raw_predicate": "EXAMINATION_RATIO_STRUCK_DOWN",
+        "description": "Examination ratio struck down"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Deciding court",
+          "role_description": "Deciding court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E21",
+          "raw_role": "Criterion affected",
+          "role_description": "Criterion affected"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E23",
+          "raw_role": "Examinations compared",
+          "role_description": "Examinations compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F15",
+      "fact_type": "STATE",
+      "description": "Neither party challenged the 30% merit principle.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The 30% principle has not been put in issue before us in this case by either party"
+      },
+      "predicate": {
+        "raw_predicate": "MERIT_QUOTA_NOT_IN_ISSUE",
+        "description": "Merit quota not in issue"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E21",
+          "raw_role": "Criterion not challenged",
+          "role_description": "Criterion not challenged"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Party",
+          "role_description": "Party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F16",
+      "fact_type": "STATE",
+      "description": "Unlike the Indian Constitution, the Sri Lankan Constitution has a general equality clause and no express provisions for backward classes.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "Our Constitution, on the other hand, does not have these additional provisions"
+      },
+      "predicate": {
+        "raw_predicate": "CONSTITUTIONS_DIFFER",
+        "description": "Constitutions differ"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E12",
+          "raw_role": "General equality clause",
+          "role_description": "General equality clause"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E16",
+          "raw_role": "Provision compared",
+          "role_description": "Provision compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F17",
+      "fact_type": "STATE",
+      "description": "Because the Constitution names no class for special treatment, classification is necessary and must be allowed unless unreasonable.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "classification in this area is inevitable and necessary and must be sanctioned unless unreasonable"
+      },
+      "predicate": {
+        "raw_predicate": "CLASSIFICATION_NECESSARY",
+        "description": "Classification necessary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E12",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F18",
+      "fact_type": "EVENT",
+      "description": "After the Dorairajan judgment, India enacted a 1951 amendment that added Article 15(4) for backward classes.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "In consequence of this judgment, the First Constitutional Amendment came to be enacted in 1951"
+      },
+      "predicate": {
+        "raw_predicate": "INDIAN_AMENDMENT",
+        "description": "Indian amendment"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E17",
+          "raw_role": "Provision added",
+          "role_description": "Provision added"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E18",
+          "raw_role": "Court whose judgment led to it",
+          "role_description": "Court whose judgment led to it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F19",
+      "fact_type": "DECISION",
+      "description": "In Rajendran's case the Supreme Court of India held that the district-wise allocation of medical seats violated Article 14.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "allocation of seats on districtwise basis is violative of Article 14"
+      },
+      "predicate": {
+        "raw_predicate": "MADRAS_ALLOCATION_INVALID",
+        "description": "Madras allocation invalid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E18",
+          "raw_role": "Deciding court",
+          "role_description": "Deciding court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E34",
+          "raw_role": "Unsuccessful state",
+          "role_description": "Unsuccessful state"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E16",
+          "raw_role": "Provision violated",
+          "role_description": "Provision violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F20",
+      "fact_type": "STATE",
+      "description": "The State of Madras had apparently made its rule on a rough basis without supporting facts and figures.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the State authorities had formulated the rule on a sort of rough and ready basis without the support of such facts and figures"
+      },
+      "predicate": {
+        "raw_predicate": "MADRAS_RULE_POORLY_JUSTIFIED",
+        "description": "Madras rule poorly justified"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E34",
+          "raw_role": "Rule maker",
+          "role_description": "Rule maker"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F21",
+      "fact_type": "DECISION",
+      "description": "Rajendran's case is limited to its own facts and has no wider application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "must be limited to the peculiar facts of that case and cannot be relied upon as having any wider application"
+      },
+      "predicate": {
+        "raw_predicate": "RAJENDRAN_LIMITED",
+        "description": "Rajendran limited"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E9",
+          "raw_role": "Advocate who relied on it",
+          "role_description": "Advocate who relied on it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F22",
+      "fact_type": "DECISION",
+      "description": "In Chitra Ghosh's case the Court held that the sources of admission are a question of policy, and courts do not interfere if the sources are properly classified.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "If the sources are properly classified whether on territorial, geographical or other reasonable basis, it is not for the courts to interfere"
+      },
+      "predicate": {
+        "raw_predicate": "SOURCES_ARE_POLICY",
+        "description": "Sources are policy"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E18",
+          "raw_role": "Deciding court",
+          "role_description": "Deciding court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F23",
+      "fact_type": "DECISION",
+      "description": "In Vasundara's case the Supreme Court of India held a ten-year residence requirement for medical admission valid.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "The requirement for a period of ten years' residence was therefore held to be valid"
+      },
+      "predicate": {
+        "raw_predicate": "RESIDENCE_RULE_VALID",
+        "description": "Residence rule valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E18",
+          "raw_role": "Deciding court",
+          "role_description": "Deciding court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F24",
+      "fact_type": "DECISION",
+      "description": "In 1972 the Supreme Court of India distinguished admission from classified sources from admission by a common entrance test.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "drew a distinction in the clearest terms, on the one hand between the case of direct admission based on a reasonable classification of \"sources\" and on the other where the applicants for admission must submit themselves to a common Entrance Test"
+      },
+      "predicate": {
+        "raw_predicate": "SOURCES_AND_ENTRANCE_TEST",
+        "description": "Sources and entrance test"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E18",
+          "raw_role": "Deciding court",
+          "role_description": "Deciding court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F25",
+      "fact_type": "DECISION",
+      "description": "An authority running an educational institution has discretion over the sources of admission after assessing the country's needs and under-privileged classes.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "It is a matter of discretion to the authority running an educational institution to indicate the sources from which admissions should be made"
+      },
+      "predicate": {
+        "raw_predicate": "AUTHORITY_HAS_DISCRETION",
+        "description": "Authority has discretion"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Authority with discretion",
+          "role_description": "Authority with discretion"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F26",
+      "fact_type": "DECISION",
+      "description": "The criteria for classification must not be arbitrary and must bear a rational relation to the object intended.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "the criteria adopted should not be arbitrary, but must bear a rational relation to the object intended"
+      },
+      "predicate": {
+        "raw_predicate": "TEST_FOR_CLASSIFICATION",
+        "description": "Test for classification"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F27",
+      "fact_type": "STATE",
+      "description": "The petition accepted in principle the 15% allocation to areas with inadequate educational facilities.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "A perusal of his petition shows that the 15% reservation was conceded by him"
+      },
+      "predicate": {
+        "raw_predicate": "CONCEDED_15_PERCENT",
+        "description": "Conceded 15 percent"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Party conceding",
+          "role_description": "Party conceding"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E22",
+          "raw_role": "Criterion conceded",
+          "role_description": "Criterion conceded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F28",
+      "fact_type": "DECISION",
+      "description": "The petitioner's concession means that merit cannot be the sole criterion for admission.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "It means that merit cannot constitute the sole criterion for admission"
+      },
+      "predicate": {
+        "raw_predicate": "MERIT_NOT_SOLE_CRITERION",
+        "description": "Merit not sole criterion"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Party conceding",
+          "role_description": "Party conceding"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F29",
+      "fact_type": "CONTENTION",
+      "description": "The 55% allocation was meant to spread the limited places among qualifying candidates from as many parts of the country as possible.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "to make available the limited number of places to as wide a number of qualifying candidates as possible from various parts of the country"
+      },
+      "predicate": {
+        "raw_predicate": "EQUITABLE_DISTRIBUTION",
+        "description": "Equitable distribution"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E20",
+          "raw_role": "Criterion defended",
+          "role_description": "Criterion defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F30",
+      "fact_type": "CONTENTION",
+      "description": "Using merit alone would give an unfair advantage to students in cities and towns with better schools.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "confer an unfair advantage on students in the cities and towns who, by reason of their mere residence, have the advantage of better secondary educational facilities"
+      },
+      "predicate": {
+        "raw_predicate": "MERIT_ALONE_UNFAIR",
+        "description": "Merit alone unfair"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E33",
+          "raw_role": "Advantaged group",
+          "role_description": "Advantaged group"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F31",
+      "fact_type": "STATE",
+      "description": "In 1979, 107,114 students sat the two Advanced Level examinations and 29,659 obtained the qualifying marks.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "Of this 107,114, the number who obtained the qualifying marks of 160 was 29,659"
+      },
+      "predicate": {
+        "raw_predicate": "EXAMINATION_NUMBERS",
+        "description": "Examination numbers"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E23",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E11",
+          "raw_role": "Source of figures",
+          "role_description": "Source of figures"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F32",
+      "fact_type": "STATE",
+      "description": "The Universities had only 995 places for Bio-Science courses in 1980.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "have only an aggregate of 995 places for Bio-Science Courses in 1980"
+      },
+      "predicate": {
+        "raw_predicate": "BIO_SCIENCE_PLACES",
+        "description": "Bio science places"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Admitting authority",
+          "role_description": "Admitting authority"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F33",
+      "fact_type": "STATE",
+      "description": "The less urbanised and rural sectors suffer from inadequate educational facilities and few employment opportunities.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "not only suffer from an inadequacy of educational facilities, but are also handicapped by a paucity of employment opportunity"
+      },
+      "predicate": {
+        "raw_predicate": "UNEQUAL_FACILITIES",
+        "description": "Unequal facilities"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E11",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E32",
+          "raw_role": "Disadvantaged group",
+          "role_description": "Disadvantaged group"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F34",
+      "fact_type": "CONTENTION",
+      "description": "General population was used because any other population figure would be arbitrary and unrealistic where school facilities are uneven.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "the adoption of any population figure, other than the general population figure, would be arbitrary and unrealistic"
+      },
+      "predicate": {
+        "raw_predicate": "GENERAL_POPULATION_JUSTIFIED",
+        "description": "General population justified"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E11",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E20",
+          "raw_role": "Criterion defended",
+          "role_description": "Criterion defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F35",
+      "fact_type": "EVENT",
+      "description": "Media-wise standardization of marks came into operation in 1973.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "Then Mediawise standardization which was proposed in 1972 came into operation in 1973"
+      },
+      "predicate": {
+        "raw_predicate": "EARLIER_STANDARDIZATION",
+        "description": "Earlier standardization"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E33",
+          "raw_role": "Students affected",
+          "role_description": "Students affected"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E32",
+          "raw_role": "Students affected",
+          "role_description": "Students affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F36",
+      "fact_type": "EVENT",
+      "description": "In 1974 a 100% district quota system was added to media-wise standardization and continued till 1975.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "standardization was supplemented by a 100% \"district quota\" system, and this continued till 1975"
+      },
+      "predicate": {
+        "raw_predicate": "DISTRICT_QUOTA_SYSTEM",
+        "description": "District quota system"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E33",
+          "raw_role": "Students affected",
+          "role_description": "Students affected"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E32",
+          "raw_role": "Students affected",
+          "role_description": "Students affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F37",
+      "fact_type": "ACTION",
+      "description": "The Sectoral Committee suggested a scheme of 70% on merit and 30% on district quotas.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "it suggested a scheme which was 70% on merit and 30% on district quotas"
+      },
+      "predicate": {
+        "raw_predicate": "SECTORAL_COMMITTEE_SCHEME",
+        "description": "Sectoral committee scheme"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E27",
+          "raw_role": "Proposing body",
+          "role_description": "Proposing body"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F38",
+      "fact_type": "ACTION",
+      "description": "The Cabinet modified the recommendations to require both media-wise and subject-wise standardization.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "made further modifications, namely, that there should be both mediawise and subject-wise standardization"
+      },
+      "predicate": {
+        "raw_predicate": "CABINET_MODIFICATION",
+        "description": "Cabinet modification"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E28",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E27",
+          "raw_role": "Recommending body",
+          "role_description": "Recommending body"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F39",
+      "fact_type": "ACTION",
+      "description": "In 1976 the Committee of Experts said the Sectoral Committee's percentages worked hardship and favoured 30% on merit and 70% by district.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "they reiterated that the basis should be 30% on merit and 70% on district basis"
+      },
+      "predicate": {
+        "raw_predicate": "EXPERTS_REVIEW",
+        "description": "Experts review"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E29",
+          "raw_role": "Reviewing body",
+          "role_description": "Reviewing body"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E27",
+          "raw_role": "Body reviewed",
+          "role_description": "Body reviewed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F40",
+      "fact_type": "DECISION",
+      "description": "A Ministerial Committee decided on the 30%, 55% and 15% scheme as a temporary measure for 1979 admissions.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "This was intended to be a temporary measure, valid for admission in 1979 and to be reviewed thereafter"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTERIAL_SCHEME",
+        "description": "Ministerial scheme"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E30",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E20",
+          "raw_role": "Criterion",
+          "role_description": "Criterion"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E21",
+          "raw_role": "Criterion",
+          "role_description": "Criterion"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E22",
+          "raw_role": "Criterion",
+          "role_description": "Criterion"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F41",
+      "fact_type": "DECISION",
+      "description": "On or about 25 April 1980 the Commission decided to keep the 1979 scheme for 1980 with two alterations.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "to maintain the scheme of admission implemented in 1979 subject to the following two alterations"
+      },
+      "predicate": {
+        "raw_predicate": "SCHEME_MAINTAINED",
+        "description": "Scheme maintained"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F42",
+      "fact_type": "ACTION",
+      "description": "Puttalam was added to the under-privileged districts, making 13.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "that Puttalam be added to the list of educationally under-privileged districts making a total of 13 such districts"
+      },
+      "predicate": {
+        "raw_predicate": "PUTTALAM_ADDED",
+        "description": "Puttalam added"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E31",
+          "raw_role": "District added",
+          "role_description": "District added"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E22",
+          "raw_role": "Criterion",
+          "role_description": "Criterion"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F43",
+      "fact_type": "STATE",
+      "description": "The scheme does not create inequality for the first time but responds to existing inequalities.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "The present arrangement does not create inequalities for the first time, but is a measure taken as a solution to existing inequalities"
+      },
+      "predicate": {
+        "raw_predicate": "EXISTING_INEQUALITY",
+        "description": "Existing inequality"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Scheme maker",
+          "role_description": "Scheme maker"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F44",
+      "fact_type": "DECISION",
+      "description": "The Commission's documents proved that imbalances exist in the education system.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "has been proved to our satisfaction by the documents R4, R5 and the other material placed before us by the Grants Commission"
+      },
+      "predicate": {
+        "raw_predicate": "IMBALANCE_PROVED",
+        "description": "Imbalance proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Party giving evidence",
+          "role_description": "Party giving evidence"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F45",
+      "fact_type": "CONTENTION",
+      "description": "The Commission must conform to national policy and relied on the Directive Principles in Chapter VI.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "it has to conform to national policy and more especially relied on Chapter VI of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "MUST_FOLLOW_NATIONAL_POLICY",
+        "description": "Must follow national policy"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E15",
+          "raw_role": "Principles relied on",
+          "role_description": "Principles relied on"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E13",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F46",
+      "fact_type": "CONTENTION",
+      "description": "The Directive Principles must be subordinated to the fundamental rights.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 33,
+        "evidence_text": "the proposition that the Directive Principles must be .sub~ordinated to the fundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "PRINCIPLES_SUBORDINATE",
+        "description": "Principles subordinate"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E15",
+          "raw_role": "Principles",
+          "role_description": "Principles"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F47",
+      "fact_type": "DECISION",
+      "description": "The Directive Principles are part and parcel of the Constitution, and courts must recognise them and allow for their operation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 35,
+        "evidence_text": "these provisions are part and parcel of the Constitution and that the courts must take due recognition of them"
+      },
+      "predicate": {
+        "raw_predicate": "PRINCIPLES_PART_OF_CONSTITUTION",
+        "description": "Principles part of constitution"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E15",
+          "raw_role": "Principles",
+          "role_description": "Principles"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F48",
+      "fact_type": "DECISION",
+      "description": "A legal document must be construed as a whole, so relevant Directive Principles must be considered with other provisions.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "when construing a legal document the whole of the document must be considered"
+      },
+      "predicate": {
+        "raw_predicate": "WHOLE_DOCUMENT_CONSIDERED",
+        "description": "Whole document considered"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E15",
+          "raw_role": "Principles",
+          "role_description": "Principles"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F49",
+      "fact_type": "DECISION",
+      "description": "The Bakke decision makes a reservation of quotas as such unconstitutional but allows race as one factor among others.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 35,
+        "evidence_text": "The effect of the Bakke decision is that the reservation of quotas as such is unconstitutional"
+      },
+      "predicate": {
+        "raw_predicate": "BAKKE_EFFECT",
+        "description": "Bakke effect"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E19",
+          "raw_role": "Deciding court",
+          "role_description": "Deciding court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F50",
+      "fact_type": "DECISION",
+      "description": "The Bakke case involves racial issues that make it significantly different from the present case.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 35,
+        "evidence_text": "there is woven into it other strands that complicate the issue and make it significantly different from the present case"
+      },
+      "predicate": {
+        "raw_predicate": "BAKKE_DIFFERENT",
+        "description": "Bakke different"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E9",
+          "raw_role": "Advocate who cited it",
+          "role_description": "Advocate who cited it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F51",
+      "fact_type": "DECISION",
+      "description": "A purely theoretical reading of equality overlooks the fairness and social justice in the equality clause.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 36,
+        "evidence_text": "Such a narrow view overlooks the substantive content of the equality clause which is the desire for fairness and social justice"
+      },
+      "predicate": {
+        "raw_predicate": "FORMAL_EQUALITY_REJECTED",
+        "description": "Formal equality rejected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E12",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F52",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner may lose his place to an outstation student ranked two hundred places below him.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 37,
+        "evidence_text": "his client may well lose his place to a student who lagged behind in an outstation and may be placed two hundred places below him in the order of merit"
+      },
+      "predicate": {
+        "raw_predicate": "INJUSTICE_TO_PETITIONER",
+        "description": "Injustice to petitioner"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Student affected",
+          "role_description": "Student affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F53",
+      "fact_type": "CONTENTION",
+      "description": "Rural students denied basic educational facilities should not also be denied access to the Universities.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 37,
+        "evidence_text": "who have been denied the basic facilities of education, should be denied access to the halls of learning"
+      },
+      "predicate": {
+        "raw_predicate": "RURAL_ACCESS",
+        "description": "Rural access"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E32",
+          "raw_role": "Students affected",
+          "role_description": "Students affected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F54",
+      "fact_type": "DECISION",
+      "description": "The Commission tried to act as fairly as possible and to share a percentage of places rationally among handicapped students.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 38,
+        "evidence_text": "the University Grants Commission has tried to act as fairly as possible in this matter"
+      },
+      "predicate": {
+        "raw_predicate": "COMMISSION_ACTED_FAIRLY",
+        "description": "Commission acted fairly"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E32",
+          "raw_role": "Students helped",
+          "role_description": "Students helped"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F55",
+      "fact_type": "DECISION",
+      "description": "The Commission was entitled to consider national policy and national interest in its admissions policy.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 38,
+        "evidence_text": "the University Grants Commission was entitled to have regard to national policy and national interest in formulating its policy of admissions"
+      },
+      "predicate": {
+        "raw_predicate": "MAY_CONSIDER_NATIONAL_POLICY",
+        "description": "May consider national policy"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F56",
+      "fact_type": "STATE",
+      "description": "Statistics showed a distressing gap in staffing and facilities between city and rural schools.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 39,
+        "evidence_text": "show such a gross discrepancy as to be distressing and disturbing"
+      },
+      "predicate": {
+        "raw_predicate": "SCHOOL_DISCREPANCY",
+        "description": "School discrepancy"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E32",
+          "raw_role": "Disadvantaged group",
+          "role_description": "Disadvantaged group"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E33",
+          "raw_role": "Advantaged group",
+          "role_description": "Advantaged group"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F57",
+      "fact_type": "DECISION",
+      "description": "The Commission's classification bears a reasonable relation to its objects.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 39,
+        "evidence_text": "bears a reasonable relation to the objects it has in view"
+      },
+      "predicate": {
+        "raw_predicate": "CLASSIFICATION_REASONABLE",
+        "description": "Classification reasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E20",
+          "raw_role": "Criterion upheld",
+          "role_description": "Criterion upheld"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F58",
+      "fact_type": "DECISION",
+      "description": "The Court would exceed its judicial powers if it replaced the Commission's judgment on a policy matter with its own.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 39,
+        "evidence_text": "This Court would be going outside its judicial powers, were it to substitute its own judgment for that of the University Grants Commission"
+      },
+      "predicate": {
+        "raw_predicate": "NO_SUBSTITUTED_JUDGMENT",
+        "description": "No substituted judgment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E3",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1978-V1-017_F59",
+      "fact_type": "DECISION",
+      "description": "The petition was dismissed with no order as to costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 39,
+        "evidence_text": "I would accordingly dismiss this petition"
+      },
+      "predicate": {
+        "raw_predicate": "PETITION_DISMISSED",
+        "description": "Petition dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1978-V1-017_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E6",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E7",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E8",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1978-V1-017_E2",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F1",
+      "target_fact_id": "SLLR-1978-V1-017_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SCHOOL_SEQUENCE",
+      "description": "The petitioner entered Rahula Vidyalaya before Royal College.",
+      "evidence_text": "In 1975, the petitioner sat for the G.C.E. (Ordinary Level) Examination and, having performed creditably, he was able to secure a place"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F2",
+      "target_fact_id": "SLLR-1978-V1-017_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ROYAL_THEN_EXAMINATION",
+      "description": "The petitioner sat the Advanced Level after gaining the Royal College place.",
+      "evidence_text": "In April 1978, the petitioner sat for the G.C.E. (Advanced Level) Examination"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F3",
+      "target_fact_id": "SLLR-1978-V1-017_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "RESULTS_THEN_CHOICE",
+      "description": "The first results gave the petitioner a place that he chose to give up.",
+      "evidence_text": "On these results, the petitioner was entitled to a place in the faculty of biological science at Vidyodaya University"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F4",
+      "target_fact_id": "SLLR-1978-V1-017_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SECOND_ATTEMPT",
+      "description": "The petitioner sat the examination again after giving up the place.",
+      "evidence_text": "He sat again in April 1979 for the G.C.E. ('A' Level) Examination"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F6",
+      "target_fact_id": "SLLR-1978-V1-017_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MARKS_SUPPORT_BELIEF",
+      "description": "The aggregate of 245 marks supports the petitioner's expected ranking.",
+      "evidence_text": "which would rank him high in the order of merit"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F10",
+      "target_fact_id": "SLLR-1978-V1-017_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LOSS_GROUNDS_CHALLENGE",
+      "description": "The expected loss of a place is the reason for the challenge.",
+      "evidence_text": "The petitioner therefore challenges the application of the 55% districtwise allocation"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F12",
+      "target_fact_id": "SLLR-1978-V1-017_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MERIT_ARGUMENT",
+      "description": "The merit argument supports the discrimination claim.",
+      "evidence_text": "The present classification, he submits, is discriminatory and is violative of Article 12(1) of our Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F13",
+      "target_fact_id": "SLLR-1978-V1-017_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POPULATION_ARGUMENT",
+      "description": "The attack on the population basis supports the discrimination claim.",
+      "evidence_text": "in any event the allocation of the 55% of the places on the basis of the general population figures"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F20",
+      "target_fact_id": "SLLR-1978-V1-017_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FACTS_OF_RAJENDRAN",
+      "description": "The weak justification offered by Madras helps explain why the ruling is limited to its facts.",
+      "evidence_text": "their decision was intended to be limited to the facts of that case"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F23",
+      "target_fact_id": "SLLR-1978-V1-017_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LATER_CASE_LIMITS_RULING",
+      "description": "The later Indian ruling departs from the narrow ruling in Rajendran's case.",
+      "evidence_text": "On the weight of these subsequent decisions, it is clear that Rajendran 's case must be limited"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F22",
+      "target_fact_id": "SLLR-1978-V1-017_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AUTHORITY_FOR_DISCRETION",
+      "description": "Chitra Ghosh's case is among the authorities for the discretion over sources.",
+      "evidence_text": "On the basis of authorities referred to above, the legal position pertaining to this matter may then be restated"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F27",
+      "target_fact_id": "SLLR-1978-V1-017_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONCESSION_EFFECT",
+      "description": "The concession on the 15% allocation shows that merit is not the only criterion.",
+      "evidence_text": "The effect and implications of this concession must be taken account of"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F12",
+      "target_fact_id": "SLLR-1978-V1-017_F28",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MERIT_ARGUMENT_WEAKENED",
+      "description": "The finding that merit is not the sole criterion answers the merit argument.",
+      "evidence_text": "This concession to a great degree blunts the force of his submissions on the merit principle"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F13",
+      "target_fact_id": "SLLR-1978-V1-017_F34",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "POPULATION_BASIS_EXPLAINED",
+      "description": "The Commission's explanation answers the attack on the population basis.",
+      "evidence_text": "but he made no reference to this cogent explanation"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F36",
+      "target_fact_id": "SLLR-1978-V1-017_F37",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "QUOTA_THEN_COMMITTEE",
+      "description": "Dissatisfaction with the quota scheme came before the Sectoral Committee's work.",
+      "evidence_text": "There was so much public criticism and mounting dissatisfaction with this scheme"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F35",
+      "target_fact_id": "SLLR-1978-V1-017_F36",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "STANDARDIZATION_THEN_QUOTA",
+      "description": "Media-wise standardization came before the district quota was added.",
+      "evidence_text": "Since this method also created acrimonious debate, in 1974 mediawise standardization was supplemented"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F37",
+      "target_fact_id": "SLLR-1978-V1-017_F38",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "RECOMMENDATIONS_TO_CABINET",
+      "description": "The Cabinet modified the committee's recommendations when they came before it.",
+      "evidence_text": "When the Sectoral Committee recommendations came before the Cabinet"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F38",
+      "target_fact_id": "SLLR-1978-V1-017_F39",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CABINET_THEN_EXPERTS",
+      "description": "The experts' review followed the Cabinet decision.",
+      "evidence_text": "In 1976, the Committee of Experts reviewed the recommendations of the Sectoral Committee"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F39",
+      "target_fact_id": "SLLR-1978-V1-017_F40",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EXPERTS_THEN_MINISTERS",
+      "description": "The Ministerial Committee's scheme followed the experts' review.",
+      "evidence_text": "After the present Government came into power, due to considerable agitation on this matter, a Ministerial Committee"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F40",
+      "target_fact_id": "SLLR-1978-V1-017_F41",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SCHEME_CONTINUED",
+      "description": "The 1979 scheme was kept for 1980.",
+      "evidence_text": "to maintain the scheme of admission implemented in 1979"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F44",
+      "target_fact_id": "SLLR-1978-V1-017_F43",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EVIDENCE_OF_INEQUALITY",
+      "description": "The proof of imbalance supports the finding that inequality already existed.",
+      "evidence_text": "That these imbalances in our system of education factually exist has been proved to our satisfaction"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F46",
+      "target_fact_id": "SLLR-1978-V1-017_F47",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SUBORDINATION_REJECTED",
+      "description": "The Court's view of the Directive Principles rejects the subordination argument.",
+      "evidence_text": "there are a number of decisions of the Indian Supreme Court which are at variance with Mr. Pullenayegam's submission"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F48",
+      "target_fact_id": "SLLR-1978-V1-017_F47",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WHOLE_READING_SUPPORT",
+      "description": "Reading the Constitution as a whole supports recognition of the Directive Principles.",
+      "evidence_text": "all relevant provisions of the Constitution must be given effect to"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F56",
+      "target_fact_id": "SLLR-1978-V1-017_F54",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCREPANCY_SUPPORTS_FAIRNESS",
+      "description": "The gap between schools supports the Commission's effort to help handicapped students.",
+      "evidence_text": "This material fairly substantiates the averments in the affidavit of the 1 st respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F25",
+      "target_fact_id": "SLLR-1978-V1-017_F57",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCRETION_APPLIED",
+      "description": "The discretion over sources was applied to the Commission's scheme.",
+      "evidence_text": "Having regard then to the principles of law enunciated by me earlier, the University Grants Commission enjoys a wide discretion"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F26",
+      "target_fact_id": "SLLR-1978-V1-017_F57",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TEST_APPLIED",
+      "description": "The test for classification was applied to the Commission's scheme.",
+      "evidence_text": "It is only when such classification can be regarded as \"actually and palpably unreasonable and arbitrary\" will the courts review that decision"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F11",
+      "target_fact_id": "SLLR-1978-V1-017_F57",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CHALLENGE_REJECTED",
+      "description": "The finding of a reasonable classification rejects the discrimination claim.",
+      "evidence_text": "I am unable to say that of the present scheme"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F57",
+      "target_fact_id": "SLLR-1978-V1-017_F59",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "FINDING_TO_DISMISSAL",
+      "description": "The finding on classification led to dismissal of the petition.",
+      "evidence_text": "lines of inquiry lead up to the conclusion that this application must fail"
+    },
+    {
+      "source_fact_id": "SLLR-1978-V1-017_F58",
+      "target_fact_id": "SLLR-1978-V1-017_F59",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POLICY_LIMIT_SUPPORT",
+      "description": "The limit on judicial power in policy matters supports the dismissal.",
+      "evidence_text": "what is essentially a matter of policy and which has been properly entrusted for decision to that body"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "Dr. Rienzie Perera v. University Grants Commission (1978-79-80) 1 Sri L.R. 128",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "The imposition of this ratio was challenged before this Court in Dr Rien zie Perera v. The University Grants Commission"
+    },
+    {
+      "cited_case_id": "AIR-1968-SC-1012",
+      "cited_case_title": "Rajendran v. State of Madras A.I.R. 1968 Supreme Court 1012",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "Rajendran 's case must be limited to the peculiar facts of that case and cannot be relied upon as having any wider application"
+    },
+    {
+      "cited_case_id": "AIR-1951-MADRAS-120",
+      "cited_case_title": "Dorairajan v. State of Madras A.I.R. 1951 Madras 120",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the High Court of Madras noted the absence of a similar provision in Article 29"
+    },
+    {
+      "cited_case_id": "AIR-1951-SC-226",
+      "cited_case_title": "Dorairajan v. State of Madras A.I.R. 1951 Supreme Court 226",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the decision in Dora ira jan 's case is explicable on the basis of a narrow rule of 'statutory' interpretation"
+    },
+    {
+      "cited_case_id": "AIR-1963-SC-649",
+      "cited_case_title": "Balaji v. State of Mysore A.I.R. 1963 Supreme Court 649",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Incidentally, in Balaji v. State of Mysore"
+    },
+    {
+      "cited_case_id": "AIR-1956-SC-20",
+      "cited_case_title": "Purshottam v. Desai A.I.R. 1956 Supreme Court 20",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "For example, in Purshottam v. Desai"
+    },
+    {
+      "cited_case_id": "AIR-1955-SC-191",
+      "cited_case_title": "Budhan Choudhry v. State of Bihar A.I.R. 1955 Supreme Court 191",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Chief Justice Das repeated this statement in Budha n Choudhry v. State of Bihar"
+    },
+    {
+      "cited_case_id": "AIR-1958-SC-538",
+      "cited_case_title": "Dalmia's Case A.I.R. 1958 Supreme Court 538",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "The leading case in this regard is, of course, Dalmia 's case"
+    },
+    {
+      "cited_case_id": "AIR-1969-RAJASTHAN-182",
+      "cited_case_title": "Surendrakumar v. State of Rajasthan A.I.R. 1969 Raj 182",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Surendra kumar v. State of Rajasthan , there was reserved in the Medical Colleges of the State"
+    },
+    {
+      "cited_case_id": "AIR-1966-MYSORE-40",
+      "cited_case_title": "Subhashini v. State of Mysore A.I.R. 1966 Mysore 40",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Mysore High Court held that the classification based on lawful state policy is not violative of Article"
+    },
+    {
+      "cited_case_id": "AIR-1970-SC-35",
+      "cited_case_title": "Chitra Ghosh v. Union of India A.I.R. 1970 Supreme Court 35",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "The legal analysis contained in these two cases, which has been affirmed and developed in later decisions"
+    },
+    {
+      "cited_case_id": "AIR-1971-SC-1439",
+      "cited_case_title": "N. Vasundara (Kumari) v. State of Mysore A.I.R. 1971 Supreme Court 1439",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "When a similar submission was made in Kumari v. State of Mysore"
+    },
+    {
+      "cited_case_id": "AIR-1972-SC-1375",
+      "cited_case_title": "State of Andhra Pradesh v. Balaram A.I.R. 1972 Supreme Court 1375",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "So we find that in 1972 the Supreme Court of India, drew a distinction in the clearest terms"
+    },
+    {
+      "cited_case_id": "AIR-1971-SC-2560",
+      "cited_case_title": "State of Andhra Pradesh v. Narendra Nath A.I.R. 1971 Supreme Court 2560",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "State of Andhra Pradesh v. Narendra Nath"
+    },
+    {
+      "cited_case_id": "AIR-1962-AP-212",
+      "cited_case_title": "Nageswara Rao v. Principal, Medical College, Guntur A.I.R. 1962 A.P. 212",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "The first decision the Supreme Court referred to was Nageswara Rao v. Principal Medical College, Guntur"
+    },
+    {
+      "cited_case_id": "AIR-1968-AP-1965",
+      "cited_case_title": "P. Sagar v. State of Andhra Pradesh A.I.R. 1968 A.P. 1965",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "another decision from the Andhra High Court - P. Sagar v. State of Andhra Pradesh"
+    },
+    {
+      "cited_case_id": "AIR-1968-SC-1379",
+      "cited_case_title": "Supreme Court appeal in Sagar's case, 1968 A.I.R. (S.C.) 1379",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the appeal was taken on another point -1968 A.I.R. (S.C.) 1379"
+    },
+    {
+      "cited_case_id": "AIR-1971-SC-1762",
+      "cited_case_title": "Chanchala v. State of Mysore A.I.R. 1971 Supreme Court 1762",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "where the Court had to determine the validity of a Universitywise scheme of distribution of seats in the Medical College run by the State"
+    },
+    {
+      "cited_case_id": "AIR-1972-BOMBAY-242",
+      "cited_case_title": "Pandit v. State of Maharashtra A.I.R. 1972 Bombay 242",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "That this is the prevailing view of the Indian Courts is reflected in decisions of the various State High Courts. For example, in Pandit v. State of Maharashtra"
+    },
+    {
+      "cited_case_id": "AIR-1973-SC-1050",
+      "cited_case_title": "Rita Kumar v. Union of India A.I.R. 1973 Supreme Court 1050",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "is another decision of the Supreme Court which is relevant to the matter"
+    },
+    {
+      "cited_case_id": "AIR-1969-PATNA-11",
+      "cited_case_title": "R.S. Singh v. Darbhanga Medical College A.I.R. 1969 Patna 11",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "for example, in R.S. Singh v. D harb ang a Medical College"
+    },
+    {
+      "cited_case_id": "AIR-1973-SC-1461",
+      "cited_case_title": "Kesavananda Bharati v. State of Kerala A.I.R. 1973 Supreme Court 1461",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Kesavan and a Bharati v. State of Kerala"
+    },
+    {
+      "cited_case_id": "AIR-1976-SC-490",
+      "cited_case_title": "State of Kerala v. Thomas A.I.R. 1976 Supreme Court 490",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In State of Kerala v. Thomas"
+    },
+    {
+      "cited_case_id": "AIR-1977-SC-1825",
+      "cited_case_title": "Fatechand Himmatlal v. State of Maharashtra A.I.R. 1977 Supreme Court 1825",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Fete chand Him matla fv. State of Maharashtra"
+    },
+    {
+      "cited_case_id": "AIR-1978-SC-771",
+      "cited_case_title": "Pathumma v. State of Kerala A.I.R. 1978 Supreme Court 771",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "in enunciating the broad principles applicable to this type of case"
+    },
+    {
+      "cited_case_id": "LED2D-57-750",
+      "cited_case_title": "Bakke v. University of California U.S. Reports (1978) Vol. 57 L. Ed. 2d. 750",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "make it significantly different from the present case"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Brown v. Board of Education (1954)",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the water-shed decision in Brown v. Board of Education in 1954"
+    },
+    {
+      "cited_case_id": "US-443-193",
+      "cited_case_title": "Weber v. The Kaiser Aluminium Company",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Happily, in a more recent case, Weber v. The Kaiser Aluminium Company"
+    }
+  ]
+}

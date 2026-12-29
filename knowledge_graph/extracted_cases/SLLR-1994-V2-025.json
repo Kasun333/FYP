@@ -1,0 +1,631 @@
+{
+  "case_id": "SLLR-1994-V2-025",
+  "case_title": "RAGUNATHAN V. JAYAWARDENE SECRETARY MINISTRY OF TRANSPORT AND HIGHWAYS AN",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1992-10-27",
+    "case_number": "S.C. APPLICATION NO. 90/91"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1994-V2-025_E1",
+      "name": "Ragunathan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a public officer who asked for promotion."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-025_E2",
+      "name": "Jayawardene, Secretary, Ministry of Transport and Highways",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-025_E3",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A respondent who was said to have favoured the third respondent."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-025_E4",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An officer who passed the examination and was promoted."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-025_E5",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-025_E6",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-025_E7",
+      "name": "Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-025_E8",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-025_E9",
+      "name": "Class I of the Middle Level Technical Service",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "A grade to which the petitioner asked to be promoted from 11 June 1984."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-025_E10",
+      "name": "Drawing Office Assistant",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "A post to which the petitioner asked to be promoted from 22 August 1989."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-025_E11",
+      "name": "Prescribed examination",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The examination that an officer had to pass to be eligible for promotion."
+    },
+    {
+      "entity_id": "SLLR-1994-V2-025_E12",
+      "name": "Article 12 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1994-V2-025_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner did not pass the prescribed examination and was not eligible for promotion.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the petitioner failed to qualify at the prescribed examination and was therefore not eligible for promotion"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_FAILED_EXAMINATION",
+        "description": "Petitioner failed examination"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-025_E1",
+          "raw_role": "Officer who failed",
+          "role_description": "Officer who failed"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E11",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-025_F2",
+      "fact_type": "EVENT",
+      "description": "The third respondent passed the examination and was promoted.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The third respondent was promoted because he was qualified for promotion"
+      },
+      "predicate": {
+        "raw_predicate": "THIRD_RESPONDENT_PASSED_AND_PROMOTED",
+        "description": "Third respondent passed and promoted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-025_E4",
+          "raw_role": "Officer promoted",
+          "role_description": "Officer promoted"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E11",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-025_F3",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner asked the Court to declare a right to the two promotions and to declare the third respondent's appointments invalid.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "requested to make order declaring that the petitioner is entitled to promotion to Class I of the Middle Level Technical Service"
+      },
+      "predicate": {
+        "raw_predicate": "PROMOTION_REQUESTED",
+        "description": "Promotion requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-025_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E9",
+          "raw_role": "Grade requested",
+          "role_description": "Grade requested"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E10",
+          "raw_role": "Post requested",
+          "role_description": "Post requested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-025_F4",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that the first and second respondents gave the third respondent unfair preference, which violates Article 12.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the 3rd respondent had been shown unwarranted preferential treatment by the first and second respondents"
+      },
+      "predicate": {
+        "raw_predicate": "UNFAIR_PREFERENCE",
+        "description": "Unfair preference"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-025_E1",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E4",
+          "raw_role": "Person favoured",
+          "role_description": "Person favoured"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E12",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-025_F5",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner and the third respondent were not in the same position, because only the third respondent had qualified.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The question is whether the 3rd respondent and the petitioner were equally circumstanced. Were they in the same position? They were not"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_IN_SAME_POSITION",
+        "description": "Not in same position"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-025_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E1",
+          "raw_role": "Person compared",
+          "role_description": "Person compared"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E4",
+          "raw_role": "Person compared",
+          "role_description": "Person compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-025_F6",
+      "fact_type": "DECISION",
+      "description": "Treating unequal persons equally is as unjust as treating equal persons unequally.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "This would be as unjust as treating equals unequally"
+      },
+      "predicate": {
+        "raw_predicate": "UNEQUALS_NOT_TO_BE_TREATED_EQUALLY",
+        "description": "Unequals not to be treated equally"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-025_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E12",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-025_F7",
+      "fact_type": "DECISION",
+      "description": "Article 12 allows examinations, tests and other criteria for selecting and promoting public officers.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "does not preclude the imposition of qualifying examinations, selective tests and other criteria for selecting or promoting public officers"
+      },
+      "predicate": {
+        "raw_predicate": "QUALIFYING_EXAMINATIONS_ALLOWED",
+        "description": "Qualifying examinations allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-025_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E12",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E11",
+          "raw_role": "Examination",
+          "role_description": "Examination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-025_F8",
+      "fact_type": "STATE",
+      "description": "The Court held that the difference between qualified and unqualified officers is rational and that the promotion scheme was not arbitrary.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "was therefore founded upon an intelligible differentia. It was rational"
+      },
+      "predicate": {
+        "raw_predicate": "SCHEME_WAS_RATIONAL",
+        "description": "Scheme was rational"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-025_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-025_F9",
+      "fact_type": "DECISION",
+      "description": "The Court held that appointing the third respondent did not violate Article 12.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "I am unable to hold that there has been a violation of Article 12 of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_NOT_VIOLATED",
+        "description": "Article 12 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-025_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E12",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E4",
+          "raw_role": "Officer appointed",
+          "role_description": "Officer appointed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-025_F10",
+      "fact_type": "STATE",
+      "description": "The Court criticised the petitioner for filing many documents that had nothing to do with this case.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The time of this Court has been wasted by compelling us to consider them"
+      },
+      "predicate": {
+        "raw_predicate": "IRRELEVANT_DOCUMENTS_FILED",
+        "description": "Irrelevant documents filed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-025_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E1",
+          "raw_role": "Person criticised",
+          "role_description": "Person criticised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-025_F11",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the petition.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The petition is therefore dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "PETITION_DISMISSED",
+        "description": "Petition dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-025_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E7",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1994-V2-025_F12",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the petitioner to pay Rs. 1,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The petitioner is ordered to pay Rs. 1000 as costs"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_TO_PAY_COSTS",
+        "description": "Petitioner to pay costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1994-V2-025_E5",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E6",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E7",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1994-V2-025_E1",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1994-V2-025_F1",
+      "target_fact_id": "SLLR-1994-V2-025_F5",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAILURE_TO_DIFFERENT_POSITION",
+      "description": "The petitioner did not have the qualification.",
+      "evidence_text": "The petitioner was not promoted because he was not qualified"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-025_F2",
+      "target_fact_id": "SLLR-1994-V2-025_F5",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PASS_TO_DIFFERENT_POSITION",
+      "description": "The third respondent had the qualification.",
+      "evidence_text": "the 3rd respondent had passed the prescribed examination and was therefore eligible for promotion"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-025_F2",
+      "target_fact_id": "SLLR-1994-V2-025_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "PROMOTION_TO_PETITION",
+      "description": "The petitioner challenged these promotions.",
+      "evidence_text": "to declare as invalid the appointment of the third respondent to these posts"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-025_F4",
+      "target_fact_id": "SLLR-1994-V2-025_F9",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PREFERENCE_ARGUMENT_REJECTED",
+      "description": "The Court found a good reason for the difference.",
+      "evidence_text": "the petitioner had no right in the circumstances of this case to be treated equally in relation to the third respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-025_F5",
+      "target_fact_id": "SLLR-1994-V2-025_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DIFFERENT_POSITION_TO_NO_VIOLATION",
+      "description": "Persons in different positions need not be treated alike.",
+      "evidence_text": "there was discrimination between a qualified person and an unqualified person"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-025_F6",
+      "target_fact_id": "SLLR-1994-V2-025_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNEQUALS_RULE_APPLIED",
+      "description": "Equal treatment here would be wrong.",
+      "evidence_text": "To treat the petitioner and 3rd respondent as equally entitled to promotion would be improper"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-025_F7",
+      "target_fact_id": "SLLR-1994-V2-025_F8",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TESTS_ALLOWED_TO_RATIONAL",
+      "description": "The examination helps to keep the service efficient.",
+      "evidence_text": "The public services exist to supply an efficient administration"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-025_F8",
+      "target_fact_id": "SLLR-1994-V2-025_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RATIONAL_TO_NO_VIOLATION",
+      "description": "A rational difference does not violate Article 12.",
+      "evidence_text": "The scheme of promotion was not arbitrary or artificial or evasive"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-025_F9",
+      "target_fact_id": "SLLR-1994-V2-025_F11",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_VIOLATION_TO_DISMISSAL",
+      "description": "The petition failed.",
+      "evidence_text": "For the reasons explained the petitioner had no right"
+    },
+    {
+      "source_fact_id": "SLLR-1994-V2-025_F10",
+      "target_fact_id": "SLLR-1994-V2-025_F12",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "WASTED_TIME_TO_COSTS",
+      "description": "The order for costs follows this criticism.",
+      "evidence_text": "An enormous volume of documentation has been filed in this matter"
+    }
+  ],
+  "citations": []
+}

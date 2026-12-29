@@ -1,0 +1,1251 @@
+{
+  "case_id": "SLLR-1997-V1-005",
+  "case_title": "TENNAKOON ASSISTANT SUPERINTENDENT OF POLICE v. T. P. F. DE SILVA INSPEC",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1995-10-30",
+    "case_number": "S.C. APPLICATION NO. 192/95"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1997-V1-005_E1",
+      "name": "Tennakoon",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, an Assistant Superintendent of Police."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E2",
+      "name": "T.P.F. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, the Inspector-General of Police who ordered the transfer."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E3",
+      "name": "Deputy Inspector-General of Police, Matale",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E4",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Member of Parliament who asked for the transfer."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E5",
+      "name": "Senior Superintendent of Police, Matale",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner's superior, who spoke to the Inspector-General."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E6",
+      "name": "Saman Sigera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Sub-Inspector in charge of the Galewela Police, whom the petitioner investigated."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E7",
+      "name": "United National Party",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The party for which the family of the petitioner's spouse was active."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E8",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E10",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the main judgment."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E11",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E12",
+      "name": "Anandacoomaraswamy, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who disagreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E13",
+      "name": "Nihal Jayasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Deputy Solicitor-General for the first, second and fourth respondents."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E14",
+      "name": "Mohan Peiris",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the third respondent."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E15",
+      "name": "Dambulla",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The division from which the petitioner was moved."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E16",
+      "name": "Anuradhapura",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The division to which the petitioner was sent."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E17",
+      "name": "Letters of 23 May and 14 June 1995",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The petitioner's appeals to the Inspector-General (P8 and P7)."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E18",
+      "name": "Three telegrams of 19 May 1995",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The third respondent's messages asking for the transfer."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E19",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E20",
+      "name": "Article 55(5) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that powers over public officers are subject to the fundamental rights power of the Court."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E21",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's fundamental rights power."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-005_E22",
+      "name": "Section 180 of the Penal Code",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The offence of giving false information to make an officer act."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1997-V1-005_F1",
+      "fact_type": "STATE",
+      "description": "After ten months at Kayts and a time at Kurunegala, the petitioner was sent to the Dambulla Division in January 1995.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "and from there to Matale on 25.1.95, where he was serving in the Dambulla Division"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_SERVED_AT_DAMBULLA",
+        "description": "Petitioner served at dambulla"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E5",
+          "raw_role": "Superior",
+          "role_description": "Superior"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F2",
+      "fact_type": "ACTION",
+      "description": "The petitioner said that he inquired into four serious complaints against Saman Sigera, on assaults, bribery and rape, and proposed that officer's transfer.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "I had the unpleasant task of inquiring into the"
+      },
+      "predicate": {
+        "raw_predicate": "FOUR_INQUIRIES_AGAINST_OFFICER",
+        "description": "Four inquiries against officer"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Officer who inquired",
+          "role_description": "Officer who inquired"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E6",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E5",
+          "raw_role": "Person who got the reports",
+          "role_description": "Person who got the reports"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F3",
+      "fact_type": "ACTION",
+      "description": "On 19 May 1995 the third respondent sent three telegrams asking for the petitioner's immediate transfer, without details.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "copies of three telegrams handed in by the 3rd respondent at Dambulla at 12.40 on 19.5.95"
+      },
+      "predicate": {
+        "raw_predicate": "TELEGRAMS_ASKED_FOR_TRANSFER",
+        "description": "Telegrams asked for transfer"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E4",
+          "raw_role": "Sender",
+          "role_description": "Sender"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E18",
+          "raw_role": "Telegrams",
+          "role_description": "Telegrams"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E2",
+          "raw_role": "Person addressed",
+          "role_description": "Person addressed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E3",
+          "raw_role": "Person addressed",
+          "role_description": "Person addressed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Officer concerned",
+          "role_description": "Officer concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F4",
+      "fact_type": "ACTION",
+      "description": "On 20 May 1995 the Inspector-General transferred the petitioner to Anuradhapura without giving a reason, although there was no vacancy there.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "had transferred him to Anuradhapura. No reason or explanation was given"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_TRANSFERRED",
+        "description": "Petitioner transferred"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E2",
+          "raw_role": "Person who ordered it",
+          "role_description": "Person who ordered it"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Officer transferred",
+          "role_description": "Officer transferred"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E15",
+          "raw_role": "Old division",
+          "role_description": "Old division"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E16",
+          "raw_role": "New division",
+          "role_description": "New division"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F5",
+      "fact_type": "ACTION",
+      "description": "The petitioner wrote two letters to the Inspector-General and got no answer.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "has not received any response from the 1st respondent"
+      },
+      "predicate": {
+        "raw_predicate": "APPEALS_NOT_ANSWERED",
+        "description": "Appeals not answered"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E2",
+          "raw_role": "Person addressed",
+          "role_description": "Person addressed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E17",
+          "raw_role": "Letters",
+          "role_description": "Letters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 19 June 1995 the petitioner claimed that the transfer violated Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner claims that the transfer was in violation of his fundamental right under Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that the third respondent got the transfer made because the petitioner did the police work properly.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he incurred the displeasure of the 3rd respondent, a Member of Parliament, who therefore got him transferred"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFER_CAUSED_BY_MP",
+        "description": "Transfer caused by mp"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Person making the argument",
+          "role_description": "Person making the argument"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E4",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E2",
+          "raw_role": "Person who ordered it",
+          "role_description": "Person who ordered it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F8",
+      "fact_type": "CONTENTION",
+      "description": "The third respondent said that the petitioner was politically biased because of family ties with the United National Party.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was indulging in political activity due to his close family ties with the UNP"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_WAS_BIASED",
+        "description": "Petitioner was biased"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E4",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E7",
+          "raw_role": "Party",
+          "role_description": "Party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F9",
+      "fact_type": "CONTENTION",
+      "description": "The Inspector-General said that he knew of the problem from the Senior Superintendent, and that an officer who cannot work with elected Members should not stay.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "problems had arisen of a working relationship between the 3rd respondent and the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "POOR_WORKING_RELATIONSHIP",
+        "description": "Poor working relationship"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E2",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E5",
+          "raw_role": "Person who told him",
+          "role_description": "Person who told him"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E4",
+          "raw_role": "Person in the conflict",
+          "role_description": "Person in the conflict"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Person in the conflict",
+          "role_description": "Person in the conflict"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F10",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that the Inspector-General need not show how this opinion was formed.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "it was unnecessary for the 1st respondent to furnish any such material"
+      },
+      "predicate": {
+        "raw_predicate": "NO_MATERIAL_NEEDED",
+        "description": "No material needed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E2",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F11",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the third respondent only used the right to complain and took no executive action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he had only exercised his right to make representations to the 1st and 2nd respondents"
+      },
+      "predicate": {
+        "raw_predicate": "MP_ONLY_COMPLAINED",
+        "description": "Mp only complained"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E4",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F12",
+      "fact_type": "STATE",
+      "description": "The Court accepted that the petitioner had made these inquiries and reports, as nobody clearly denied it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the available evidence confirms the truth of the petitioner's version as to the complaints, investigations and reports"
+      },
+      "predicate": {
+        "raw_predicate": "INQUIRIES_ACCEPTED_AS_TRUE",
+        "description": "Inquiries accepted as true"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Person believed",
+          "role_description": "Person believed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E6",
+          "raw_role": "Officer investigated",
+          "role_description": "Officer investigated"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E3",
+          "raw_role": "Person who gave no answer",
+          "role_description": "Person who gave no answer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the allegations of political bias had no support and could not justify the transfer.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "it is not possible for this Court to conclude that those serious allegations were true"
+      },
+      "predicate": {
+        "raw_predicate": "BIAS_NOT_PROVED",
+        "description": "Bias not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E4",
+          "raw_role": "Person who gave no details",
+          "role_description": "Person who gave no details"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F14",
+      "fact_type": "DECISION",
+      "description": "Under Article 55(5), powers to transfer officers are subject to the fundamental rights power, so the Court must examine how they are used.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "are subject to the fundamental rights jurisdiction of this Court"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFERS_SUBJECT_TO_REVIEW",
+        "description": "Transfers subject to review"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E20",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E19",
+          "raw_role": "Right applied",
+          "role_description": "Right applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F15",
+      "fact_type": "DECISION",
+      "description": "The Court may not take over the choice of the Inspector-General, but it cannot accept a mere statement of reasons without facts; national security may be different.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "yet it does not allow this Court to accept a mere assertion of that sort"
+      },
+      "predicate": {
+        "raw_predicate": "MERE_ASSERTION_NOT_ENOUGH",
+        "description": "Mere assertion not enough"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E21",
+          "raw_role": "Power interpreted",
+          "role_description": "Power interpreted"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E2",
+          "raw_role": "Person who must explain",
+          "role_description": "Person who must explain"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F16",
+      "fact_type": "DECISION",
+      "description": "A poor working relationship alone does not justify a transfer; normally the officer must be to blame for it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "A mere lack of a satisfactory working relationship is therefore no justification for transfer"
+      },
+      "predicate": {
+        "raw_predicate": "POOR_RELATIONSHIP_ALONE_NO_REASON",
+        "description": "Poor relationship alone no reason"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F17",
+      "fact_type": "STATE",
+      "description": "The Court held that no working relationship with the Member of Parliament was needed for the petitioner's duties, and that any disharmony came from doing those duties.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "the need for a working relationship between the 3rd respondent and the petitioner, in relation to the petitioner's duties, has not been established"
+      },
+      "predicate": {
+        "raw_predicate": "NO_WORKING_RELATIONSHIP_NEEDED",
+        "description": "No working relationship needed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E4",
+          "raw_role": "Member of Parliament",
+          "role_description": "Member of Parliament"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Officer not to blame",
+          "role_description": "Officer not to blame"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F18",
+      "fact_type": "STATE",
+      "description": "The Court held that the transfer was unreasonable and arbitrary, because the Inspector-General simply took over an opinion of a junior officer without facts.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he simply adopted the opinion, also unsupported by facts, of his subordinate"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFER_ARBITRARY",
+        "description": "Transfer arbitrary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E2",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E5",
+          "raw_role": "Person whose opinion was used",
+          "role_description": "Person whose opinion was used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F19",
+      "fact_type": "DECISION",
+      "description": "Anyone may complain about a public officer, but the complaint must be official and in writing or recorded, not secret.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "such representations must be made officially, and not privately or secretly"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINTS_MUST_BE_OFFICIAL",
+        "description": "Complaints must be official"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E22",
+          "raw_role": "Law considered",
+          "role_description": "Law considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F20",
+      "fact_type": "STATE",
+      "description": "The Court held that it was not proved that the third respondent's complaints caused the violation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "it has not been proved that the infringement was effectively caused by the 3rd respondent's representations"
+      },
+      "predicate": {
+        "raw_predicate": "MP_NOT_PROVED_TO_BE_CAUSE",
+        "description": "Mp not proved to be cause"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E4",
+          "raw_role": "Person not held responsible",
+          "role_description": "Person not held responsible"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E18",
+          "raw_role": "Telegrams not shown to have arrived",
+          "role_description": "Telegrams not shown to have arrived"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F21",
+      "fact_type": "DECISION",
+      "description": "By a majority, the Court held that the Inspector-General violated Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "the petitioner's fundamental right under Article 12(1) had been infringed by the 1st respondent"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E2",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E19",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F22",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the petitioner Rs. 40,000 as compensation and costs, and did not cancel the transfer because the petitioner no longer asked for this.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "direct the State to pay the petitioner a sum of Rs. 40,000/- as compensation and costs"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E8",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F23",
+      "fact_type": "DECISION",
+      "description": "In dissent, Anandacoomaraswamy, J. held that an officer in a transferable service has no right to stay at a chosen station, and that the Inspector-General gave a reason and took an independent decision.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "The transfer was effected on the ground of exigencies of service and not on disciplinary grounds"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_TRANSFER_WAS_PROPER",
+        "description": "Dissent transfer was proper"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E2",
+          "raw_role": "Person who gave a reason",
+          "role_description": "Person who gave a reason"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-005_F24",
+      "fact_type": "DECISION",
+      "description": "In dissent, Anandacoomaraswamy, J. would dismiss the application without costs, and could not decide on the many later transfers because the respondents had not answered on them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "I am of opinion that the petitioner's original application had to be dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_APPLICATION_SHOULD_FAIL",
+        "description": "Dissent application should fail"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-005_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-005_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F2",
+      "target_fact_id": "SLLR-1997-V1-005_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "INQUIRIES_THEN_TELEGRAMS",
+      "description": "The latest complaint was only days before the telegrams.",
+      "evidence_text": "the most recent on 14.5.95"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F3",
+      "target_fact_id": "SLLR-1997-V1-005_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "TELEGRAMS_THEN_TRANSFER",
+      "description": "The transfer came the next day.",
+      "evidence_text": "reached him before he made the transfer order the next day"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F4",
+      "target_fact_id": "SLLR-1997-V1-005_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TRANSFER_TO_APPEALS",
+      "description": "The petitioner asked for a change.",
+      "evidence_text": "requesting that the transfer be varied"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F4",
+      "target_fact_id": "SLLR-1997-V1-005_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TRANSFER_TO_APPLICATION",
+      "description": "The petitioner challenged the transfer.",
+      "evidence_text": "In his petition dated 19.6.95"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F1",
+      "target_fact_id": "SLLR-1997-V1-005_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SERVICE_THEN_TRANSFER",
+      "description": "The petitioner had been at Dambulla only a few months.",
+      "evidence_text": "By a police message received on 20.5.95"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F2",
+      "target_fact_id": "SLLR-1997-V1-005_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DETAILED_ACCOUNT_BELIEVED",
+      "description": "The account was clear and detailed.",
+      "evidence_text": "here the Petitioner's averments were specific, detailed, grave, and directly relevant to the facts in issue"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F8",
+      "target_fact_id": "SLLR-1997-V1-005_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "BIAS_CLAIM_REJECTED",
+      "description": "No details were given.",
+      "evidence_text": "yet he gave no particulars whatsoever"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F10",
+      "target_fact_id": "SLLR-1997-V1-005_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_MATERIAL_ARGUMENT_REJECTED",
+      "description": "The Court must examine the reasons.",
+      "evidence_text": "that would be to abdicate its duty"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F14",
+      "target_fact_id": "SLLR-1997-V1-005_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REVIEW_NEEDS_REASONS",
+      "description": "The Court has a duty to examine the decision.",
+      "evidence_text": "this Court has not merely the power but the duty to examine"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F9",
+      "target_fact_id": "SLLR-1997-V1-005_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "RELATIONSHIP_REASON_REJECTED",
+      "description": "This reason is not enough.",
+      "evidence_text": "a wholly subjective opinion, or a mere assertion to that effect, is quite insufficient"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F12",
+      "target_fact_id": "SLLR-1997-V1-005_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INQUIRIES_EXPLAIN_DISHARMONY",
+      "description": "The petitioner was doing police duties.",
+      "evidence_text": "arose from the performance of his duties"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F13",
+      "target_fact_id": "SLLR-1997-V1-005_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_BIAS_TO_ARBITRARY",
+      "description": "No fault of the petitioner was proved.",
+      "evidence_text": "in regard to which no impropriety - though alleged - had been proved"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F15",
+      "target_fact_id": "SLLR-1997-V1-005_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_FACTS_TO_ARBITRARY",
+      "description": "The decision had no facts behind it.",
+      "evidence_text": "the 1st respondent does not claim to have acted on the basis of facts"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F16",
+      "target_fact_id": "SLLR-1997-V1-005_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WEAK_REASON_TO_ARBITRARY",
+      "description": "The reason given does not justify the transfer.",
+      "evidence_text": "there is no reason to treat this case as being an exception"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F17",
+      "target_fact_id": "SLLR-1997-V1-005_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_NEED_TO_ARBITRARY",
+      "description": "There was no working relationship to protect.",
+      "evidence_text": "I therefore hold that the transfer was unreasonable and arbitrary"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F18",
+      "target_fact_id": "SLLR-1997-V1-005_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARBITRARY_TO_VIOLATION",
+      "description": "An arbitrary transfer breaks Article 12(1).",
+      "evidence_text": "whether the 1 st respondent exercised his discretion in conformity with Article 12(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F7",
+      "target_fact_id": "SLLR-1997-V1-005_F20",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MP_CAUSE_NOT_PROVED",
+      "description": "There was no proof that the messages reached the Inspector-General in time.",
+      "evidence_text": "there is no proof that, at the material time, there had been brought to the 1st respondent’s attention"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F11",
+      "target_fact_id": "SLLR-1997-V1-005_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MP_NOT_HELD_LIABLE",
+      "description": "The third respondent was not held responsible.",
+      "evidence_text": "Thus it has not been proved"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F21",
+      "target_fact_id": "SLLR-1997-V1-005_F22",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The payment is for the violation.",
+      "evidence_text": "Accordingly I refrain from quashing the impugned transfer order"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F23",
+      "target_fact_id": "SLLR-1997-V1-005_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISSENT_REASONS_TO_RESULT",
+      "description": "These reasons lead to the dissent.",
+      "evidence_text": "For these reasons"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-005_F23",
+      "target_fact_id": "SLLR-1997-V1-005_F21",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "DISSENT_AGAINST_MAJORITY",
+      "description": "One judge did not agree with the majority.",
+      "evidence_text": "I regret I am unable to agree with them"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1998-V2-041",
+      "cited_case_title": "Senanayake v. Mahindasoma S.C. 41/96 S.C. Minutes 14th October, 1996",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "thus indirectly to invent a new official immunity"
+    },
+    {
+      "cited_case_id": "SLLR-1995-V1-035",
+      "cited_case_title": "Faiz v. Attorney-General (1995) 1 Sri L.R. 372",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "In Faiz v Attorney-General (Supra) this court held that"
+    },
+    {
+      "cited_case_id": "SLLR-1990-V2-041",
+      "cited_case_title": "Wickramabandu v. Herath (1990) 2 Sri L.R. 348, 365, 391",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "a Bench of five Judges referred to the need to scrutinize the reasons for a detention order"
+    },
+    {
+      "cited_case_id": "ALLER-1991-4-310",
+      "cited_case_title": "R. v. Civil Service Appeal Board, ex p. Cunningham (1991) 4 All ER 310",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "the board should have given outline reasons sufficient to show that they were directing their mind"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Jayatilaka v. Pathirana S.C. 656/95 S.C. Minutes 25th October 1996",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "is an illustration of a situation in which an officer not to blame was validly transferred"
+    }
+  ]
+}

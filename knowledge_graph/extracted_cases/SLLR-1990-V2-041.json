@@ -1,0 +1,2887 @@
+{
+  "case_id": "SLLR-1990-V2-041",
+  "case_title": "WICKREMABANDU v. HERATH AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1990-04-06",
+    "case_number": "S. C. APPLICATION No. 27 OF 1988,"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1990-V2-041_E1",
+      "name": "Wickremabandu",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, an attorney-at-law who was held in preventive detention for 15 months."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E2",
+      "name": "Herath",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A respondent who supported the fifth respondent's position."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who arrested the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E5",
+      "name": "Commissioner of Prisons",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent, who denied the claims about prison conditions."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E6",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A respondent against whom the application was allowed."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E7",
+      "name": "Secretary, Ministry of Defence",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fifth respondent, who made the detention orders."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E8",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation and costs."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E9",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The lawyer who argued for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E10",
+      "name": "R. K. W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E11",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application with five judges."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E12",
+      "name": "H. A. G. de Silva, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the first judgment, also for Fernando, J."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E13",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who joined the first judgment."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E14",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote a separate judgment."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E15",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who agreed with Kulatunga, J."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E16",
+      "name": "Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who agreed with the conclusions and orders of the other judges."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E17",
+      "name": "Janatha Vimukthi Peramuna",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The JVP, a party that was proscribed from 30 July 1983 to 10 May 1988."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E18",
+      "name": "National Intelligence Bureau",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that advised the fifth respondent."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E19",
+      "name": "Regulation 17 of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The regulation that allows preventive detention."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E20",
+      "name": "Regulation 17(9) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The paragraph that lets the Secretary take away the right to make representations."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E21",
+      "name": "Regulation 17(10) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The paragraph saying that no court may question a detention order."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E22",
+      "name": "Regulation 17(6) of the Emergency Regulations",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The duty of the Committee's Chairman to give the grounds and particulars of the detention."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E23",
+      "name": "Public Security Ordinance",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law under which Emergency Regulations are made."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E24",
+      "name": "Section 8 of the Public Security Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The section saying that emergency orders may not be questioned in court."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E25",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be arrested only by legal procedure and to be told the reason."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E26",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to be brought before a judge and not be held without a judge's order."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E27",
+      "name": "Article 13(4) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on punishment."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E28",
+      "name": "Article 15(7) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision allowing restrictions for national security and public order."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E29",
+      "name": "Article 155(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that Emergency Regulations cannot override the Constitution."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E30",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power in fundamental rights cases."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E31",
+      "name": "Article 17 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to apply to the Supreme Court for a violation of fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E32",
+      "name": "Article 16(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that keeps existing laws in force."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E33",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to suffer torture or cruel, inhuman or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E34",
+      "name": "Article 14(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedoms first claimed for political activity."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E35",
+      "name": "Advisory Committee",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The committee that hears objections to detention orders."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E36",
+      "name": "Magazine Prison",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The prison where the petitioner was held."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E37",
+      "name": "Detention Order dated 20.06.87",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The first order for the petitioner's detention."
+    },
+    {
+      "entity_id": "SLLR-1990-V2-041_E38",
+      "name": "Chief Justice",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who sent the cases to a bench of five judges."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1990-V2-041_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner had practised as a lawyer at the Avissawella Bar since 1977.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "He had since his admission to the Bar in 1977 been practising at the Avissawella Bar"
+      },
+      "predicate": {
+        "raw_predicate": "PRACTISED_AS_LAWYER",
+        "description": "Practised as lawyer"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Lawyer",
+          "role_description": "Lawyer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F2",
+      "fact_type": "ACTION",
+      "description": "On 20 June 1987 the fifth respondent made a detention order for the petitioner under Regulation 17(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "on a Detention Order made by him on 2 0 .6 .8 7 under Regulation 17 (1)"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_ORDER_MADE",
+        "description": "Detention order made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Authority making the order",
+          "role_description": "Authority making the order"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E37",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F3",
+      "fact_type": "ACTION",
+      "description": "The second respondent arrested the petitioner at 2.00 a.m. on 23 June 1987 on the detention order.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "was arrested by the 2nd respondent on 23.06.87 on a detention order made by the 5th respondent"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ARRESTED",
+        "description": "Petitioner arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E4",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Authority",
+          "role_description": "Authority"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E37",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F4",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the second respondent gave no reason and said only that the order came from higher authorities.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "We cannot give you reasons. This is an order from the higher authorities"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASON_GIVEN",
+        "description": "No reason given"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E4",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F5",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent said that the petitioner was told at the time that the arrest was on an order under Regulation 17(1).",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "he informed the Petitioner that the arrest was upon an order made by the 5th Respondent under Regulation 17(1)"
+      },
+      "predicate": {
+        "raw_predicate": "TOLD_ABOUT_ORDER",
+        "description": "Told about order"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E4",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F6",
+      "fact_type": "EVENT",
+      "description": "The petitioner was held in the Magazine Prison for 15 months on orders made every month, until release on 22 September 1988.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "he was detained at the Magazine Prison, Welikada for 15 months on detention orders made monthly until he was released on 22.09.88"
+      },
+      "predicate": {
+        "raw_predicate": "HELD_IN_PRISON",
+        "description": "Held in prison"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E36",
+          "raw_role": "Prison",
+          "role_description": "Prison"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Authority making the orders",
+          "role_description": "Authority making the orders"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner complained of poor food, short visits, little time outside the cell, and no books or newspapers.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The meals served were insufficient and unhygienic, and meals were not allowed to be brought from outside"
+      },
+      "predicate": {
+        "raw_predicate": "BAD_PRISON_CONDITIONS",
+        "description": "Bad prison conditions"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E36",
+          "raw_role": "Prison",
+          "role_description": "Prison"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F8",
+      "fact_type": "CONTENTION",
+      "description": "The Commissioner of Prisons denied these claims.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The Commissioner of Prisons denied these allegations in his affidavit"
+      },
+      "predicate": {
+        "raw_predicate": "CONDITIONS_DENIED",
+        "description": "Conditions denied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E5",
+          "raw_role": "Person denying",
+          "role_description": "Person denying"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E36",
+          "raw_role": "Prison",
+          "role_description": "Prison"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The application was filed on 29 February 1988, claiming that the detention violated the petitioner's fundamental rights.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "This application was filed on 29.02.88 supported by affidavits"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E25",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E26",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E27",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F10",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Chief Justice sent this case and two others to five judges, to decide if Regulation 17 is valid and how far the Court may review detention orders.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "were referred to a bench of five Judges by His Lordship the Chief Justice for the determination of the following questions of law"
+      },
+      "predicate": {
+        "raw_predicate": "SENT_TO_FIVE_JUDGES",
+        "description": "Sent to five judges"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E38",
+          "raw_role": "Judge who sent the cases",
+          "role_description": "Judge who sent the cases"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Regulation in issue",
+          "role_description": "Regulation in issue"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F11",
+      "fact_type": "EVENT",
+      "description": "The petitioner later dropped the claim that the detention was for political reasons.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "the petitioner had dropped the allegation that his detention was for political reasons"
+      },
+      "predicate": {
+        "raw_predicate": "POLITICAL_CLAIM_DROPPED",
+        "description": "Political claim dropped"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F12",
+      "fact_type": "EVENT",
+      "description": "On 10 May 1988 the proscription of the JVP was ended.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 44,
+        "evidence_text": "The proscription of the JVP was revoked on 10.05.88"
+      },
+      "predicate": {
+        "raw_predicate": "PROSCRIPTION_ENDED",
+        "description": "Proscription ended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E17",
+          "raw_role": "Party",
+          "role_description": "Party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F13",
+      "fact_type": "CONTENTION",
+      "description": "The fifth respondent said that the petitioner had long been an active member of the JVP and still advised and supported it.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the Petitioner was continuously advising and supporting the J.V.P"
+      },
+      "predicate": {
+        "raw_predicate": "JVP_MEMBER_CLAIM",
+        "description": "Jvp member claim"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person said to be a member",
+          "role_description": "Person said to be a member"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E17",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E18",
+          "raw_role": "Body that gave advice",
+          "role_description": "Body that gave advice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F14",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner denied being a prominent JVP member and denied any part in it after the proscription.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "denies any involvement with its activities after its proscription"
+      },
+      "predicate": {
+        "raw_predicate": "JVP_INVOLVEMENT_DENIED",
+        "description": "Jvp involvement denied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person denying",
+          "role_description": "Person denying"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E17",
+          "raw_role": "Party",
+          "role_description": "Party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F15",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that preventive detention is punishment under Article 13(4), so Regulation 17 is invalid.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "preventive detention as provided for by Regulation 17 was ultra vires because, firstly, it was \"punishment\""
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_IS_PUNISHMENT",
+        "description": "Detention is punishment"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Regulation in issue",
+          "role_description": "Regulation in issue"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E27",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F16",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that Article 15(7) allows only a restriction of a right, and not a total denial of the safeguards in Articles 13(1) and 13(2).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "Article 15(7) permits only a restriction, or abridgement, but not a total denial or extinction of the right"
+      },
+      "predicate": {
+        "raw_predicate": "RESTRICTION_IS_NOT_DENIAL",
+        "description": "Restriction is not denial"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Regulation in issue",
+          "role_description": "Regulation in issue"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F17",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that a restriction must be just and fair.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "Mr. Goonesekera next submitted that a restriction must be just and fair"
+      },
+      "predicate": {
+        "raw_predicate": "RESTRICTION_MUST_BE_JUST_AND_FAIR",
+        "description": "Restriction must be just and fair"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F18",
+      "fact_type": "CONTENTION",
+      "description": "The Attorney-General argued that the Court cannot ask if a restriction under Article 15(7) is reasonable.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "hence could not inquire into the reasonableness of a restriction"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_CANNOT_ASK_IF_REASONABLE",
+        "description": "Court cannot ask if reasonable"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F19",
+      "fact_type": "CONTENTION",
+      "description": "The Attorney-General argued that a regulation valid under the Public Security Ordinance cannot be invalid for conflict with the fundamental rights articles.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "if Regulation 17 was intra vires the Public Security Ordinance, it could not be ultra vires the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "EXISTING_LAW_PROTECTS_REGULATION",
+        "description": "Existing law protects regulation"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Regulation in issue",
+          "role_description": "Regulation in issue"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E23",
+          "raw_role": "Law relied on",
+          "role_description": "Law relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F20",
+      "fact_type": "CONTENTION",
+      "description": "The Attorney-General argued that the Secretary's opinion depends on a purely subjective discretion.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the Secretary's order flowed from an opinion based on a purely subjective discretion"
+      },
+      "predicate": {
+        "raw_predicate": "OPINION_IS_PURELY_SUBJECTIVE",
+        "description": "Opinion is purely subjective"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Person with the discretion",
+          "role_description": "Person with the discretion"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F21",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the Court may review the Secretary's opinion objectively.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "Mr. Goonesekera contended that the opinion could be reviewed objectively"
+      },
+      "predicate": {
+        "raw_predicate": "OPINION_CAN_BE_REVIEWED_OBJECTIVELY",
+        "description": "Opinion can be reviewed objectively"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Person whose opinion is reviewed",
+          "role_description": "Person whose opinion is reviewed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F22",
+      "fact_type": "CONTENTION",
+      "description": "The Attorney-General relied on section 8, Regulation 17(10) and the Interpretation Ordinance to argue that the Court's power of review is limited.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 39,
+        "evidence_text": "which purport to take away the power of Courts to call in question any emergency regulation or order made thereunder"
+      },
+      "predicate": {
+        "raw_predicate": "LAWS_LIMIT_REVIEW",
+        "description": "Laws limit review"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E9",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E24",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E21",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F23",
+      "fact_type": "STATE",
+      "description": "The Court held that the prison conditions were harsh but do not amount to a violation of Article 11.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "These conditions of detention, though burdesome and harsh, do not suffice to constitute a violation of Article 11"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_NOT_VIOLATED",
+        "description": "Article 11 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E33",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E36",
+          "raw_role": "Prison",
+          "role_description": "Prison"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F24",
+      "fact_type": "DECISION",
+      "description": "The Court held that Article 16(1) protects only existing written laws, and not regulations made under them after the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "it does not validate post- Constitution regulations made under such (valid) existing written laws"
+      },
+      "predicate": {
+        "raw_predicate": "EXISTING_LAW_ARTICLE_DOES_NOT_SAVE_REGULATIONS",
+        "description": "Existing law article does not save regulations"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E32",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F25",
+      "fact_type": "DECISION",
+      "description": "The Court held that detention to prevent harm to national security or public order is not punishment under Article 13(4).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "preventive detention is not punishment, despite similarity in effects and consequences"
+      },
+      "predicate": {
+        "raw_predicate": "PREVENTIVE_DETENTION_IS_NOT_PUNISHMENT",
+        "description": "Preventive detention is not punishment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E27",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F26",
+      "fact_type": "DECISION",
+      "description": "An Emergency Regulation that imposes a restriction allowed by Article 15(7) does not override the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "it is a restriction permitted by the Constitution, and is both intra vires and consonant with the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ALLOWED_RESTRICTION_DOES_NOT_OVERRIDE",
+        "description": "Allowed restriction does not override"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E28",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E29",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F27",
+      "fact_type": "DECISION",
+      "description": "The Court held that clearly unreasonable restrictions are outside Article 15(7), but the Court must not take over the authorities' discretion.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "if this Court is satisfied that the restrictions are clearly unreasonable, they cannot be regarded as being within the intended scope of the power under Article 15(7)"
+      },
+      "predicate": {
+        "raw_predicate": "UNREASONABLE_RESTRICTIONS_NOT_ALLOWED",
+        "description": "Unreasonable restrictions not allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F28",
+      "fact_type": "DECISION",
+      "description": "The Court held that preventive detention is not unreasonable in a time of serious public emergency.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "in a time of grave public emergency, provision for preventive detention is not unreasonable"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_REASONABLE_IN_EMERGENCY",
+        "description": "Detention reasonable in emergency"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Regulation considered",
+          "role_description": "Regulation considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F29",
+      "fact_type": "DECISION",
+      "description": "Justice and fairness may matter in deciding what is reasonable, but they are not a separate requirement.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "there can be no independent requirement that it be just or fair"
+      },
+      "predicate": {
+        "raw_predicate": "NO_SEPARATE_JUST_AND_FAIR_RULE",
+        "description": "No separate just and fair rule"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E28",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F30",
+      "fact_type": "DECISION",
+      "description": "The Court held that restricting the right to be told the reason for an arrest will almost always mean denying it, so Regulation 17 is not invalid on this ground.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the restriction will almost inevitably be a denial"
+      },
+      "predicate": {
+        "raw_predicate": "RESTRICTION_MAY_BE_A_DENIAL",
+        "description": "Restriction may be a denial"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E25",
+          "raw_role": "Right restricted",
+          "role_description": "Right restricted"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Regulation upheld",
+          "role_description": "Regulation upheld"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F31",
+      "fact_type": "DECISION",
+      "description": "The Court held that Regulation 17(9) is invalid, because there is no reason to take away the right to make representations to the President and the Advisory Committee.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "there is no reason why a citizen should be deprived of the right to make representations to the Head of the Executive"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATION_17_9_INVALID",
+        "description": "Regulation 17 9 invalid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E20",
+          "raw_role": "Invalid provision",
+          "role_description": "Invalid provision"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E35",
+          "raw_role": "Committee",
+          "role_description": "Committee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F32",
+      "fact_type": "DECISION",
+      "description": "The Court held that Regulation 17, except paragraph 9, is valid under the Constitution.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "Apart from Regulation 17(9), Regulation 1 7 is intra vires the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "REGULATION_17_VALID",
+        "description": "Regulation 17 valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Valid regulation",
+          "role_description": "Valid regulation"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E20",
+          "raw_role": "Exception",
+          "role_description": "Exception"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F33",
+      "fact_type": "DECISION",
+      "description": "The Court held that section 8 and Regulation 17(10) do not affect its power under Articles 17 and 126.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "which provide that such an order shall not be called in question in any court on any ground, do not affect our jurisdiction"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_POWER_NOT_REMOVED",
+        "description": "Court power not removed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E24",
+          "raw_role": "Provision without effect",
+          "role_description": "Provision without effect"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E21",
+          "raw_role": "Provision without effect",
+          "role_description": "Provision without effect"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E30",
+          "raw_role": "Source of power",
+          "role_description": "Source of power"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E31",
+          "raw_role": "Source of power",
+          "role_description": "Source of power"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F34",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Secretary's discretion is subjective but must be used reasonably, in good faith and on proper grounds.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "It is the test of reasonableness, in the wide sense, that we have to apply"
+      },
+      "predicate": {
+        "raw_predicate": "REASONABLENESS_TEST",
+        "description": "Reasonableness test"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Person with the discretion",
+          "role_description": "Person with the discretion"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F35",
+      "fact_type": "DECISION",
+      "description": "The Court held that the fifth respondent did not act unreasonably in first detaining the petitioner, because of the petitioner's long link with the JVP.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "it cannot be said that the 5th Respondent acted unreasonably in forming the opinion that the detention of the Petitioner was necessary"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_DETENTION_REASONABLE",
+        "description": "First detention reasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Person cleared on this point",
+          "role_description": "Person cleared on this point"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E17",
+          "raw_role": "Party",
+          "role_description": "Party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F36",
+      "fact_type": "STATE",
+      "description": "The Court held that the claim about violence against the Peace Accord was a careless mistake, because the arrest was before the Accord, and was not a deliberate falsehood.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "attributable to carelessness in the preparation of the second affidavit, rather than a deliberate falsehood"
+      },
+      "predicate": {
+        "raw_predicate": "MISTAKE_IN_SECOND_AFFIDAVIT",
+        "description": "Mistake in second affidavit"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Person who made the mistake",
+          "role_description": "Person who made the mistake"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F37",
+      "fact_type": "STATE",
+      "description": "The Court inferred that when the order was renewed on 18 May 1988, the fifth respondent formed no opinion that detention was necessary.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "the 5th Respondent did not form an opinion that his detention was necessary"
+      },
+      "predicate": {
+        "raw_predicate": "NO_OPINION_AFTER_PROSCRIPTION_ENDED",
+        "description": "No opinion after proscription ended"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F38",
+      "fact_type": "DECISION",
+      "description": "The Court held that the detention from 18 May 1988 to 22 September 1988 was unlawful.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "in the absence of any material his detention from 18.5.88 until his release on 22.9.88 was unlawful"
+      },
+      "predicate": {
+        "raw_predicate": "LATER_DETENTION_ILLEGAL",
+        "description": "Later detention illegal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Authority at fault",
+          "role_description": "Authority at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F39",
+      "fact_type": "DECISION",
+      "description": "The Court held that the later detention violated Article 13(2) read with Article 15(7).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "the Petitioner's fundamental rights under Article 13 (2) read with Article 15 (7) have been violated"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_2_VIOLATED",
+        "description": "Article 13 2 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E26",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E28",
+          "raw_role": "Provision read with it",
+          "role_description": "Provision read with it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F40",
+      "fact_type": "DECISION",
+      "description": "The Court held that the fifth respondent acted in good faith, though wrongly, and should not pay compensation personally.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "we do not think an order for compensation should be made against him personally"
+      },
+      "predicate": {
+        "raw_predicate": "NO_PERSONAL_PAYMENT",
+        "description": "No personal payment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Person not ordered to pay",
+          "role_description": "Person not ordered to pay"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F41",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the petitioner Rs. 15,000 as compensation and Rs. 1,500 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "direct the State to pay a sum of Rs. 15,000 as compensation together with a sum of Rs. 1,500 as costs"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge making the same order",
+          "role_description": "Judge making the same order"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E8",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F42",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that Article 13(1) was not violated, because the law does not require a reason to be given when arrest is on a detention order.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "there has been no violation of the petitioner's rights under Article 13(1)"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_ARTICLE_13_1_NOT_VIOLATED",
+        "description": "Separate article 13 1 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E25",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Regulation applied",
+          "role_description": "Regulation applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F43",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Kulatunga, J. found no evidence of a violation of Article 14(1), because the political claim was dropped.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "there is no evidence of any violation of his rights under Article 14( 1)"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_ARTICLE_14_NOT_VIOLATED",
+        "description": "Separate article 14 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E34",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F44",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that Regulation 17 is valid under the Public Security Ordinance.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "hold that Regulation 17 is intra vires the Public Security Ordinance"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_VALID_UNDER_ORDINANCE",
+        "description": "Separate valid under ordinance"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Valid regulation",
+          "role_description": "Valid regulation"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E23",
+          "raw_role": "Law applied",
+          "role_description": "Law applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F45",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that preventive detention is a precaution and not punishment, so Article 13(4) does not apply.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Article 13(4) has no application to preventive detention"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NOT_PUNISHMENT",
+        "description": "Separate not punishment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E27",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F46",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that possible abuse does not make a regulation invalid, because judicial review is the remedy.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "the remedy against abuse is judicial review"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_ABUSE_IS_NOT_INVALIDITY",
+        "description": "Separate abuse is not invalidity"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Regulation considered",
+          "role_description": "Regulation considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F47",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that Articles 13(1) and 13(2) are not absolute and may be restricted under Article 15(7).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the requirements of Article 13(1) and (2) cannot be regarded as absolute"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_RIGHTS_NOT_ABSOLUTE",
+        "description": "Separate rights not absolute"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E25",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E26",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E28",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F48",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that the lack of a limit on the period of detention does not make Regulation 17 invalid.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the absence of a limit to the period of detention does not make Regulation 17 ultra vires"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NO_TIME_LIMIT_NOT_FATAL",
+        "description": "Separate no time limit not fatal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Regulation considered",
+          "role_description": "Regulation considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F49",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that Regulation 17 does not deny the rights in Articles 13(1) and 13(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "Regulation 17 does not amount to a denial of fundamental rights enshrined in Article 13(1) and (2)"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NO_DENIAL_OF_RIGHTS",
+        "description": "Separate no denial of rights"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Regulation considered",
+          "role_description": "Regulation considered"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E25",
+          "raw_role": "Right not denied",
+          "role_description": "Right not denied"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E26",
+          "raw_role": "Right not denied",
+          "role_description": "Right not denied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F50",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that the detained person should at least be told that the arrest is on a detention order, unless this is not possible, and should get a copy.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 37,
+        "evidence_text": "the detenu should at least be informed of the fact of his arrest on such order except where the exigencies of a case preclude it"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_COPY_AND_FACT_OF_ORDER",
+        "description": "Separate copy and fact of order"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Regulation considered",
+          "role_description": "Regulation considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F51",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that the Advisory Committee's Chairman must give the grounds and particulars, and that more time should be given if asked for.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 38,
+        "evidence_text": "the duty of giving the grounds of the order and sufficient particulars is placed on the Chairman of the Advisory Committee"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_CHAIRMAN_MUST_GIVE_GROUNDS",
+        "description": "Separate chairman must give grounds"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E35",
+          "raw_role": "Committee",
+          "role_description": "Committee"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F52",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that Regulation 17 is valid under the Constitution, except paragraph 9.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 38,
+        "evidence_text": "Regulation 17, except paragraph 9 thereof which is not permitted by Article 15 (7), is Intra vires the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_VALID_EXCEPT_PARAGRAPH_9",
+        "description": "Separate valid except paragraph 9"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E19",
+          "raw_role": "Valid regulation",
+          "role_description": "Valid regulation"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E20",
+          "raw_role": "Invalid provision",
+          "role_description": "Invalid provision"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F53",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that these provisions do not limit the Supreme Court's review under Article 126.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 39,
+        "evidence_text": "such provisions do not in any way limit the scope and extent of the powers of the Supreme Court to review any emergency regulation"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_LAWS_DO_NOT_LIMIT_REVIEW",
+        "description": "Separate laws do not limit review"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E11",
+          "raw_role": "Court with the power",
+          "role_description": "Court with the power"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E30",
+          "raw_role": "Source of power",
+          "role_description": "Source of power"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E24",
+          "raw_role": "Provision without effect",
+          "role_description": "Provision without effect"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E21",
+          "raw_role": "Provision without effect",
+          "role_description": "Provision without effect"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F54",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that producing the order is no longer enough, and that the Secretary must disclose the grounds, subject to privilege.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 43,
+        "evidence_text": "The mere production of an order is no longer sufficient"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_SECRETARY_MUST_GIVE_GROUNDS",
+        "description": "Separate secretary must give grounds"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Person with the duty",
+          "role_description": "Person with the duty"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F55",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that once relevant grounds are given, the petitioner must show a legal cause for relief.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 43,
+        "evidence_text": "If the Secretary discloses relevant grounds the onus will shift to the petitioner to establish legal cause for relief"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_BURDEN_MOVES_TO_PETITIONER",
+        "description": "Separate burden moves to petitioner"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Person giving the grounds",
+          "role_description": "Person giving the grounds"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person with the burden",
+          "role_description": "Person with the burden"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F56",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Kulatunga, J. held that relevant grounds were given for the detention while the JVP was proscribed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 43,
+        "evidence_text": "he has thereby disclosed relevant grounds for the impugned arrest and detention during the period the JVP was under proscription"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_FIRST_GROUNDS_RELEVANT",
+        "description": "Separate first grounds relevant"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Person who gave the grounds",
+          "role_description": "Person who gave the grounds"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E17",
+          "raw_role": "Party",
+          "role_description": "Party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F57",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. held that the detention after 10 May 1988 was unlawful, because no grounds were given for it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 44,
+        "evidence_text": "I hold that the detention subsequent to 10.05.88 is unlawful"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_LATER_DETENTION_UNLAWFUL",
+        "description": "Separate later detention unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Authority at fault",
+          "role_description": "Authority at fault"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E26",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1990-V2-041_F58",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Kulatunga, J. dismissed the application against the first to third respondents and allowed it against the fourth and fifth respondents.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 44,
+        "evidence_text": "I dismiss the application against the 1 st, 2nd and 3rd respondents and allow it against the 4th and 5th respondents"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_RESULT_FOR_RESPONDENTS",
+        "description": "Separate result for respondents"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1990-V2-041_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E3",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E4",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E5",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E6",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E7",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1990-V2-041_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F2",
+      "target_fact_id": "SLLR-1990-V2-041_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ORDER_TO_ARREST",
+      "description": "The arrest was made on the detention order.",
+      "evidence_text": "was arrested by the 2nd respondent on 23.06.87 on a detention order"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F3",
+      "target_fact_id": "SLLR-1990-V2-041_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ARREST_TO_DETENTION",
+      "description": "The detention followed the arrest.",
+      "evidence_text": "After his arrest, he was detained at the Magazine Prison"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F3",
+      "target_fact_id": "SLLR-1990-V2-041_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_APPLICATION",
+      "description": "The application was filed months after the arrest.",
+      "evidence_text": "Up to 2 9 .0 2 .8 8 , when this Application was filed"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F9",
+      "target_fact_id": "SLLR-1990-V2-041_F12",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_PROSCRIPTION_END",
+      "description": "The proscription ended after the application was filed.",
+      "evidence_text": "On 10.5.88 the order of proscription was revoked"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F12",
+      "target_fact_id": "SLLR-1990-V2-041_F11",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PROSCRIPTION_END_THEN_CLAIM_DROPPED",
+      "description": "The political claim was dropped in the affidavit of August 1988.",
+      "evidence_text": "In his affidavit dated 09.08.88, the petitioner had dropped the allegation"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F5",
+      "target_fact_id": "SLLR-1990-V2-041_F4",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "ARREST_ACCOUNTS_DIFFER",
+      "description": "The two accounts of what was said at the arrest differ.",
+      "evidence_text": "In his affidavit the 2nd Respondent stated that at the time of arrest"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F8",
+      "target_fact_id": "SLLR-1990-V2-041_F7",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "CONDITIONS_CLAIM_DENIED",
+      "description": "The Commissioner denied the claims about the conditions.",
+      "evidence_text": "The Commissioner of Prisons denied these allegations"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F14",
+      "target_fact_id": "SLLR-1990-V2-041_F13",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "JVP_CLAIM_DENIED",
+      "description": "The petitioner denied involvement after the proscription.",
+      "evidence_text": "denies that he is a prominent member of the JVP"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F7",
+      "target_fact_id": "SLLR-1990-V2-041_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CONDITIONS_NOT_ENOUGH",
+      "description": "The conditions were not bad enough to violate Article 11.",
+      "evidence_text": "it is unnecesary 'to consider whether these allegations have been proved"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F19",
+      "target_fact_id": "SLLR-1990-V2-041_F24",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EXISTING_LAW_ARGUMENT_REJECTED",
+      "description": "The Court rejected this reading of Article 16(1).",
+      "evidence_text": "However, Article 1 6 (1 ) only preserves existing written laws"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F15",
+      "target_fact_id": "SLLR-1990-V2-041_F25",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PUNISHMENT_ARGUMENT_REJECTED",
+      "description": "The Court held that preventive detention is not punishment.",
+      "evidence_text": "are not \"punishment\" within the meaning of Article 13 (4)"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F18",
+      "target_fact_id": "SLLR-1990-V2-041_F27",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_REASONABLENESS_ARGUMENT_REJECTED",
+      "description": "The Court held that it may ask if a restriction is unreasonable.",
+      "evidence_text": "It is not a matter of interpolation, but of interpretation"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F17",
+      "target_fact_id": "SLLR-1990-V2-041_F29",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "JUST_AND_FAIR_ARGUMENT_REJECTED",
+      "description": "The Court refused to add this as a separate requirement.",
+      "evidence_text": "but there can be no independent requirement"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F16",
+      "target_fact_id": "SLLR-1990-V2-041_F30",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DENIAL_ARGUMENT_REJECTED",
+      "description": "The Court held that this is not a fixed rule.",
+      "evidence_text": "But this is not an inflexible rule"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F25",
+      "target_fact_id": "SLLR-1990-V2-041_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOT_PUNISHMENT_TO_VALID",
+      "description": "Article 13(4) does not make the regulation invalid.",
+      "evidence_text": "We are of the view that Kumaranatunga v. Samarasinghe"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F26",
+      "target_fact_id": "SLLR-1990-V2-041_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ALLOWED_RESTRICTION_TO_VALID",
+      "description": "The regulation is a restriction that the Constitution allows.",
+      "evidence_text": "Regulation 17 was a permissible restriction during the period relevant to this Application"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F28",
+      "target_fact_id": "SLLR-1990-V2-041_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EMERGENCY_TO_VALID",
+      "description": "The emergency made the restriction reasonable.",
+      "evidence_text": "are not ex facie unreasonable in a time of grave public emergency"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F30",
+      "target_fact_id": "SLLR-1990-V2-041_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DENIAL_RULE_TO_VALID",
+      "description": "The lack of a reason at arrest does not make it invalid.",
+      "evidence_text": "Regulation 17 is not ultra vires"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F27",
+      "target_fact_id": "SLLR-1990-V2-041_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNREASONABLE_TEST_APPLIED",
+      "description": "The total loss of review through the executive was unreasonable.",
+      "evidence_text": "the total exclusion of the right to seek review through the executive would have been unreasonable"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F20",
+      "target_fact_id": "SLLR-1990-V2-041_F34",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "FREE_DISCRETION_ARGUMENT_REJECTED",
+      "description": "The Court held that the discretion has limits.",
+      "evidence_text": "It is nevertheless not unfettered"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F34",
+      "target_fact_id": "SLLR-1990-V2-041_F35",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TEST_APPLIED_TO_FIRST_ORDER",
+      "description": "The Court applied the test to the first detention.",
+      "evidence_text": "On this information, it cannot be said"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F13",
+      "target_fact_id": "SLLR-1990-V2-041_F35",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JVP_LINK_TO_REASONABLE",
+      "description": "The link with the JVP supports the first detention.",
+      "evidence_text": "It was his link with the J.V.P. which justified his initial detention"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F12",
+      "target_fact_id": "SLLR-1990-V2-041_F37",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PROSCRIPTION_END_TO_NO_OPINION",
+      "description": "The need for detention had to be looked at again.",
+      "evidence_text": "the need for his detention had necessarily to be reexamined"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F34",
+      "target_fact_id": "SLLR-1990-V2-041_F37",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TEST_APPLIED_TO_LATER_ORDERS",
+      "description": "The Court applied the test to the later orders.",
+      "evidence_text": "Applying the above tests, the only inference from the available material"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F37",
+      "target_fact_id": "SLLR-1990-V2-041_F38",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_OPINION_TO_ILLEGAL",
+      "description": "Without an opinion the later orders were not justified.",
+      "evidence_text": "Each of the subsequent detention orders had to be justified"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F38",
+      "target_fact_id": "SLLR-1990-V2-041_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ILLEGAL_DETENTION_TO_VIOLATION",
+      "description": "The unlawful detention violated Article 13(2).",
+      "evidence_text": "by reason of his detention from 18.5.88 to 22.9.88"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F39",
+      "target_fact_id": "SLLR-1990-V2-041_F41",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "Compensation was ordered for the violation.",
+      "evidence_text": "and direct the State to pay a sum of Rs. 15,000 as compensation"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F40",
+      "target_fact_id": "SLLR-1990-V2-041_F41",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATE_PAYS_INSTEAD",
+      "description": "The State pays because the fifth respondent is not to pay personally.",
+      "evidence_text": "The 5th Respondent has not acted maliciously, but in good faith, though wrongly"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F11",
+      "target_fact_id": "SLLR-1990-V2-041_F43",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_DROPPED_CLAIM_TO_NO_VIOLATION",
+      "description": "The claim was given up, so there is no evidence for it.",
+      "evidence_text": "he has abandoned the charge that his detention was for suppression of his political activities"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F47",
+      "target_fact_id": "SLLR-1990-V2-041_F49",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_NOT_ABSOLUTE_TO_NO_DENIAL",
+      "description": "The rights may be restricted for preventive detention.",
+      "evidence_text": "there can be no objection to a restriction of this right in its application to a person in preventive detention"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F44",
+      "target_fact_id": "SLLR-1990-V2-041_F52",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_ORDINANCE_VALIDITY",
+      "description": "The Ordinance allows detention regulations.",
+      "evidence_text": "permits the making of regulations for preventive detention"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F45",
+      "target_fact_id": "SLLR-1990-V2-041_F52",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_NOT_PUNISHMENT_TO_VALID",
+      "description": "Article 13(4) is not a ground against the regulation.",
+      "evidence_text": "preventive detention is not \"punishment\" within the contemplation of that Article"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F46",
+      "target_fact_id": "SLLR-1990-V2-041_F52",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_ABUSE_TO_VALID",
+      "description": "Possible abuse is not a ground against the regulation.",
+      "evidence_text": "the possibility of abuse is a ground for declaring it ultra vires"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F48",
+      "target_fact_id": "SLLR-1990-V2-041_F52",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_NO_LIMIT_TO_VALID",
+      "description": "The open period is not a ground against the regulation.",
+      "evidence_text": "A detention order expires with the Emergency which has to be renewed each month"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F49",
+      "target_fact_id": "SLLR-1990-V2-041_F52",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_NO_DENIAL_TO_VALID",
+      "description": "The regulation does not deny the rights.",
+      "evidence_text": "Regulation 17 except paragraph (9) thereof is in substance unfair"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F51",
+      "target_fact_id": "SLLR-1990-V2-041_F52",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_GROUNDS_TO_VALID",
+      "description": "The duty to give grounds is a safeguard.",
+      "evidence_text": "it is having regard to the availability of this safeguard that I have held this regulation to be valid"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F22",
+      "target_fact_id": "SLLR-1990-V2-041_F53",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SEPARATE_LIMITED_REVIEW_REJECTED",
+      "description": "Kulatunga, J. rejected this argument.",
+      "evidence_text": "This is a submission which has been rejected by this Court"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F22",
+      "target_fact_id": "SLLR-1990-V2-041_F33",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LIMITED_REVIEW_REJECTED",
+      "description": "The Court held that these provisions do not affect its power.",
+      "evidence_text": "this is express provision which prevails over any existing written law to the contrary"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F54",
+      "target_fact_id": "SLLR-1990-V2-041_F56",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_GROUNDS_RULE_APPLIED",
+      "description": "The fifth respondent gave grounds in the affidavits.",
+      "evidence_text": "The 5th respondent adduced grounds for the impugned arrest and detention"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F54",
+      "target_fact_id": "SLLR-1990-V2-041_F57",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_NO_LATER_GROUNDS",
+      "description": "No grounds were given for the later detention.",
+      "evidence_text": "who had every opportunity of disclosing relevant grounds for such continued detention has not done so"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F12",
+      "target_fact_id": "SLLR-1990-V2-041_F57",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_PROSCRIPTION_END_TO_EXCESSIVE",
+      "description": "The petitioner could not be a bigger threat than the party itself.",
+      "evidence_text": "the petitioner was individually more a threat of national security or public order than the JVP itself"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F57",
+      "target_fact_id": "SLLR-1990-V2-041_F58",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "SEPARATE_UNLAWFUL_TO_RESULT",
+      "description": "The application was allowed because of the excessive detention.",
+      "evidence_text": "on the ground of excessive detention violative of Article 13(2)"
+    },
+    {
+      "source_fact_id": "SLLR-1990-V2-041_F57",
+      "target_fact_id": "SLLR-1990-V2-041_F41",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_EXCESSIVE_DETENTION_TO_COMPENSATION",
+      "description": "Kulatunga, J. ordered the same compensation.",
+      "evidence_text": "I direct the State to pay the petitioner a sum of Rs. 15,000"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "NLR-68-361",
+      "cited_case_title": "Weerasinghe v. Samarasinghe 68 NLR 361",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "it has been held in Weerasinghe v. Samarasinghe"
+    },
+    {
+      "cited_case_id": "NLR-76-316",
+      "cited_case_title": "Gunasekera v. Ratnavale 76 NLR 316, 329",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "in the Gunasekere case it was held (Wijayatilake, J. disenting)"
+    },
+    {
+      "cited_case_id": "SLLR-1989-V1-034",
+      "cited_case_title": "Namasivayam v. Gunawardena S.C. 166/87",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "as, for instance, in Namasivayam v. Gunawardene"
+    },
+    {
+      "cited_case_id": "US-170-189",
+      "cited_case_title": "Hawker v. New York 170 U.S. 189",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "because he has been convicted of a felony, Hawker v. New York"
+    },
+    {
+      "cited_case_id": "US-129-114",
+      "cited_case_title": "Dent v. West Virginia 129 U.S. 114",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "because he is no longer qualified. Dent v. West Virginia"
+    },
+    {
+      "cited_case_id": "US-328-303",
+      "cited_case_title": "U. S. v. Lovett 328 U.S. 303, 324",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Franfurter, J. dissenting, in U. S. v. Lovett"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Cummings v. Missouri (1866) 4 Wall 277",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In Cummings v. Missouri (at 320, 322) the U. S. Supreme Court rejected the argument"
+    },
+    {
+      "cited_case_id": "NLR-52-559",
+      "cited_case_title": "Re an Advocate 52 NLR 559",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "to protect the interest of litigants, (or patients), and the profession (Re An Advocate"
+    },
+    {
+      "cited_case_id": "SLLR-1988-V1-006",
+      "cited_case_title": "Yapa v. Bandaranayake [1988] 1 Sri LR 63, 73, 74, 75",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "we respectfully agree with the reasoning in Yapa v. Bandaranayake"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-008",
+      "cited_case_title": "Kumaranatunga v. Samarasinghe 2 FRD 347, 350 - 352",
+      "citation_treatment": "APPROVED",
+      "evidence_text": "We are of the view that Kumaranatunga v. Samarasinghe"
+    },
+    {
+      "cited_case_id": "AIR-1978-SC-597",
+      "cited_case_title": "Menaka Gandhi v. Union of India AIR 1978 SC 597",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "this decision is, in the circumstances, not of much assistance to the petitioner"
+    },
+    {
+      "cited_case_id": "AC-1896-348",
+      "cited_case_title": "A. G. for Ontario v. A. G. for the Dominion (1896) AC 348, 363",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "the conservation of the thing which is to be made the subject of regulation\" (A. G. for Ontario v. A. G. for the Dominion"
+    },
+    {
+      "cited_case_id": "NLR-75-67",
+      "cited_case_title": "Hidramani v. Ratnavale 75 NLR 67, 84",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Thus the tests of improper purposes, unreasonableness and bad faith were applied"
+    },
+    {
+      "cited_case_id": "AC-1942-206",
+      "cited_case_title": "Liversidge v. Anderson (1942) AC 206, 246 -247, 254",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "citing Lord Atkin's famous dissent in Liversidge v. Anderson"
+    },
+    {
+      "cited_case_id": "AC-1977-1014",
+      "cited_case_title": "Secretary of State for Education and Science v. Tamaside Metropolitan Borough Council (1977) AC 1014, 1047",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Such an opinion comes near to being \"pure judgment\""
+    },
+    {
+      "cited_case_id": "AC-1971-682",
+      "cited_case_title": "Re W (an infant) (1971) AC 682, 700",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "without forfeiting their title to be regarded as reasonable"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Lynch (1886) 32 Ch D 72, 89",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "if it is one to which no reasonable authority could have come\". Lynch"
+    },
+    {
+      "cited_case_id": "ALLER-1951-1-457",
+      "cited_case_title": "Demetriades v. Glasgow Corporation (1951) 1 All ER 457, 463",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "'so unresonable as to be perverse'"
+    },
+    {
+      "cited_case_id": "KB-1948-1-223",
+      "cited_case_title": "Associated Provincial Picture House Ltd., v. Wednesbury Corporation (1948) 1 KB 223, 229",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "A person entrusted with a discretion must, so to speak, direct himself properly in law"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-012",
+      "cited_case_title": "Janatha Finance v. Liyanage 2 FRD 373, 384, 387",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "It is the test of reasonableness, in the wide sense, that we have to apply"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Teo Soh Lung v. Minister of Home Affairs C. A. Singapore - Minutes of 8.12.1988",
+      "citation_treatment": "APPROVED",
+      "evidence_text": "a conclusion wholly in accord with the principles long accepted by this"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Nkondo v. Minister of Law S.C. Youth Affairs - Minutes of 18.2.86",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "that decision did not turn on an interpretation of that provision, but an entirely different question"
+    },
+    {
+      "cited_case_id": "AC-1916-77",
+      "cited_case_title": "The Zamora (1916) AC 77",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "adopts the approach in The Zamora"
+    },
+    {
+      "cited_case_id": "AC-1917-260",
+      "cited_case_title": "Rex v. Halliday (1917) AC 260, 269",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In the words of Lord Finlay in Rex v. Halliday"
+    },
+    {
+      "cited_case_id": "AC-1942-284",
+      "cited_case_title": "Green v. Secretary of State (1942) AC 284",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "and Green v. Secretary of State"
+    },
+    {
+      "cited_case_id": "NLR-68-265",
+      "cited_case_title": "Liyanage v. The Queen 68 NLR 265",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Liyanage v. The Queen"
+    },
+    {
+      "cited_case_id": "SLLR-1992-V1-027",
+      "cited_case_title": "Joseph Perera v. The Attorney-General S.C. Application 107 -109 /9 6",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Joseph Perera v. The Attorney"
+    },
+    {
+      "cited_case_id": "AIR-1950-SC-27",
+      "cited_case_title": "Gopalan v. State of Madras AIR 1950 SC 27, 91, 92",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "and Gopalan v. State of Madra"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V1-012",
+      "cited_case_title": "Edirisuriya v. Navaratne (1985) 1 Sri LR 100, 109, 118, 120",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "is no authority for the proposition that the right of an arrested person to be brought before a Judge cannot be restricted by Emergency Regulations"
+    },
+    {
+      "cited_case_id": "QB-1898-2-91",
+      "cited_case_title": "Kruse v. Johnson (1898) 2 QB 91",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "as could find no justification in the minds of reasonable men ; Kruse"
+    },
+    {
+      "cited_case_id": "AC-1947-573",
+      "cited_case_title": "Christie v. Leuchinsky (1947) AC 573",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "at Common Law this right was given to a person accused of a crime - Christie v. Leuchinsky"
+    },
+    {
+      "cited_case_id": "NLR-52-324",
+      "cited_case_title": "Muttusamy v. Kannangara 52 NLR 324",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Muttusamy v. Kannangara"
+    },
+    {
+      "cited_case_id": "NLR-75-246",
+      "cited_case_title": "Gunasekera v. De Fonseka 75 NLR 246, 250",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "to show that there is some mistake as to identity - Gunasekera v. de Fonseka"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Yasapala v. Wickramasinge 1 FRD 143, 159",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "(as he then was) in Yasapala v. Wickremasingh"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-018",
+      "cited_case_title": "Siriwardena v. Liyanage 2 FRD 310, 320, 322, 323, 328",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "I agree with the view expressed by Wimalaratne, J. in Siriwardena v. Liyanag"
+    },
+    {
+      "cited_case_id": "AIR-1954-SC-179",
+      "cited_case_title": "Shibban Lai Saksena v. State of UP. AIR 1954 SC 179",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "sufficient to enable him to make a representation. Shibban"
+    },
+    {
+      "cited_case_id": "SLLR-1989-V2-040",
+      "cited_case_title": "Sasanasiritissa Thero and others v. P.A. De Silva and others S.C. Application 13 - 15/88",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "In my judgment in Sasanasiritissa Thero and Others v. P.A. de Silva and Others"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Sinyalatha v. Baskaralingam Court of Appeal No. 7/88",
+      "citation_treatment": "DEPARTED_FROM",
+      "evidence_text": "This is an erroneous view of the law and as such I over-rule the decision in that regard"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V1-031",
+      "cited_case_title": "Nallanayagam v. Gunatilake and others (1987) 1 Sri LR 293",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Nallanayagam v Gunatilake and others"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Witanachchi v. Cyril Herat, Leelaratne v. Cyril Herath SC. Nos. 144 - 45/86",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Leelaratne v. Cyril Herat applications were filed by lawyers in their name"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V2-010",
+      "cited_case_title": "Visuvalingam v. Liyanage (1984) 2 Sri LR 123, 132",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Visuvalingam v. Liyanage"
+    }
+  ]
+}

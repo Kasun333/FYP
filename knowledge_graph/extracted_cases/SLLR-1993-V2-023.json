@@ -1,0 +1,762 @@
+{
+  "case_id": "SLLR-1993-V2-023",
+  "case_title": "SUB INSPECTOR OF POLICE WASGIYAWATTE POLICE STATION AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1993-11-29",
+    "case_number": "S. C. APPLICATION NO. 270/93."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1993-V2-023_E1",
+      "name": "Herath Banda",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who complained of an assault by a police officer."
+    },
+    {
+      "entity_id": "SLLR-1993-V2-023_E2",
+      "name": "Sub-Inspector of Police, Wasgiyawatte Police Station",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, accused of the assault."
+    },
+    {
+      "entity_id": "SLLR-1993-V2-023_E3",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer asked to help the Court on the question of withdrawal."
+    },
+    {
+      "entity_id": "SLLR-1993-V2-023_E4",
+      "name": "D. P. Kumarasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Deputy Solicitor-General who appeared for the Attorney-General."
+    },
+    {
+      "entity_id": "SLLR-1993-V2-023_E5",
+      "name": "K. Tiranagama",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1993-V2-023_E6",
+      "name": "Judicial Medical Officer, Kurunegala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor told to examine the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1993-V2-023_E7",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer told to investigate the complaint."
+    },
+    {
+      "entity_id": "SLLR-1993-V2-023_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1993-V2-023_E9",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1993-V2-023_E10",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1993-V2-023_E11",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1993-V2-023_E12",
+      "name": "Kurunegala Government Hospital",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The hospital where the petitioner stayed for five days."
+    },
+    {
+      "entity_id": "SLLR-1993-V2-023_E13",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to suffer torture or cruel, inhuman or degrading treatment."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1993-V2-023_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the first respondent came to the petitioner's home and beat the petitioner with a thick stick until the petitioner was unconscious.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "struck all over his body with a thick stick drawn out of the fence in his garden until he was rendered unconscious"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_BY_OFFICER",
+        "description": "Assaulted by officer"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E2",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that three hospitals and an Ayurvedic physician gave treatment, and that the petitioner is now bedridden.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "As a result of the assault he is now bedridden"
+      },
+      "predicate": {
+        "raw_predicate": "TREATED_IN_HOSPITALS",
+        "description": "Treated in hospitals"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E12",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F3",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 28 May 1993 the petitioner asked the Court to declare a violation of Article 11 and claimed Rs. 200,000.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "claimed Rs. 200,000 as compensation"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E13",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F4",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 3 June 1993 the Court gave leave to proceed and ordered a medical examination of the petitioner.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the Court directed the Judicial Medical Officer, Kurunegala, to examine the petitioner and report to this Court"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_GRANTED",
+        "description": "Leave granted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E6",
+          "raw_role": "Doctor ordered to report",
+          "role_description": "Doctor ordered to report"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F5",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 24 August 1993 Counsel asked to withdraw the petition because the petitioner had settled the differences with the officer.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Counsel for the Petitioner moved that the Petitioner be allowed to withdraw the petition"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_TO_WITHDRAW",
+        "description": "Asked to withdraw"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E5",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E2",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F6",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Court fixed a hearing for 25 October 1993 and asked the Attorney-General to help on whether to allow the request.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "that the Attorney-General be asked to assist the Court"
+      },
+      "predicate": {
+        "raw_predicate": "ATTORNEY_GENERAL_ASKED_TO_ASSIST",
+        "description": "Attorney general asked to assist"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E3",
+          "raw_role": "Officer asked",
+          "role_description": "Officer asked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F7",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that a fundamental rights case, above all under Article 11, is not a private matter that the parties can settle or withdraw.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "was not a private matter between parties which could be settled or withdrawn at the instance of the parties"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_A_PRIVATE_MATTER",
+        "description": "Not a private matter"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E4",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E3",
+          "raw_role": "Officer represented",
+          "role_description": "Officer represented"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E13",
+          "raw_role": "Right concerned",
+          "role_description": "Right concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F8",
+      "fact_type": "DECISION",
+      "description": "The Court agreed that fundamental rights applications are not ordinary private matters.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "applications pertaining to fundamental rights are not ordinary private matters"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_ORDINARY_PRIVATE_MATTERS",
+        "description": "Not ordinary private matters"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F9",
+      "fact_type": "DECISION",
+      "description": "The Court did not accept that withdrawal depends on how important the right is, although Article 11 has special features.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "I do not think any useful purpose will be served by attempting to arrange the rights on a hierachical scale"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_NOT_RANKED",
+        "description": "Rights not ranked"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E13",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F10",
+      "fact_type": "DECISION",
+      "description": "Permission to withdraw is fully in the Court's discretion and depends on the facts of each case.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "leave to withdraw being a matter within the absolute discretion of the Court"
+      },
+      "predicate": {
+        "raw_predicate": "WITHDRAWAL_IN_COURTS_DISCRETION",
+        "description": "Withdrawal in courts discretion"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F11",
+      "fact_type": "STATE",
+      "description": "The Court found that the medical evidence clearly supports the claim of a brutal assault.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the medical evidence clearly supports the averments in the petition relating to the brutal assault complained of"
+      },
+      "predicate": {
+        "raw_predicate": "MEDICAL_EVIDENCE_SUPPORTS_PETITION",
+        "description": "Medical evidence supports petition"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F12",
+      "fact_type": "STATE",
+      "description": "The Court noted that the reasons for the change are not clear and that the petition spoke of attempts to stop the petitioner from coming to Court.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner in his petition did allege that attempts had been made to prevent him from seeking redress in Court"
+      },
+      "predicate": {
+        "raw_predicate": "REASONS_FOR_WITHDRAWAL_UNCLEAR",
+        "description": "Reasons for withdrawal unclear"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F13",
+      "fact_type": "DECISION",
+      "description": "The Court refused permission to withdraw the petition.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "permission to withdraw the petition is refused"
+      },
+      "predicate": {
+        "raw_predicate": "WITHDRAWAL_REFUSED",
+        "description": "Withdrawal refused"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F14",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the petitioner's rights under Article 11 were violated.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner's rights under Article 11 of the Constitution have been violated"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_VIOLATED",
+        "description": "Article 11 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E13",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F15",
+      "fact_type": "DECISION",
+      "description": "The Court gave no compensation, because the petitioner had settled with the officer.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "no compensation is awarded"
+      },
+      "predicate": {
+        "raw_predicate": "NO_COMPENSATION",
+        "description": "No compensation"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E2",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1993-V2-023_F16",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Inspector-General of Police to investigate the officer and report by 10 April 1994.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "to investigate the complaint against the Police Officer concerned and report to this Court on or before 10 April 1994"
+      },
+      "predicate": {
+        "raw_predicate": "IGP_TO_INVESTIGATE",
+        "description": "Igp to investigate"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1993-V2-023_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E7",
+          "raw_role": "Officer ordered",
+          "role_description": "Officer ordered"
+        },
+        {
+          "entity_id": "SLLR-1993-V2-023_E2",
+          "raw_role": "Officer to be investigated",
+          "role_description": "Officer to be investigated"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F1",
+      "target_fact_id": "SLLR-1993-V2-023_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_TREATMENT",
+      "description": "The petitioner was treated for the injuries.",
+      "evidence_text": "The Petitioner was taken to the Polpitigama Government Hospital"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F1",
+      "target_fact_id": "SLLR-1993-V2-023_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_APPLICATION",
+      "description": "The application is about the assault.",
+      "evidence_text": "The Petitioner prayed that the Court declares his fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F3",
+      "target_fact_id": "SLLR-1993-V2-023_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_LEAVE",
+      "description": "Leave was given after the application.",
+      "evidence_text": "this Court granted the Petitioner leave to proceed with his application"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F4",
+      "target_fact_id": "SLLR-1993-V2-023_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LEAVE_THEN_WITHDRAWAL_REQUEST",
+      "description": "The request came when the case was called for argument.",
+      "evidence_text": "When the matter came up for argument on 24 August 1993"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F5",
+      "target_fact_id": "SLLR-1993-V2-023_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_HEARING",
+      "description": "The Court fixed a hearing on the request.",
+      "evidence_text": "whether the request of the petitioner should be acceded to"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F7",
+      "target_fact_id": "SLLR-1993-V2-023_F8",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARGUMENT_ACCEPTED",
+      "description": "The Court accepted this part of the argument.",
+      "evidence_text": "I agree that applications pertaining to fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F8",
+      "target_fact_id": "SLLR-1993-V2-023_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PUBLIC_MATTER_TO_DISCRETION",
+      "description": "The parties alone cannot decide on withdrawal.",
+      "evidence_text": "the Court may permit the withdrawal of an application"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F10",
+      "target_fact_id": "SLLR-1993-V2-023_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCRETION_USED",
+      "description": "The Court used its discretion on the facts.",
+      "evidence_text": "Each case must depend on its own circumstances"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F11",
+      "target_fact_id": "SLLR-1993-V2-023_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MEDICAL_EVIDENCE_TO_REFUSAL",
+      "description": "The strong evidence is one reason for the refusal.",
+      "evidence_text": "In the circumstances, permission to withdraw the petition is refused"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F12",
+      "target_fact_id": "SLLR-1993-V2-023_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNCLEAR_REASONS_TO_REFUSAL",
+      "description": "The unclear reasons are another reason for the refusal.",
+      "evidence_text": "The reasons for a change of heart are not clear"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F11",
+      "target_fact_id": "SLLR-1993-V2-023_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MEDICAL_EVIDENCE_TO_VIOLATION",
+      "description": "The evidence supports the claim of assault.",
+      "evidence_text": "In the matter before us the medical evidence clearly supports the averments"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F5",
+      "target_fact_id": "SLLR-1993-V2-023_F15",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SETTLEMENT_TO_NO_COMPENSATION",
+      "description": "The settlement is the reason for giving no money.",
+      "evidence_text": "his \"differences\" with the Police Officer"
+    },
+    {
+      "source_fact_id": "SLLR-1993-V2-023_F14",
+      "target_fact_id": "SLLR-1993-V2-023_F16",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "VIOLATION_TO_INVESTIGATION",
+      "description": "The officer must be investigated.",
+      "evidence_text": "as to what action he has deemed fit to take in the matter"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AIR-1959-SC-149",
+      "cited_case_title": "Basheshar Nath v. Commissioner of Income Tax AIR 1959 S.C. 149, 157 - 159",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "On 25 October 1993 the learned Deputy Solicitor-General, citing"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V1-038",
+      "cited_case_title": "Velmurugu v. The Attorney-General and another Vol. 1 FRD 180",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Article 11 has special distinguishing features"
+    }
+  ]
+}

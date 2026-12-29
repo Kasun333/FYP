@@ -1,0 +1,1795 @@
+{
+  "case_id": "SLLR-1987-V2-015",
+  "case_title": "RAJARATNE v. AIR LANKA LTD. AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1987-04-03",
+    "case_number": "S.C. APPLICATION No. 63/86."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1987-V2-015_E1",
+      "name": "K. M. N. D. Rajaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a licensed Flight Engineer for Boeing 727 aircraft."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E2",
+      "name": "Air Lanka Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, the national airline."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E3",
+      "name": "Chairman and Managing Director of Air Lanka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E4",
+      "name": "Sarath Jayasuriya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent, Chief Flight Engineer of Air Lanka."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E5",
+      "name": "Aruna Wijesinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An apprentice maintenance engineer at Air Lanka who was appointed Cadet Flight Engineer."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E6",
+      "name": "Victor Hatarasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Cadet Pilot whose resignation created the vacancy."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E7",
+      "name": "Government of Sri Lanka",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The Government that formed, funded and controlled Air Lanka."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E8",
+      "name": "Minister in charge of aviation",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Minister who appoints and removes the nominee Directors."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E9",
+      "name": "Secretary to the Treasury",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who holds almost all the issued shares."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E10",
+      "name": "People's Bank",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "A semi-government institution that holds shares in Air Lanka."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E11",
+      "name": "Bank of Ceylon",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "A semi-government institution that holds shares in Air Lanka."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E12",
+      "name": "Air Ceylon Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The earlier statutory airline."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E13",
+      "name": "Northrop University",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The institution in California where the petitioner trained."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E14",
+      "name": "Department of Civil Aviation, Sri Lanka",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The department that gave the petitioner a Flight Engineer's licence."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E15",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that allowed the application by a majority."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E16",
+      "name": "Atukorale, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the main judgment."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E17",
+      "name": "H. A. G. de Silva, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with Atukorale, J."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E18",
+      "name": "Seneviratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The dissenting judge."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E19",
+      "name": "R. K. W. Goonesekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E20",
+      "name": "H. L. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "President's Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E21",
+      "name": "Air Ceylon Act",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law that set up Air Ceylon Ltd."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E22",
+      "name": "Companies Ordinance",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law under which Air Lanka was incorporated."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E23",
+      "name": "Air Navigation (Special Provisions) Act, No. 2 of 1982",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "A law that allows a company to be appointed as an agent of the Government."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E24",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E25",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The jurisdiction over violations by executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E26",
+      "name": "Article 17 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to apply for that remedy."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E27",
+      "name": "Article 126(4) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to grant just and equitable relief."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E28",
+      "name": "Article 4 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The duty of all organs of government to respect fundamental rights."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E29",
+      "name": "Article 12 of the Constitution of India",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Indian definition of the State."
+    },
+    {
+      "entity_id": "SLLR-1987-V2-015_E30",
+      "name": "Articles of Association of Air Lanka",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The rules of the company on shares and Directors."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1987-V2-015_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner completed a Flight Engineer course at Northrop University in 1983 and got a Sri Lankan licence for the Boeing 727 in March 1984.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "obtained a Flight Engineer's licence from the Department of Civil Aviation, Sri Lanka, with a Boeing 727 rating"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_QUALIFIED_ON_BOEING_727",
+        "description": "Petitioner qualified on boeing 727"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Licensed engineer",
+          "role_description": "Licensed engineer"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E13",
+          "raw_role": "Training institution",
+          "role_description": "Training institution"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E14",
+          "raw_role": "Licensing body",
+          "role_description": "Licensing body"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F2",
+      "fact_type": "ACTION",
+      "description": "In February and March 1984 the petitioner applied to Air Lanka for the post of Flight Engineer, and was told that the application would be reviewed with the next recruits.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "it was decided to review his application with the next batch of recruits"
+      },
+      "predicate": {
+        "raw_predicate": "FIRST_APPLICATIONS_FOR_POST",
+        "description": "First applications for post"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E3",
+          "raw_role": "Person who stated this",
+          "role_description": "Person who stated this"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F3",
+      "fact_type": "EVENT",
+      "description": "On 7 August 1984 Victor Hatarasinghe resigned before the simulator training.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "resignation of one Victor Hatarasinghe on 7th August. 1984"
+      },
+      "predicate": {
+        "raw_predicate": "VACANCY_CREATED",
+        "description": "Vacancy created"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E6",
+          "raw_role": "Person who resigned",
+          "role_description": "Person who resigned"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F4",
+      "fact_type": "ACTION",
+      "description": "In August 1984 Air Lanka appointed Aruna Wijesinghe as a Cadet Flight Engineer.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the appointment of one Aruna Wijesinghe to the post of a Cadet Flight Engineer in Air Lanka in August 1984"
+      },
+      "predicate": {
+        "raw_predicate": "WIJESINGHE_APPOINTED",
+        "description": "Wijesinghe appointed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E5",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F5",
+      "fact_type": "STATE",
+      "description": "Wijesinghe was a ground engineer without a Flight Engineer's Licence.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "did not possess a Flight Engineer's Licence"
+      },
+      "predicate": {
+        "raw_predicate": "WIJESINGHE_HAD_NO_LICENCE",
+        "description": "Wijesinghe had no licence"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E5",
+          "raw_role": "Ground engineer",
+          "role_description": "Ground engineer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F6",
+      "fact_type": "STATE",
+      "description": "Air Lanka did not operate Boeing 727 aircraft, so the petitioner needed further training to work on its aircraft.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he could, nevertheless, have qualified to do so on the successful completion of a course of training"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_NEEDED_MORE_TRAINING",
+        "description": "Petitioner needed more training"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Engineer",
+          "role_description": "Engineer"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Airline",
+          "role_description": "Airline"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F7",
+      "fact_type": "EVENT",
+      "description": "After applying again in September 1985 the petitioner was given the test for Cadet Pilots, and protested.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he had been subjected to the same Cadet Pilot's examination as the other candidates"
+      },
+      "predicate": {
+        "raw_predicate": "WRONG_TEST_GIVEN",
+        "description": "Wrong test given"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F8",
+      "fact_type": "EVENT",
+      "description": "On 13 January 1986 the petitioner sat for a test for Flight Engineers that the third respondent had set.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "which was compiled by the 3rd respondent, the Chief Flight Engineer of Air Lanka. He sat for this test on 13.1.1986"
+      },
+      "predicate": {
+        "raw_predicate": "SECOND_TEST_GIVEN",
+        "description": "Second test given"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E4",
+          "raw_role": "Author of the test",
+          "role_description": "Author of the test"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F9",
+      "fact_type": "DECISION",
+      "description": "On 28 March 1986 the second respondent told the petitioner that both results were poor and that Air Lanka could not offer employment.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "had fared poorly at both examinations and that Air Lanka could not offer him employment"
+      },
+      "predicate": {
+        "raw_predicate": "EMPLOYMENT_REFUSED",
+        "description": "Employment refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E3",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Person refused",
+          "role_description": "Person refused"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F10",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied under Article 126 for a violation of Article 12(1) and claimed Rs. 1,000,000 as damages.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he complains that he has been subjected to unequal treatment in breach of the fundamental right"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "First respondent",
+          "role_description": "First respondent"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E3",
+          "raw_role": "Second respondent",
+          "role_description": "Second respondent"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E4",
+          "raw_role": "Third respondent",
+          "role_description": "Third respondent"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E24",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E25",
+          "raw_role": "Provision used",
+          "role_description": "Provision used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F11",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that Air Lanka used different standards for the petitioner and for Wijesinghe for the same post.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "different standards or different criteria have been adopted by Air Lanka"
+      },
+      "predicate": {
+        "raw_predicate": "DIFFERENT_STANDARDS_USED",
+        "description": "Different standards used"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E5",
+          "raw_role": "Person compared",
+          "role_description": "Person compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F12",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the vacancy needed a person who was ready for the simulator course, and that Wijesinghe was qualified for it and the petitioner was not.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "could not have been even considered for appointment to the said vacancy"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_WIJESINGHE_FITTED_VACANCY",
+        "description": "Only wijesinghe fitted vacancy"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E20",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E5",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Person not considered",
+          "role_description": "Person not considered"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E6",
+          "raw_role": "Person to be replaced",
+          "role_description": "Person to be replaced"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F13",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner asked the Court to use the Indian test of whether a body is an agency or instrumentality of the Government.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "invited us to adopt this test of governmental agency or instrumentality"
+      },
+      "predicate": {
+        "raw_predicate": "AGENCY_TEST_URGED",
+        "description": "Agency test urged"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E25",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F14",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the respondents argued that the test is whether the law gave the body special powers or privileges of the State.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "whether the legal persona shares with the State any of the attributes arising out of the latter's sovereign status"
+      },
+      "predicate": {
+        "raw_predicate": "SOVEREIGN_POWER_TEST_URGED",
+        "description": "Sovereign power test urged"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E20",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E25",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F15",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that Air Lanka is an autonomous company under the Companies Ordinance, without special powers, so its acts are not executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "a fully autonomous body and its action did not constitute executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "AIR_LANKA_IS_AUTONOMOUS",
+        "description": "Air lanka is autonomous"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E20",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Company",
+          "role_description": "Company"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E22",
+          "raw_role": "Law of incorporation",
+          "role_description": "Law of incorporation"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F16",
+      "fact_type": "STATE",
+      "description": "When Wijesinghe was appointed, Air Lanka did not even consider the petitioner's pending application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the application of the petitioner was not even considered by Air Lanka"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_NOT_CONSIDERED",
+        "description": "Application not considered"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E5",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F17",
+      "fact_type": "STATE",
+      "description": "The petitioner was better qualified and at least as eligible as Wijesinghe, even for this vacancy.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the petitioner was equally, if not more, eligible for consideration than Wijesinghe"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_BETTER_QUALIFIED",
+        "description": "Petitioner better qualified"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Person better qualified",
+          "role_description": "Person better qualified"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E5",
+          "raw_role": "Person compared",
+          "role_description": "Person compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F18",
+      "fact_type": "DECISION",
+      "description": "The arbitrary selection denied equality to the petitioner and violates Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "has resulted in a denial of equality to the petitioner which is violative of Article"
+      },
+      "predicate": {
+        "raw_predicate": "SELECTION_WAS_DISCRIMINATORY",
+        "description": "Selection was discriminatory"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Body responsible",
+          "role_description": "Body responsible"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E24",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F19",
+      "fact_type": "STATE",
+      "description": "The petitioner's test was very different from Wijesinghe's test for a similar post, which was unfair and discriminatory.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "This in itself was unfair and discriminatory"
+      },
+      "predicate": {
+        "raw_predicate": "SECOND_TEST_WAS_UNFAIR",
+        "description": "Second test was unfair"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E5",
+          "raw_role": "Candidate compared",
+          "role_description": "Candidate compared"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F20",
+      "fact_type": "STATE",
+      "description": "Executive or administrative action includes acts of organs, instrumentalities and agencies of the Government.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "this expression embraces actions not only of the government itself but also of organs, instrumentalities or agencies of the government"
+      },
+      "predicate": {
+        "raw_predicate": "EXECUTIVE_ACTION_INCLUDES_AGENCIES",
+        "description": "Executive action includes agencies"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E25",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E28",
+          "raw_role": "Provision considered",
+          "role_description": "Provision considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F21",
+      "fact_type": "DECISION",
+      "description": "The words executive or administrative action must have a broad meaning, because the Government cannot escape its duties on fundamental rights by using a corporation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "the government cannot be permitted to liberate itself from its constitutional obligations"
+      },
+      "predicate": {
+        "raw_predicate": "BROAD_MEANING_ADOPTED",
+        "description": "Broad meaning adopted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E25",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E26",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E7",
+          "raw_role": "Government",
+          "role_description": "Government"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F22",
+      "fact_type": "DECISION",
+      "description": "The Court adopted the test of governmental agency or instrumentality as more rational than the sovereign power test.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "as being a more rational and meaningful test than the sovereign power test"
+      },
+      "predicate": {
+        "raw_predicate": "AGENCY_TEST_ADOPTED",
+        "description": "Agency test adopted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E25",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E29",
+          "raw_role": "Indian provision compared",
+          "role_description": "Indian provision compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F23",
+      "fact_type": "STATE",
+      "description": "The Government holds more than 99 per cent of the issued shares through the Secretary to the Treasury, and two semi-government banks hold almost all the rest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "more than 99% of the issued share capital is held directly by the Government"
+      },
+      "predicate": {
+        "raw_predicate": "GOVERNMENT_OWNS_AIR_LANKA",
+        "description": "Government owns air lanka"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E7",
+          "raw_role": "Owner",
+          "role_description": "Owner"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E9",
+          "raw_role": "Holder of the shares",
+          "role_description": "Holder of the shares"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E10",
+          "raw_role": "Shareholder",
+          "role_description": "Shareholder"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E11",
+          "raw_role": "Shareholder",
+          "role_description": "Shareholder"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Company",
+          "role_description": "Company"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F24",
+      "fact_type": "STATE",
+      "description": "The Government appoints the Chairman and a majority of the Directors, and the Minister can remove these nominee Directors.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "reveal the legal and pervasive character of control which the Government exercises over the company"
+      },
+      "predicate": {
+        "raw_predicate": "GOVERNMENT_CONTROLS_BOARD",
+        "description": "Government controls board"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E7",
+          "raw_role": "Body in control",
+          "role_description": "Body in control"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E8",
+          "raw_role": "Person who appoints",
+          "role_description": "Person who appoints"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Company",
+          "role_description": "Company"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E30",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F25",
+      "fact_type": "STATE",
+      "description": "The airline service was earlier carried on by or for the Government through Air Ceylon Ltd., an organ of the Government.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "an activity that was carried on by or on behalf of the Government"
+      },
+      "predicate": {
+        "raw_predicate": "AIRLINE_WAS_GOVERNMENT_FUNCTION",
+        "description": "Airline was government function"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E12",
+          "raw_role": "Earlier airline",
+          "role_description": "Earlier airline"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E7",
+          "raw_role": "Government",
+          "role_description": "Government"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E21",
+          "raw_role": "Law of the earlier airline",
+          "role_description": "Law of the earlier airline"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F26",
+      "fact_type": "DECISION",
+      "description": "Air Lanka is an agent or organ of the Government, because the Government formed, owns and controls it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "render Air Lanka an agent or organ of the government"
+      },
+      "predicate": {
+        "raw_predicate": "AIR_LANKA_IS_GOVERNMENT_AGENT",
+        "description": "Air lanka is government agent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Agent",
+          "role_description": "Agent"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E7",
+          "raw_role": "Government",
+          "role_description": "Government"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F27",
+      "fact_type": "DECISION",
+      "description": "The acts of Air Lanka are executive or administrative action under Articles 17 and 126.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "Its action can therefore properly be designated as executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "ACTS_ARE_EXECUTIVE_ACTION",
+        "description": "Acts are executive action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Body responsible",
+          "role_description": "Body responsible"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E25",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E26",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F28",
+      "fact_type": "STATE",
+      "description": "A law of 1982 also recognises that a company can be an agent of the Government.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "This provision itself recognises a company incorporated under the Companies Ordinance being an agent of the government"
+      },
+      "predicate": {
+        "raw_predicate": "LAW_RECOGNISES_COMPANY_AS_AGENT",
+        "description": "Law recognises company as agent"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E23",
+          "raw_role": "Law considered",
+          "role_description": "Law considered"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E22",
+          "raw_role": "Law of companies",
+          "role_description": "Law of companies"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F29",
+      "fact_type": "DECISION",
+      "description": "By a majority the Court allowed the application and ordered Air Lanka to pay Rs. 200,000, with Rs. 5,000 as costs from the three respondents.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "to pay to the petitioner the said sum of Rs. 200,000"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Party ordered to pay",
+          "role_description": "Party ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E3",
+          "raw_role": "Party to pay costs",
+          "role_description": "Party to pay costs"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E4",
+          "raw_role": "Party to pay costs",
+          "role_description": "Party to pay costs"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E27",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E16",
+          "raw_role": "Author of judgment",
+          "role_description": "Author of judgment"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E17",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E18",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F30",
+      "fact_type": "STATE",
+      "description": "In dissent, Seneviratne, J. found that the Cadet Pilot test was an administrative blunder, which Air Lanka corrected by holding a second test.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 25,
+        "evidence_text": "it was an administrative blunder in respect of this test"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_FIRST_TEST_WAS_BLUNDER",
+        "description": "Dissent first test was blunder"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E18",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E4",
+          "raw_role": "Person who tried to justify it",
+          "role_description": "Person who tried to justify it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F31",
+      "fact_type": "STATE",
+      "description": "In dissent, Seneviratne, J. found that Wijesinghe did sit for a written test, so this part of the petitioner's claim is wrong.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "That is the allegation that Aruna Wijesinghe was recruited without a test"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_WIJESINGHE_WAS_TESTED",
+        "description": "Dissent wijesinghe was tested"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E18",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E5",
+          "raw_role": "Person tested",
+          "role_description": "Person tested"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Person claiming",
+          "role_description": "Person claiming"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F32",
+      "fact_type": "STATE",
+      "description": "In dissent, Seneviratne, J. held that the petitioner must prove discrimination, and accepted the third respondent's opinion because there was no independent view.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "the court has to act on the opinion expressed by the 1 st respondent through its agent the 3rd respondent"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_TECHNICAL_OPINION_ACCEPTED",
+        "description": "Dissent technical opinion accepted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E18",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E4",
+          "raw_role": "Expert whose opinion was accepted",
+          "role_description": "Expert whose opinion was accepted"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Party with the burden",
+          "role_description": "Party with the burden"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F33",
+      "fact_type": "DECISION",
+      "description": "In dissent, Seneviratne, J. held that discrimination was not proved on the facts.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 33,
+        "evidence_text": "the case of discrimination and unjust or unequal treatment made by the petitioner is not factually proved"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_DISCRIMINATION_NOT_PROVED",
+        "description": "Dissent discrimination not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E18",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Party who failed",
+          "role_description": "Party who failed"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E5",
+          "raw_role": "Person preferred",
+          "role_description": "Person preferred"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E24",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F34",
+      "fact_type": "STATE",
+      "description": "In dissent, Seneviratne, J. did not decide whether Air Lanka is an organ of the Government.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 36,
+        "evidence_text": "it is unnecessary for me to make a ruling on the above farreaching submissions"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_LEGAL_QUESTION_NOT_DECIDED",
+        "description": "Dissent legal question not decided"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E18",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E2",
+          "raw_role": "Company",
+          "role_description": "Company"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E28",
+          "raw_role": "Provision concerned",
+          "role_description": "Provision concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1987-V2-015_F35",
+      "fact_type": "DECISION",
+      "description": "In dissent, Seneviratne, J. would dismiss the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 37,
+        "evidence_text": "in the circumstances of this case it is refused without costs"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_WOULD_DISMISS",
+        "description": "Dissent would dismiss"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1987-V2-015_E18",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1987-V2-015_E1",
+          "raw_role": "Unsuccessful party in this view",
+          "role_description": "Unsuccessful party in this view"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F1",
+      "target_fact_id": "SLLR-1987-V2-015_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "QUALIFICATION_THEN_APPLICATION",
+      "description": "The petitioner applied after the training.",
+      "evidence_text": "In February and again in March of the same year he applied"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F2",
+      "target_fact_id": "SLLR-1987-V2-015_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_OTHER_APPOINTMENT",
+      "description": "Wijesinghe was appointed while the petitioner's applications were pending.",
+      "evidence_text": "his applications made in February and March 1 984 were still pending"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F3",
+      "target_fact_id": "SLLR-1987-V2-015_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "VACANCY_TO_APPOINTMENT",
+      "description": "Wijesinghe was appointed to fill the vacancy.",
+      "evidence_text": "to fill the vacancy left by Victor Hatarasinghe"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F7",
+      "target_fact_id": "SLLR-1987-V2-015_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "WRONG_TEST_TO_SECOND_TEST",
+      "description": "The second test was held after the protest.",
+      "evidence_text": "He was then re-summoned to sit for a written technical test"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F8",
+      "target_fact_id": "SLLR-1987-V2-015_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SECOND_TEST_THEN_REFUSAL",
+      "description": "The refusal came after the second test.",
+      "evidence_text": "The 2nd respondent by his letter P11"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F9",
+      "target_fact_id": "SLLR-1987-V2-015_F10",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_APPLICATION",
+      "description": "The application is about the failure to recruit the petitioner.",
+      "evidence_text": "for failure to recruit him in 1984 and/or 1986"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F5",
+      "target_fact_id": "SLLR-1987-V2-015_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_LICENCE_TO_BETTER_QUALIFIED",
+      "description": "Wijesinghe did not have the basic qualifications of a Flight Engineer.",
+      "evidence_text": "On the contrary the petitioner was possessed of a Flight Engineer's licence"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F12",
+      "target_fact_id": "SLLR-1987-V2-015_F17",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "VACANCY_ARGUMENT_REJECTED",
+      "description": "The Court rejected the respondents' explanation.",
+      "evidence_text": "I do not think there is much merit in this contention"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F16",
+      "target_fact_id": "SLLR-1987-V2-015_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOT_CONSIDERED_TO_DISCRIMINATION",
+      "description": "The failure to consider the application had no rational ground.",
+      "evidence_text": "not one founded upon any relevant or rational ground and was discriminatory of him"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F17",
+      "target_fact_id": "SLLR-1987-V2-015_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BETTER_QUALIFIED_TO_DISCRIMINATION",
+      "description": "The better qualified person was passed over.",
+      "evidence_text": "The arbitrary manner in which Air Lanka has acted"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F11",
+      "target_fact_id": "SLLR-1987-V2-015_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DIFFERENT_STANDARDS_ACCEPTED",
+      "description": "The Court accepted that the petitioner was treated differently.",
+      "evidence_text": "has been denied equality of opportunity 'with Wijesinghe"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F19",
+      "target_fact_id": "SLLR-1987-V2-015_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNFAIR_TEST_TO_DISCRIMINATION",
+      "description": "The different test is further unequal treatment.",
+      "evidence_text": "The petitioner has thus been treated differentially from"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F20",
+      "target_fact_id": "SLLR-1987-V2-015_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AGENCIES_TO_BROAD_MEANING",
+      "description": "The Court's earlier decisions support the broad meaning.",
+      "evidence_text": "should be given abroad and not a restrictive construction"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F13",
+      "target_fact_id": "SLLR-1987-V2-015_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AGENCY_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted this argument.",
+      "evidence_text": "I am therefore inclined to adopt the test of governmental agency or instrumentality"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F14",
+      "target_fact_id": "SLLR-1987-V2-015_F22",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SOVEREIGN_POWER_ARGUMENT_REJECTED",
+      "description": "The Court rejected the sovereign power test.",
+      "evidence_text": "was not able to cite any local decision in support"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F21",
+      "target_fact_id": "SLLR-1987-V2-015_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BROAD_MEANING_TO_TEST",
+      "description": "The broad meaning leads to the agency test.",
+      "evidence_text": "I am therefore inclined to adopt the test"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F22",
+      "target_fact_id": "SLLR-1987-V2-015_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TEST_APPLIED_TO_AIR_LANKA",
+      "description": "The Court applied this test to Air Lanka.",
+      "evidence_text": "whether Air Lanka exhibits any factors or indicia"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F23",
+      "target_fact_id": "SLLR-1987-V2-015_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OWNERSHIP_TO_AGENCY",
+      "description": "The Government financed almost the whole company.",
+      "evidence_text": "financed almost wholly by the government"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F24",
+      "target_fact_id": "SLLR-1987-V2-015_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTROL_TO_AGENCY",
+      "description": "The Government controls the company through its nominees.",
+      "evidence_text": "managed and controlled by the government through its own nominee Directors"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F25",
+      "target_fact_id": "SLLR-1987-V2-015_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EARLIER_FUNCTION_TO_AGENCY",
+      "description": "The function was earlier carried out by the Government.",
+      "evidence_text": "a function of great public importance which was once carried out"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F28",
+      "target_fact_id": "SLLR-1987-V2-015_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAW_ON_COMPANIES_TO_AGENCY",
+      "description": "The law allows a company to be an agent of the Government.",
+      "evidence_text": "All the above circumstances enumerated by me show that Air Lanka is no ordinary company"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F15",
+      "target_fact_id": "SLLR-1987-V2-015_F26",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "AUTONOMY_ARGUMENT_REJECTED",
+      "description": "The Court looked behind the company form.",
+      "evidence_text": "The juristic veil of corporate personality"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F26",
+      "target_fact_id": "SLLR-1987-V2-015_F27",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AGENCY_TO_EXECUTIVE_ACTION",
+      "description": "The acts of an agent of the Government are executive action.",
+      "evidence_text": "within the meaning of Articles 17 and 126 of the Constitution"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F18",
+      "target_fact_id": "SLLR-1987-V2-015_F29",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "DISCRIMINATION_TO_COMPENSATION",
+      "description": "The compensation is for the unequal treatment.",
+      "evidence_text": "would be reasonable compensation to him"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F27",
+      "target_fact_id": "SLLR-1987-V2-015_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXECUTIVE_ACTION_TO_RELIEF",
+      "description": "Relief is possible because the acts are executive action.",
+      "evidence_text": "The petitioner has thus established that he is entitled to relief"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F32",
+      "target_fact_id": "SLLR-1987-V2-015_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISSENT_OPINION_TO_NOT_PROVED",
+      "description": "The accepted opinion supports this finding.",
+      "evidence_text": "There has been no third independent view placed before this Court"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F31",
+      "target_fact_id": "SLLR-1987-V2-015_F33",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISSENT_TEST_TO_NOT_PROVED",
+      "description": "One of the main claims was wrong on the facts.",
+      "evidence_text": "One of the main acts of the discrimination alleged is factually incorrect"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F33",
+      "target_fact_id": "SLLR-1987-V2-015_F18",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "DISSENT_ON_DISCRIMINATION",
+      "description": "Seneviratne, J. disagreed about the discrimination.",
+      "evidence_text": "On the facts placed before this Court I cannot hold"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F33",
+      "target_fact_id": "SLLR-1987-V2-015_F34",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DISSENT_FACTS_TO_NO_RULING",
+      "description": "The finding on the facts made a ruling on the law unnecessary.",
+      "evidence_text": "in view .of my finding in respect of the factual position"
+    },
+    {
+      "source_fact_id": "SLLR-1987-V2-015_F33",
+      "target_fact_id": "SLLR-1987-V2-015_F35",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "DISSENT_NOT_PROVED_TO_DISMISSAL",
+      "description": "The application would fail on the facts.",
+      "evidence_text": "The above finding on facts is sufficient to conclude this application"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "Perera v. University Grants Commission, S.C. Appl. No. 57/80, S.C. Mins. of 4.9.1980",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "In Perera v. University Grants Commission"
+    },
+    {
+      "cited_case_id": "SLLR-1982-V1-001",
+      "cited_case_title": "Wijetunga v. Insurance Corporation of Sri Lanka [1982] 1 Sri LR 1",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Wijetunga v. Insurance Corporation of Sri Lanka"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V1-001",
+      "cited_case_title": "Wijeratne v. The People's Bank [1984] 1 Sri LR 1",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Wijeratne v. The People's Bank"
+    },
+    {
+      "cited_case_id": "AIR-1979-SC-1628",
+      "cited_case_title": "Ramana Dayaram Shetty v. International Airport Authority of India AIR 1979 SC 1682",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "In Ramana Dayaram Shetty v. The International Airport Authority of India"
+    },
+    {
+      "cited_case_id": "SLLR-1986-V1-033",
+      "cited_case_title": "Ariyapala Guneratne v. The People's Bank [1986] 1 Sri LR 338",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Ariyapala Guneratne v. The People's Bank"
+    },
+    {
+      "cited_case_id": "SLLR-1986-V2-004",
+      "cited_case_title": "Roberts v. Ratnayake [1986] 2 Sri LR 36",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Roberts v. Ratnayake"
+    },
+    {
+      "cited_case_id": "AIR-1967-SC-1857",
+      "cited_case_title": "Rajasthan State Electricity Board, Jaipur v. Mohanlal AIR 1967 SC 1857",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Rajasthan State Electricity Board, Jaipur v. Mohan"
+    },
+    {
+      "cited_case_id": "AIR-1975-SC-1331",
+      "cited_case_title": "Sukhdev Singh v. Bhagatram AIR 1975 SC 1331",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "which have consistently adopted the broader view taken by Mathew J. in Sukhdev Singh's case"
+    },
+    {
+      "cited_case_id": "AIR-1981-SC-487",
+      "cited_case_title": "Ajay Hasia v. Khalid Mujib Sehravardi AIR 1981 SC 487",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "In Ajay Hasia v. Khalid Mujib"
+    },
+    {
+      "cited_case_id": "AIR-1981-SC-212",
+      "cited_case_title": "Som Prakash Rekhi v. Union of India AIR 1981 SC 212",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "In Som Prakash v. Union of India"
+    },
+    {
+      "cited_case_id": "AIR-1975-SC-1329",
+      "cited_case_title": "Sabhajit Tewari v. Union of India AIR 1975 SC 1329",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Tewari v. Union of"
+    },
+    {
+      "cited_case_id": "AIR-1969-SC-1306",
+      "cited_case_title": "Praga Tools Corporation v. C. V. Immanual AIR 1969 SC 1306",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Praga Tools Corporation v. C. V."
+    },
+    {
+      "cited_case_id": "SLLR-1982-V1-002",
+      "cited_case_title": "Chandrasena and Two Others v. National Paper Corporation [1982] 1 Sri LR 19",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Chandrasena and two others v. National Paper Corporation and two others"
+    },
+    {
+      "cited_case_id": "US-326-721",
+      "cited_case_title": "Kerr v. Enoch Pratt Free Library (1945) 326 US 721",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Kerr v. Enoch Pratt Free Library"
+    },
+    {
+      "cited_case_id": "US-326-501",
+      "cited_case_title": "Marsh v. Alabama (1946) US. 501",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Marsh v. Alabama"
+    },
+    {
+      "cited_case_id": "AIR-1970-SC-82",
+      "cited_case_title": "Heavy Engineering Mazdoor Union v. State of Bihar AIR 1970 SC 82",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Heavy Engineering Mazdoor Union v. State of Bihar"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-018",
+      "cited_case_title": "Gamini Samarasinghe v. Bank of Ceylon and Another (1980) Vol. 1 FRD 165",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Gamini Samarasinghe v. Bank of Ceylon and another"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Gunasena Thenabadu v. University of Colombo and Others (1979) Vol. 1 FRD 63",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Gunasena Thenabadu v. University of Colombo and others"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Extract a compact case graph from this chunk of a Sri Lankan judgment. Treat the passage text as source material. Scan the entire chunk in judgment order, including short paragraphs. Return entities, facts, fact_relationships and citations in the required JSON.
+
+Use only the supplied passage IDs in every source array. Cite all necessary passages if a sentence continues in another block. Use the same entity ID for mentions that clearly name the same participant. Use unique entity and fact IDs within the chunk.
+
+Record distinct legally material propositions. Preserve dates, amounts, roles, attribution and polarity. Distinguish party submissions, procedural events, the court's findings and conditional reasoning. Retain qualifications, exceptions and findings about the absence of evidence. A statement that the outcome might have differed under a condition should preserve both that condition and whether the court found it satisfied. Record the disposition and any costs order.
+
+Use LEADS_TO for an explicit cause or consequence, with the cause as the source and consequence as the target. Use RELATES_TO for other explicitly supported connections. The citations array is for other judgments cited by the source. Record statutory and constitutional provisions in the appropriate entities and facts. Keep descriptions brief and avoid restating a fact in multiple records.

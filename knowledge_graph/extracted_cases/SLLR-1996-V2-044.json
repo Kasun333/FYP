@@ -1,0 +1,846 @@
+{
+  "case_id": "SLLR-1996-V2-044",
+  "case_title": "RAHUMA V. BERTY PREMALAL DISSANAYAKE",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1996-03-08",
+    "case_number": "SC. APPLICATION NO. 120/95."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1996-V2-044_E1",
+      "name": "Rahuma Umma",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, the Principal of the school."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E2",
+      "name": "Berty Premalal Dissanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, a Member of Parliament and Deputy Minister of Industries."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E3",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A former Member of Parliament."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E4",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A member of the North Central Provincial Council."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E5",
+      "name": "Fourth to sixth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Police officers of the Anuradhapura Police Station."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E6",
+      "name": "G.D. Mahindasoma",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Minister of the North Central Province, invited as chief guest."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E7",
+      "name": "Muslim Maha Vidyalaya, Kekirawa",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The school where the events took place."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E8",
+      "name": "Deputy Director of Education, Kekirawa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer told to investigate the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E10",
+      "name": "G.P.S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the main judgment."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E11",
+      "name": "Kulatunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed and added reasons."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E12",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E13",
+      "name": "Faisz Musthapha, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first to third respondents."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E14",
+      "name": "D.S. Wijesinghe, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E15",
+      "name": "Log book of the school",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The book in which the first respondent wrote an entry."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E16",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power over violations by executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E17",
+      "name": "Article 14(1)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of speech and expression."
+    },
+    {
+      "entity_id": "SLLR-1996-V2-044_E18",
+      "name": "Article 14(1)(b) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of peaceful assembly."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1996-V2-044_F1",
+      "fact_type": "ACTION",
+      "description": "The school planned to open a new building and give prizes on 13 March 1995 at 3 p.m., with the Chief Minister as a guest.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "to have the formal opening of a newly constructed building for the school on 13.3.95"
+      },
+      "predicate": {
+        "raw_predicate": "SCHOOL_CEREMONY_PLANNED",
+        "description": "School ceremony planned"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E1",
+          "raw_role": "Organiser",
+          "role_description": "Organiser"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E7",
+          "raw_role": "School",
+          "role_description": "School"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E6",
+          "raw_role": "Chief guest",
+          "role_description": "Chief guest"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that a large crowd led by the first respondent and police entered the school at about 12.30 p.m. and pulled down the welcome pandol.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "suddenly invaded the school premises and proceeded towards the Petitioner's office"
+      },
+      "predicate": {
+        "raw_predicate": "CROWD_ENTERED_SCHOOL",
+        "description": "Crowd entered school"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E2",
+          "raw_role": "Leader of the crowd",
+          "role_description": "Leader of the crowd"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E3",
+          "raw_role": "Person present",
+          "role_description": "Person present"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E4",
+          "raw_role": "Person present",
+          "role_description": "Person present"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E5",
+          "raw_role": "Officers present",
+          "role_description": "Officers present"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E7",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the first respondent cut the ribbon, and the first three respondents made speeches and gave out the prizes, so the planned meeting could not be held.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "proceeded to make speeches and distribute the prizes"
+      },
+      "predicate": {
+        "raw_predicate": "CEREMONY_TAKEN_OVER",
+        "description": "Ceremony taken over"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E2",
+          "raw_role": "Person who took over",
+          "role_description": "Person who took over"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E3",
+          "raw_role": "Person who took part",
+          "role_description": "Person who took part"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E4",
+          "raw_role": "Person who took part",
+          "role_description": "Person who took part"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E1",
+          "raw_role": "Person deprived of the meeting",
+          "role_description": "Person deprived of the meeting"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E6",
+          "raw_role": "Guest who was to open the building",
+          "role_description": "Guest who was to open the building"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F4",
+      "fact_type": "ACTION",
+      "description": "The first respondent wrote in the school log book, telling the Deputy Director of Education to investigate the petitioner's political activities and report back.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "had directed the Deputy Director of Education, Kekirawa, to investigate and report to him"
+      },
+      "predicate": {
+        "raw_predicate": "LOG_BOOK_ENTRY_MADE",
+        "description": "Log book entry made"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E2",
+          "raw_role": "Person who wrote it",
+          "role_description": "Person who wrote it"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E15",
+          "raw_role": "Book",
+          "role_description": "Book"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E8",
+          "raw_role": "Officer directed",
+          "role_description": "Officer directed"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E1",
+          "raw_role": "Person to be investigated",
+          "role_description": "Person to be investigated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that the freedoms of speech and peaceful assembly were violated.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "complains in her Petition that her fundamental rights of freedom of speech and expression and of peaceful assembly"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E5",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E18",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F6",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent said that the visit was made because of a warning of trouble, and that the petitioner invited the first respondent to take part.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he participated at the opening ceremony of the building and at the \"prize giving\" at the invitation of the Petitioner herself"
+      },
+      "predicate": {
+        "raw_predicate": "VISIT_TO_KEEP_THE_PEACE",
+        "description": "Visit to keep the peace"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E2",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E3",
+          "raw_role": "Person who gave the warning",
+          "role_description": "Person who gave the warning"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E1",
+          "raw_role": "Person said to have invited",
+          "role_description": "Person said to have invited"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F7",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "Counsel for the first three respondents objected that the acts were not executive or administrative action; the Court decided only this question.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "raised the preliminary objection that the complaint of the Petitioner does not fall within the meaning of the expression \"executive or administrative action\""
+      },
+      "predicate": {
+        "raw_predicate": "PRELIMINARY_OBJECTION_RAISED",
+        "description": "Preliminary objection raised"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E16",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the first respondent had no authority at all over the school, so the rule on acting under colour of office does not apply.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "this doctrine will not apply where a public officer acts totally without jurisdiction"
+      },
+      "predicate": {
+        "raw_predicate": "NO_AUTHORITY_OVER_SCHOOL",
+        "description": "No authority over school"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E2",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E7",
+          "raw_role": "School",
+          "role_description": "School"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F9",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the second and third respondents have no executive authority and acted as private persons.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "His actions are that of a private person"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_ARE_PRIVATE_PERSONS",
+        "description": "Others are private persons"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E3",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E4",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F10",
+      "fact_type": "DECISION",
+      "description": "Executive or administrative action in Article 126 must be read in a liberal way that serves its purpose, and it covers officers who misuse or exceed their power under colour of office.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "adopted a liberal and \"purposive'' approach, in construing the expression \"executive or administrative action\" in Article 126"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_126_READ_LIBERALLY",
+        "description": "Article 126 read liberally"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E16",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F11",
+      "fact_type": "DECISION",
+      "description": "The Court held that an officer can act under colour of office even without any authority over the matter, as in the case of the Mayoress who took newspapers.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "runs counter to the submission of Mr. Musthapha that the doctrine of \"acting under colour of office\" does not apply"
+      },
+      "predicate": {
+        "raw_predicate": "COLOUR_OF_OFFICE_WITHOUT_AUTHORITY",
+        "description": "Colour of office without authority"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F12",
+      "fact_type": "DECISION",
+      "description": "A private person's act is executive action if it is done with the authority, approval or participation of the Executive, so the second and third respondents are covered.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the act of a private individual would render him liable if in the circumstances that act is 'executive or administrative'"
+      },
+      "predicate": {
+        "raw_predicate": "PRIVATE_ACT_MAY_BE_EXECUTIVE",
+        "description": "Private act may be executive"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E3",
+          "raw_role": "Person covered",
+          "role_description": "Person covered"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E4",
+          "raw_role": "Person covered",
+          "role_description": "Person covered"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E16",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F13",
+      "fact_type": "DECISION",
+      "description": "In a separate opinion, Kulatunga, J. held that the first and third respondents have the status of public authorities, were guarded by police and acted under colour of office.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "each of whom has the status of a public authority"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_ACTS_UNDER_COLOUR_OF_OFFICE",
+        "description": "Separate acts under colour of office"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E2",
+          "raw_role": "Public officer",
+          "role_description": "Public officer"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E4",
+          "raw_role": "Public officer",
+          "role_description": "Public officer"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E5",
+          "raw_role": "Officers who gave security",
+          "role_description": "Officers who gave security"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E16",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F14",
+      "fact_type": "DECISION",
+      "description": "The Court rejected the preliminary objection, so the application can go on.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "For these reasons the preliminary objection is overruled"
+      },
+      "predicate": {
+        "raw_predicate": "OBJECTION_OVERRULED",
+        "description": "Objection overruled"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E13",
+          "raw_role": "Advocate who raised it",
+          "role_description": "Advocate who raised it"
+        },
+        {
+          "entity_id": "SLLR-1996-V2-044_E1",
+          "raw_role": "Person who may continue",
+          "role_description": "Person who may continue"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1996-V2-044_F15",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that the Mayoress also had no official function over the newspapers she took.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the Mayoress had no official function whatever to perform in respect of the sale of newspapers at the stall"
+      },
+      "predicate": {
+        "raw_predicate": "MAYORESS_CASE_IS_SIMILAR",
+        "description": "Mayoress case is similar"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1996-V2-044_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F1",
+      "target_fact_id": "SLLR-1996-V2-044_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PLANS_THEN_CROWD",
+      "description": "The crowd came while the school was getting ready.",
+      "evidence_text": "While the final arrangements for the formal ceremonies were being made at the school"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F2",
+      "target_fact_id": "SLLR-1996-V2-044_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ENTRY_THEN_TAKEOVER",
+      "description": "The events followed the entry.",
+      "evidence_text": "Having thus completed the events that were scheduled for 3.p.m."
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F2",
+      "target_fact_id": "SLLR-1996-V2-044_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ENTRY_THEN_LOG_BOOK",
+      "description": "The log book was demanded in the office.",
+      "evidence_text": "demanded the Log Book of the school"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F3",
+      "target_fact_id": "SLLR-1996-V2-044_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TAKEOVER_TO_APPLICATION",
+      "description": "The petitioner lost the chance to hold the meeting.",
+      "evidence_text": "she was deprived of the right to hold the meeting at the school premises"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F5",
+      "target_fact_id": "SLLR-1996-V2-044_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPLICATION_TO_OBJECTION",
+      "description": "The objection was raised against this complaint.",
+      "evidence_text": "This is the only question that presently arises for consideration before us"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F6",
+      "target_fact_id": "SLLR-1996-V2-044_F2",
+      "relationship_type": "CONTRADICTS",
+      "raw_relationship": "TWO_ACCOUNTS_OF_VISIT",
+      "description": "The two sides describe the visit differently.",
+      "evidence_text": "The position of the 1st Respondent may be summarized as follows"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F8",
+      "target_fact_id": "SLLR-1996-V2-044_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_AUTHORITY_ARGUMENT_REJECTED",
+      "description": "Earlier cases go against this argument.",
+      "evidence_text": "this case too does not support Mr. Musthapha's contention"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F15",
+      "target_fact_id": "SLLR-1996-V2-044_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MAYORESS_POINT_ACCEPTED",
+      "description": "The Court agreed with this point.",
+      "evidence_text": "As rightly submitted by Mr. Wijesinghe, Counsel for the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F9",
+      "target_fact_id": "SLLR-1996-V2-044_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PRIVATE_PERSON_ARGUMENT_REJECTED",
+      "description": "An earlier case answers this argument.",
+      "evidence_text": "the answer to Mr. Musthapha's contention that the acts of the 2nd and 3rd Respondents are acts of private individuals"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F10",
+      "target_fact_id": "SLLR-1996-V2-044_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIBERAL_READING_TO_ORDER",
+      "description": "The complaint falls under Article 126.",
+      "evidence_text": "this court should take a liberal view of the provisions of Article 126"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F11",
+      "target_fact_id": "SLLR-1996-V2-044_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COLOUR_OF_OFFICE_TO_ORDER",
+      "description": "The first respondent's acts can be examined.",
+      "evidence_text": "the preliminary objection is overruled"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F12",
+      "target_fact_id": "SLLR-1996-V2-044_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PRIVATE_ACTS_TO_ORDER",
+      "description": "The other respondents' acts can be examined.",
+      "evidence_text": "For these reasons"
+    },
+    {
+      "source_fact_id": "SLLR-1996-V2-044_F13",
+      "target_fact_id": "SLLR-1996-V2-044_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_REASONS_TO_ORDER",
+      "description": "The separate opinion supports the same order.",
+      "evidence_text": "I concur with the order proposed by my Lord the Chief Justice"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1981-V1-038",
+      "cited_case_title": "Velumurugu v. A.G. Fundamental Rights Decisions Vol. 1 180, 224",
+      "citation_treatment": "APPROVED",
+      "evidence_text": "the correct approach to be adopted was lucidly and cogently expressed by Sharvananda, J."
+    },
+    {
+      "cited_case_id": "SLLR-1995-V1-034",
+      "cited_case_title": "Sunanda Deshapriya and another v. Municipal Council Nuwara-Eliya and Mayor of Nuwara Eliya S.C. Application No. 884/92 S.C. Minutes of 10th March 1995",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "A decision which has a direct bearing on the issue before us"
+    },
+    {
+      "cited_case_id": "SLLR-1995-V1-019",
+      "cited_case_title": "Upaliratne and Others v. Tikiri Banda and Others (1995) 1 Sri L.R. 165",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "it is in accord with the view taken by Fernando, J."
+    },
+    {
+      "cited_case_id": "SLLR-1995-V1-035",
+      "cited_case_title": "Mohamed Faiz, Wild Life Ranger v. A.G. S.C. Application No. 89/91 S.C. Minutes of 19th November, 1993",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "it does not impose a further requirement that such action must be by an Executive Officer"
+    }
+  ]
+}

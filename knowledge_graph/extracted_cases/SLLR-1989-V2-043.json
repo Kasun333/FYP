@@ -1,0 +1,2326 @@
+{
+  "case_id": "SLLR-1989-V2-043",
+  "case_title": "MRS. W. M. K. DE SILVA v. CHAIRMAN CEYLON FERTILIZER CORPORATION",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1989-03-31",
+    "case_number": "S.C. APPLICATION No.7/88"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1989-V2-043_E1",
+      "name": "Mrs. W. M. K. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, Secretary to the Board of the Ceylon Fertilizer Corporation."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E2",
+      "name": "Chairman, Ceylon Fertilizer Corporation",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E3",
+      "name": "Ceylon Fertilizer Corporation",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The second respondent and the petitioner's employer."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E4",
+      "name": "Board of Directors of the Ceylon Fertilizer Corporation",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The board that placed the petitioner on compulsory leave and later recalled the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E5",
+      "name": "Petrochemical Industries Ltd of Kuwait",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The supplier of urea to the Corporation."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E6",
+      "name": "Noel Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The earlier Secretary to the Board, who did the Secretary's work again during the petitioner's compulsory leave."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E7",
+      "name": "Special Presidential Commission of Inquiry",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The commission whose C.I.D. Unit took a statement from the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E8",
+      "name": "Commission appointed by the Minister",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The commission that inquired into irregularities alleged against the first respondent."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E9",
+      "name": "Purchase Review Committee of the Corporation",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The committee that recommended the supplier's request with a price reduction."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E10",
+      "name": "Auditors",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The persons who questioned the amount of the price reduction."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E11",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E12",
+      "name": "Jameel, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the first judgment."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E13",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who agreed with both judgments."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E14",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote a separate judgment."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E15",
+      "name": "M. A. Mansoor",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E16",
+      "name": "K. N. Choksy, PC",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first and second respondents."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E17",
+      "name": "Supplier's letter of 21.11.85",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The letter that suggested a price reduction of US $ 10,000."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E18",
+      "name": "Contract for the supply of urea",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The contract for 35,000 metric tons of urea."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E19",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to suffer torture or cruel, inhuman or degrading treatment or punishment."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E20",
+      "name": "Article 14(1)(g) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom to engage in a lawful occupation."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E21",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law and equal protection."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E22",
+      "name": "Shipping Manager of the Corporation",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer dealt with for contempt of the Special Presidential Commission."
+    },
+    {
+      "entity_id": "SLLR-1989-V2-043_E23",
+      "name": "Resolution 3452 (XXX) of the General Assembly of the United Nations",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The declaration of 1975 that defines torture."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1989-V2-043_F1",
+      "fact_type": "ACTION",
+      "description": "In April 1981 the petitioner was appointed Secretary to the Board and Personal Assistant to the Chairman, when Noel Fernando went on overseas leave.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the Petitioner was appointed Secretary to the Board and Personal Assistant to the Chairman"
+      },
+      "predicate": {
+        "raw_predicate": "APPOINTED_SECRETARY",
+        "description": "Appointed secretary"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E6",
+          "raw_role": "Earlier Secretary",
+          "role_description": "Earlier Secretary"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F2",
+      "fact_type": "ACTION",
+      "description": "In September 1985 the supplier asked to deliver earlier, and in two shipments instead of three.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "In September 1985, the supplier requested that it be permitted to advance the deliveries under the contract"
+      },
+      "predicate": {
+        "raw_predicate": "EARLY_DELIVERY_REQUESTED",
+        "description": "Early delivery requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E5",
+          "raw_role": "Supplier",
+          "role_description": "Supplier"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E3",
+          "raw_role": "Buyer",
+          "role_description": "Buyer"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E18",
+          "raw_role": "Contract",
+          "role_description": "Contract"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F3",
+      "fact_type": "ACTION",
+      "description": "The committee recommended the request with a price reduction of US $ 1 per metric ton, and the Board approved.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "favourably recommended this request, subject to a price reduction of US $ 1 per m.t"
+      },
+      "predicate": {
+        "raw_predicate": "PRICE_REDUCTION_RECOMMENDED",
+        "description": "Price reduction recommended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E9",
+          "raw_role": "Committee",
+          "role_description": "Committee"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E4",
+          "raw_role": "Body that approved",
+          "role_description": "Body that approved"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E5",
+          "raw_role": "Supplier",
+          "role_description": "Supplier"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F4",
+      "fact_type": "ACTION",
+      "description": "After the early delivery, the supplier's local agents wrote on 21 November 1985 and suggested a price reduction of US $ 10,000.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "suggested a price reduction of US $ 10000"
+      },
+      "predicate": {
+        "raw_predicate": "SMALLER_REDUCTION_SUGGESTED",
+        "description": "Smaller reduction suggested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E5",
+          "raw_role": "Supplier",
+          "role_description": "Supplier"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E17",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E3",
+          "raw_role": "Buyer",
+          "role_description": "Buyer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F5",
+      "fact_type": "ACTION",
+      "description": "On 2 December 1985 the first respondent wrote on the letter that the Board had approved 50% recovery.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "\"Board approved 50% recovery. PI. get this expedited”"
+      },
+      "predicate": {
+        "raw_predicate": "CHAIRMAN_NOTED_BOARD_APPROVAL",
+        "description": "Chairman noted board approval"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Writer of the note",
+          "role_description": "Writer of the note"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E17",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E4",
+          "raw_role": "Board said to have approved",
+          "role_description": "Board said to have approved"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F6",
+      "fact_type": "EVENT",
+      "description": "The Corporation finally received a refund of US $ 17,500, or US $ 0.50 per metric ton.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the refund ultimately received by the Corporation was the rupee equivalent of US $ 17,500"
+      },
+      "predicate": {
+        "raw_predicate": "REFUND_RECEIVED",
+        "description": "Refund received"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E3",
+          "raw_role": "Receiver",
+          "role_description": "Receiver"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E5",
+          "raw_role": "Supplier",
+          "role_description": "Supplier"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F7",
+      "fact_type": "STATE",
+      "description": "The agenda and minutes of the Board meeting of 29 November 1985 did not refer to the letter or its subject.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "neither the agenda nor the minutes of that meeting made any .reference to this letter or that subject-matter"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RECORD_IN_MINUTES",
+        "description": "No record in minutes"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E17",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F8",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the petitioner first learned of the letter in about April 1986, when the Auditors questioned the price reduction.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "came to the. knowledge of the Petitioner, she says, only in or about April 1986"
+      },
+      "predicate": {
+        "raw_predicate": "LEARNED_OF_LETTER_FROM_AUDITORS",
+        "description": "Learned of letter from auditors"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E10",
+          "raw_role": "Auditors",
+          "role_description": "Auditors"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E17",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F9",
+      "fact_type": "ACTION",
+      "description": "The petitioner said that the first respondent dictated a statement for the Board meeting of 29 April 1986, which the petitioner refused to sign.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the 1st Respondent then dictated a statement for submission by her at the Board meeting of 29.4.86, which, she refused to sign"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSED_TO_SIGN_STATEMENT",
+        "description": "Refused to sign statement"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Person who refused",
+          "role_description": "Person who refused"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Person who dictated the statement",
+          "role_description": "Person who dictated the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F10",
+      "fact_type": "ACTION",
+      "description": "On 29 April 1986 the Board recorded that its decision on the letter had been left out of the minutes by mistake, and made a full record of it.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the Board recorded that by inadvertence the decision in regard to this letter had not been minuted"
+      },
+      "predicate": {
+        "raw_predicate": "BOARD_RECORDED_EARLIER_DECISION",
+        "description": "Board recorded earlier decision"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E17",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F11",
+      "fact_type": "ACTION",
+      "description": "In October 1986 the Board agreed to upgrade the petitioner's post.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "In October 1986, the Board acceded to her request that her post be upgraded"
+      },
+      "predicate": {
+        "raw_predicate": "POST_UPGRADED",
+        "description": "Post upgraded"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F12",
+      "fact_type": "ACTION",
+      "description": "In October 1986 the petitioner gave evidence about the price reduction to the commission appointed by the Minister.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "in October 1986 the Petitioner testified inter alia about this price reduction"
+      },
+      "predicate": {
+        "raw_predicate": "TESTIFIED_TO_COMMISSION",
+        "description": "Testified to commission"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Witness",
+          "role_description": "Witness"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E8",
+          "raw_role": "Commission",
+          "role_description": "Commission"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Person under inquiry",
+          "role_description": "Person under inquiry"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F13",
+      "fact_type": "ACTION",
+      "description": "On 18 February 1987 the petitioner made a statement to the C.I.D. Unit of the Special Presidential Commission.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "She also made a statement to the C.I.D. Unit of the Special Presidential Commission of Inquiry on 18.2.87"
+      },
+      "predicate": {
+        "raw_predicate": "STATEMENT_TO_CID_UNIT",
+        "description": "Statement to cid unit"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E7",
+          "raw_role": "Commission",
+          "role_description": "Commission"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F14",
+      "fact_type": "EVENT",
+      "description": "On 19 February 1987 the petitioner again refused to take responsibility for the minute and was asked to leave the Board room for about two hours.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "upon her continued refusal to take responsibility, she was asked to leave the Board room"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_TO_LEAVE_BOARD_ROOM",
+        "description": "Asked to leave board room"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Person asked to leave",
+          "role_description": "Person asked to leave"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F15",
+      "fact_type": "ACTION",
+      "description": "On 25 February 1987 the Board decided that it had no confidence in the petitioner and placed the petitioner on compulsory leave pending inquiry.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "decided that they lacked confidence in her, and placed her on compulsory leave pending inquiry"
+      },
+      "predicate": {
+        "raw_predicate": "PLACED_ON_COMPULSORY_LEAVE",
+        "description": "Placed on compulsory leave"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F16",
+      "fact_type": "ACTION",
+      "description": "The Special Presidential Commission made charges against the first respondent, but they were not inquired into because its work ended in December 1987.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "charges were-levelled against the 1st Respondent by the Special Presidential Commision"
+      },
+      "predicate": {
+        "raw_predicate": "CHAIRMAN_CHARGED",
+        "description": "Chairman charged"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E7",
+          "raw_role": "Commission",
+          "role_description": "Commission"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Person charged",
+          "role_description": "Person charged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F17",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Supreme Court dealt with the Shipping Manager for contempt, for trying to stop the petitioner from giving evidence to the Commission.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the Shipping Manager of the Corporation had been dealt with, by this Court, for contempt of that Commission"
+      },
+      "predicate": {
+        "raw_predicate": "CONTEMPT_BY_SHIPPING_MANAGER",
+        "description": "Contempt by shipping manager"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E22",
+          "raw_role": "Person dealt with",
+          "role_description": "Person dealt with"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E7",
+          "raw_role": "Commission",
+          "role_description": "Commission"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Witness",
+          "role_description": "Witness"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F18",
+      "fact_type": "ACTION",
+      "description": "On 23 December 1987 the Board decided to recall the petitioner to work on 1 January 1988 and to take disciplinary action.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the Board of the Corporation resolved to recall her to work on 1.1.88, and to take disciplinary action"
+      },
+      "predicate": {
+        "raw_predicate": "RECALLED_TO_WORK",
+        "description": "Recalled to work"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F19",
+      "fact_type": "STATE",
+      "description": "From 1 January 1988 the petitioner was given no work, lost the old cubicle, and had to sit on a verandah and later at a broken desk and chair.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "she .was directed to use a broken chair and a broken desk just outside the 1st Respondent’s office"
+      },
+      "predicate": {
+        "raw_predicate": "NO_WORK_OR_PROPER_PLACE",
+        "description": "No work or proper place"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Chairman",
+          "role_description": "Chairman"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F20",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner filed the application on 19 January 1988 about the treatment since 1 January 1988.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the treatment meted out to her between 1.1.88 and 19.1.88 (when this petition was filed)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F21",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent claimed that the Board had removed the petitioner's duties as Secretary and given the duties of Assistant Administration Manager.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "also to relieve her of her duties as Secretary to the Board of Directors"
+      },
+      "predicate": {
+        "raw_predicate": "OTHER_DUTIES_ASSIGNED",
+        "description": "Other duties assigned"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F22",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the good relations up to October 1986 show that the Board only corrected an omission on 29 April 1986.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "relied heavily on this circumstance as justifying the inference that what occurred on 29.4.86 was merely the rectification of an omission"
+      },
+      "predicate": {
+        "raw_predicate": "MINUTE_ONLY_CORRECTED",
+        "description": "Minute only corrected"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F23",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the first respondent had personal ill will, because the petitioner refused to accept responsibility for the omission.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the 1st Respondent entertained a personal animus against the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "CHAIRMAN_HAD_PERSONAL_ILL_WILL",
+        "description": "Chairman had personal ill will"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F24",
+      "fact_type": "CONTENTION",
+      "description": "It was argued that the treatment violated Article 14(1)(g), because the petitioner had a right to continue in the job and was being forced to leave.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "that she had a right to continuity of employment, and that the 1st Respondent was attempting to coerce her to leave the Corporation"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHT_TO_CONTINUED_EMPLOYMENT",
+        "description": "Right to continued employment"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F25",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the Corporation is a trading body and that its acts are not executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the acts of the Corporation do not constitute executive or administrative action"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_EXECUTIVE_ACTION",
+        "description": "Not executive action"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E3",
+          "raw_role": "Trading body",
+          "role_description": "Trading body"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F26",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the acts were a punishment for giving information to investigators about the first respondent.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "the acts complained of were inflicted by way of a “punishment”"
+      },
+      "predicate": {
+        "raw_predicate": "TREATMENT_WAS_PUNISHMENT",
+        "description": "Treatment was punishment"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E7",
+          "raw_role": "Commission",
+          "role_description": "Commission"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F27",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the breach of the employment contract, which in effect ended the job, violated Article 12(1).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the First Respondent had acted in breach of the law relating to the Petitioner’s contract of employment"
+      },
+      "predicate": {
+        "raw_predicate": "BREACH_OF_CONTRACT_BREAKS_EQUALITY",
+        "description": "Breach of contract breaks equality"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F28",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that preferring Noel Fernando as Secretary to the Board violated Article 12(1).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "had violated the provisions of Article 12(1) by preferring Noel Fernando to the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "OTHER_PERSON_PREFERRED",
+        "description": "Other person preferred"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E6",
+          "raw_role": "Person preferred",
+          "role_description": "Person preferred"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F29",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that giving the petitioner no work violated Article 14(1)(g).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "had not been assigned any work whatsoever. This he claimed, was a violation of the Petitioner’s fundamental right"
+      },
+      "predicate": {
+        "raw_predicate": "NO_WORK_VIOLATES_OCCUPATION_RIGHT",
+        "description": "No work violates occupation right"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F30",
+      "fact_type": "STATE",
+      "description": "The Court found it improbable that the letter was tabled and fully discussed at the Board meeting, but made no final finding.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "it does not seem probable that the letter was tabled and that a full discussion took place"
+      },
+      "predicate": {
+        "raw_predicate": "LETTER_PROBABLY_NOT_DISCUSSED",
+        "description": "Letter probably not discussed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E17",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E4",
+          "raw_role": "Board",
+          "role_description": "Board"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F31",
+      "fact_type": "STATE",
+      "description": "The Court said that the omission in the minutes was not the petitioner's fault, because the letter was never given to the petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the omission in the minutes is not the lapse of the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "OMISSION_NOT_PETITIONERS_FAULT",
+        "description": "Omission not petitioners fault"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Person cleared of fault",
+          "role_description": "Person cleared of fault"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Person with the lapse",
+          "role_description": "Person with the lapse"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F32",
+      "fact_type": "STATE",
+      "description": "The Court found that the petitioner had been degraded and humiliated in front of colleagues.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the Petitioner has been degraded and humiliated, by being made to mope in front of her colleagues and subordinates"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_HUMILIATED",
+        "description": "Petitioner humiliated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Person humiliated",
+          "role_description": "Person humiliated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F33",
+      "fact_type": "DECISION",
+      "description": "Article 11 needs a very high degree of mistreatment, whether physical or mental.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "ill-treatment per se, whether physical or mental, is not enough; a very high degree of mal-treatment is required"
+      },
+      "predicate": {
+        "raw_predicate": "HIGH_DEGREE_OF_ILL_TREATMENT_NEEDED",
+        "description": "High degree of ill treatment needed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F34",
+      "fact_type": "DECISION",
+      "description": "The Court held that the treatment was a grossly unfair labour practice, but not torture or cruel, inhuman or degrading treatment or punishment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "While this treatment would undoubtedly amount to a grossly unfair labour practice, it does not constitute “torture, or cruel, inhuman or degrading treatment or punishment”"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_NOT_VIOLATED",
+        "description": "Article 11 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E19",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F35",
+      "fact_type": "DECISION",
+      "description": "Article 14(1)(g) does not give a right to work for a particular employer or in a particular place.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "this provision does not extend to a right to be employed by a particular master or in a particular place of work"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RIGHT_TO_PARTICULAR_JOB",
+        "description": "No right to particular job"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E20",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F36",
+      "fact_type": "DECISION",
+      "description": "The Court held that Article 14(1)(g) was not violated.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "Hence there is no infringement of the fundamental right under Article 14(1 )(g)"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_14_1_G_NOT_VIOLATED",
+        "description": "Article 14 1 g not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E20",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F37",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner had not shown that the conduct was executive or administrative action.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the Petitioner has failed to establish that the conduct complained of falls within that description"
+      },
+      "predicate": {
+        "raw_predicate": "EXECUTIVE_ACTION_NOT_PROVED",
+        "description": "Executive action not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F38",
+      "fact_type": "DECISION",
+      "description": "The Court held that the complaints, if proved, would be breaches of the contract of employment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "if established, would constitute violations of her contract of employment"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINTS_ARE_ABOUT_CONTRACT",
+        "description": "Complaints are about contract"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Employee",
+          "role_description": "Employee"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E3",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F39",
+      "fact_type": "DECISION",
+      "description": "The Court dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "I would accordingly dismiss this application, but having regard to all the circumstances, without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E3",
+          "raw_role": "Successful party",
+          "role_description": "Successful party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F40",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Amerasinghe, J. held that Article 11 covers mental as well as physical suffering.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "is not confined to the realm of physical violence. It would embrace the sphere of the soul or mind as well"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_MENTAL_HARM_COVERED",
+        "description": "Separate mental harm covered"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E23",
+          "raw_role": "Declaration that supports this view",
+          "role_description": "Declaration that supports this view"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F41",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Amerasinghe, J. held that Article 11 prohibits severe pain intentionally caused by a public official without lawful sanction for purposes such as a confession, a penalty or coercion.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "Article 11 of the Constitution prohibits any act by which severe pain or suffering, whether physical or mental is, without lawful sanction in accordance with a procedure established by law, intentionally inflicted on a person"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_MEANING_OF_ARTICLE_11",
+        "description": "Separate meaning of article 11"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F42",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Amerasinghe, J. held that there was no punishment, because no penalty was imposed for an offence or a breach of a rule.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "There was no punishment in the sense relevant to Article 11"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NO_PUNISHMENT",
+        "description": "Separate no punishment"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E19",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F43",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Amerasinghe, J. held that Article 11 does not deal with contract rights at a place of work.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Article 11 is not concerned with the conduct of public officials in relation to such matters as one’s contractual rights in a place of work"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_ARTICLE_11_NOT_ABOUT_CONTRACTS",
+        "description": "Separate article 11 not about contracts"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E19",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F44",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Amerasinghe, J. held that the facts do not fall within Article 11.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "I do not think that the facts of this case fall within the terms of the prohibitions contained in Article 11"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_ARTICLE_11_NOT_VIOLATED",
+        "description": "Separate article 11 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E19",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F45",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Amerasinghe, J. held that not every breach of a legal right violates equal protection.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "it is not every breach of a legal right that amounts to a violation of the constitutional pledge of equal protection"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NOT_EVERY_BREACH_IS_INEQUALITY",
+        "description": "Separate not every breach is inequality"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E21",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F46",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Amerasinghe, J. held that the petitioner had not proved unequal and selective treatment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "failed to establish any violation of her fundamental right to equality of treatment"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_DISCRIMINATION_NOT_PROVED",
+        "description": "Separate discrimination not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E21",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E6",
+          "raw_role": "Person compared with",
+          "role_description": "Person compared with"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F47",
+      "fact_type": "STATE",
+      "description": "In a separate judgment, Amerasinghe, J. found no evidence that the petitioner was prevented from engaging in a lawful occupation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "There is no evidence in the matter before us that the Petitioner was prevented in any way from engaging in any lawful occupation"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NOT_STOPPED_FROM_WORKING",
+        "description": "Separate not stopped from working"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E20",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F48",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Amerasinghe, J. held that Article 14(1)(g) gives no right to a particular kind of work or to continued employment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "It confers no obligation to give any particular kind of work or indeed any right to be continued in employment at all"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_NO_RIGHT_TO_BE_GIVEN_WORK",
+        "description": "Separate no right to be given work"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E20",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F49",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Amerasinghe, J. held that the petitioner is not entitled to relief under Article 14(1)(g).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "I hold that the Petitioner is not entitled to any relief for a violation of Article 14(1 )(g)"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_ARTICLE_14_1_G_NOT_VIOLATED",
+        "description": "Separate article 14 1 g not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E20",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V2-043_F50",
+      "fact_type": "DECISION",
+      "description": "In a separate judgment, Amerasinghe, J. held that the petitioner had misunderstood the remedies that the law gives.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "with no doubt that she has misconceived the remedies available to her under the law"
+      },
+      "predicate": {
+        "raw_predicate": "SEPARATE_WRONG_REMEDY_CHOSEN",
+        "description": "Separate wrong remedy chosen"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V2-043_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V2-043_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F1",
+      "target_fact_id": "SLLR-1989-V2-043_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPOINTMENT_THEN_REQUEST",
+      "description": "The petitioner was Secretary before the request.",
+      "evidence_text": "In September 1985, the supplier requested that it be permitted to advance the deliveries"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F2",
+      "target_fact_id": "SLLR-1989-V2-043_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_RECOMMENDATION",
+      "description": "The committee considered the supplier's request.",
+      "evidence_text": "The Purchase Review Committee of the Corporation considered, and favourably recommended this request"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F3",
+      "target_fact_id": "SLLR-1989-V2-043_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPROVAL_THEN_LETTER",
+      "description": "The supplier's agents wrote after the Board's approval.",
+      "evidence_text": "there was- no reply to that letter, until the local agents of the supplier wrote on 21.11.85"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F4",
+      "target_fact_id": "SLLR-1989-V2-043_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LETTER_THEN_NOTE",
+      "description": "The first respondent wrote on the letter after it came.",
+      "evidence_text": "It bears ah endorsement, dated. 2.12.85, admittedly made by the 1st , Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F7",
+      "target_fact_id": "SLLR-1989-V2-043_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "NO_RECORD_THEN_AUDIT_QUESTION",
+      "description": "The Auditors found no Board authority for the reduction.",
+      "evidence_text": "the Auditors queried the quantum of the price reduction, for which they could find no Board authority"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F8",
+      "target_fact_id": "SLLR-1989-V2-043_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "AUDIT_QUESTION_THEN_STATEMENT",
+      "description": "The statement was dictated after the Auditors' question.",
+      "evidence_text": "She says that the 1st Respondent then dictated a statement"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F9",
+      "target_fact_id": "SLLR-1989-V2-043_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "STATEMENT_THEN_RECORD",
+      "description": "The unsigned statement was discussed at the Board meeting.",
+      "evidence_text": "was treated as a Board paper; this was discussed"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F10",
+      "target_fact_id": "SLLR-1989-V2-043_F11",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RECORD_THEN_UPGRADE",
+      "description": "The post was upgraded after the April meeting.",
+      "evidence_text": "continued to be cordial until about October 1986 when her. post was upgraded"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F12",
+      "target_fact_id": "SLLR-1989-V2-043_F13",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "TESTIMONY_THEN_STATEMENT",
+      "description": "The statement was made after the evidence to the first commission.",
+      "evidence_text": "She also made a statement to the C.I.D. Unit"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F13",
+      "target_fact_id": "SLLR-1989-V2-043_F14",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "STATEMENT_THEN_BOARD_MEETING",
+      "description": "The Board meeting was one day after the statement.",
+      "evidence_text": "At a Board meeting held on 19.2.87"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F14",
+      "target_fact_id": "SLLR-1989-V2-043_F15",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "MEETING_THEN_LEAVE",
+      "description": "The compulsory leave was decided at the next meeting.",
+      "evidence_text": "At the next Board meeting held on 25.2.87"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F15",
+      "target_fact_id": "SLLR-1989-V2-043_F16",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LEAVE_THEN_CHARGES",
+      "description": "The charges were made after the compulsory leave.",
+      "evidence_text": "Thereafter, charges were-levelled against the 1st Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F15",
+      "target_fact_id": "SLLR-1989-V2-043_F18",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LEAVE_THEN_RECALL",
+      "description": "The petitioner was recalled after the compulsory leave.",
+      "evidence_text": "in respect of the matters which led to her being placed on compulsory leave"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F18",
+      "target_fact_id": "SLLR-1989-V2-043_F19",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RECALL_THEN_NO_WORK",
+      "description": "The petitioner found no work after coming back.",
+      "evidence_text": "upon her reporting for work on 1.1.88, she found that she was not assigned the work previously carried out by her"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F19",
+      "target_fact_id": "SLLR-1989-V2-043_F20",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TREATMENT_TO_APPLICATION",
+      "description": "The application is about this treatment.",
+      "evidence_text": "The Petitioner’s grievance relates to the treatment meted out to her"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F11",
+      "target_fact_id": "SLLR-1989-V2-043_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UPGRADE_USED_IN_ARGUMENT",
+      "description": "Counsel relied on the upgrade of the post.",
+      "evidence_text": "the relationship between the Petitioner and the 1st Respondent apparently continued to be cordial until about October 1986"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F7",
+      "target_fact_id": "SLLR-1989-V2-043_F30",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_RECORD_TO_NOT_DISCUSSED",
+      "description": "A letter that was tabled should have been given to the Secretary.",
+      "evidence_text": "If the letter was formally tabled at the Board meeting, it should have been handed to the Petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F30",
+      "target_fact_id": "SLLR-1989-V2-043_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOT_TABLED_TO_NO_FAULT",
+      "description": "The petitioner did not have the letter.",
+      "evidence_text": "since admittedly the letter was not handed to her at any stage"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F19",
+      "target_fact_id": "SLLR-1989-V2-043_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TREATMENT_TO_HUMILIATION",
+      "description": "The treatment at work humiliated the petitioner.",
+      "evidence_text": "isolated ort a verandah, and at times locked out, even without her broken chair"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F33",
+      "target_fact_id": "SLLR-1989-V2-043_F34",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HIGH_DEGREE_NOT_REACHED",
+      "description": "The acts did not reach the needed degree.",
+      "evidence_text": "they fall far short of the degree of mental or physical coercisiveness or viciousness required"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F24",
+      "target_fact_id": "SLLR-1989-V2-043_F35",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "JOB_RIGHT_ARGUMENT_REJECTED",
+      "description": "The Court held that the Article gives no such right.",
+      "evidence_text": "Article 14(1 )(g) ensures the freedom to engage in any lawful occupation of one’s choice, but"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F35",
+      "target_fact_id": "SLLR-1989-V2-043_F36",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RULE_TO_NO_VIOLATION",
+      "description": "The rule leads to the finding of no violation.",
+      "evidence_text": "Hence there is no infringement of the fundamental right"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F25",
+      "target_fact_id": "SLLR-1989-V2-043_F37",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TRADING_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted the argument.",
+      "evidence_text": "Here, too, the Petitioner has failed to establish"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F34",
+      "target_fact_id": "SLLR-1989-V2-043_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_ARTICLE_11_TO_DISMISSAL",
+      "description": "This finding supports the dismissal.",
+      "evidence_text": "I would accordingly dismiss this application"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F36",
+      "target_fact_id": "SLLR-1989-V2-043_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_ARTICLE_14_TO_DISMISSAL",
+      "description": "This finding supports the dismissal.",
+      "evidence_text": "I would accordingly dismiss this application"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F37",
+      "target_fact_id": "SLLR-1989-V2-043_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_EXECUTIVE_ACTION_TO_DISMISSAL",
+      "description": "This finding supports the dismissal.",
+      "evidence_text": "I would accordingly dismiss this application"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F38",
+      "target_fact_id": "SLLR-1989-V2-043_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTRACT_MATTER_TO_DISMISSAL",
+      "description": "This finding supports the dismissal.",
+      "evidence_text": "I would accordingly dismiss this application"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F40",
+      "target_fact_id": "SLLR-1989-V2-043_F41",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_MENTAL_HARM_IN_MEANING",
+      "description": "The meaning given to Article 11 includes mental suffering.",
+      "evidence_text": "The fact that mental aggression should be looked upon in the same manner as we contemplate physical attack"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F26",
+      "target_fact_id": "SLLR-1989-V2-043_F42",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SEPARATE_PUNISHMENT_ARGUMENT_REJECTED",
+      "description": "Amerasinghe, J. rejected the argument that the acts were a punishment.",
+      "evidence_text": "these expressions of resentment did not constitute punishment in the sense in which the word is used in Article 11"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F41",
+      "target_fact_id": "SLLR-1989-V2-043_F44",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_MEANING_APPLIED",
+      "description": "The first respondent's reasons were not of the kind needed.",
+      "evidence_text": "it has not been established that his conduct was motivated by the sort of reason that would bring the case within the ambit of Article 11"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F42",
+      "target_fact_id": "SLLR-1989-V2-043_F44",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_NO_PUNISHMENT_TO_NO_VIOLATION",
+      "description": "The lack of punishment supports the finding on Article 11.",
+      "evidence_text": "There was no punishment in the sense relevant to Article 11"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F43",
+      "target_fact_id": "SLLR-1989-V2-043_F44",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_CONTRACT_MATTER_TO_NO_VIOLATION",
+      "description": "Evidence about the contract does not prove a violation of Article 11.",
+      "evidence_text": "such evidence is not sufficient to establish a violation of the Petitioner’s fundamental rights under Article 11"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F27",
+      "target_fact_id": "SLLR-1989-V2-043_F45",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SEPARATE_CONTRACT_ARGUMENT_REJECTED",
+      "description": "Amerasinghe, J. rejected the argument that this breach breaks equality.",
+      "evidence_text": "It is well-established law that it is not every breach of a legal right"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F28",
+      "target_fact_id": "SLLR-1989-V2-043_F46",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SEPARATE_PREFERENCE_ARGUMENT_REJECTED",
+      "description": "Amerasinghe, J. held that discrimination was not shown.",
+      "evidence_text": "The Petitioner failed to discharge the burden that was upon her of showing how she had been discriminated against"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F29",
+      "target_fact_id": "SLLR-1989-V2-043_F49",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SEPARATE_NO_WORK_ARGUMENT_REJECTED",
+      "description": "Amerasinghe, J. did not agree with this argument.",
+      "evidence_text": "I am unable to agree with learned Counsel for the Petitioner that the failure to provide the Petitioner with work violates any right"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F47",
+      "target_fact_id": "SLLR-1989-V2-043_F49",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_NOT_STOPPED_TO_NO_VIOLATION",
+      "description": "The petitioner was not kept from an occupation.",
+      "evidence_text": "the Petitioner must also show that her right to engage in any lawful occupation, profession, trade, business or enterprise was unreasonably obstructed"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F48",
+      "target_fact_id": "SLLR-1989-V2-043_F49",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_NO_WORK_RIGHT_TO_NO_VIOLATION",
+      "description": "The Article gives no right to be given work.",
+      "evidence_text": "there has been no breach of a fundamental right conferred by Article 14(1)(g)"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F44",
+      "target_fact_id": "SLLR-1989-V2-043_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_ARTICLE_11_TO_DISMISSAL",
+      "description": "This finding supports the dismissal.",
+      "evidence_text": "have not been violated and consequently I make order dismissing the application"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F46",
+      "target_fact_id": "SLLR-1989-V2-043_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_ARTICLE_12_TO_DISMISSAL",
+      "description": "This finding supports the dismissal.",
+      "evidence_text": "have not been violated and consequently I make order dismissing the application"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V2-043_F49",
+      "target_fact_id": "SLLR-1989-V2-043_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SEPARATE_ARTICLE_14_TO_DISMISSAL",
+      "description": "This finding supports the dismissal.",
+      "evidence_text": "have not been violated and consequently I make order dismissing the application"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1985-V1-P0285",
+      "cited_case_title": "Elmore Perera v Major Montague Jayawickrema [1985] 1 Sri LR 285, 300, 301, 323",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Sharvananda, C.J., expressed the opinion (semble)"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V1-001",
+      "cited_case_title": "Wijeratne v People's Bank [1984] 1 Sri LR 1",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "In Wijeratne v People's Bank (2), a security officer was placed in a lower grade"
+    },
+    {
+      "cited_case_id": "SLLR-1986-V2-004",
+      "cited_case_title": "Roberts and another v Ratnayake and others [1986] 2 Sri LR 36, 45",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "as was observed in Roberts' case (3)"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-015",
+      "cited_case_title": "Thadchanamoorthi v Attorney-General and others (1980) 1 FRD 129, 140",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "E.g. see Thadchanamoorthi v. Attorney-General and Others (4)"
+    },
+    {
+      "cited_case_id": "SLLR-1981-V1-038",
+      "cited_case_title": "Velmurugu v Attorney-General and another (1981) 1 FRD 180, 215, 241",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Velmurugu v. Attorney-General and another (5)"
+    },
+    {
+      "cited_case_id": "SLLR-1982-V1-029",
+      "cited_case_title": "Jeganathan v The Attorney-General (1982) 2 FRD 257",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Jeganathan v. The Attorney-General (6)"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V2-040",
+      "cited_case_title": "Mariadas Raj v The Attorney-General (1983) 2 FRD 397",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Mariadas Raj v. The Attorney-General (7)"
+    },
+    {
+      "cited_case_id": "SLLR-1983-V1-003",
+      "cited_case_title": "Vivienne Goonewardene v Perera (1983) 2 FRD 426",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Vivienne Goonewardene v. Rerera (8)"
+    },
+    {
+      "cited_case_id": "SLLR-1984-V2-011",
+      "cited_case_title": "Kapugeekiyana v Hettiarachchi and two others [1984] 2 Sri LR 153",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Kapugeekiyana v. Hettiarachchi and two others (9)"
+    },
+    {
+      "cited_case_id": "SLLR-1987-V2-014",
+      "cited_case_title": "Amal Sudath Silva v Kodituwakku [1987] 2 Sri LR 119",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Amal Sudath Silva v. Kodituwakku (10)"
+    },
+    {
+      "cited_case_id": "SLLR-1989-V1-001",
+      "cited_case_title": "Saman v Leeladasa et al S.C. Application 4/88",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "A.S.Saman v. Leeladasa"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Revis v Smith (1856) 18 CB 126, 141",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Cf. per Creswell, J. in Revis v. Smith (12)"
+    },
+    {
+      "cited_case_id": "QB-1963-1-234",
+      "cited_case_title": "Marrinan v Vibart [1963] 1 QB 234, 239",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "followed with approval in Marrinan v. Vibart (13)"
+    },
+    {
+      "cited_case_id": "AIR-1931-PC-248",
+      "cited_case_title": "Eshugbayi v Government of Nigeria AIR 1931 PC 248, 252",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Cf. Eshugbayi vs. Government of Nigeria (14)"
+    },
+    {
+      "cited_case_id": "AIR-1961-SC-1301",
+      "cited_case_title": "The State of Jammur. and Kashmir v Ghulam Rasool AIR 1961 SC 1301",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "E.g. see The State of Jammu and Kashmir v."
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-011",
+      "cited_case_title": "Wijesinghe v Attorney-General (1984) 2 FRD 40",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Attorney-General (16); Wijetunge v. Aluwatuvala and Others (17)"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Wijetunge v Aluwatuvala and others S.C. Application 89/84",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Wijetunge v. Aluwatuvala and Others (17)"
+    },
+    {
+      "cited_case_id": "KB-1940-2-647",
+      "cited_case_title": "Collier v. Sunday Referee Publishing Co. Ltd. [1940] 2 KB 647",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "E.g. see Collier v. Sunday Referee Publishing Co. Ltd. (18)"
+    },
+    {
+      "cited_case_id": "KB-1928-1-269",
+      "cited_case_title": "Marbe v George Edward, Daily Theatre Ltd [1928] 1 KB 269",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Marbe v. George Edwardes, Daily Theatre Ltd (19)"
+    },
+    {
+      "cited_case_id": "AC-1930-209",
+      "cited_case_title": "Herbert Clayton & Jack Waller Ltd v Oliver [1930] AC 209",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Herbert Clayton & Jack Waller Ltd. v. Oliver (20)"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Hall v British Essence Co Ltd (1946) 62 TLR 542",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Hall v. British Essence Co. Ltd. (21)"
+    },
+    {
+      "cited_case_id": "ALLER-1940-1-599",
+      "cited_case_title": "Titmus & Titmus v Rose & Watts [1940] 1 All ER 599",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Titmus and Titmus v. Rose and Watts (22)"
+    },
+    {
+      "cited_case_id": "ALLER-1970-2-630",
+      "cited_case_title": "Dunk v George. Watter & Sons Ltd. [1970] 2 All ER 630",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Dunk v. George Watter & Sons Ltd (23)"
+    },
+    {
+      "cited_case_id": "ALLER-1947-1-980",
+      "cited_case_title": "Langston v Amalgamated Union of Engineering Workers [1947] 1 All ER 980",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Langston v. Amalgamated Union of Engineering Workers (24)"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Breach v Epsylon Industries Ltd [1976] ‘1 CR 316",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Breach v. Epsylon Industries Ltd. (25)"
+    },
+    {
+      "cited_case_id": "KB-1901-153",
+      "cited_case_title": "Turner v Lawdon [1901] KB 153",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Turner v. Lawdon (26)"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Bosworth v Angus Jowett & Co. Ltd. [1977] 1 RLR 374",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Bosworth v. Angus Jowett & Co. Ltd. (27)"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "R.P. Jayasena and others v K. R. S. Soysa and another (1980) 1 FRD 97, 102",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "in R.P.Jayasena & Others v. K.R.S. Soysa and Another (28)"
+    }
+  ]
+}

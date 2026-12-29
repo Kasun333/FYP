@@ -1,0 +1,2484 @@
+{
+  "case_id": "SLLR-1981-V1-038",
+  "case_title": "VELMURUGU v. THE ATTORNEY GENERAL AND ANOTHER",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1981-11-09",
+    "case_number": "S.C. NO. 74/81"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1981-V1-038_E1",
+      "name": "K. Velmurugu",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a retired teacher and elected member of the Amparai District Development Council."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E2",
+      "name": "D. K. Chandra Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, an Assistant Superintendent of Police and Co-ordinating Officer in the Central Camp Police area."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E3",
+      "name": "Attorney-General",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent, representing the State."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E4",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that dismissed the application by a majority."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E5",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the first majority judgment."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E6",
+      "name": "Weeraratne, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with Ismail, J."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E7",
+      "name": "Sharvananda, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the dissenting judgment."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E8",
+      "name": "Ratwatte, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the dissenting judgment."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E9",
+      "name": "Wanasundera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The majority judge who dealt with the questions of law."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E10",
+      "name": "Army personnel",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The soldiers whom the petitioner accused of torture."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E11",
+      "name": "Rev. Elmo Johnpulle",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A priest who took the petitioner to the 4th colony junction on his motorcycle."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E12",
+      "name": "Kalmunai Magistrate",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Magistrate before whom the petitioner was produced on 9 August 1981."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E13",
+      "name": "M.A. Kamaldeen",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The police officer who recorded the petitioner's first statement."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E14",
+      "name": "A. G. Weerasekera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Major in the Sri Lanka Army who filed an affidavit."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E15",
+      "name": "District Medical Officer, Kalmunai",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor who examined the petitioner on 11 August 1981."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E16",
+      "name": "Judicial Medical Officer, Batticaloa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor who examined the petitioner in the Batticaloa hospital."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E17",
+      "name": "Batticaloa Police",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The police who recorded the petitioner's statement in hospital."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E18",
+      "name": "Statement 2R15",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The petitioner's statement to the Batticaloa Police on 14 August 1981."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E19",
+      "name": "Mr. Pullenayagam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E20",
+      "name": "Mr. Choksy",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the second respondent."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E21",
+      "name": "Mr. G. P. S. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the Attorney-General."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E22",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee of freedom from torture and cruel, inhuman or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E23",
+      "name": "Article 13 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The guarantee against arrest except by lawful procedure."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E24",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision that gives a remedy for infringement by executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E25",
+      "name": "Tamil United Liberation Front",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The political party of which the petitioner was a member."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E26",
+      "name": "Central Camp Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The police station to which the petitioner was taken."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E27",
+      "name": "4th Colony junction",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place where the petitioner was arrested."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E28",
+      "name": "General Hospital, Batticaloa",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The hospital to which the petitioner was admitted."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E29",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The head of the police, who filed an affidavit."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E30",
+      "name": "Army Commander",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The head of the Army, who filed an affidavit."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E31",
+      "name": "The State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The Sri Lankan State, whose liability was in issue."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E32",
+      "name": "Mr. Sivapalan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner's attorney in the Magistrate's Court."
+    },
+    {
+      "entity_id": "SLLR-1981-V1-038_E33",
+      "name": "President of Sri Lanka",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The head of State to whom the petitioner sent a telegram."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1981-V1-038_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner was an elected member of the Amparai District Development Council and a prominent member of the Tamil United Liberation Front.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "is a retired teacher and a prominent member of the Tamil. United Liberation Front in that area"
+      },
+      "predicate": {
+        "raw_predicate": "HOLDS_OFFICE",
+        "description": "Holds office"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Council member",
+          "role_description": "Council member"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E25",
+          "raw_role": "Political party",
+          "role_description": "Political party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F2",
+      "fact_type": "EVENT",
+      "description": "The second respondent was temporarily assigned as Co-ordinating Officer in charge of the Central Camp Police area.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "assigned duties as the Co-ordinating Officer in charge of the Central Camp Police area in the Amparai District"
+      },
+      "predicate": {
+        "raw_predicate": "POSTED_TO_AREA",
+        "description": "Posted to area"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Officer posted",
+          "role_description": "Officer posted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F3",
+      "fact_type": "EVENT",
+      "description": "Communal disturbances with looting, arson and assault had occurred in the area for several days before the incident.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "as a result of communal disturbances there have been several cases of looting, arson, assault and other violent crimes prevailing in this area for several days prior to this incident"
+      },
+      "predicate": {
+        "raw_predicate": "COMMUNAL_VIOLENCE",
+        "description": "Communal violence"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Officer responsible for the area",
+          "role_description": "Officer responsible for the area"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F4",
+      "fact_type": "EVENT",
+      "description": "An army officer stopped the petitioner's car near the 4th colony junction and ordered him to turn back.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "ordered him and others who were with him to turn back and go away"
+      },
+      "predicate": {
+        "raw_predicate": "TURNED_BACK_BY_ARMY",
+        "description": "Turned back by army"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person turned back",
+          "role_description": "Person turned back"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E10",
+          "raw_role": "Army group",
+          "role_description": "Army group"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E27",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F5",
+      "fact_type": "ACTION",
+      "description": "The petitioner returned to the 4th colony junction on the motorcycle of Rev. Elmo Johnpulle.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he then got on to the pillion of the motor bicycle of Fr. Elmo and the two of them proceeded and came up to the junction of the 4th colony"
+      },
+      "predicate": {
+        "raw_predicate": "RETURNED_TO_COLONY",
+        "description": "Returned to colony"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Passenger",
+          "role_description": "Passenger"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E11",
+          "raw_role": "Rider",
+          "role_description": "Rider"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E27",
+          "raw_role": "Destination",
+          "role_description": "Destination"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F6",
+      "fact_type": "EVENT",
+      "description": "The second respondent took the petitioner into custody on 9 August 1981.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "The 2nd Respondent has filed affidavit admitting taking the Petitioner into custody on 9th August 1981"
+      },
+      "predicate": {
+        "raw_predicate": "TAKEN_INTO_CUSTODY",
+        "description": "Taken into custody"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner was not told of any charge or given reasons for his arrest.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "he was not informed of the charge nor was he given any reasons for his arrest"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASONS_GIVEN",
+        "description": "No reasons given"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F8",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent told the army and police officers to take the petitioner and do as they liked, then left.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the 2nd respondent told the army and police officers to take the petitioner and to do as they like"
+      },
+      "predicate": {
+        "raw_predicate": "INCITED_ARMY",
+        "description": "Incited army"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Alleged instigator",
+          "role_description": "Alleged instigator"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E10",
+          "raw_role": "Persons instigated",
+          "role_description": "Persons instigated"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F9",
+      "fact_type": "CONTENTION",
+      "description": "Army personnel kicked, beat, burnt and degraded the petitioner on the floor of a moving truck.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 26,
+        "evidence_text": "the Petitioner was subjected to, inter alia, the following acts of torture and cruelty and degrading treatment by the said Army personnel"
+      },
+      "predicate": {
+        "raw_predicate": "TORTURED_IN_TRUCK",
+        "description": "Tortured in truck"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E10",
+          "raw_role": "Alleged torturers",
+          "role_description": "Alleged torturers"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F10",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent ordered the recording officer to leave out the petitioner's complaint about him and the torture.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the 2nd respondent had ordered the recording officer not to take down petitioner's complaint"
+      },
+      "predicate": {
+        "raw_predicate": "COMPLAINT_SUPPRESSED",
+        "description": "Complaint suppressed"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Person giving order",
+          "role_description": "Person giving order"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E13",
+          "raw_role": "Recording officer",
+          "role_description": "Recording officer"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Complainant",
+          "role_description": "Complainant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F11",
+      "fact_type": "CONTENTION",
+      "description": "Kamaldeen denied that the petitioner mentioned torture or any illegal conduct by the second respondent.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "denied that the petitioner made any reference to any illegal conduct by the 2nd respondent or that he had been subjected to-torture"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICER_DENIES_COMPLAINT",
+        "description": "Officer denies complaint"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E13",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person who made statement",
+          "role_description": "Person who made statement"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F12",
+      "fact_type": "CONTENTION",
+      "description": "Major Weerasekera stated that the petitioner did not complain to him of torture or assault.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the petitioner did not at that time complain to him that he had been subjected to torture or assault by army personnel or any other persons"
+      },
+      "predicate": {
+        "raw_predicate": "MAJOR_DENIES_COMPLAINT",
+        "description": "Major denies complaint"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E14",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person who made no complaint",
+          "role_description": "Person who made no complaint"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E26",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F13",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent denied instigating the Army to torture the petitioner and denied that any torture took place.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "denying that he instigated the Army to torture the Petitioner, and also denying that the Army ever indulged in the acts of torture"
+      },
+      "predicate": {
+        "raw_predicate": "DENIES_INSTIGATION",
+        "description": "Denies instigation"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Party denying",
+          "role_description": "Party denying"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E10",
+          "raw_role": "Alleged torturers",
+          "role_description": "Alleged torturers"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Accuser",
+          "role_description": "Accuser"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F14",
+      "fact_type": "CONTENTION",
+      "description": "The second respondent arrested the petitioner on suspicion of inciting communal disharmony and violence.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "He took the Petitioner into custody pending further inquiries on suspicion of his instigating and inciting communal disharmony and violence"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_ON_SUSPICION",
+        "description": "Arrest on suspicion"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Suspect",
+          "role_description": "Suspect"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F15",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The petitioner was produced before the Magistrate at his bungalow on the night of 9 August 1981.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the petitioner was produced before the Magistrate at his bungalow on the night of 9th August 1981"
+      },
+      "predicate": {
+        "raw_predicate": "PRODUCED_BEFORE_MAGISTRATE",
+        "description": "Produced before magistrate"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Suspect",
+          "role_description": "Suspect"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E12",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Producing officer",
+          "role_description": "Producing officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F16",
+      "fact_type": "DECISION",
+      "description": "The Magistrate refused to remand the petitioner and released him on an undertaking.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the Magistrate had refused to remand the petitioner and had taken the petitioner at his word and released him on certain undertaking"
+      },
+      "predicate": {
+        "raw_predicate": "REMAND_REFUSED",
+        "description": "Remand refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E12",
+          "raw_role": "Decision maker",
+          "role_description": "Decision maker"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Officer who sought remand",
+          "role_description": "Officer who sought remand"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F17",
+      "fact_type": "STATE",
+      "description": "The Magistrate reported that the petitioner never mentioned difficulty in walking and showed no sign of injury.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "The petitioner at no stage told me of any difficulty in walking or bodily discomfiture"
+      },
+      "predicate": {
+        "raw_predicate": "MAGISTRATE_REPORT",
+        "description": "Magistrate report"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E12",
+          "raw_role": "Reporting Magistrate",
+          "role_description": "Reporting Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person observed",
+          "role_description": "Person observed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F18",
+      "fact_type": "STATE",
+      "description": "The petitioner said he did not tell the Magistrate of the assault because he feared another attack.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 27,
+        "evidence_text": "Because I feared that I would be attacked and I was, to be taken by them again"
+      },
+      "predicate": {
+        "raw_predicate": "FEAR_EXPLAINS_SILENCE",
+        "description": "Fear explains silence"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person explaining silence",
+          "role_description": "Person explaining silence"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E18",
+          "raw_role": "Source",
+          "role_description": "Source"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E12",
+          "raw_role": "Magistrate not told",
+          "role_description": "Magistrate not told"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F19",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner's attorney asked the Magistrate's Court to let a private doctor treat him at home.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "permission be granted to take Dr. Murugesupillai and treat the suspect at his residence"
+      },
+      "predicate": {
+        "raw_predicate": "MEDICAL_MOTION_FILED",
+        "description": "Medical motion filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E32",
+          "raw_role": "Attorney",
+          "role_description": "Attorney"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E12",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F20",
+      "fact_type": "EVENT",
+      "description": "The District Medical Officer examined the petitioner on 11 August 1981 and found contusions, abrasions and swellings, probably due to assault.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 29,
+        "evidence_text": "contusions and abrasions on the back of the chest"
+      },
+      "predicate": {
+        "raw_predicate": "DMO_FOUND_INJURIES",
+        "description": "Dmo found injuries"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E15",
+          "raw_role": "Examining doctor",
+          "role_description": "Examining doctor"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F21",
+      "fact_type": "EVENT",
+      "description": "The petitioner was admitted to the General Hospital, Batticaloa on 12 August 1981.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "The Petitioner was admitted to the General Hospital, Batticaloa, at 4.50 p.m. on 12.8.81"
+      },
+      "predicate": {
+        "raw_predicate": "HOSPITALISED",
+        "description": "Hospitalised"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E28",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F22",
+      "fact_type": "STATE",
+      "description": "X-rays showed a fracture of the neck of the left side of the petitioner's mandible.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 30,
+        "evidence_text": "fracture of neck of left side of mandible"
+      },
+      "predicate": {
+        "raw_predicate": "JAW_FRACTURE",
+        "description": "Jaw fracture"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E16",
+          "raw_role": "Reporting doctor",
+          "role_description": "Reporting doctor"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F23",
+      "fact_type": "EVENT",
+      "description": "The petitioner made a detailed statement to the Batticaloa Police in hospital on 14 August 1981.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "This statement has been recorded on 14.8.81"
+      },
+      "predicate": {
+        "raw_predicate": "STATEMENT_TO_POLICE",
+        "description": "Statement to police"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person making statement",
+          "role_description": "Person making statement"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E17",
+          "raw_role": "Recording police",
+          "role_description": "Recording police"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E18",
+          "raw_role": "Statement",
+          "role_description": "Statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F24",
+      "fact_type": "STATE",
+      "description": "Statement 2R15 makes no reference to the second respondent urging army personnel to do as they liked with the petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "there is no reference whatever to the 2nd respondent instigating or urging army personnel and others to do what they like with him"
+      },
+      "predicate": {
+        "raw_predicate": "STATEMENT_OMITS_INSTIGATION",
+        "description": "Statement omits instigation"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E18",
+          "raw_role": "Statement",
+          "role_description": "Statement"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Person not accused",
+          "role_description": "Person not accused"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F25",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner applied to the Supreme Court under Article 126 on 9 September 1981, relying on Articles 11 and 13.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "until this petition was filed in this Court on the 9th September 1981"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_TO_SUPREME_COURT",
+        "description": "Applied to supreme court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E22",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E23",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E24",
+          "raw_role": "Provision invoked",
+          "role_description": "Provision invoked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F26",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. found the petitioner's failure to tell the Magistrate what had happened very significant.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "The failure on the part of the petitioner to have told the Magistrate what had happened to him is to my mind very significant"
+      },
+      "predicate": {
+        "raw_predicate": "FAILURE_TO_COMPLAIN_SIGNIFICANT",
+        "description": "Failure to complain significant"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person who did not complain",
+          "role_description": "Person who did not complain"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E12",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F27",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner had no reason to implicate the second respondent falsely.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "there was no reason for the petitioner to falsely implicate the 2nd respondent"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASON_TO_LIE",
+        "description": "No reason to lie"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F28",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. held that the words and threats attributed to the second respondent would give the petitioner a motive to implicate him falsely.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "would be enough motive for petitioner to implicate the 2nd respondent falsely"
+      },
+      "predicate": {
+        "raw_predicate": "MOTIVE_EXISTED",
+        "description": "Motive existed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person with motive",
+          "role_description": "Person with motive"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F29",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. found that the petitioner's version of his injuries had no corroboration from sources that could have supported it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the petitioner's version of how he came by his injuries received no corroboration from any of these sources"
+      },
+      "predicate": {
+        "raw_predicate": "NO_CORROBORATION",
+        "description": "No corroboration"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person making allegation",
+          "role_description": "Person making allegation"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F30",
+      "fact_type": "DECISION",
+      "description": "Ismail, J. found considerable doubt about how and when the petitioner was injured.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "there is considerable doubt as to how and when the petitioner came by his injuries"
+      },
+      "predicate": {
+        "raw_predicate": "CAUSE_OF_INJURIES_DOUBTFUL",
+        "description": "Cause of injuries doubtful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Injured person",
+          "role_description": "Injured person"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F31",
+      "fact_type": "DECISION",
+      "description": "Even on a balance of probability, the petitioner failed to prove his allegations against the second respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "the petitioner has failed to prove his allegations as against the 2nd respondent"
+      },
+      "predicate": {
+        "raw_predicate": "ALLEGATIONS_NOT_PROVED",
+        "description": "Allegations not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E5",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E6",
+          "raw_role": "Agreeing judge",
+          "role_description": "Agreeing judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Party with burden",
+          "role_description": "Party with burden"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F32",
+      "fact_type": "CONTENTION",
+      "description": "A public officer's wrongful act is only a private wrong unless it is sanctioned by the State or done under State authority.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "was no more than an individual or private wrong, unless it was sanctioned by the State or done under State authority"
+      },
+      "predicate": {
+        "raw_predicate": "PRIVATE_WRONG_ONLY",
+        "description": "Private wrong only"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E31",
+          "raw_role": "State",
+          "role_description": "State"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E21",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F33",
+      "fact_type": "CONTENTION",
+      "description": "An officer's act is executive action only if it accords with the collective will of the government.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 45,
+        "evidence_text": "must represent and be in accordance with the collective will of the government"
+      },
+      "predicate": {
+        "raw_predicate": "COLLECTIVE_WILL_REQUIRED",
+        "description": "Collective will required"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E20",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F34",
+      "fact_type": "CONTENTION",
+      "description": "When a public officer acts in the name of the State with its authority, the State is liable for the act.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 38,
+        "evidence_text": "when a public officer acts in the name of the State and is clothed with the authority of the State, his act must be considered as action of the State"
+      },
+      "predicate": {
+        "raw_predicate": "ACT_UNDER_AUTHORITY_BINDS_STATE",
+        "description": "Act under authority binds state"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E31",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F35",
+      "fact_type": "DECISION",
+      "description": "In dissent, Sharvananda, J. held that an officer's use of State coercive power is executive action even when it disregards fundamental rights.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "whether in conformity with or in disregard of fundamental rights, constitutes \"executive action\""
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_ABUSE_IS_EXECUTIVE_ACTION",
+        "description": "Dissent abuse is executive action"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E7",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E31",
+          "raw_role": "State",
+          "role_description": "State"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F36",
+      "fact_type": "DECISION",
+      "description": "In dissent, Sharvananda, J. held that Article 126 covers isolated acts and does not require an administrative practice.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "whether it be an isolated individual action or consequent to administrative practice, furnishes, in my view, sufficient basis for an application under Article 126"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_PRACTICE_NOT_REQUIRED",
+        "description": "Dissent practice not required"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E7",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F37",
+      "fact_type": "DECISION",
+      "description": "In dissent, Sharvananda, J. found that the petitioner was injured on 9 August 1981 after he was taken into custody.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "The conclusion is irresistible that the Petitioner received his injuries on the evening of 9th August 1981 after he was taken into custody"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_INJURED_IN_CUSTODY",
+        "description": "Dissent injured in custody"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E7",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Injured person",
+          "role_description": "Injured person"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F38",
+      "fact_type": "DECISION",
+      "description": "In dissent, Sharvananda, J. found the second respondent untruthful in denying that the Army inflicted torture.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "the 2nd Respondent is untruthful when he denies the averments in paragraph 14 of the Petitioner's affidavit"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_RESPONDENT_UNTRUTHFUL",
+        "description": "Dissent respondent untruthful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E7",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Person disbelieved",
+          "role_description": "Person disbelieved"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E10",
+          "raw_role": "Persons found to have inflicted torture",
+          "role_description": "Persons found to have inflicted torture"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F39",
+      "fact_type": "DECISION",
+      "description": "In dissent, Sharvananda, J. held that the second respondent and army personnel subjected the petitioner to torture in violation of Article 11.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "the Petitioner has established that he was subjected by the 2nd Respondent and the Army personnel to torture and cruel, inhuman and degrading treatment"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_ARTICLE_11_VIOLATED",
+        "description": "Dissent article 11 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E7",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E8",
+          "raw_role": "Agreeing dissenting judge",
+          "role_description": "Agreeing dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E10",
+          "raw_role": "Violators",
+          "role_description": "Violators"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E22",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F40",
+      "fact_type": "DECISION",
+      "description": "In dissent, Sharvananda, J. would have ordered the State to pay the petitioner Rs. 10,000 and to discipline the second respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "as such compensation to the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "DISSENT_COMPENSATION",
+        "description": "Dissent compensation"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E7",
+          "raw_role": "Dissenting judge",
+          "role_description": "Dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E8",
+          "raw_role": "Agreeing dissenting judge",
+          "role_description": "Agreeing dissenting judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E31",
+          "raw_role": "Party to pay",
+          "role_description": "Party to pay"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person to be compensated",
+          "role_description": "Person to be compensated"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Officer to be disciplined",
+          "role_description": "Officer to be disciplined"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F41",
+      "fact_type": "CONTENTION",
+      "description": "The Court should use the civil standard of proof by a preponderance of probability.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "we should follow the standard of proof usually adopted in civil cases, namely proof by a preponderance of probability"
+      },
+      "predicate": {
+        "raw_predicate": "CIVIL_STANDARD",
+        "description": "Civil standard"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E19",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F42",
+      "fact_type": "DECISION",
+      "description": "The Court applied the civil degree of proof, which is not as high as the criminal standard.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 35,
+        "evidence_text": "the test we have applied is the degree of proof used in civil cases which is not so high as is required in criminal cases"
+      },
+      "predicate": {
+        "raw_predicate": "CIVIL_STANDARD_APPLIED",
+        "description": "Civil standard applied"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F43",
+      "fact_type": "CONTENTION",
+      "description": "Because an allegation of torture by State authorities is serious, a high degree of probability is needed.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "a high degree of probability which is proportionate to the subject-matter is necessary"
+      },
+      "predicate": {
+        "raw_predicate": "HIGH_PROBABILITY_NEEDED",
+        "description": "High probability needed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E31",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F44",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. found the collective will interpretation of Article 126 far too restrictive.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 46,
+        "evidence_text": "I find Mr. Choksy's interpretation of Article 126 far too restrictive"
+      },
+      "predicate": {
+        "raw_predicate": "COLLECTIVE_WILL_REJECTED",
+        "description": "Collective will rejected"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E20",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F45",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. took the view that State liability extends to unlawful acts of subordinate officers.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 46,
+        "evidence_text": "the liability of the State extends to the unlawful acts of a wider class of public officers"
+      },
+      "predicate": {
+        "raw_predicate": "SUBORDINATES_INCLUDED",
+        "description": "Subordinates included"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E31",
+          "raw_role": "State",
+          "role_description": "State"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E24",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F46",
+      "fact_type": "DECISION",
+      "description": "State liability for these infringements is a new liability in public law, and the common law test in tort is not sufficient.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 47,
+        "evidence_text": "The common law test of tortious liability therefore cannot provide a sufficient test"
+      },
+      "predicate": {
+        "raw_predicate": "PUBLIC_LAW_LIABILITY",
+        "description": "Public law liability"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E31",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F47",
+      "fact_type": "DECISION",
+      "description": "Article 11 occupies a preferred position and must be given its maximum application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 48,
+        "evidence_text": "It is therefore the duty of this Court to give it full play and see that its provisions enjoy the maximum application"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_PREFERRED",
+        "description": "Article 11 preferred"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F48",
+      "fact_type": "DECISION",
+      "description": "The State should be strictly liable for any acts of its high State officials.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the State should be held strictly liable for any acts of its high State officials"
+      },
+      "predicate": {
+        "raw_predicate": "STRICT_LIABILITY_HIGH_OFFICIALS",
+        "description": "Strict liability high officials"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E31",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F49",
+      "fact_type": "DECISION",
+      "description": "State liability covers acts of subordinate officers done under colour of office, in supposed furtherance of authority or to benefit the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "they are done in the furtherance or supposed furtherance of their authority or done at least with the intention of benefiting the State"
+      },
+      "predicate": {
+        "raw_predicate": "LIABILITY_FOR_SUBORDINATES",
+        "description": "Liability for subordinates"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E31",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F50",
+      "fact_type": "DECISION",
+      "description": "An administrative practice can extend State liability to acts that arise from the negligence and indifference of those in authority.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the existence of a general situation created or brought about by the negligence and indifference of those in authority"
+      },
+      "predicate": {
+        "raw_predicate": "PRACTICE_EXTENDS_LIABILITY",
+        "description": "Practice extends liability"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E31",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F51",
+      "fact_type": "DECISION",
+      "description": "Wanasundera, J. agreed that the alleged army assault was not proved.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 58,
+        "evidence_text": "even his allegation of army assault has not been proved to our satisfaction"
+      },
+      "predicate": {
+        "raw_predicate": "ARMY_ASSAULT_NOT_PROVED",
+        "description": "Army assault not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E5",
+          "raw_role": "Judge agreed with",
+          "role_description": "Judge agreed with"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person making allegation",
+          "role_description": "Person making allegation"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E10",
+          "raw_role": "Persons accused",
+          "role_description": "Persons accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F52",
+      "fact_type": "DECISION",
+      "description": "The alleged acts, if they took place, seemed to be individual and personal acts.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 56,
+        "evidence_text": "seem to be in the nature of individual and personal acts due to some aberration or idiosyncracy"
+      },
+      "predicate": {
+        "raw_predicate": "PERSONAL_ACTS",
+        "description": "Personal acts"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E10",
+          "raw_role": "Persons accused",
+          "role_description": "Persons accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F53",
+      "fact_type": "STATE",
+      "description": "The service commanders and the Inspector-General of Police stated that they never authorised, encouraged or condoned unlawful acts.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 57,
+        "evidence_text": "they have at no time authorised, encouraged or condoned unlawful acts or breaches of discipline among their personnel"
+      },
+      "predicate": {
+        "raw_predicate": "COMMANDERS_DO_NOT_CONDONE",
+        "description": "Commanders do not condone"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E30",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E29",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F54",
+      "fact_type": "STATE",
+      "description": "In 1980, 108 police officers were prosecuted and 10 dismissed after complaints.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 57,
+        "evidence_text": "108 officers have been prosecuted, 10 officers have been dismissed"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICERS_DISCIPLINED",
+        "description": "Officers disciplined"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E29",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F55",
+      "fact_type": "EVENT",
+      "description": "The petitioner was summoned to an inquiry by letter dated 11 September 1981 but did not attend.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 57,
+        "evidence_text": "though summoned by letter dated 11th September 1981 to attend an inquiry, has failed to do so"
+      },
+      "predicate": {
+        "raw_predicate": "INQUIRY_NOT_ATTENDED",
+        "description": "Inquiry not attended"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person summoned",
+          "role_description": "Person summoned"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E29",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F56",
+      "fact_type": "STATE",
+      "description": "The Army Commander stated that the petitioner made no complaint of torture to the army authorities.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 57,
+        "evidence_text": "no complaint whatsoever has been made to the army authorities by the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "NO_COMPLAINT_TO_ARMY",
+        "description": "No complaint to army"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E30",
+          "raw_role": "Deponent",
+          "role_description": "Deponent"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Person who made no complaint",
+          "role_description": "Person who made no complaint"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F57",
+      "fact_type": "STATE",
+      "description": "The petitioner's telegram to the President about army assaults said nothing of his own torture.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 58,
+        "evidence_text": "does not contain one word about his own alleged torture and ill-treatment"
+      },
+      "predicate": {
+        "raw_predicate": "TELEGRAM_SILENT",
+        "description": "Telegram silent"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Sender",
+          "role_description": "Sender"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E33",
+          "raw_role": "Recipient",
+          "role_description": "Recipient"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F58",
+      "fact_type": "DECISION",
+      "description": "No legal liability under the constitutional provisions could be imputed to the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 58,
+        "evidence_text": "no legal liability under the constitutional provisions can be imputed to the State"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_NOT_LIABLE",
+        "description": "State not liable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E31",
+          "raw_role": "State",
+          "role_description": "State"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1981-V1-038_F59",
+      "fact_type": "DECISION",
+      "description": "The application was dismissed by a majority with costs payable to the second respondent.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "I dismiss this application with costs payable to the 2nd respondent"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1981-V1-038_E4",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E5",
+          "raw_role": "Majority judge",
+          "role_description": "Majority judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E6",
+          "raw_role": "Majority judge",
+          "role_description": "Majority judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E9",
+          "raw_role": "Majority judge",
+          "role_description": "Majority judge"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E1",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        },
+        {
+          "entity_id": "SLLR-1981-V1-038_E2",
+          "raw_role": "Party awarded costs",
+          "role_description": "Party awarded costs"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F4",
+      "target_fact_id": "SLLR-1981-V1-038_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "TURNED_BACK_THEN_RETURNED",
+      "description": "The petitioner went back to the 4th colony after being turned away.",
+      "evidence_text": "turned back and proceeded towards the 4th colony, in spite of the order earlier given by the army officer"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F5",
+      "target_fact_id": "SLLR-1981-V1-038_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARRIVAL_THEN_ARREST",
+      "description": "The petitioner was arrested after he reached the junction.",
+      "evidence_text": "the 2nd respondent who was in one of the jeeps had recognised the petitioner and gave an order to arrest him"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F8",
+      "target_fact_id": "SLLR-1981-V1-038_F9",
+      "relationship_type": "CAUSES",
+      "raw_relationship": "INSTIGATION_ALLEGED_CAUSE",
+      "description": "The petitioner says he was ill-treated because of what the second respondent said.",
+      "evidence_text": "this treatment was meted out to him in consequence of what the 2nd respondent is alleged to have stated in paragraph 12(d)"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F8",
+      "target_fact_id": "SLLR-1981-V1-038_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "INSTIGATION_DENIED",
+      "description": "The second respondent denied the alleged instigation.",
+      "evidence_text": "He denied the allegations made by the Petitioner against him"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F10",
+      "target_fact_id": "SLLR-1981-V1-038_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SUPPRESSION_DENIED",
+      "description": "The recording officer denied that there was any complaint to leave out.",
+      "evidence_text": "there was no occasion for 2nd respondent to order that certain matter should not be recorded by him"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F6",
+      "target_fact_id": "SLLR-1981-V1-038_F15",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_PRODUCTION",
+      "description": "The petitioner was brought before the Magistrate later the same night.",
+      "evidence_text": "continued to be in his custody until he was taken before the Magistrate at about 11.00 p.m."
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F15",
+      "target_fact_id": "SLLR-1981-V1-038_F16",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "PRODUCTION_THEN_RELEASE",
+      "description": "The Magistrate released the petitioner after he was produced.",
+      "evidence_text": "in spite of the persistent uiging by the 2nd respondent, the Magistrate had refused to remand the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F16",
+      "target_fact_id": "SLLR-1981-V1-038_F19",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RELEASE_THEN_MOTION",
+      "description": "The medical motion was filed the day after the release.",
+      "evidence_text": "On 10.8.81, Mr. Sivapalan, Attorney-at-Law for the Petitioner, filed a motion"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F19",
+      "target_fact_id": "SLLR-1981-V1-038_F20",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "MOTION_THEN_EXAMINATION",
+      "description": "The motion led to an examination by the District Medical Officer.",
+      "evidence_text": "He was therefore ordered to examine and report on the need for hospitalisation"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F20",
+      "target_fact_id": "SLLR-1981-V1-038_F21",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EXAMINATION_THEN_HOSPITAL",
+      "description": "The petitioner entered hospital after the examination.",
+      "evidence_text": "I am of opinion that he should be kept under observation and treated in a hospital"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F21",
+      "target_fact_id": "SLLR-1981-V1-038_F23",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "HOSPITAL_THEN_STATEMENT",
+      "description": "The police recorded the statement while the petitioner was in hospital.",
+      "evidence_text": "recording of the petitioner's statement at Ward No. 11 of the Batticaloa hospital by the Batticaloa Police"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F23",
+      "target_fact_id": "SLLR-1981-V1-038_F25",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "STATEMENT_THEN_PETITION",
+      "description": "The hospital statement came before the petition.",
+      "evidence_text": "until this petition was filed in this Court on the 9th September 1981 there had been no complaint made to any person in authority"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F17",
+      "target_fact_id": "SLLR-1981-V1-038_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REPORT_SHOWS_NO_COMPLAINT",
+      "description": "The Magistrate's report shows that the petitioner made no complaint.",
+      "evidence_text": "no complaint whatsoever of any physical discomfort or of his being harassed or of his being subject to any torture"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F27",
+      "target_fact_id": "SLLR-1981-V1-038_F28",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_MOTIVE_REJECTED",
+      "description": "Ismail, J. rejected the argument that the petitioner had no motive.",
+      "evidence_text": "appears to me without substance"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F24",
+      "target_fact_id": "SLLR-1981-V1-038_F29",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OMISSION_WEAKENS_VERSION",
+      "description": "The silence of 2R15 on instigation supports the finding of no corroboration.",
+      "evidence_text": "All these facts which I have enumerated throw considerable doubt.on petitioner's allegation"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F29",
+      "target_fact_id": "SLLR-1981-V1-038_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LACK_OF_CORROBORATION",
+      "description": "The lack of corroboration supports the finding that the allegations were not proved.",
+      "evidence_text": "received no corroboration whatever from several sources which would have corroborated his story if it were true"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F30",
+      "target_fact_id": "SLLR-1981-V1-038_F31",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DOUBT_ON_INJURIES",
+      "description": "Doubt about the injuries supports the finding that the allegations were not proved.",
+      "evidence_text": "there is considerable doubt as to how and when the petitioner came by his injuries"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F18",
+      "target_fact_id": "SLLR-1981-V1-038_F37",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SILENCE_EXPLAINED",
+      "description": "Sharvananda, J. accepted the petitioner's reason for not telling the Magistrate.",
+      "evidence_text": "he has given a good reason in his statement 2R15 to the Police dated 14.8.81 for failing to do so"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F20",
+      "target_fact_id": "SLLR-1981-V1-038_F37",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MEDICAL_REPORTS_SUPPORT",
+      "description": "Sharvananda, J. relied on the medical reports to find that the injuries arose in custody.",
+      "evidence_text": "The injuries speak for themselves"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F32",
+      "target_fact_id": "SLLR-1981-V1-038_F35",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DISSENT_REJECTS_PRIVATE_WRONG",
+      "description": "Sharvananda, J. rejected the need for State sanction of the act.",
+      "evidence_text": "inquiry whether the State had authorised the wrong is irrelevant"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F37",
+      "target_fact_id": "SLLR-1981-V1-038_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INJURIES_PROVE_TORTURE",
+      "description": "The finding that the injuries arose in custody supports the dissenting finding of torture.",
+      "evidence_text": "confirm the Petitio-net's version of how he came by them"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F38",
+      "target_fact_id": "SLLR-1981-V1-038_F39",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISBELIEF_SUPPORTS_FINDING",
+      "description": "Disbelief of the denial supports the dissenting finding of torture.",
+      "evidence_text": "represents the true facts"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F39",
+      "target_fact_id": "SLLR-1981-V1-038_F40",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "DISSENT_REMEDY",
+      "description": "The dissenting finding of a violation led to the proposed compensation.",
+      "evidence_text": "it is just and equitable that the State should pay fair compensation"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F41",
+      "target_fact_id": "SLLR-1981-V1-038_F42",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CIVIL_STANDARD_ACCEPTED",
+      "description": "The Court applied the civil standard that counsel advocated.",
+      "evidence_text": "even adopting the standard of proof advocated by Mr. Pullenayagam, the petition must fail"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F33",
+      "target_fact_id": "SLLR-1981-V1-038_F44",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "COLLECTIVE_WILL_ANSWERED",
+      "description": "Wanasundera, J. rejected the collective will argument.",
+      "evidence_text": "it would whittle down considerably the protection of fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F57",
+      "target_fact_id": "SLLR-1981-V1-038_F51",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TELEGRAM_WEAKENS_CLAIM",
+      "description": "The telegram's silence supports the finding that the assault was not proved.",
+      "evidence_text": "It is for this reason that I agree with my brother Ismail, J's conclusion"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F39",
+      "target_fact_id": "SLLR-1981-V1-038_F51",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "MAJORITY_DIFFERS",
+      "description": "The majority's view that the army assault was not proved is contrary to the dissent.",
+      "evidence_text": "I do not think that the alleged acts of torture and ill-treatment administered by army personnel has been made out"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F52",
+      "target_fact_id": "SLLR-1981-V1-038_F58",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PERSONAL_ACTS_EXCLUDE_LIABILITY",
+      "description": "The personal nature of the alleged acts supports the finding of no State liability.",
+      "evidence_text": "nor have they been performed to further some objective of the State"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F53",
+      "target_fact_id": "SLLR-1981-V1-038_F58",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_OFFICIAL_TOLERANCE",
+      "description": "The affidavits support the view that such acts were not tolerated by the authorities.",
+      "evidence_text": "they would also not have been tolerated by the authorities"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F31",
+      "target_fact_id": "SLLR-1981-V1-038_F59",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "FAILURE_TO_DISMISSAL",
+      "description": "The failure to prove the allegations resulted in dismissal.",
+      "evidence_text": "In the circumstances I dismiss this application with costs payable to the 2nd respondent"
+    },
+    {
+      "source_fact_id": "SLLR-1981-V1-038_F58",
+      "target_fact_id": "SLLR-1981-V1-038_F59",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_LIABILITY_SUPPORTS_DISMISSAL",
+      "description": "The finding of no State liability is a further reason for dismissal.",
+      "evidence_text": "For these reasons I am of the opinion that this application fails"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "AC-1979-385",
+      "cited_case_title": "Maharaja v. Attorney-General of Trinidad and Tobago, [1978] 2 All E.R. 670 (P.C.); (No. 2) [1979] A.C. 385",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "the facts in the instant case are different in kind rather than degree from the facts in those cases"
+    },
+    {
+      "cited_case_id": "WLR-1980-2-510",
+      "cited_case_title": "Thornhill v. Attorney-General [1980] 2 W.L.R. 510 (P.C.)",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "the cases cited by Mr. Pullenayagam are not of real assistance in this matter"
+    },
+    {
+      "cited_case_id": "US-100-339",
+      "cited_case_title": "Ex parte Commonwealth of Virginia 100 US 339",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "The above passage from exparte Virginia 339 was reiterated in support of this proposition"
+    },
+    {
+      "cited_case_id": "US-100-313",
+      "cited_case_title": "Virginia v. Rives 100 US 313",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Virginia v. Rives - exparte Commonwealth of Virginia"
+    },
+    {
+      "cited_case_id": "US-103-370",
+      "cited_case_title": "Neal v. Delaware 103 US 370",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Neal v. Delaware"
+    },
+    {
+      "cited_case_id": "US-227-278",
+      "cited_case_title": "Home Telephone and Telegraph Company v. City of Los Angeles 227 US 278, 57 L. ed. 510",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Holme Telephone and Telegraph Company v. City of Los Angeles"
+    },
+    {
+      "cited_case_id": "US-207-20",
+      "cited_case_title": "Raymond v. Chicago Union Traction Company (1907) 207 US 20, 52 L. ed. 78",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Raymond v. Chicago Union Traction Company"
+    },
+    {
+      "cited_case_id": "US-284-239",
+      "cited_case_title": "Iowa-Des Moines National Bank v. Bennett (1931) 284 US 239, 76 L. ed. 265",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "Article 11 will be rendered ineffective unless we interpret it on more or less the lines set above"
+    },
+    {
+      "cited_case_id": "US-313-299",
+      "cited_case_title": "United States v. Classic (1941) 313 US 299",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "vide United States v. Classic"
+    },
+    {
+      "cited_case_id": "US-109-3",
+      "cited_case_title": "Civil Rights Cases (1883) 109 US 3",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "The above passage must be understood in its context"
+    },
+    {
+      "cited_case_id": "AIR-1952-SC-59",
+      "cited_case_title": "Shamdasani v. Central Bank of India Ltd. AIR 1952 SC 59",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "Reference was also made to the judgment of the Indian Supreme Court in Shamdasani v. Central Bank of India Ltd."
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-015",
+      "cited_case_title": "Thadchanamoorti v. Attorney-General (S.C. 63/80, S.C. Minutes of 14.8.1980)",
+      "citation_treatment": "RELIED_ON",
+      "evidence_text": "an indication of what those principles are has to some extent been foreshadowed in Thadchanamoorti's case"
+    },
+    {
+      "cited_case_id": "ECHR-5310-71",
+      "cited_case_title": "Ireland v. United Kingdom (European Court of Human Rights, Jan. 18, 1978)",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In the Irish case these principles have been further elucidated when the court observed"
+    },
+    {
+      "cited_case_id": "US-247-350",
+      "cited_case_title": "Sunday Lake Iron Co. v. Wakefield (1918) 247 US 350, 62 L. ed. 1154",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In Sunday Lake Iron Co. v. Wakefield"
+    },
+    {
+      "cited_case_id": "AIR-1952-SC-123",
+      "cited_case_title": "Kathiraning Bawat v. State of Saurashtra AIR 1952 SC 123",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "It is a doctrine of the American Courts which seems to me well founded on principle"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Baten v. Baten [1951] Probate 35",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "is particularly Interesting for the manner in which he has handled the formulae relating to the burden of proof"
+    },
+    {
+      "cited_case_id": "ALLER-1966-1-524",
+      "cited_case_title": "Blyth v. Blyth [1966] 1 All E.R. 524",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In a later House of Lords' case Blyth v. Blyth"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Loveden v. Loveden (1810) 2 Hagg. Con. 1, 3",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the language quoted by Lord Denning from Lord Stowell's judgment in Loveden v. Loveden"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-014",
+      "cited_case_title": "University Grants Commission Case (S.C. 57 of 1980, S.C. Minutes of 8.8.1980)",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "the first application to this Court against the University Grants Commission"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Greek case (European Commission of Human Rights)",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In the Greek case, a complaint was made in 1967 by the three Scandinavian countries"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Donnelly and others v. United Kingdom",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "These individual complaints were consolidated and dealt with under the name"
+    }
+  ]
+}

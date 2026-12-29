@@ -1,0 +1,1295 @@
+{
+  "case_id": "SLLR-1989-V1-034",
+  "case_title": "NAMASIVAYAM v. GUNAWARDENA",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1987-09-24",
+    "case_number": "S. C. APPLICATION NO. 1 66/86"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1989-V1-034_E1",
+      "name": "Namasivayam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who was arrested and held in detention."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E2",
+      "name": "Gunawardena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named as respondent in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Deputy Inspector-General of Police (Central Range), Kandy, who made the detention orders."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Headquarters Inspector of Hatton Police."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E5",
+      "name": "Najibdeen",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent, a police sergeant; the name is also printed as Najimudeen."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E6",
+      "name": "Wickremaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The attorney-at-law whom the petitioner's wife asked to interview the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E7",
+      "name": "Petitioner's wife",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who arranged a lawyer for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E9",
+      "name": "Sharvananda, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Justice who wrote the judgment and had given the respondents more time."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E10",
+      "name": "Atukorale, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E11",
+      "name": "H. A. G. de Silva, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed with the judgment."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E12",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The State, which was ordered to pay compensation."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E13",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who represented the State."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E14",
+      "name": "Magistrate, Hatton",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The magistrate who ordered the petitioner to be held on remand."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E15",
+      "name": "Hatton Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The main place where the petitioner was held."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E16",
+      "name": "Ginigathena Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The police station to which the third respondent said the petitioner was taken on 28 July 1986."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E17",
+      "name": "Gampola Police Station",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The police station where a statement was recorded from 31 August to 5 September 1986."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E18",
+      "name": "Tamil Eelam Liberation Extremists",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The group to which the petitioner was said to belong."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E19",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to suffer torture or cruel treatment."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E20",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to be arrested unlawfully and to be told the reason for arrest."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E21",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "A right that the petitioner claimed about detention."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E22",
+      "name": "Article 126(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The one-month time limit for an application."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E23",
+      "name": "Article 126(4) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The power to grant relief."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E24",
+      "name": "Article 17 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to apply to the Supreme Court."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E25",
+      "name": "Article 155(5) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on how long an emergency proclamation operates."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E26",
+      "name": "Section 4 of the Public Security Ordinance",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The provision on what continues after a proclamation ends."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E27",
+      "name": "Emergency (Miscellaneous Provisions and Powers) Regulations",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The regulations used for the arrest and detention, including Regulations 18 and 19."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E28",
+      "name": "Rule 65(4) of the Supreme Court Rules 1978",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that gives respondents seven days to file affidavits."
+    },
+    {
+      "entity_id": "SLLR-1989-V1-034_E29",
+      "name": "Detention order of 5 August 1986",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The first respondent's order to hold the petitioner at Hatton Police Station."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1989-V1-034_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the third respondent arrested the petitioner in a bus on 28 July 1986 without giving a reason.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he was not informed the reason for his arrest, he was taken to a security personnel camp and kept there"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_WITHOUT_REASON_ALLEGED",
+        "description": "Arrest without reason alleged"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E5",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the third respondent and other security personnel assaulted the petitioner many times in a camp until 4 August 1986.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "during this period he was repeatedly assaulted by the’ 3rd? Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULT_IN_CAMP_ALLEGED",
+        "description": "Assault in camp alleged"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E5",
+          "raw_role": "Alleged attacker",
+          "role_description": "Alleged attacker"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that assaults and a promise of release led to the statement to the second respondent.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "as he was promised that he would be released, he made a statement to the 2nd Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "STATEMENT_UNDER_PRESSURE",
+        "description": "Statement under pressure"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person who made the statement",
+          "role_description": "Person who made the statement"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E4",
+          "raw_role": "Officer who received it",
+          "role_description": "Officer who received it"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E5",
+          "raw_role": "Person said to have suggested it",
+          "role_description": "Person said to have suggested it"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F4",
+      "fact_type": "EVENT",
+      "description": "The third respondent denied an arrest on 28 July 1986, and said that the petitioner was asked to come for questioning about a stolen gun and was then released.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was released, immediately after his statement was recorded"
+      },
+      "predicate": {
+        "raw_predicate": "NO_ARREST_IN_JULY",
+        "description": "No arrest in july"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E5",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person questioned",
+          "role_description": "Person questioned"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E16",
+          "raw_role": "Place of questioning",
+          "role_description": "Place of questioning"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F5",
+      "fact_type": "ACTION",
+      "description": "The third respondent said that the petitioner was arrested on 4 August 1986 under Regulation 18 and was told the charge.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he arrested the,.Petitioner in -terms., of .Regulation 1 8 at the Watawala Railway Station"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_IN_AUGUST",
+        "description": "Arrest in august"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E5",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E27",
+          "raw_role": "Law relied on",
+          "role_description": "Law relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F6",
+      "fact_type": "EVENT",
+      "description": "The second respondent said that the petitioner freely admitted involvement in the group's activities.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "wherein he admitted his involvement in the activities of the T.E.L.E"
+      },
+      "predicate": {
+        "raw_predicate": "STATEMENT_WAS_VOLUNTARY",
+        "description": "Statement was voluntary"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E4",
+          "raw_role": "Person making the claim",
+          "role_description": "Person making the claim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person who made the statement",
+          "role_description": "Person who made the statement"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E18",
+          "raw_role": "Group",
+          "role_description": "Group"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F7",
+      "fact_type": "ACTION",
+      "description": "On 5 August 1986 the first respondent ordered the petitioner's detention at Hatton Police Station, and on 4 September ordered it to continue.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "He made order on 5.8.86 authorising the Hatton Police Station to be the place where the Petitioner should .be detained"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_ORDERED",
+        "description": "Detention ordered"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E3",
+          "raw_role": "Person making the order",
+          "role_description": "Person making the order"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E15",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E29",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F8",
+      "fact_type": "EVENT",
+      "description": "The petitioner was taken to Gampola Police Station on 31 August 1986 to record a statement, and returned to Hatton on 5 September.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "Recording of the statement continued from 31.8.86 till 5.9.86"
+      },
+      "predicate": {
+        "raw_predicate": "HELD_AT_GAMPOLA",
+        "description": "Held at gampola"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E17",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F9",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 18 September 1986 the petitioner was brought before the Hatton Magistrate and was held on remand.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "was brought before the Magistrate Hatton on' 18.9.86 and was remanded to fiscal's custody"
+      },
+      "predicate": {
+        "raw_predicate": "REMANDED_BY_MAGISTRATE",
+        "description": "Remanded by magistrate"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E14",
+          "raw_role": "Magistrate",
+          "role_description": "Magistrate"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person remanded",
+          "role_description": "Person remanded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F10",
+      "fact_type": "STATE",
+      "description": "The lawyer arranged by the petitioner's wife was not able to interview the petitioner.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "Admittedly the Attorney-at-Law retained by Petitioner's wife was-not able to interview the Petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "LAWYER_COULD_NOT_MEET_PETITIONER",
+        "description": "Lawyer could not meet petitioner"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E6",
+          "raw_role": "Lawyer",
+          "role_description": "Lawyer"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E7",
+          "raw_role": "Person who arranged the lawyer",
+          "role_description": "Person who arranged the lawyer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F11",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 3 October 1986 the petitioner applied to the Supreme Court, claiming violations of Articles 11, 13(1) and 13(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "By his petition dated 3rd October 1986 the Petitioner complained"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F12",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Chief Justice gave the first, second and third respondents more time to file their affidavits, after the seven days had passed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "The Chief Justice acceded to the request of the Respondents and granted further time to file counter affidavits"
+      },
+      "predicate": {
+        "raw_predicate": "EXTRA_TIME_GRANTED",
+        "description": "Extra time granted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E3",
+          "raw_role": "Party given time",
+          "role_description": "Party given time"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E4",
+          "raw_role": "Party given time",
+          "role_description": "Party given time"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E5",
+          "raw_role": "Party given time",
+          "role_description": "Party given time"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F13",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the Attorney-General argued that the petition was late, and that the petitioner's wife could have applied in time.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "raised a preliminary objection that.thepetition.under Article 1 26 of the .Constitution was filed out of:time"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_OUT_OF_TIME",
+        "description": "Application out of time"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E13",
+          "raw_role": "Party arguing",
+          "role_description": "Party arguing"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person who filed late",
+          "role_description": "Person who filed late"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E7",
+          "raw_role": "Person said to be able to apply",
+          "role_description": "Person said to be able to apply"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E22",
+          "raw_role": "Time limit",
+          "role_description": "Time limit"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F14",
+      "fact_type": "DECISION",
+      "description": "The one-month limit runs from the time when the applicant is under no restraint, because Article 126(2) must be read generously.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "should be calculated from the time that he is under no restraint"
+      },
+      "predicate": {
+        "raw_predicate": "TIME_RUNS_FROM_FREEDOM",
+        "description": "Time runs from freedom"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E22",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E24",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F15",
+      "fact_type": "DECISION",
+      "description": "The Court rejected the objection on time, because detention had stopped the petitioner from applying.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the Petitioner was thwarted from filing his petition-under Article 1 26. within one month"
+      },
+      "predicate": {
+        "raw_predicate": "LATE_OBJECTION_OVERRULED",
+        "description": "Late objection overruled"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E13",
+          "raw_role": "Unsuccessful party",
+          "role_description": "Unsuccessful party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F16",
+      "fact_type": "DECISION",
+      "description": "The Court held that a violation of Article 11 was not proved, because no medical evidence supported the claim.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "uncorroborated by'any,medical evidence and has been.denied bythe Respondents"
+      },
+      "predicate": {
+        "raw_predicate": "TORTURE_NOT_PROVED",
+        "description": "Torture not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E19",
+          "raw_role": "Right not proved to be violated",
+          "role_description": "Right not proved to be violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F17",
+      "fact_type": "DECISION",
+      "description": "The Court held that taking the petitioner to the police station on 28 July 1986 was an arrest, even without actual force.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the Petitioner, was in law; arrested, by ,the. 3rd ..Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "TAKING_TO_POLICE_WAS_ARREST",
+        "description": "Taking to police was arrest"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E5",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F18",
+      "fact_type": "STATE",
+      "description": "The Court held that knowing about the facts of a robbery did not justify the arrest.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the explanation of the 3rd Respondent affords no justification for his arrest of the petitioner on that date"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REASON_FOR_ARREST",
+        "description": "No reason for arrest"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E5",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F19",
+      "fact_type": "STATE",
+      "description": "The Court held that the suspicion used for the later detention could not be called unreasonable in the conditions of the country.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "it cannot be said that in the conditions prevailing- in the country their suspicion was not reasonable"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPICION_REASONABLE",
+        "description": "Suspicion reasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person suspected",
+          "role_description": "Person suspected"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E18",
+          "raw_role": "Group",
+          "role_description": "Group"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F20",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the detention order was valid only until 18 August 1986, when the emergency regulations ended.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "was.valid only upto 18.8.86"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_ORDER_EXPIRED",
+        "description": "Detention order expired"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Party represented",
+          "role_description": "Party represented"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E29",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E27",
+          "raw_role": "Regulations",
+          "role_description": "Regulations"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F21",
+      "fact_type": "DECISION",
+      "description": "The Court held that the end of the regulations did not affect the detention order, because the petitioner could be held for up to ninety days.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "does not therefore affect the .detention order under which"
+      },
+      "predicate": {
+        "raw_predicate": "DETENTION_ORDER_STILL_VALID",
+        "description": "Detention order still valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E29",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E27",
+          "raw_role": "Regulations",
+          "role_description": "Regulations"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E26",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E25",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person detained",
+          "role_description": "Person detained"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F22",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the respondents' affidavits should not be admitted, because the time limit in the rule is mandatory.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "outside-the-bme, -stipulated .by the, Ruleds.not in compliance with the' Rule"
+      },
+      "predicate": {
+        "raw_predicate": "LATE_AFFIDAVITS_NOT_ALLOWED",
+        "description": "Late affidavits not allowed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Party represented",
+          "role_description": "Party represented"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E28",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F23",
+      "fact_type": "DECISION",
+      "description": "The Court accepted the affidavits, because it has an inherent right to give more time in order to do justice.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "Affidavits and objections filed within such-extended time could be admitted"
+      },
+      "predicate": {
+        "raw_predicate": "AFFIDAVITS_ADMITTED",
+        "description": "Affidavits admitted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E28",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F24",
+      "fact_type": "DECISION",
+      "description": "The Court held that the third respondent violated Article 13(1) by an unlawful arrest and by not giving the reason.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "failed to inform the Petitioner the reason for his arrest the 3rd Respondent had violated Petitioner's"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_1_VIOLATED",
+        "description": "Article 13 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E5",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E20",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F25",
+      "fact_type": "DECISION",
+      "description": "The Court held that a violation of Article 13(2) was not proved.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "the Petitioner has not established that his fundamental rights, assured to him by Article 1 1 and -1-3(2). have been violated"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_2_NOT_VIOLATED",
+        "description": "Article 13 2 not violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E21",
+          "raw_role": "Right not proved to be violated",
+          "role_description": "Right not proved to be violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1989-V1-034_F26",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the petitioner Rs. 3,000 as compensation, and each party to pay its own costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "to pay-the Petitioner Rs. 3000/- as compensation for such violation"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1989-V1-034_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E12",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E13",
+          "raw_role": "Representative of the State",
+          "role_description": "Representative of the State"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E23",
+          "raw_role": "Power used",
+          "role_description": "Power used"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1989-V1-034_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F1",
+      "target_fact_id": "SLLR-1989-V1-034_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_ASSAULT",
+      "description": "The petitioner said that the assaults followed the arrest.",
+      "evidence_text": "kept there till 4th August 1 986"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F2",
+      "target_fact_id": "SLLR-1989-V1-034_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_STATEMENT",
+      "description": "The petitioner said that the assaults led to the statement.",
+      "evidence_text": "he was unable to withstand any more physical assault"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F5",
+      "target_fact_id": "SLLR-1989-V1-034_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_DETENTION_ORDER",
+      "description": "The detention order was made the day after this arrest.",
+      "evidence_text": "on 5.8.86 it was brought to his notice that the Petitioner had been arrested"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F7",
+      "target_fact_id": "SLLR-1989-V1-034_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ORDER_THEN_GAMPOLA",
+      "description": "The petitioner was taken to Gampola during the detention.",
+      "evidence_text": "the Petitioner was detained at the Hatton Police Station till 31st August"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F8",
+      "target_fact_id": "SLLR-1989-V1-034_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "GAMPOLA_THEN_REMAND",
+      "description": "The petitioner came before the Magistrate after the return to Hatton.",
+      "evidence_text": "The Petitioner was taken back to Hatton Police Station on 5.9.86"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F9",
+      "target_fact_id": "SLLR-1989-V1-034_F11",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMAND_THEN_APPLICATION",
+      "description": "The application was filed during detention.",
+      "evidence_text": "continued to be in detention even on 3.10.1986"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F11",
+      "target_fact_id": "SLLR-1989-V1-034_F12",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_EXTRA_TIME",
+      "description": "The respondents asked for time after notice of the application.",
+      "evidence_text": "notice of the Petitioner's application was served on the Respondents"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F10",
+      "target_fact_id": "SLLR-1989-V1-034_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_LAWYER_TO_TIME_DECISION",
+      "description": "Lack of access to a lawyer explains the delay.",
+      "evidence_text": "obstructed by reason of his detention"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F14",
+      "target_fact_id": "SLLR-1989-V1-034_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TIME_RULE_APPLIED",
+      "description": "The rule on time was applied to the petitioner.",
+      "evidence_text": "his'delayed application for relief under Article 1 26 should' not be ruled out"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F13",
+      "target_fact_id": "SLLR-1989-V1-034_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OBJECTION_REJECTED",
+      "description": "The Court rejected the objection.",
+      "evidence_text": "the Petitioner cannot suffer for the failure of his wife to take steps"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F2",
+      "target_fact_id": "SLLR-1989-V1-034_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "TORTURE_CLAIM_NOT_ACCEPTED",
+      "description": "The Court did not find the claim proved.",
+      "evidence_text": "The evidence is not sufficient for-us to hold"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F4",
+      "target_fact_id": "SLLR-1989-V1-034_F17",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DENIAL_OF_ARREST_REJECTED",
+      "description": "The Court held that the July incident was an arrest.",
+      "evidence_text": "did net go to the Police Station voluntarily"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F1",
+      "target_fact_id": "SLLR-1989-V1-034_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARREST_CLAIM_ACCEPTED",
+      "description": "The Court accepted the claim of an unlawful arrest without a reason.",
+      "evidence_text": "the 3rd Respondent had unlawfully arrested the. Petitioner on 28.7.86"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F17",
+      "target_fact_id": "SLLR-1989-V1-034_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARREST_TO_VIOLATION",
+      "description": "The arrest without a reason violated Article 13(1).",
+      "evidence_text": "not informing him the reasons for his arrest-violated the Petitioner's fundamental'rights"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F18",
+      "target_fact_id": "SLLR-1989-V1-034_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_JUSTIFICATION_TO_VIOLATION",
+      "description": "The arrest had no legal ground.",
+      "evidence_text": "does not plead that he had any reasonable suspicion"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F20",
+      "target_fact_id": "SLLR-1989-V1-034_F21",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EXPIRY_ARGUMENT_REJECTED",
+      "description": "The Court rejected the argument on the end of the regulations.",
+      "evidence_text": "agree with the apparently plausible submission of Counsel"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F19",
+      "target_fact_id": "SLLR-1989-V1-034_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SUSPICION_TO_NO_VIOLATION",
+      "description": "The suspicion supports the legality of the detention.",
+      "evidence_text": "On the question of the legality of the detention complained of"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F21",
+      "target_fact_id": "SLLR-1989-V1-034_F25",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VALID_ORDER_TO_NO_VIOLATION",
+      "description": "The detention order was valid.",
+      "evidence_text": "the Petitioner has not established that his fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F12",
+      "target_fact_id": "SLLR-1989-V1-034_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXTRA_TIME_TO_ADMISSION",
+      "description": "The affidavits were filed within the extra time.",
+      "evidence_text": "have, within the time, so allowed, filed their counter affidavits"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F22",
+      "target_fact_id": "SLLR-1989-V1-034_F23",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "AFFIDAVIT_OBJECTION_REJECTED",
+      "description": "The Court rejected the objection to the affidavits.",
+      "evidence_text": "against their admission cannot be upheld"
+    },
+    {
+      "source_fact_id": "SLLR-1989-V1-034_F24",
+      "target_fact_id": "SLLR-1989-V1-034_F26",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "Compensation was ordered for the violation.",
+      "evidence_text": "as compensation for such violation"
+    }
+  ],
+  "citations": []
+}
