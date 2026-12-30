@@ -53,16 +53,33 @@ flowchart LR
     A["Case text"] --> B["Split into chunks"]
     B --> C["Local LLM extracts<br/>one chunk at a time"]
     C --> D["Python merges the chunks<br/>and removes duplicates"]
-    D --> E["Final JSON<br/>runs/v16/case/merged/"]
+    D --> E["Final JSON<br/>runs/v20/case/merged/"]
 ```
 
 - To use another local model, change `model` in `OLLAMA` and give `RUN_VERSION` a new
-  name, such as `v16-nemotron`.
+  name, such as `v20-nemotron`.
 - To use another chunk size, change `CHUNK_TOKENS`. The normal size is 1250. A size of 600 is
-  saved in `runs/v16-c600/`, so it never replaces the v16 results.
+  saved in `runs/v20-c600/`, so it never replaces the normal results.
 - `run_all_models.py` does not read `CHUNK_TOKENS`. It uses `--chunk-tokens`. For Qwen Q4, both
   scripts share the same saved work.
 - It does not use API keys and costs nothing.
+
+### Links across the whole case (experimental, off)
+
+A chunk request sees only its own facts, so facts from different chunks are rarely linked. `case_links.py` sends the
+facts of the whole case after the merge and asks for the missing links. Python then turns or drops links that do not fit
+who says what.
+
+Set `LINK_WHOLE_CASE = True` in `run_case.py` to use it. Saved chunks are reused, so a finished case only sends the new
+requests. `run_all_models.py` uses the same setting. The report gives `relationships_from_whole_case`.
+
+Score the step before using it. This compares it with the links in the Claude Code extractions and changes no results:
+
+```powershell
+pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\evaluate_links.py --cases 6 --targets 0 4
+```
+
+Do not run it while another case is using the local model.
 
 ## 2. All models in chunks: `run_all_models.py`
 
@@ -107,16 +124,16 @@ pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\run
 
 ```mermaid
 flowchart TD
-    A["Same case, same models, same prompts"] --> B["600 tokens<br/>v16-c600"]
-    A --> C["1250 tokens, the normal size<br/>v16"]
-    A --> D["2500 tokens<br/>v16-c2500"]
+    A["Same case, same models, same prompts"] --> B["600 tokens<br/>v20-c600"]
+    A --> C["1250 tokens, the normal size<br/>v20"]
+    A --> D["2500 tokens<br/>v20-c2500"]
     B --> E["extraction_scores.csv<br/>one group of rows per size"]
     C --> E
     D --> E
 ```
 
 The sizes run one after another, and every model runs at every size. Each size is saved
-as its own version, such as `extracted_cases/v16-c600/`. Number of chunks per case:
+as its own version, such as `extracted_cases/v20-c600/`. Number of chunks per case:
 
 | Case | 600 | 1250 | 2500 |
 | --- | ---: | ---: | ---: |
@@ -126,7 +143,7 @@ as its own version, such as `extracted_cases/v16-c600/`. Number of chunks per ca
 | SLLR-2013-V1-P0367 | 40 | 17 | 8 |
 
 - The overlap stays at up to 200 tokens, and sizes must be above 400.
-- Normally, v16 sends a chunk under 900 tokens as one combined request. The other sizes always use
+- Normally, the pipeline sends a chunk under 900 tokens as one combined request. The other sizes always use
   separate requests, so mostly the size differs. At 1250, a short last chunk can still be combined.
 - Small chunks need more requests. Large chunks are more likely to hit the local model's output limit.
 - More facts does not mean better. Small chunks can repeat or split a fact. Compare F1 with a
@@ -215,7 +232,7 @@ knowledge_graph/.venv/Scripts/python.exe knowledge_graph/run_all_cases.py
 
 ### Cited case IDs: `citation_ids.py`
 
-Full-case results get a `cited_case_id` from fixed rules, not from the model:
+Full-case results, and chunk results from v20 on, get a `cited_case_id` from fixed rules, not from the model:
 
 | Printed reference | ID |
 |---|---|
@@ -235,7 +252,17 @@ The saved title keeps the reference from the judgment.
 Run `citation_ids.py` to write `citation_review.csv`. It lists citations without an ID, one ID with different names,
 and one name with different IDs. Some rows are correct, such as a High Court decision and its appeal.
 Results saved before this step keep `null` until their script is run again. Saved answers are reused.
-The chunk pipeline does not use these rules yet.
+
+In the chunk pipeline, these rules run after the merge. That step also:
+
+- adds cited cases that the model missed. `citation_finder.py` reads the printed "Cases referred to" list, and any
+  "A v. B" in the text that is followed by a reference. These get the label `REFERRED_TO`
+- lists a case once, even if several chunks cite it, and gives a later mention by name only the same ID
+- ignores a record ID, such as `E6`, that the model wrote as the reference
+- withholds the ID when the reference has a number that is not printed in the judgment, or the scan broke a number
+
+Citations to check are printed and saved in `reports/pipeline_report.json` under `citations_to_check`.
+`citation_review.csv` covers the full-case results only.
 
 ## 4. Score against a trusted JSON: `compare_case.py`
 
@@ -295,6 +322,8 @@ flowchart TD
 | `validate.py` | Checks that quotes and record IDs are real |
 | `schema.py` | Defines the JSON format and the allowed labels |
 | `export_case.py` | Writes the final JSON in the `samplecase.json` format |
+| `case_links.py` | Links facts from different chunks, in an optional step after the merge |
+| `citation_finder.py` | Finds cited cases in the judgment text, without a model |
 | `score_sheet.py` | Updates `extraction_scores.csv` without replacing recorded values |
 | `common.py` | Finds cases and reads and writes files |
 | `model_api/api_clients.py` | Connects to Gemini, ChatGPT and Claude |
@@ -316,7 +345,7 @@ The final JSON is checked with `knowledge_graph/validator.py`, which the scripts
 
 ```text
 extracted_cases/
-  v16/                             version
+  v20/                             version
     SLLR-1978-V1-009/              case
       qwen3.5_9b_q4.json           local model
       nemotron_e4b.json            local model

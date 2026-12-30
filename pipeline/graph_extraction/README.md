@@ -52,7 +52,7 @@ See [Full case with one prompt](../../docs/graph_extraction/pipeline_versions.md
    own server on exit. For startup failures, check `reports/pipeline_report.json`
    and, if the runner launched Ollama, `reports/ollama_server.log`.
 
-5. Use the default `STOP_AFTER = "merge"` and `RUN_VERSION = "v16"` to produce the
+5. Use the default `STOP_AFTER = "merge"` and `RUN_VERSION = "v20"` to produce the
    final JSON named after the input file, such as `merged/SLLR-1978-V1-009.json`.
    The runner also writes the complete graph in `merged/full/`. Independent
    validation compares the final JSON with a second model's extraction.
@@ -66,8 +66,8 @@ See [Full case with one prompt](../../docs/graph_extraction/pipeline_versions.md
 
 ## Case folder
 
-Keep `RUN_VERSION = "v16"` to resume. Choose a new `v16-` or `v16_` label such
-as `v16-trial2` for a fresh trial or changed settings. Each case and label has
+Keep `RUN_VERSION = "v20"` to resume. Choose a new `v20-` label such
+as `v20-trial2` for a fresh trial or changed settings. Each case and label has
 its own output and reports.
 
 | Path | Contents |
@@ -93,7 +93,11 @@ with the case folder containing `merged/`.
 The [reference format and scoring rules](../../docs/graph_extraction/extraction_pipeline.md#independent-validation-after-extraction)
 describe how to interpret the scores and inspect disagreements.
 
-## Single-case extraction with v16
+## Single-case extraction with v20
+
+V20 is the v16 extraction below, followed by a Python step that finds cited cases
+the model missed and gives each cited case its `cited_case_id`. See [cited case IDs](../../docs/graph_extraction/scripts_guide.md#cited-case-ids-citation_idspy).
+A version label that starts with `v16` runs without that step.
 
 See [Graph extraction through Modal](model_api/README.md) to run this pipeline through the API.
 

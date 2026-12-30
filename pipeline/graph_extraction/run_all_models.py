@@ -20,14 +20,14 @@ if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     __package__ = "pipeline.graph_extraction"
 
-from .case_pipeline import CHUNK_TOKENS, OVERLAP_TOKENS, run_loaded_case, sized_version
+from .case_pipeline import CHUNK_TOKENS, OVERLAP_TOKENS, run_loaded_case, sized_version, uses_citation_ids
 from .chunking import plan_chunks
 from .common import OUTPUT_ROOT, Case, load_case, merged_graph_path, read_json, read_manifest, write_bytes
 from .compare_case import compare_files, find_reference
 from .model_api.api_clients import ClaudeClient, GeminiClient, GroqClient, OpenAIClient, PatientConnection
 from .model_api.modal_client import ModalClient
 from .model_api.run_case import ENV_PATH, modal_configuration
-from .run_case import CASE_PATH, OLLAMA, RUN_VERSION, VERIFY_CROSS_CHUNK_LINKS
+from .run_case import CASE_PATH, LINK_WHOLE_CASE, OLLAMA, RUN_VERSION, VERIFY_CROSS_CHUNK_LINKS
 from .score_sheet import SCORES_PATH, save_scores
 
 # Ollama tag and CSV column. These run in order. List as many as you like, or leave it empty.
@@ -107,7 +107,7 @@ def find_api_models(path: Path) -> tuple[list[Model], list[str]]:
 def run_label(model: Model, version: str) -> str:
     """Give each model its own folder. The run_case.py model keeps its folder, so its saved work is reused."""
     if (model.client_factory is None and model.name == OLLAMA.model
-            and re.fullmatch(rf"{re.escape(RUN_VERSION)}(-c\d+)?", version)):
+            and re.fullmatch(rf"(?:v\d+|{re.escape(RUN_VERSION)})(-c\d+)?", version)):
         return version
     label = f"{version}-{re.sub(r'[^A-Za-z0-9]+', '-', model.column).strip('-')}"
     if len(label) > 64:
@@ -164,7 +164,8 @@ def extract(model: Model, case: Case, rows: list[dict], version: str, stop: thre
     return run_loaded_case(
         case, rows, version=run_label(model, version), settings=replace(OLLAMA, model=model.name),
         output_root=OUTPUT_ROOT, stop_after="merge", verify_cross_chunk_links=VERIFY_CROSS_CHUNK_LINKS,
-        judgment_date=judgment_date, chunk_tokens=chunk_tokens, **options,
+        judgment_date=judgment_date, chunk_tokens=chunk_tokens, citation_ids=uses_citation_ids(version),
+        link_whole_case=LINK_WHOLE_CASE and uses_citation_ids(version), **options,
     )
 
 

@@ -4,7 +4,7 @@ What each extraction version does. The scores for each version are in
 [extraction_scores.csv](extraction_scores.csv). The full guide to running the
 pipeline is [extraction_pipeline.md](extraction_pipeline.md).
 
-**Current baseline: v16 with `qwen3.5:9b-q4_K_M`.**
+**Current version: v20 with `qwen3.5:9b-q4_K_M`.** It is the v16 flow below plus cited case IDs.
 
 ## v16 flow
 
@@ -70,9 +70,53 @@ All versions used Qwen 3.5 9B Q4 unless the CSV column says otherwise.
 | v17 | Resumes v16 and splits the fact task when output repeats | Finished case 010 (29 chunks) |
 | v18 | The model reviews its own facts and links | Rejected every fact in the last two chunks |
 | v19 | Context rules and bounded gap checks, no self-review | Better quotes, weaker links |
+| **v20** | v16 extraction, then Python adds cited cases the model missed, gives each an ID and lists it once | See [v20 citations](#v20-citations). Entities, facts and relationships are the same as v16 |
 
 There is no v13 audit in this folder. The code for v17 to v19 is in Git at
 `fa8fbd8`.
+
+### v20 citations
+
+The finder was compared with the 236 judgments extracted in Claude Code, which list 2,008 citations. No model was used.
+These judgments were also used to improve the finder, so expect a little less on others.
+
+| Check | Result |
+| --- | --- |
+| Citations found | 93% |
+| Listed cases that are also in the Claude Code extraction | 98%. Many of the others are real citations that it missed |
+| IDs that are the same as in that extraction | 97.5% of 1,377 |
+
+Judgments from 2015 on have no printed list, so the finder reads the citations in their text. It found 1,451 in the 469
+judgments, and 1,153 have an ID. There is no Claude Code extraction to compare these with. All 40 in a random sample looked
+like real cases. A case whose reference is only in a footnote is not found.
+
+| Full v20 run with Qwen Q4 | Cited in the text | Qwen alone | v20 |
+| --- | ---: | ---: | ---: |
+| SLLR-1978-V1-009 | 0 | 0 | 0 |
+| SLLR-1995-V1-029 | 6 | 6 | 6 |
+| SLLR-2010-V2-002 | 5 | 2 | 5 |
+| SLLR-2024-X-sc-fr-412-2015-pdf-7e663c89 | 9 | 0 | 8, the ninth has its reference in a footnote |
+
+The full result for case 009 scored 82 out of 100 in the [v20 source audit](audits/v20-SLLR-1978-V1-009-source-audit.md).
+
+v20 also accepts the case IDs of the judgments from 2015 on. Earlier versions stopped with "Invalid dataset case ID".
+
+A label for the Court's treatment was also tried, with one Qwen request per cited case. On 100 citations that were not
+used to write the prompt, it agreed with the Claude Code label 36% of the time. Always writing `REFERRED_TO` gives 34%,
+so this step was not added. Treat the labels as unchecked.
+
+### Whole-case links
+
+`case_links.py` was tested with Qwen Q4 on the facts of 6 judgments extracted in Claude Code, which have 177 links.
+
+| Facts asked about per request | Proposed links that match | Known links found | F1 |
+| --- | ---: | ---: | ---: |
+| All | 48% | 23% | 31% |
+| 4 | 34% | 31% | 32% |
+
+These are the results after the Python rules. With all facts in one request, 19 of 24 PRECEDES links matched, but only
+17 of 47 SUPPORTS links. One fact per request was stopped after 4 cases, with 25% matching. The known links are not a
+complete list, so some of the others can be right. The step stays off, and case 009 was not run with it.
 
 ## Running every model on one case
 
@@ -111,13 +155,13 @@ pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\run
 
 - API runs send the judgment to that provider and are charged to your account.
 - If one model fails, the others continue. Run the same command again to resume.
-- Each model has its own run folder, such as `runs/v16-claude-opus-5-6/`.
-  Qwen Q4 keeps using `runs/v16/`.
+- Each model has its own run folder, such as `runs/v20-claude-opus-5-6/`.
+  Qwen Q4 uses `runs/v20/`.
 - The final graphs are copied to
   `dataset/fundamental_rights/graph_extraction/extracted_cases/<version>/<case_id>/`.
   Gemini, ChatGPT and Claude each have a folder inside it. See the [folder layout](scripts_guide.md#where-the-results-are).
   Git ignores that folder.
-- After changing the pipeline, pass a new label such as `--version v20`.
+- After changing the pipeline, pass a new label such as `--version v21`.
 
 ## Full case with one prompt
 
@@ -217,7 +261,7 @@ Proposed on 24 December 2026, starting from v16. Only the first is built.
 | 1 | Done: `compare_case.py` accepts the `samplecase.json` format and matches reworded facts | It used to reject the format, and paraphrases scored zero |
 | 2 | Split a chunk's fact request when it hits the output limit, as v17 did | v16 stopped at chunk 18 of case 010. The median case is 7 chunks and the longest is 104 |
 | 3 | Give each chunk the case parties and the entities already found | Chunks currently start blind. Case 009 went from 36 entities to 18 after duplicates were removed |
-| 4 | Add one LLM call after the merge to link facts across the whole case | 0 of 15 final links on case 009 join facts from different chunks. 48 candidate pairs were left for review |
+| 4 | Tried, not good enough, off: `case_links.py` links facts across the whole case after the merge. See [whole-case links](#whole-case-links) | 0 of 15 final links on case 009 join facts from different chunks. 48 candidate pairs were left for review |
 | 5 | Ask for entity types and predicates in the sample's style | v16 passes the validator, but writes `held` and `person` where the sample has `DECIDED_NOT_TO_EXTEND` and a descriptive type |
 
 Useful test set: cases 006, 009 and 013 (3 to 4 chunks each) and

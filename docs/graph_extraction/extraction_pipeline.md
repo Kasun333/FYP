@@ -30,7 +30,7 @@ flowchart TD
 
 ### How Qwen receives a chunk
 
-The default single-case runner uses **v16**. At 900 estimated tokens or more,
+The default single-case runner uses **v20**, which extracts in the same way as v16. At 900 estimated tokens or more,
 Python sends the full chunk for each of three [record requests](../../pipeline/graph_extraction/prompts/extract_by_record_v1.txt).
 Qwen extracts entities, then facts, then relationships and prior citations.
 Smaller chunks start with one combined request and can fall back to these steps.
@@ -216,7 +216,7 @@ paragraph numbers are nullable.
    and stops that server on exit. The terminal reports startup time separately.
    A chunks-only preview skips Ollama.
 
-5. Set `STOP_AFTER = "merge"` and `RUN_VERSION = "v16"` to produce
+5. Set `STOP_AFTER = "merge"` and `RUN_VERSION = "v20"` to produce
    `merged/<source_stem>.json`. Review that judgment before changing `CASE_PATH`
    to the next file. Each case has its own run directory.
 
@@ -261,8 +261,8 @@ dataset/fundamental_rights/graph_extraction/runs/<version>/<case_id>/
     reference_comparison.json    Written when compare_case.py is run separately
 ```
 
-Keep `RUN_VERSION = "v16"` to resume. For a fresh v16 trial or a prompt change,
-use a label beginning with `v16-` or `v16_`, such as `v16-trial2`. Each version
+Keep `RUN_VERSION = "v20"` to resume. For a fresh trial or a prompt change,
+use a label beginning with `v20-`, such as `v20-trial2`. Each version
 stores its own JSON, replies and reports. The original passage-first run is
 archived as `v2`. To compare it after adding its reference JSON, run
 

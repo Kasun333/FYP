@@ -15,7 +15,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 from time import perf_counter, sleep
 
+from .case_links import propose_case_links
 from .chunking import write_chunks
+from .citation_finder import printed_cases
+from .citation_ids import add_ids_to_chunks
 from .common import (
     Case, case_workspace, fingerprint, merged_graph_path, read_json, write_json,
 )
@@ -1736,14 +1739,56 @@ def sized_version(version: str, size: int | None) -> tuple[str, int | None]:
     return f"{version}-c{size}", size
 
 
+def add_case_links(client: ChatClient, graph: dict) -> int:
+    """Add links between facts from different parts of the case. A failed request keeps the links already found."""
+    def request(key, prompt, payload, schema, budget):
+        return coverage_request(client, key, prompt, payload, schema, budget, lambda reply: reply)["result"]
+
+    facts = {row["fact_id"]: row for row in graph["facts"]}
+    try:
+        proposed = propose_case_links(request, graph)
+    except (PassageRecoveryNeeded, RuntimeError) as exc:
+        print(f"The whole-case links were not added: {exc}", flush=True)
+        return 0
+    accepted = [link for link in proposed if not endpoint_issue(link, facts)]
+    graph["fact_relationships"].extend(accepted)
+    return len(accepted)
+
+
+def printed_citations(case: Case, chunk_blocks: dict) -> list[dict]:
+    """Turn the cases that Python finds in the judgment into citation records with a grounded quote."""
+    rows = []
+    for found in printed_cases(case.text, case.title):
+        chunk_id, block = next(
+            ((chunk_id, block) for chunk_id, blocks in chunk_blocks.items() for block in blocks.values()
+             if block["start_char"] <= found.start < block["end_char"]), (None, None))
+        if block is None:
+            continue
+        end = min(found.end, block["end_char"])
+        quote = {
+            "block_id": block["block_id"], "evidence_text": case.text[found.start:end], "case_id": case.case_id,
+            "chunk_id": chunk_id, "source_line": block["source_line"], "start_char": found.start, "end_char": end,
+            "page": block["page"], "printed_page": block["printed_page"], "paragraph_number": block["paragraph_number"],
+        }
+        rows.append({"cited_case_title": found.title, "citation_reference": None, "citation_treatment": "REFERRED_TO",
+                     "source": [quote], "cited_case_id": None, "evidence_text": quote["evidence_text"], "printed": True})
+    return rows
+
+
+def uses_citation_ids(version: str) -> bool:
+    """v20 added the cited case IDs. Runs labelled v16 keep their original output."""
+    return re.match(r"v16(?![0-9])", version) is None
+
+
 def run_loaded_case(
     case: Case, rows: list[dict], *, version: str, settings: OllamaSettings, output_root: Path,
     stop_after: str = "merge", verify_cross_chunk_links: bool = False, auto_start_ollama: bool = False,
     judgment_date: str | None = None, client_factory: Callable[[OllamaSettings, Path], ChatClient] | None = None,
-    chunk_tokens: int | None = None,
+    chunk_tokens: int | None = None, citation_ids: bool = False, link_whole_case: bool = False,
 ) -> Path:
     """Run one case. chunk_tokens is for experiments and sends every chunk through the same separate
-    requests, so that chunk size is the only difference between the sizes."""
+    requests, so that chunk size is the only difference between the sizes. citation_ids adds the v20 step.
+    link_whole_case sends extra requests after the merge to link facts from different chunks."""
     started = perf_counter()
     if stop_after not in {"chunks", "extract", "merge"}:
         raise ValueError(f"Unrecognized STOP_AFTER: {stop_after}")
@@ -1753,6 +1798,8 @@ def run_loaded_case(
     if revision not in (8, 16):
         raise ValueError(f"Unsupported extraction revision: {revision}")
     focused = revision == 16
+    if citation_ids and not focused:
+        raise ValueError("Citation IDs need the v16 extraction settings.")
     if version == "v4":
         raise ValueError("v4 is reserved for the offline export. Use a fresh run label.")
     with case_workspace(output_root, case.case_id, version=version) as case_dir, ExitStack() as services:
@@ -1823,6 +1870,8 @@ def run_loaded_case(
                     config = {"verify_cross_chunk_links": verify_cross_chunk_links}
                     if focused:
                         config["reconciliation_revision"] = revision
+                    if citation_ids:
+                        config["citation_ids"] = True
                     if settings.review_relationships:
                         config["review_relationships"] = True
                     if settings.refine_relationships:
@@ -1849,6 +1898,21 @@ def run_loaded_case(
                             reconcile_graph(graph, review, case_dir, blocks)
                             report["relationships_restored"] = review["relationships_restored"]
                             report["relationships_pending_review"] = review["relationships_pending_review"]
+                            if link_whole_case:
+                                report["relationships_from_whole_case"] = added = add_case_links(client, graph)
+                                print(f"Links added from the whole case: {added}", flush=True)
+                            if citation_ids:
+                                by_model = len(graph["citations"])
+                                graph["citations"], checks = add_ids_to_chunks(
+                                    case.case_id, case.text, graph["citations"] + printed_citations(case, blocks))
+                                report["citations_from_model"] = by_model
+                                found = sum(bool(row["cited_case_id"]) for row in graph["citations"])
+                                report["citations_with_id"] = found
+                                report["citations_to_check"] = checks
+                                print(f"Cited cases: {len(graph['citations'])}, {found} with an ID. "
+                                      f"The model found {by_model} before the judgment text was searched.", flush=True)
+                                for check in checks:
+                                    print(f"  Check citation: {check}", flush=True)
                             write_json(full_path, graph)
                         export_path = case_dir / "reports" / "export_report.json"
                         if focused:

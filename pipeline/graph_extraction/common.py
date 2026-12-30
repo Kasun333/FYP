@@ -17,7 +17,7 @@ from ..common import DATASET_DIR, FYP_DIR
 FR_DIR = DATASET_DIR / "fundamental_rights"
 MANIFEST_PATH = FR_DIR / "manifest.csv"
 OUTPUT_ROOT = FR_DIR / "graph_extraction"
-CASE_ID_FORMAT = re.compile(r"SLLR-[A-Z0-9-]+")
+CASE_ID_FORMAT = re.compile(r"SLLR-[A-Za-z0-9-]+")  # Judgments from 2015 on have lowercase letters.
 
 
 def digest(data: bytes) -> str:

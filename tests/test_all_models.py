@@ -78,7 +78,7 @@ class AllModelsTests(TestCase):
         self.sheet = self.root / "scores.csv"
         self.sheet.write_text(
             "version,case_id,score,qwen3.5_9b_q4,claude (model name),trusted_reference\n"
-            "v16,SLLR-TEST,facts,34,,\nv16,SLLR-OTHER,facts,5,,\n", encoding="utf-8")
+            "v20,SLLR-TEST,facts,34,,\nv20,SLLR-OTHER,facts,5,,\n", encoding="utf-8")
         text = f"[page 1]\n{EVIDENCE}\nCur adv. vutt\nJuly 25, 1979."
         self.case = Case("SLLR-TEST", "Alpha v Beta", {"source_file": "SLLR-TEST.txt", "court": "Supreme Court"},
                          text, digest(text.encode()))
@@ -171,22 +171,22 @@ class AllModelsTests(TestCase):
         self.assertIn("missing:latest: FAILED: model is not installed", output)
         self.assertEqual(self.local_runs, ["missing:latest", "qwen3.5:9b-q4_K_M"])
 
-        folder = self.root / "extracted_cases/v16/SLLR-TEST"
+        folder = self.root / "extracted_cases/v20/SLLR-TEST"
         saved = sorted(p.relative_to(folder).as_posix() for p in folder.rglob("*.json"))
         self.assertEqual(saved, ["chatgpt/gpt-6.2-sol.json", "claude/claude-opus-5-6.json",
                                  "gemini/gemini-helium.json", "qwen3.5_9b_q4.json"])
-        graph = read_json(self.root / "extracted_cases/v16/SLLR-TEST/claude/claude-opus-5-6.json")
+        graph = read_json(self.root / "extracted_cases/v20/SLLR-TEST/claude/claude-opus-5-6.json")
         self.assertEqual(graph["facts"][0]["source"]["evidence_text"], EVIDENCE)
 
         rows = self.rows()
-        facts = rows["v16", "SLLR-TEST", "facts"]
+        facts = rows["v20", "SLLR-TEST", "facts"]
         self.assertEqual([facts[m] for m in ("claude-opus-5-6", "gemini-helium", "gpt-6.2-sol")], ["1", "1", "1"])
         self.assertEqual(facts["qwen3.5_9b_q4"], "34", "A recorded score must not be replaced")
         self.assertIn("kept 34, this run gave 1", output)
         self.assertEqual(facts["trusted_reference"], "1")
         self.assertNotIn("claude (model name)", facts)
-        self.assertEqual(rows["v16", "SLLR-TEST", "facts_f1"]["claude-opus-5-6"], "1.0")
-        self.assertEqual(rows["v16", "SLLR-OTHER", "facts"]["qwen3.5_9b_q4"], "5")
+        self.assertEqual(rows["v20", "SLLR-TEST", "facts_f1"]["claude-opus-5-6"], "1.0")
+        self.assertEqual(rows["v20", "SLLR-OTHER", "facts"]["qwen3.5_9b_q4"], "5")
 
         # The keys travel in headers and never reach the saved files or the output.
         self.assertEqual(self.bodies["gemini"][0].get_header("X-goog-api-key"), "g-key")
@@ -207,21 +207,21 @@ class AllModelsTests(TestCase):
         self.case = Case("SLLR-TEST", "Alpha v Beta", self.case.metadata, text, digest(text.encode()))
         code, output = self.run_main("--dry-run", "--chunk-tokens", "500", "1250")
         self.assertEqual((code, self.bodies), (0, {}))
-        self.assertIn("Version v16-c500: 5 chunks of up to 500 tokens", output)
-        self.assertIn("Version v16: 2 chunks of up to 1250 tokens", output)
+        self.assertIn("Version v20-c500: 5 chunks of up to 500 tokens", output)
+        self.assertIn("Version v20: 2 chunks of up to 1250 tokens", output)
 
         self.run_main("--chunk-tokens", "500", "1250")
-        self.assertEqual({v for v, case, _ in self.rows() if case == "SLLR-TEST"}, {"v16", "v16-c500"})
+        self.assertEqual({v for v, case, _ in self.rows() if case == "SLLR-TEST"}, {"v20", "v20-c500"})
         reports = {}
-        for version in ("v16", "v16-c500"):
+        for version in ("v20", "v20-c500"):
             self.assertTrue((self.root / f"extracted_cases/{version}/SLLR-TEST/gemini/gemini-helium.json").is_file())
             folder = self.root / f"runs/{version}-gemini-helium/SLLR-TEST/reports"
             reports[version] = read_json(folder / "pipeline_report.json")["chunk_strategies"]
-        self.assertEqual(set(reports["v16-c500"].values()), {"direct"}, "Small chunks must use the separate requests")
-        self.assertEqual(len(reports["v16-c500"]), 5)
+        self.assertEqual(set(reports["v20-c500"].values()), {"direct"}, "Small chunks must use the separate requests")
+        self.assertEqual(len(reports["v20-c500"]), 5)
 
         # run_case.py uses the same folder for the same size, so either script can resume the other's work.
-        for size, version, argument in ((500, "v16-c500", 500), (1250, "v16", None)):
+        for size, version, argument in ((500, "v20-c500", 500), (1250, "v20", None)):
             with (
                 patch.object(run_case, "CHUNK_TOKENS", size), patch.object(run_case, "read_manifest", return_value=[]),
                 patch.object(run_case, "load_case", return_value=self.case),
@@ -241,8 +241,8 @@ class AllModelsTests(TestCase):
         self.assertEqual(code, 1)
         self.assertIn("ChatGPT HTTP 400: Unknown model for [key]", output)
         rows = self.rows()
-        self.assertEqual(rows["v16", "SLLR-TEST", "facts"]["gemini-helium"], "1")
-        self.assertNotIn("gpt-6.2-sol", rows["v16", "SLLR-TEST", "facts"])
+        self.assertEqual(rows["v20", "SLLR-TEST", "facts"]["gemini-helium"], "1")
+        self.assertNotIn("gpt-6.2-sol", rows["v20", "SLLR-TEST", "facts"])
 
     def test_detects_only_real_keys_and_several_models(self):
         self.env.write_text("GEMINI_API_KEY=g\nGEMINI_MODEL=one, two\nOPENAI_API_KEY=your-openai-key\n", encoding="utf-8")
@@ -330,7 +330,7 @@ class ScoreSheetTests(TestCase):
         with TemporaryDirectory() as folder:
             path = Path(folder) / "scores.csv"
             path.write_bytes(source)
-            save_scores(path, "v16", "SLLR-1978-V1-009", [
+            save_scores(path, "v20", "SLLR-1978-V1-009", [
                 {"column": "new-model", "family": "claude", "scores": {"facts": 40, "facts_f1": 0.5}}])
             old = list(csv.DictReader(StringIO(source.decode("utf-8-sig"))))
             new = {(r["version"], r["case_id"], r["score"]): r
@@ -338,4 +338,4 @@ class ScoreSheetTests(TestCase):
             for row in old:
                 saved = new[row["version"], row["case_id"], row["score"]]
                 self.assertEqual({k: v for k, v in row.items() if v}, {k: saved[k] for k, v in row.items() if v})
-            self.assertEqual(new["v16", "SLLR-1978-V1-009", "facts"]["new-model"], "40")
+            self.assertEqual(new["v20", "SLLR-1978-V1-009", "facts"]["new-model"], "40")

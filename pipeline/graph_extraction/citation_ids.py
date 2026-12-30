@@ -215,6 +215,7 @@ def same_docket(title: str, reference: str) -> bool:
 def identify(source_case_id: str, title: str) -> tuple[str | None, str]:
     """Return the ID of a cited case, or None and the reason it needs a person to check it."""
     owners, reviewed = catalogue()
+    title = re.sub(r"\bSri\.\s?L", "Sri L", title)
     keys = set(citation_keys(re.sub(r"\bpage\b", "p", title, flags=re.IGNORECASE)))
     name = case_name(title)
     rows = [row for row in confirmed()
@@ -255,6 +256,88 @@ def add_ids(case_id: str, citations: list[dict]) -> tuple[list[dict], list[str]]
         if reason:
             checks.append(f"{row['cited_case_title']}: {reason}")
     return rows, checks
+
+
+def full_title(row: dict) -> str:
+    """Join the names and the reference, which the chunk pipeline keeps in two fields."""
+    title, reference = row["cited_case_title"].strip(" ,"), (row["citation_reference"] or "").strip()
+    # A small model sometimes writes a record ID, such as E6, in the reference field.
+    if not reference or re.fullmatch(r"[EFQ]\d+", reference) or reference.casefold() in title.casefold():
+        return title
+    return f"{title} {reference}"
+
+
+def split_page(title: str) -> bool:
+    """True when the scan seems to split the page number, as in "NLR 45 7" or "US 10-6". A wrong page gives a wrong ID."""
+    for _, pattern in REPORTS:
+        match = pattern.search(title)
+        if match and match.groupdict().get("page"):
+            rest = re.match(r"\s\d|-(\d+)", title[match.end("page"):])
+            return bool(rest) and (rest[1] is None or len(rest[1]) < len(match["page"]))
+    return False
+
+
+def same_case(title: str, other: str) -> bool:
+    return name_score(case_name(title), case_name(other)) >= SAME_NAME and same_docket(title, other)
+
+
+def add_ids_to_chunks(case_id: str, text: str, citations: list[dict]) -> tuple[list[dict], list[str]]:
+    """Give the merged chunk citations their IDs and list each cited case once.
+
+    Chunks are read separately, so one case can come back with its reference from one chunk and only its name
+    from another. An ID is withheld when the reference has a number that is not printed in the judgment.
+    Rows with "printed" set were read from the judgment by citation_finder.py. Their spelling is kept."""
+    numbers = set(re.findall(r"\d+", text))
+    rows, reasons = [], []
+    for row in citations:
+        printed = row.get("printed", False)
+        title = full_title(row)
+        found, reason = identify(case_id, title)
+        invented = [] if printed else [n for n in re.findall(r"\d+", title[len(case_name(title)):]) if n not in numbers]
+        if found and invented:
+            found, reason = None, f"{', '.join(invented)} is not printed in the judgment, so {found} was not used"
+        elif found and found == report_id(title) and (split_page(title) or re.search(r"-0(?:-|$)", found)):
+            found, reason = None, f"the scan may have broken a number, so {found} was not used"
+        reference = row["citation_reference"] if title != row["cited_case_title"].strip(" ,") else None
+        rows.append({**{key: value for key, value in row.items() if key != "printed"}, "cited_case_title": title,
+                     "citation_reference": reference, "cited_case_id": found, "source": list(row["source"])})
+        reasons.append((reason, bool(invented)))
+
+    groups: list[dict] = []
+    # Rows with an ID come first, then full references, so that a mention by name only can join its case.
+    order = sorted(range(len(rows)), key=lambda i: (not rows[i]["cited_case_id"], reasons[i][1], not has_reference(rows[i]["cited_case_title"])))
+    checks: dict[int, str] = {}
+    for index in order:
+        row, title = rows[index], rows[index]["cited_case_title"]
+        if row["cited_case_id"]:
+            matches = [g for g in groups if g["row"]["cited_case_id"] == row["cited_case_id"]]
+        else:
+            matches = [g for g in groups if same_case(title, g["row"]["cited_case_title"])]
+        if len(matches) != 1:
+            groups.append({"row": row, "first": index})
+            if reasons[index][0]:
+                checks[index] = f"{title}: {reasons[index][0]}"
+            continue
+        group = matches[0]
+        kept, other = group["row"], row
+        old, new = kept["citation_treatment"], row["citation_treatment"]
+        if old == "REFERRED_TO" != new:
+            kept, other = row, kept  # The quote must show the treatment that is kept.
+        elif old == new == "REFERRED_TO" and citations[index].get("printed"):
+            kept, other = row, kept  # A model quote often stops at "v.", so show the whole printed line.
+        elif "REFERRED_TO" != new != old:
+            checks[index] = f"{title}: treated as both {old} and {new}"
+        named = group["row"]
+        if citations[index].get("printed") or (has_reference(title) and not has_reference(named["cited_case_title"])):
+            named = row
+        group["first"] = min(group["first"], index)
+        group["row"] = {
+            **kept, "cited_case_id": group["row"]["cited_case_id"],
+            "cited_case_title": named["cited_case_title"], "citation_reference": named["citation_reference"],
+            "source": kept["source"] + [quote for quote in other["source"] if quote not in kept["source"]],
+        }
+    groups.sort(key=lambda group: group["first"])
+    return [group["row"] for group in groups], [checks[index] for index in sorted(checks)]
 
 
 def find_reviews(citations: list[tuple[str, str]]) -> list[dict]:
