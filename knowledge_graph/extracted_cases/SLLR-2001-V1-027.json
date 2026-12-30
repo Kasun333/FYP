@@ -1,0 +1,976 @@
+{
+  "case_id": "SLLR-2001-V1-027",
+  "case_title": "GUNARATNA v. PEOPLES BANK AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2001-07-25",
+    "case_number": "SC APPLICATION NO. 514/99"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2001-V1-027_E1",
+      "name": "Gunaratna",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, Assistant Regional Manager, Colombo Inner Region, of the Bank."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E2",
+      "name": "People's Bank",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, the petitioner's employer."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E3",
+      "name": "V. Rajendra",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Regional Manager (Inspection and Branch Supervision), Colombo Inner Region, of the Bank."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E4",
+      "name": "Translanka Investments Ltd.",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The company that got irregular credit, called TIL."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E5",
+      "name": "Randika Enterprises",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The business whose cheques were put into the TIL account; the name is also printed as Radhika Enterprises."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E6",
+      "name": "Queens Street Branch of the People's Bank",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The branch where the irregular transactions took place."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E7",
+      "name": "Branch Manager of the Queens Street Branch",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who paid the cheques."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E8",
+      "name": "Five officers of the Bank",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The petitioner, Rajendra and three others who were charged."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E10",
+      "name": "Shirani A. Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E11",
+      "name": "S.N. Silva, CJ.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E12",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E13",
+      "name": "Romesh de Silva, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E14",
+      "name": "Gomin Dayasri",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E15",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E16",
+      "name": "Disciplinary Code of the People's Bank",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Bank's rules on discipline."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-027_E17",
+      "name": "Report dated 21 July 1993",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The Bank inspector's report on the cheques of TIL."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2001-V1-027_F1",
+      "fact_type": "EVENT",
+      "description": "From January to July 1993 the Queens Street Branch paid TIL cheques without enough money in the accounts.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "were paid in the morning without sufficient funds in the respective accounts"
+      },
+      "predicate": {
+        "raw_predicate": "IRREGULAR_CREDIT_GIVEN",
+        "description": "Irregular credit given"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E6",
+          "raw_role": "Branch",
+          "role_description": "Branch"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E7",
+          "raw_role": "Officer who paid",
+          "role_description": "Officer who paid"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E4",
+          "raw_role": "Company that got credit",
+          "role_description": "Company that got credit"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E5",
+          "raw_role": "Business whose cheques were used",
+          "role_description": "Business whose cheques were used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F2",
+      "fact_type": "STATE",
+      "description": "A Bank inspector reported that the aim was to get credit without security, and that Rs. 83,739 million (as printed) was unpaid.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "purely for the purpose of obtaining credit without any adequate security"
+      },
+      "predicate": {
+        "raw_predicate": "INSPECTOR_REPORTED",
+        "description": "Inspector reported"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E17",
+          "raw_role": "Report",
+          "role_description": "Report"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E4",
+          "raw_role": "Company that owed money",
+          "role_description": "Company that owed money"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E6",
+          "raw_role": "Branch",
+          "role_description": "Branch"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F3",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "The Bank took disciplinary action against five officers, including the petitioner and Rajendra.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "instituted disciplinary proceedings against five employees"
+      },
+      "predicate": {
+        "raw_predicate": "FIVE_OFFICERS_CHARGED",
+        "description": "Five officers charged"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E8",
+          "raw_role": "Officers charged",
+          "role_description": "Officers charged"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Officer charged",
+          "role_description": "Officer charged"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E3",
+          "raw_role": "Officer charged",
+          "role_description": "Officer charged"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F4",
+      "fact_type": "ACTION",
+      "description": "In July 1996 the petitioner was suspended without pay for irregular overdrafts to TIL.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "was placed under interdiction without pay"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPENDED_WITHOUT_PAY",
+        "description": "Suspended without pay"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Officer suspended",
+          "role_description": "Officer suspended"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E4",
+          "raw_role": "Company concerned",
+          "role_description": "Company concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F5",
+      "fact_type": "DECISION",
+      "description": "The petitioner was dismissed in May 1999, with effect from 10 July 1996.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "dismissed the petitioner by letter dated 17. 05. 1999"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_DISMISSED",
+        "description": "Petitioner dismissed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Officer dismissed",
+          "role_description": "Officer dismissed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F6",
+      "fact_type": "DECISION",
+      "description": "Rajendra did not get a further extension of service and had to retire.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "was not granted an extension of service and was made to retire"
+      },
+      "predicate": {
+        "raw_predicate": "RAJENDRA_RETIRED",
+        "description": "Rajendra retired"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E3",
+          "raw_role": "Officer retired",
+          "role_description": "Officer retired"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained to the Court, which gave leave to proceed on Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "This Court granted leave to proceed in respect of the alleged infringement of Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E15",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E13",
+          "raw_role": "Counsel",
+          "role_description": "Counsel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F8",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that Rajendra faced the same charges and was found guilty of seven, against four for the petitioner, but was not suspended and kept all retirement benefits.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the said Rajendra was allowed to retire with all retirement benefits even though he was found guilty of seven charges"
+      },
+      "predicate": {
+        "raw_predicate": "TREATED_WORSE_THAN_RAJENDRA",
+        "description": "Treated worse than rajendra"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E3",
+          "raw_role": "Person compared",
+          "role_description": "Person compared"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F9",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that the suspension and dismissal broke the Bank's Disciplinary Code, and that the inquiring officer's advice was ignored.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner was dismissed contrary to the provisions of the Disciplinary Code"
+      },
+      "predicate": {
+        "raw_predicate": "DISCIPLINARY_CODE_BROKEN",
+        "description": "Disciplinary code broken"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E16",
+          "raw_role": "Rules said to be broken",
+          "role_description": "Rules said to be broken"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F10",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner said that paying the cheques was the usual practice, that the manager could allow it, and that TIL covered them by the end of each day.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the Bank account of TIL was never overdrawn at the end of the day"
+      },
+      "predicate": {
+        "raw_predicate": "PRACTICE_WAS_ALLOWED",
+        "description": "Practice was allowed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E7",
+          "raw_role": "Officer with the choice",
+          "role_description": "Officer with the choice"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E4",
+          "raw_role": "Company",
+          "role_description": "Company"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F11",
+      "fact_type": "CONTENTION",
+      "description": "The Bank said that credit was not part of Rajendra's own work, except for 15 days of acting in another post, while the petitioner was involved for all seven months.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "he was not directly involved in the transaction in question, except for a brief period of 15 days"
+      },
+      "predicate": {
+        "raw_predicate": "RAJENDRA_NOT_DIRECTLY_INVOLVED",
+        "description": "Rajendra not directly involved"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E2",
+          "raw_role": "Party making the statement",
+          "role_description": "Party making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E3",
+          "raw_role": "Officer less involved",
+          "role_description": "Officer less involved"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Officer more involved",
+          "role_description": "Officer more involved"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E14",
+          "raw_role": "Counsel",
+          "role_description": "Counsel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F12",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the petitioner must prove worse treatment than persons in a similar position, without a reasonable basis.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "treated less favourably than those who are similarly circumstanced without any reasonable or rational basis"
+      },
+      "predicate": {
+        "raw_predicate": "MUST_PROVE_SIMILAR_POSITION",
+        "description": "Must prove similar position"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Person who must prove",
+          "role_description": "Person who must prove"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E15",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F13",
+      "fact_type": "STATE",
+      "description": "The Court found that the petitioner supervised the branch's credit all through this period and did not stop or find the irregular transactions.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "There is no evidence to show that the petitioner had at any stage prevented these irregular transactions"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_SUPERVISED_CREDIT",
+        "description": "Petitioner supervised credit"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Officer responsible",
+          "role_description": "Officer responsible"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E6",
+          "raw_role": "Branch",
+          "role_description": "Branch"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F14",
+      "fact_type": "STATE",
+      "description": "The Court found that Rajendra acted in the credit post too briefly to know of the TIL transactions.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "could not have been in a position to obtain knowledge of the transactions carried out by TIL"
+      },
+      "predicate": {
+        "raw_predicate": "RAJENDRA_COULD_NOT_KNOW",
+        "description": "Rajendra could not know"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E4",
+          "raw_role": "Company",
+          "role_description": "Company"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F15",
+      "fact_type": "DECISION",
+      "description": "Article 12(1) needs equal treatment of persons in a similar position, but a difference with a reasonable basis is lawful.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "A classification or a differentiation based on reasonable grounds would be lawful and valid"
+      },
+      "predicate": {
+        "raw_predicate": "REASONABLE_DIFFERENCE_ALLOWED",
+        "description": "Reasonable difference allowed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E15",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F16",
+      "fact_type": "DECISION",
+      "description": "Even on the same charges, different punishments may be given according to the fault of each person.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the degree of culpability of each person should be considered and different punishments may be imposed"
+      },
+      "predicate": {
+        "raw_predicate": "PUNISHMENT_MAY_DIFFER",
+        "description": "Punishment may differ"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E15",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F17",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner did not show a similar position to Rajendra or an unreasonable difference.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "the petitioner has not made out that he and Rajendra were similarly situated or equally circumstanced"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_IN_SIMILAR_POSITION",
+        "description": "Not in similar position"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Person compared",
+          "role_description": "Person compared"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E3",
+          "raw_role": "Person compared",
+          "role_description": "Person compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F18",
+      "fact_type": "DECISION",
+      "description": "The Court held that a violation of Article 12(1) was not proved.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "The petitioner has failed to establish a violation of Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "NO_VIOLATION_OF_ARTICLE_12",
+        "description": "No violation of article 12"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E15",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-027_F19",
+      "fact_type": "DECISION",
+      "description": "The application was dismissed without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "This application is accordingly dismissed, but in all the circumstances without costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-027_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-027_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F1",
+      "target_fact_id": "SLLR-2001-V1-027_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TRANSACTIONS_TO_REPORT",
+      "description": "The report is on these cheques.",
+      "evidence_text": "on the purchase of cheques to TIL"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F2",
+      "target_fact_id": "SLLR-2001-V1-027_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REPORT_THEN_CHARGES",
+      "description": "The charges came after the report.",
+      "evidence_text": "in respect of these irregular transactions, the 1st respondent instituted"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F3",
+      "target_fact_id": "SLLR-2001-V1-027_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CHARGES_THEN_SUSPENSION",
+      "description": "The petitioner was suspended after the changed charge sheet.",
+      "evidence_text": "he was served with an am ended charge sheet containing 10 charges"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F4",
+      "target_fact_id": "SLLR-2001-V1-027_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SUSPENSION_THEN_DISMISSAL",
+      "description": "The dismissal counts from the day of suspension.",
+      "evidence_text": "with effect from 10. 07. 1996"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F3",
+      "target_fact_id": "SLLR-2001-V1-027_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CHARGES_TO_RETIREMENT",
+      "description": "Rajendra was found guilty as well.",
+      "evidence_text": "was terminated by the refusal of a further extension for him"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F5",
+      "target_fact_id": "SLLR-2001-V1-027_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DISMISSAL_TO_CASE",
+      "description": "The petitioner challenged this treatment.",
+      "evidence_text": "The grievance of the petitioner is that he has been subjected to unequal treatment"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F11",
+      "target_fact_id": "SLLR-2001-V1-027_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BANK_VIEW_ACCEPTED",
+      "description": "The Court agreed about the short time.",
+      "evidence_text": "Due to the limited period he acted"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F12",
+      "target_fact_id": "SLLR-2001-V1-027_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TEST_ACCEPTED",
+      "description": "The Court used the same test.",
+      "evidence_text": "He must also show that he has been denied equal protection"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F13",
+      "target_fact_id": "SLLR-2001-V1-027_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LONG_ROLE_TO_DIFFERENCE",
+      "description": "The petitioner was in the post all the time.",
+      "evidence_text": "Throughout the period these irregular transactions took place"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F14",
+      "target_fact_id": "SLLR-2001-V1-027_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SHORT_ROLE_TO_DIFFERENCE",
+      "description": "Rajendra's part was much smaller.",
+      "evidence_text": "only for a brief period during May and June 1993"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F15",
+      "target_fact_id": "SLLR-2001-V1-027_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EQUALITY_RULE_APPLIED",
+      "description": "The difference had a reasonable basis.",
+      "evidence_text": "Nor has the petitioner shown that he has been differently treated from Rajendra without any reasonable basis"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F16",
+      "target_fact_id": "SLLR-2001-V1-027_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAULT_RULE_APPLIED",
+      "description": "The punishment followed the fault of each.",
+      "evidence_text": "The difference in treatment is clearly referrable to the degree of culpability"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F8",
+      "target_fact_id": "SLLR-2001-V1-027_F17",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "UNEQUAL_TREATMENT_REJECTED",
+      "description": "The two were not in the same position.",
+      "evidence_text": "the petitioner has not made out that he and Rajendra were similarly situated"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F17",
+      "target_fact_id": "SLLR-2001-V1-027_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DIFFERENCE_TO_NO_VIOLATION",
+      "description": "A valid difference does not break Article 12(1).",
+      "evidence_text": "in no way inconsistent with the equal protection of the law"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-027_F18",
+      "target_fact_id": "SLLR-2001-V1-027_F19",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_VIOLATION_TO_DISMISSAL",
+      "description": "The case failed.",
+      "evidence_text": "This application is accordingly dismissed"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1978-V1-011",
+      "cited_case_title": "Wijesinghe v. The Attorney-General (1978-79-80) Sri LR 102",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In support of this contention, the learned Counsel relied on"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Ceylon Paper Sacks Ltd. v. Janatha Estate Development Board (1993) BALJ Law Reports Vol. V Part I Pg. 6",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In support of this contention, the learned Counsel relied on"
+    },
+    {
+      "cited_case_id": "SLLR-1997-V2-003",
+      "cited_case_title": "Ratnayake v. The Attorney-General (1997) 2 SRI LR 98",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In support of this contention, the learned Counsel relied on"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V1-P0285",
+      "cited_case_title": "Perera v. Montague Jayawickrama (1985) 1 Sri LR 285 at Pg. 300",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "In support of this contention, the learned Counsel relied on"
+    },
+    {
+      "cited_case_id": "SLLR-1994-V2-005",
+      "cited_case_title": "Jayasinghe v. Attorney-General (1994) 2 Sri LR 74",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "he was treated less favourably than others similarly situated"
+    },
+    {
+      "cited_case_id": "AIR-1958-SC-538",
+      "cited_case_title": "Ram Krishna Dalmia v. Justice Tendolkar AIR (1958) SC 538",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "for a classification to be good and valid and not arbitrary, it should always be founded upon some differentia"
+    },
+    {
+      "cited_case_id": "AIR-1952-SC-235",
+      "cited_case_title": "Lachman Das Kewal Ram v. State of Bombay AIR (1952) SC 235",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "for a classification to be good and valid and not arbitrary, it should always be founded upon some differentia"
+    },
+    {
+      "cited_case_id": "US-261-379",
+      "cited_case_title": "Arkansas Gas Co. v. Railroad Commission 261 US 379 at 384",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "The inequality to offend the principle of equality must be actually and palpably unreasonable and arbitrary"
+    }
+  ]
+}
