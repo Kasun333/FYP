@@ -5,6 +5,8 @@ What each Python script does, and which one to run for each job. All of them are
 
 | I want to | Run | Models | Saves to the CSV? |
 | --- | --- | --- | --- |
+| Run **everything for one case**: extract, validate and send to Neo4j | `knowledge_graph/run_pipeline.py` | Qwen Q4 through Ollama | `pipeline_progress.csv` |
+| Run **everything for the cases not in the CSV yet** | `knowledge_graph/run_pipeline_batch.py` | Qwen Q4 through Ollama | `pipeline_progress.csv` |
 | Extract one case with **one local LLM** | `run_case.py` | Qwen Q4 through Ollama | No |
 | Extract one case with **all my models**, in chunks | `run_all_models.py` | Every API with a key, then the local LLMs | `extraction_scores.csv` |
 | Extract one case with **API models only**, in chunks | `run_api_chunks.py` | Every API with a key | `extraction_scores.csv` |
@@ -33,14 +35,80 @@ flowchart TD
    pipeline\graph_extraction\.venv\Scripts\python.exe -m pip install -r pipeline\graph_extraction\model_api\requirements.txt
    ```
 
-2. Choose the case in `CASE_PATH` in `run_case.py`. The first three scripts all use it.
-   `run_all_models.py` and `run_full_case.py` also accept `--case <path to the .txt file>`.
+2. Choose the case in `CASE_PATH` in `run_case.py`, which the other single-case scripts also use.
+   `run_case.py`, `run_all_models.py` and `run_full_case.py` also accept `--case <path to the .txt file>`.
 3. For API models, add your keys to `pipeline/graph_extraction/.env`. The names are in
    [`.env.example`](../../pipeline/graph_extraction/.env.example).
    API runs send the judgment to that provider and are charged to your account.
 4. For local models, install Ollama and the model. The scripts start Ollama if it is not running.
 
 Run every command from the repository root. Close the score CSVs in Excel first.
+
+## Full pipeline: extract, validate, database
+
+```mermaid
+flowchart LR
+    A["Case text"] --> B["1. extract<br/>run_case.py"]
+    B --> C["2. validate<br/>validator.py"]
+    C --> D["3. database<br/>embeddings, then Neo4j"]
+```
+
+Both scripts use these stages and save the last finished one in `knowledge_graph/pipeline_progress.csv`.
+For now `STOP_AFTER` is `extract`, because there is no database for LLM cases yet.
+
+### One case: `run_pipeline.py`
+
+```powershell
+knowledge_graph\.venv\Scripts\python.exe knowledge_graph\run_pipeline.py
+```
+
+| Setting | Option | Meaning |
+| --- | --- | --- |
+| `CASE` | `--case` | The judgment to run. `CASE` is the path of its `.txt` file, starting at the script's folder, such as `../dataset/fundamental_rights/text_clean/SLLR-1978-V1-013.txt`. `--case` takes a path or just the case ID |
+| `START_AT` | `--start-at validate` | Skip the extraction and use the JSON that is already there |
+| `STOP_AFTER` | `--stop-after extract`, `validate` or `database` | The last stage to run |
+
+### Cases not in the CSV: `run_pipeline_batch.py`
+
+```powershell
+knowledge_graph\.venv\Scripts\python.exe knowledge_graph\run_pipeline_batch.py --dry-run
+knowledge_graph\.venv\Scripts\python.exe knowledge_graph\run_pipeline_batch.py
+```
+
+It takes the next cases in folder order and leaves out:
+
+- cases that `pipeline_progress.csv` shows as finished up to `STOP_AFTER`
+- cases that `extracted_cases/import_progress.csv` shows as already in Neo4j from Claude Code
+
+| Setting | Option | Meaning |
+| --- | --- | --- |
+| `LIMIT` | `--limit 10` | Cases per run. `0` runs all that are left |
+| `STOP_AFTER` | `--stop-after validate` | The last stage to run |
+| `SKIP_CLAUDE_CASES` | | `False` also extracts the cases that Claude Code has done |
+| `MOST_FAILURES` | | Stop after this many failures in a row, such as when Ollama is off |
+
+New cases come first, then the ones that failed before.
+
+### For both
+
+- `--status` shows every case and its last finished stage.
+- Run it again to continue. Extraction reuses its saved chunks, and a result that is already in Neo4j is not sent again.
+
+### Database for LLM cases
+
+Claude Code cases and LLM cases use the same IDs, such as `SLLR-1978-V1-009_F1`, so they need separate databases.
+
+| Cases | Settings in `knowledge_graph/.env` | Script |
+| --- | --- | --- |
+| Claude Code | `NEO4J_URI`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`, `NEO4J_DATABASE` | `run_all_cases.py` |
+| Qwen and other LLMs | the same names with `NEO4J_LLM_`, such as `NEO4J_LLM_DATABASE` | `run_pipeline.py`, `run_pipeline_batch.py` |
+
+- For another database on the same server, only `NEO4J_LLM_DATABASE` is needed. For another server, fill in all four.
+  [`.env.example`](../.env.example) shows the lines.
+- When the database exists, set `STOP_AFTER = "database"`. Cases that are already extracted reuse their saved chunks.
+- Without these settings, or if they point to the main database, the scripts stop before any work.
+- To keep each LLM in its own database, change `DATABASE_SETTINGS` in `run_pipeline.py`, for example to `NEO4J_GEMINI`.
+- A case that the LLM database already has from an older result is not written again, because its facts would mix.
 
 ## 1. One local LLM: `run_case.py`
 
@@ -253,6 +321,8 @@ Run `citation_ids.py` to write `citation_review.csv`. It lists citations without
 and one name with different IDs. Some rows are correct, such as a High Court decision and its appeal.
 Results saved before this step keep `null` until their script is run again. Saved answers are reused.
 
+The [pipeline guide](extraction_pipeline.md#how-a-cited-case-gets-its-id) shows the order of the lookups and how to add a missing ID.
+
 In the chunk pipeline, these rules run after the merge. That step also:
 
 - adds cited cases that the model missed. `citation_finder.py` reads the printed "Cases referred to" list, and any
@@ -266,7 +336,7 @@ Citations to check are printed and saved in `reports/pipeline_report.json` under
 
 ## 4. Score against a trusted JSON: `compare_case.py`
 
-First save the trusted JSON as `docs/graph_extraction/references/<case_id>.json`.
+First save the trusted JSON as `knowledge_graph/graph_extraction/references/<case_id>.json`.
 
 ```powershell
 pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\compare_case.py
@@ -341,7 +411,7 @@ The final JSON is checked with `knowledge_graph/validator.py`, which the scripts
 | Chunk results, one JSON per model | `dataset/fundamental_rights/graph_extraction/extracted_cases/` |
 | Full-case results, one JSON per model | `dataset/fundamental_rights/graph_extraction/full_cases/` |
 | Working files, raw replies and reports | `dataset/fundamental_rights/graph_extraction/runs/` |
-| Scores | `docs/graph_extraction/extraction_scores.csv` and `full_case_scores.csv` |
+| Scores | `knowledge_graph/graph_extraction/extraction_scores.csv` and `full_case_scores.csv` |
 
 ```text
 extracted_cases/

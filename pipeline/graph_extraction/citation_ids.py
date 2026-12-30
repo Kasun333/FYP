@@ -5,10 +5,10 @@
   Other reports                         A.I.R. 1952 (SC) 235         ->  AIR-1952-SC-235
   European Human Rights Reports         (1979) 2 E.H.R.R. 245        ->  EHRR-1979-2-245
 
-Citations that were checked by hand are in docs/graph_extraction/confirmed_citations.csv and are used first.
+Citations that were checked by hand are in knowledge_graph/graph_extraction/confirmed_citations.csv and are used first.
 A row with the source ANY applies to every judgment, for a case that is cited from several law reports.
 The model only copies the reference. A case with no usable reference keeps a null ID and is listed for review.
-Run this file to write docs/graph_extraction/citation_review.csv for the saved full-case graphs.
+Run this file to write knowledge_graph/graph_extraction/citation_review.csv for the saved full-case graphs.
 """
 
 import csv
@@ -30,8 +30,8 @@ from databases.fr_extracted.resolve_citations import citation_keys, name_score
 from .common import FYP_DIR, OUTPUT_ROOT, read_json, read_manifest, write_bytes
 
 RESOLUTION_DIR = FYP_DIR / "dataset" / "fundamental_rights" / "citation_resolution"
-REVIEW_PATH = FYP_DIR / "docs" / "graph_extraction" / "citation_review.csv"
-CONFIRMED_PATH = FYP_DIR / "docs" / "graph_extraction" / "confirmed_citations.csv"
+REVIEW_PATH = FYP_DIR / "knowledge_graph" / "graph_extraction" / "citation_review.csv"
+CONFIRMED_PATH = FYP_DIR / "knowledge_graph" / "graph_extraction" / "confirmed_citations.csv"
 SAME_NAME = 0.85
 TEXT_DIR = FYP_DIR / "dataset" / "fundamental_rights" / "text_clean"
 # "57/80", "12 of 1979", "63 and 68 of 1980" and "351-361/2018", but not a date such as 15/08/2012.

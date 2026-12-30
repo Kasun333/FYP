@@ -1,7 +1,7 @@
 """Run run_full_case.py over many judgments and remember which ones are done.
 
 Every API model with a key in .env handles one case at a time. Progress is saved after each answer in
-docs/graph_extraction/full_case_progress.csv, so running this again continues with what is left.
+knowledge_graph/graph_extraction/full_case_progress.csv, so running this again continues with what is left.
 """
 
 import subprocess
@@ -36,7 +36,7 @@ LIMIT = 5  # Cases per run, because every case costs money or free-tier quota. N
 PROVIDERS = ("gemini",)  # Any of "gemini", "chatgpt", "claude", "groq", "other_llm". () uses every key.
 
 CASE_DIR = FR_DIR / "text_clean"
-PROGRESS_PATH = FYP_DIR / "docs" / "graph_extraction" / "full_case_progress.csv"
+PROGRESS_PATH = FYP_DIR / "knowledge_graph" / "graph_extraction" / "full_case_progress.csv"
 COLUMNS = ["prompt", "case_id", "model", "status", "message", "updated"]
 FINISHED = {"success", "too_long"}  # Sending a too long case again would cost the same and fail again.
 FAILURES_BEFORE_STOPPING = 3

@@ -27,7 +27,7 @@ from .schema import TEXT, array, schema_issues
 from .validate import validate_references
 
 METHOD = "one-to-one wording and evidence match v2"
-REFERENCE_DIR = FYP_DIR / "docs" / "graph_extraction" / "references"
+REFERENCE_DIR = FYP_DIR / "knowledge_graph" / "graph_extraction" / "references"
 CATEGORIES = ("entities", "facts", "fact_relationships", "citations")
 
 NAME_THRESHOLD = 0.75
@@ -283,7 +283,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("case_dir", nargs="?", type=Path,
                         help="Run directory containing merged/. Defaults to the configured run.")
-    parser.add_argument("--reference", type=Path, help="Trusted graph. Defaults to docs/graph_extraction/references/")
+    parser.add_argument("--reference", type=Path, help="Trusted graph. Defaults to knowledge_graph/graph_extraction/references/")
     args = parser.parse_args()
     try:
         case_dir = args.case_dir

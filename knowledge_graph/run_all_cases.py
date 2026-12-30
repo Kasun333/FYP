@@ -62,11 +62,11 @@ def read_progress(path: Path) -> dict[str, dict[str, str]]:
         return {row["case_id"]: row for row in csv.DictReader(stream)}
 
 
-def write_progress(path: Path, rows: dict[str, dict[str, Any]]) -> None:
+def write_progress(path: Path, rows: dict[str, dict[str, Any]], columns: list[str] = COLUMNS) -> None:
     """Write a temporary file first, so a crash never leaves half a CSV."""
     temporary = path.with_suffix(".tmp")
     with temporary.open("w", encoding="utf-8-sig", newline="") as stream:
-        writer = csv.DictWriter(stream, COLUMNS, extrasaction="ignore")
+        writer = csv.DictWriter(stream, columns, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(rows[case_id] for case_id in sorted(rows))
     for attempt in range(5):

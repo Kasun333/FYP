@@ -204,7 +204,7 @@ Comparing the chunked graphs with the full-case graphs is the next step, and is 
 ## Scoring against a trusted extraction
 
 Save the trusted JSON, in the `samplecase.json` format, as
-`docs/graph_extraction/references/<case_id>.json`. The runner then adds the `_f1`
+`knowledge_graph/graph_extraction/references/<case_id>.json`. The runner then adds the `_f1`
 rows and writes the matched pairs to `reports/reference_comparison.json`.
 
 | Record | Counts as a match when |
