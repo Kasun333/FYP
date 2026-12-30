@@ -40,10 +40,10 @@ OLLAMA = V16Settings(
 )
 
 
-def run_case(*, judgment_date: str | None = None, case_path: Path | None = None) -> None:
+def run_case(*, judgment_date: str | None = None, case_path: Path | None = None, size: int | None = None) -> None:
     rows = read_manifest()
     case = load_case(case_path or CASE_PATH, rows)
-    version, chunk_tokens = sized_version(RUN_VERSION, CHUNK_TOKENS)
+    version, chunk_tokens = sized_version(RUN_VERSION, size or CHUNK_TOKENS)
     run_loaded_case(
         case, rows,
         version=version,
@@ -62,13 +62,14 @@ def run_case(*, judgment_date: str | None = None, case_path: Path | None = None)
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--case", type=Path, help="Cleaned judgment .txt file. Defaults to CASE_PATH")
+    parser.add_argument("--chunk-tokens", type=int, metavar="N", help="Largest chunk size. Defaults to CHUNK_TOKENS")
     parser.add_argument(
         "--judgment-date", metavar="YYYY-MM-DD",
         help="Verified delivery date for this run if the judgment date cannot be read automatically",
     )
     args = parser.parse_args(argv)
     try:
-        run_case(judgment_date=args.judgment_date, case_path=args.case)
+        run_case(judgment_date=args.judgment_date, case_path=args.case, size=args.chunk_tokens)
     except OllamaUnavailableError as exc:
         print(f"Graph extraction stopped: {exc}", flush=True)
         return 1

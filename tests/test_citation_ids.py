@@ -103,6 +103,16 @@ class CitationIdTests(TestCase):
         self.assertIn("999 is not printed", checks[0])
         self.assertEqual(citations[0]["source"], [{"evidence_text": "full"}], "The input must not change")
 
+    def test_labels_and_record_ids_are_not_references(self):
+        for reference in ("REFERRED_TO", "DEPARTED_FROM", "REFERRED_TO.", "E6", "F9, F10", "F1, F3, F6"):
+            with self.subTest(reference):
+                row = {"cited_case_title": "Silva v. Fernando", "citation_reference": reference}
+                self.assertEqual(citation_ids.full_title(row), "Silva v. Fernando")
+        for reference in ("(1974) 78 NLR 123", "S.C. 121/82", "379"):
+            with self.subTest(reference):
+                row = {"cited_case_title": "Silva v. Fernando", "citation_reference": reference}
+                self.assertEqual(citation_ids.full_title(row), f"Silva v. Fernando {reference}")
+
     def test_printed_line_replaces_a_short_quote_but_not_a_treatment(self):
         def rows(treatment):
             model = {"cited_case_title": "Fernando v. Jayaratna", "citation_reference": None, "citation_treatment": treatment,

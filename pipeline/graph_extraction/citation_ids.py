@@ -28,11 +28,14 @@ if not __package__:
 from databases.fr_extracted.resolve_citations import citation_keys, name_score
 
 from .common import FYP_DIR, OUTPUT_ROOT, read_json, read_manifest, write_bytes
+from .schema import EXPORT_TREATMENTS
 
 RESOLUTION_DIR = FYP_DIR / "dataset" / "fundamental_rights" / "citation_resolution"
 REVIEW_PATH = FYP_DIR / "knowledge_graph" / "graph_extraction" / "citation_review.csv"
 CONFIRMED_PATH = FYP_DIR / "knowledge_graph" / "graph_extraction" / "confirmed_citations.csv"
 SAME_NAME = 0.85
+# A small model sometimes writes record IDs ("E6" or "F9, F10") or a treatment label in the reference field.
+NOT_A_REFERENCE = re.compile(rf"(?:(?:[EFQ]\d+|{'|'.join(EXPORT_TREATMENTS)})\W*)+")
 TEXT_DIR = FYP_DIR / "dataset" / "fundamental_rights" / "text_clean"
 # "57/80", "12 of 1979", "63 and 68 of 1980" and "351-361/2018", but not a date such as 15/08/2012.
 DOCKET = re.compile(r"(?<![\d/.])((?:\d{1,4}\s*(?:,|&|and|-|–)\s*)*\d{1,4})\s*(?:/|\bof\b)\s*(\d{4}|\d{2})(?![\d/])", re.IGNORECASE)
@@ -261,8 +264,7 @@ def add_ids(case_id: str, citations: list[dict]) -> tuple[list[dict], list[str]]
 def full_title(row: dict) -> str:
     """Join the names and the reference, which the chunk pipeline keeps in two fields."""
     title, reference = row["cited_case_title"].strip(" ,"), (row["citation_reference"] or "").strip()
-    # A small model sometimes writes a record ID, such as E6, in the reference field.
-    if not reference or re.fullmatch(r"[EFQ]\d+", reference) or reference.casefold() in title.casefold():
+    if not reference or NOT_A_REFERENCE.fullmatch(reference) or reference.casefold() in title.casefold():
         return title
     return f"{title} {reference}"
 
