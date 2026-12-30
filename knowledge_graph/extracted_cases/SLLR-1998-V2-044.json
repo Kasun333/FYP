@@ -1,0 +1,928 @@
+{
+  "case_id": "SLLR-1998-V2-044",
+  "case_title": "DISSANAYAKE ATTONEY AT LAW ON BEHALF OF K. M. LAL v. SUJEEWA SUB INSPECT",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1998-12-16",
+    "case_number": "S.C. APPLICATION NO. 524/96"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1998-V2-044_E1",
+      "name": "K. M. Lal",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who was unconscious when the case was filed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E2",
+      "name": "Neetha Dissanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Attorney-at-Law who filed the case for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E3",
+      "name": "Sujeewa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, a Sub Inspector of Police, Meetiyagoda."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A police officer who took part in the arrest."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E5",
+      "name": "Kariyawasam Vidanage Yasawathie",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who complained to the police about threats."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E6",
+      "name": "Kariyawasam Vithanage Tillakaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who, the police say, struck the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E7",
+      "name": "Meetiyagoda Police Station",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The police station where the petitioner was kept."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E8",
+      "name": "Government Hospital, Batapola",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first hospital that took in the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E9",
+      "name": "Teaching Hospital, Karapitiya",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The second hospital."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E10",
+      "name": "National Hospital, Colombo",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The hospital where the petitioner had surgery."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E11",
+      "name": "Judicial Medical Officer, Colombo",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor who reported on the injury."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E12",
+      "name": "Petitioner's mother",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A witness who supports the petitioner on the arrest."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E13",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E14",
+      "name": "Shirani Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E15",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E16",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E17",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom from torture and cruel, inhuman or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E18",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on lawful arrest."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E19",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on detention and on being brought before a judge."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E20",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "One of the parties ordered to pay."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E21",
+      "name": "Inspector General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The head of the police, who receives a copy of the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-044_E22",
+      "name": "Notes of the first respondent",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The police notes about the arrest (1R3)."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1998-V2-044_F1",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that on 2 June 1996, close to midnight, the police made the arrest at home, while the petitioner was asleep.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the 1st respondent took him into custody on 02. 06. 1996, close to midnight, while he was sleeping in his house"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_WHILE_ASLEEP",
+        "description": "Arrested while asleep"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E3",
+          "raw_role": "Officer who arrested",
+          "role_description": "Officer who arrested"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E7",
+          "raw_role": "Place of detention",
+          "role_description": "Place of detention"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the first and second respondents assaulted the petitioner with hands, feet and a club at the police station until consciousness was lost.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the 1st and 2nd respondents assaulted him with their hands and feet and a club"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_AT_STATION",
+        "description": "Assaulted at station"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E4",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E7",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F3",
+      "fact_type": "EVENT",
+      "description": "On 3 June 1996 the police brought the petitioner to the Batapola hospital, where the petitioner was unconscious and no outer injuries were seen.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "at the time of admission, the petitioner was unconscious"
+      },
+      "predicate": {
+        "raw_predicate": "ADMITTED_UNCONSCIOUS",
+        "description": "Admitted unconscious"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E8",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F4",
+      "fact_type": "EVENT",
+      "description": "On 4 June 1996 the petitioner was moved through Karapitiya to Colombo and had surgery for bleeding inside the head; the petitioner recovered but had weakness on the right side.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "A left parietal craniotomy was performed for the removal of the extra-dural haemorrhage"
+      },
+      "predicate": {
+        "raw_predicate": "HEAD_SURGERY",
+        "description": "Head surgery"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E9",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E10",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F5",
+      "fact_type": "STATE",
+      "description": "The Judicial Medical Officer reported that the injury came from a blunt blow to the head and would have killed without surgery.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "fatal in the ordinary course of nature"
+      },
+      "predicate": {
+        "raw_predicate": "INJURY_WAS_DEADLY",
+        "description": "Injury was deadly"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E11",
+          "raw_role": "Doctor",
+          "role_description": "Doctor"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "An Attorney-at-Law filed the case because the petitioner was unconscious; leave was given on Articles 11, 13(1) and 13(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "on behalf of the petitioner who was unconscious at the time of the filing of this application"
+      },
+      "predicate": {
+        "raw_predicate": "CASE_FILED_BY_LAWYER",
+        "description": "Case filed by lawyer"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E2",
+          "raw_role": "Person who filed",
+          "role_description": "Person who filed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E18",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F7",
+      "fact_type": "CONTENTION",
+      "description": "The police said that they went out on Yasawathie's complaint about an armed crowd, and arrested the petitioner after a chase at about 12.15 a.m.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the 1st and 2nd respondents were able to apprehend him as he entered the house"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_AFTER_CHASE",
+        "description": "Arrested after chase"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E3",
+          "raw_role": "Officer who arrested",
+          "role_description": "Officer who arrested"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E4",
+          "raw_role": "Officer who arrested",
+          "role_description": "Officer who arrested"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E5",
+          "raw_role": "Person who complained",
+          "role_description": "Person who complained"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E22",
+          "raw_role": "Notes relied on",
+          "role_description": "Notes relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F8",
+      "fact_type": "CONTENTION",
+      "description": "The police said that the petitioner told them of a blow to the head by Tillakaratne, who later admitted it and was taken to court.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he was hit on the head with a club by Tillakaratne"
+      },
+      "predicate": {
+        "raw_predicate": "TILLAKARATNE_STRUCK_THE_BLOW",
+        "description": "Tillakaratne struck the blow"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E6",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F9",
+      "fact_type": "EVENT",
+      "description": "The petitioner was able to walk to the police vehicle in the early hours of 3 June 1996.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "Admittedly the petitioner walked with the 1 st and 2nd respondents to the private vehicle"
+      },
+      "predicate": {
+        "raw_predicate": "WALKED_TO_VEHICLE",
+        "description": "Walked to vehicle"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E3",
+          "raw_role": "Officer present",
+          "role_description": "Officer present"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E4",
+          "raw_role": "Officer present",
+          "role_description": "Officer present"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F10",
+      "fact_type": "STATE",
+      "description": "Four witnesses said that they saw the police assault the petitioner on the way to the vehicle.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the 1st respondent carrying a club in his hand and assaulting the petitioner with that club, from time to time"
+      },
+      "predicate": {
+        "raw_predicate": "WITNESSES_SAW_POLICE_ASSAULT",
+        "description": "Witnesses saw police assault"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E4",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F11",
+      "fact_type": "STATE",
+      "description": "The Court found it hard to understand why the police did not tell the hospital of a blow by Tillakaratne, if it was true.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "it is difficult to comprehend as to why the Police Officers refrained from informing the hospital authorities"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_DID_NOT_TELL_HOSPITAL",
+        "description": "Police did not tell hospital"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E3",
+          "raw_role": "Officer concerned",
+          "role_description": "Officer concerned"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E8",
+          "raw_role": "Hospital not told",
+          "role_description": "Hospital not told"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E6",
+          "raw_role": "Person not named",
+          "role_description": "Person not named"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F12",
+      "fact_type": "STATE",
+      "description": "The Court noted that the police wrote of a scratch on the head, while two hospitals saw no outer injury.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "had noted that there were no external injuries whereas the Police Officers"
+      },
+      "predicate": {
+        "raw_predicate": "HEAD_WOUND_NOTE_DOUBTED",
+        "description": "Head wound note doubted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E22",
+          "raw_role": "Notes doubted",
+          "role_description": "Notes doubted"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E8",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E10",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F13",
+      "fact_type": "DECISION",
+      "description": "The Court rejected the police account and held that the first respondent violated Article 11.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "I hold that the 1st respondent had violated the petitioner's fundamental right guaranteed under Article 11 of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_VIOLATED",
+        "description": "Article 11 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E17",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F14",
+      "fact_type": "DECISION",
+      "description": "The Court believed the petitioner on the arrest, with support from the petitioner's mother, and held that the first respondent violated Articles 13(1) and 13(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the arrest and the detention of the petitioner by the 1st respondent are unlawful"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_13_VIOLATED",
+        "description": "Article 13 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E12",
+          "raw_role": "Witness",
+          "role_description": "Witness"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E18",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E19",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F15",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay Rs. 50,000 as compensation and Rs. 5,000 as costs, and the first respondent to pay Rs. 5,000 personally.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "In all the petitioner will be entitled to Rs. 60,000 as compensation and costs"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS",
+        "description": "Compensation and costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E20",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E3",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-044_F16",
+      "fact_type": "DECISION",
+      "description": "The Court ordered that a copy of the judgment be sent to the Inspector General of Police.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "is directed to send a copy of this judgment to the Inspector General of Police"
+      },
+      "predicate": {
+        "raw_predicate": "COPY_TO_POLICE_CHIEF",
+        "description": "Copy to police chief"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-044_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-044_E21",
+          "raw_role": "Person to receive the copy",
+          "role_description": "Person to receive the copy"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F1",
+      "target_fact_id": "SLLR-1998-V2-044_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_ASSAULT",
+      "description": "The assault is said to have followed at the station.",
+      "evidence_text": "after taking him to the Police Station in the early hours on 03. 06. 1996"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F2",
+      "target_fact_id": "SLLR-1998-V2-044_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_UNCONSCIOUSNESS",
+      "description": "The petitioner lost consciousness.",
+      "evidence_text": "At that point he had lost consciouness"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F3",
+      "target_fact_id": "SLLR-1998-V2-044_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "HOSPITAL_TO_SURGERY",
+      "description": "The petitioner was moved to bigger hospitals.",
+      "evidence_text": "the petitioner was transferred to the National Hospital, Colombo, on 04. 06. 1996"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F5",
+      "target_fact_id": "SLLR-1998-V2-044_F4",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DEADLY_INJURY_NEEDED_SURGERY",
+      "description": "Without surgery the petitioner would have died.",
+      "evidence_text": "will definitely result in death if not evacuated surgically"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F3",
+      "target_fact_id": "SLLR-1998-V2-044_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "UNCONSCIOUS_TO_LAWYER_FILING",
+      "description": "The petitioner could not file the case.",
+      "evidence_text": "This application was filed by Neetha Dissanayake"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F8",
+      "target_fact_id": "SLLR-1998-V2-044_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "BLOW_STORY_DOUBTED",
+      "description": "The police did not act as if this were true.",
+      "evidence_text": "If this was the situation"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F9",
+      "target_fact_id": "SLLR-1998-V2-044_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ABLE_TO_WALK_BEFORE_STATION",
+      "description": "The petitioner could walk before reaching the station.",
+      "evidence_text": "had no difficulty in walking on his own to the vehicle"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F11",
+      "target_fact_id": "SLLR-1998-V2-044_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SILENCE_TO_VIOLATION",
+      "description": "The silence makes the police account weak.",
+      "evidence_text": "I reject the version of the respondents"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F12",
+      "target_fact_id": "SLLR-1998-V2-044_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOTE_TO_VIOLATION",
+      "description": "The police note does not agree with the hospitals.",
+      "evidence_text": "I reject the version of the respondents"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F10",
+      "target_fact_id": "SLLR-1998-V2-044_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WITNESSES_TO_VIOLATION",
+      "description": "The witness statements were before the Court.",
+      "evidence_text": "On a consideration of all the material placed before us"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F2",
+      "target_fact_id": "SLLR-1998-V2-044_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ASSAULT_CLAIM_ACCEPTED",
+      "description": "The Court accepted this claim against the first respondent.",
+      "evidence_text": "On a consideration of all the material placed before us"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F1",
+      "target_fact_id": "SLLR-1998-V2-044_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARREST_CLAIM_ACCEPTED",
+      "description": "The Court accepted this account.",
+      "evidence_text": "I am satisfied that the petitioner's version is credible"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F7",
+      "target_fact_id": "SLLR-1998-V2-044_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CHASE_STORY_REJECTED",
+      "description": "The Court did not accept this account.",
+      "evidence_text": "the petitioner's version is credible"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F13",
+      "target_fact_id": "SLLR-1998-V2-044_F15",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "TORTURE_TO_COMPENSATION",
+      "description": "The payment is for the violations.",
+      "evidence_text": "I award the petitioner compensation"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-044_F14",
+      "target_fact_id": "SLLR-1998-V2-044_F15",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "ARREST_TO_COMPENSATION",
+      "description": "The payment is for the violations.",
+      "evidence_text": "I award the petitioner compensation"
+    }
+  ],
+  "citations": []
+}

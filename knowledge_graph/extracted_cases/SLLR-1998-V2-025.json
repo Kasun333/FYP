@@ -1,0 +1,804 @@
+{
+  "case_id": "SLLR-1998-V2-025",
+  "case_title": "GALAPATHTHI v. KUDALIGAMA CHAIRMAN EDUCATION SERVICE COMMITTE OF THE PUB",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1998-02-03",
+    "case_number": "S.C. APPLICATION NO. 829/96"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1998-V2-025_E1",
+      "name": "Galapaththi",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Dancing teacher."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E2",
+      "name": "Kudaligama",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Chairman of the Education Service Committee, named first among the respondents."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E3",
+      "name": "Secretary of the Education Service Committee",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who published the notice and refused the appeal."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E4",
+      "name": "First to fourth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The persons who decided to end the petitioner's service."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E5",
+      "name": "Fifth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who sent the letter of termination."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E6",
+      "name": "Sixth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who confirmed the petitioner in the post."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E7",
+      "name": "Education Service Committee of the Public Service Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that appoints teachers."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E8",
+      "name": "Hambantota Seenimodara Junior School, Nakulugamuwa",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The school where the petitioner taught."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E10",
+      "name": "Gunasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E11",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E12",
+      "name": "Anandacoomaraswamy, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E13",
+      "name": "Mohan Peiris",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E14",
+      "name": "Gazette Notification of 13 July 1989",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The notice calling for applications for Assistant Teachers (P1)."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E15",
+      "name": "Letter of 13 September 1996",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The letter ending the petitioner's service (P4)."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E16",
+      "name": "Scheme of recruitment for uncertificated teachers",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The scheme on which the respondents relied."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E17",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1998-V2-025_E18",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay costs."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1998-V2-025_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner passed seven subjects at the National Certificate of General Education in 1976, with a B in Aesthetic Studies (Dancing).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "secured passes in seven subjects at one and the same sitting"
+      },
+      "predicate": {
+        "raw_predicate": "EXAMINATION_RESULTS",
+        "description": "Examination results"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F2",
+      "fact_type": "ACTION",
+      "description": "In July 1989 a Gazette notice called for applications for Assistant Teachers; three Advanced Level passes were needed, except for applicants with special qualifications in subjects such as Aesthetic Studies.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "calling for applications for the appointment of Sinhala medium and Tamil medium Assistant Teachers on a district basis"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_CALLED",
+        "description": "Applications called"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E3",
+          "raw_role": "Officer who published it",
+          "role_description": "Officer who published it"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E7",
+          "raw_role": "Body that appoints",
+          "role_description": "Body that appoints"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E14",
+          "raw_role": "Notice",
+          "role_description": "Notice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F3",
+      "fact_type": "DECISION",
+      "description": "By a letter of 23 October 1990 the petitioner was appointed as a Dancing Teacher from 1 November 1990.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "had been appointed by letter dated 23.10.1990 (marked 'P2') as a Dancing Teacher"
+      },
+      "predicate": {
+        "raw_predicate": "APPOINTED_DANCING_TEACHER",
+        "description": "Appointed dancing teacher"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E1",
+          "raw_role": "Teacher",
+          "role_description": "Teacher"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E8",
+          "raw_role": "School",
+          "role_description": "School"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F4",
+      "fact_type": "DECISION",
+      "description": "By a letter of 25 November 1994 the petitioner was confirmed in the post.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner had been confirmed in her post with effect from 01.11.1994"
+      },
+      "predicate": {
+        "raw_predicate": "CONFIRMED_IN_POST",
+        "description": "Confirmed in post"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E1",
+          "raw_role": "Teacher",
+          "role_description": "Teacher"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E6",
+          "raw_role": "Officer who confirmed",
+          "role_description": "Officer who confirmed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F5",
+      "fact_type": "DECISION",
+      "description": "By a letter of 13 September 1996 the petitioner's service was ended at once, on the ground that the basic qualifications were missing.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "on the basis that she had not possessed the basic qualifications for appointment"
+      },
+      "predicate": {
+        "raw_predicate": "SERVICE_ENDED",
+        "description": "Service ended"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E5",
+          "raw_role": "Officer who sent the letter",
+          "role_description": "Officer who sent the letter"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E4",
+          "raw_role": "Persons who decided",
+          "role_description": "Persons who decided"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E1",
+          "raw_role": "Teacher removed",
+          "role_description": "Teacher removed"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E15",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F6",
+      "fact_type": "DECISION",
+      "description": "On 1 November 1996 the Secretary refused the petitioner's appeal, because the petitioner had failed Arithmetic, which the policy of the Education Department required.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner had failed in Arithmetic at the G.C.E. (O/L) examination"
+      },
+      "predicate": {
+        "raw_predicate": "APPEAL_REFUSED",
+        "description": "Appeal refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E3",
+          "raw_role": "Officer who refused",
+          "role_description": "Officer who refused"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E1",
+          "raw_role": "Person who appealed",
+          "role_description": "Person who appealed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner went to the Court, and a stay order let the petitioner continue in service.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "consequent upon a Stay Order issued by this Court in this application"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_AND_STAY_ORDER",
+        "description": "Application and stay order"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E4",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E6",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the notice nowhere asks for a pass in Arithmetic, and that the B grade in Dancing met its terms.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "nowhere was it specified in the Gazette P1"
+      },
+      "predicate": {
+        "raw_predicate": "NOTICE_DOES_NOT_ASK_ARITHMETIC",
+        "description": "Notice does not ask arithmetic"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E14",
+          "raw_role": "Notice relied on",
+          "role_description": "Notice relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F9",
+      "fact_type": "CONTENTION",
+      "description": "The Secretary argued that a pass in Mathematics was needed under the Ministry's policy in the scheme for uncertificated teachers.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "a requirement in terms of the policy of the Ministry of Education in the scheme of recruitment for uncertificated teachers"
+      },
+      "predicate": {
+        "raw_predicate": "POLICY_REQUIRES_MATHEMATICS",
+        "description": "Policy requires mathematics"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E3",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E16",
+          "raw_role": "Scheme relied on",
+          "role_description": "Scheme relied on"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E1",
+          "raw_role": "Teacher concerned",
+          "role_description": "Teacher concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F10",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the scheme for uncertificated teachers does not apply, as the petitioner applied under the Gazette notice.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "was not applicable as the petitioner had applied under the scheme provided for by Gazette notification P1"
+      },
+      "predicate": {
+        "raw_predicate": "OTHER_SCHEME_DOES_NOT_APPLY",
+        "description": "Other scheme does not apply"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E14",
+          "raw_role": "Scheme that applies",
+          "role_description": "Scheme that applies"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E16",
+          "raw_role": "Scheme that does not apply",
+          "role_description": "Scheme that does not apply"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F11",
+      "fact_type": "DECISION",
+      "description": "After looking at the notice and the circulars, the Court held that the reasons for the termination cannot stand.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the grounds relied upon by the respondents for the said termination are untenable"
+      },
+      "predicate": {
+        "raw_predicate": "GROUNDS_UNTENABLE",
+        "description": "Grounds untenable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E14",
+          "raw_role": "Notice considered",
+          "role_description": "Notice considered"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E16",
+          "raw_role": "Scheme considered",
+          "role_description": "Scheme considered"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E3",
+          "raw_role": "Party whose reasons failed",
+          "role_description": "Party whose reasons failed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F12",
+      "fact_type": "DECISION",
+      "description": "The Court held that the termination was arbitrary and violated Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was arbitrary and was violative of Article 12 (1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E4",
+          "raw_role": "Persons at fault",
+          "role_description": "Persons at fault"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E5",
+          "raw_role": "Officer who sent the letter",
+          "role_description": "Officer who sent the letter"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E17",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F13",
+      "fact_type": "DECISION",
+      "description": "The Court quashed the letter of termination.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "Accordingly we quash the letter of termination dated 13.9.1996"
+      },
+      "predicate": {
+        "raw_predicate": "TERMINATION_QUASHED",
+        "description": "Termination quashed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E15",
+          "raw_role": "Letter quashed",
+          "role_description": "Letter quashed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F14",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay Rs. 15,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "we direct the State to pay a sum of Rs. 15,000/- as costs of this application to the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_ORDERED",
+        "description": "Costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E18",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V2-025_F15",
+      "fact_type": "DECISION",
+      "description": "The Court found no break in service and ordered the first to sixth respondents to let the petitioner continue in service.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "permit the petitioner to continue in service without interruption"
+      },
+      "predicate": {
+        "raw_predicate": "SERVICE_CONTINUES",
+        "description": "Service continues"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V2-025_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E4",
+          "raw_role": "Persons ordered",
+          "role_description": "Persons ordered"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E5",
+          "raw_role": "Person ordered",
+          "role_description": "Person ordered"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E6",
+          "raw_role": "Person ordered",
+          "role_description": "Person ordered"
+        },
+        {
+          "entity_id": "SLLR-1998-V2-025_E1",
+          "raw_role": "Teacher",
+          "role_description": "Teacher"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F1",
+      "target_fact_id": "SLLR-1998-V2-025_F3",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RESULTS_TO_APPOINTMENT",
+      "description": "The petitioner was selected with these results.",
+      "evidence_text": "such qualification complied with the requirements specified in the Gazette notification"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F2",
+      "target_fact_id": "SLLR-1998-V2-025_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NOTICE_TO_APPOINTMENT",
+      "description": "The petitioner applied and was appointed.",
+      "evidence_text": "the petitioner had applied for the post of an Assistant Teacher"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F3",
+      "target_fact_id": "SLLR-1998-V2-025_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPOINTMENT_THEN_CONFIRMATION",
+      "description": "The confirmation came four years later.",
+      "evidence_text": "Thereafter by letter dated 25.11.1994"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F4",
+      "target_fact_id": "SLLR-1998-V2-025_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CONFIRMATION_THEN_TERMINATION",
+      "description": "The petitioner was already confirmed.",
+      "evidence_text": "Whilst the petitioner was serving as a confirmed Dancing Teacher"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F5",
+      "target_fact_id": "SLLR-1998-V2-025_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TERMINATION_TO_APPEAL",
+      "description": "The petitioner appealed without success.",
+      "evidence_text": "An appeal made by the petitioner to the 2nd respondent by P5 dated 3.10.1996 had been turned down"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F6",
+      "target_fact_id": "SLLR-1998-V2-025_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_CASE",
+      "description": "The petitioner went to the Court.",
+      "evidence_text": "the confirmation of the termination of her services by P6"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F8",
+      "target_fact_id": "SLLR-1998-V2-025_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NOTICE_ARGUMENT_ACCEPTED",
+      "description": "The Court agreed after reading the notice.",
+      "evidence_text": "Having examined the Gazette notification P1"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F10",
+      "target_fact_id": "SLLR-1998-V2-025_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SCHEME_ARGUMENT_ACCEPTED",
+      "description": "The Court agreed after reading the circulars.",
+      "evidence_text": "the circulars relied upon by the 2nd respondent to justify the termination"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F9",
+      "target_fact_id": "SLLR-1998-V2-025_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "POLICY_ARGUMENT_REJECTED",
+      "description": "The Court rejected this reason.",
+      "evidence_text": "the grounds relied upon by the respondents for the said termination are untenable"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F11",
+      "target_fact_id": "SLLR-1998-V2-025_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_GOOD_REASON_TO_VIOLATION",
+      "description": "A termination without good reason is arbitrary.",
+      "evidence_text": "For the reasons stated we hold"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F12",
+      "target_fact_id": "SLLR-1998-V2-025_F13",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_QUASHING",
+      "description": "The letter was set aside.",
+      "evidence_text": "Accordingly we quash"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F12",
+      "target_fact_id": "SLLR-1998-V2-025_F14",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COSTS",
+      "description": "The State pays costs.",
+      "evidence_text": "The application of the petitioner is allowed"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F7",
+      "target_fact_id": "SLLR-1998-V2-025_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STAY_ORDER_TO_NO_BREAK",
+      "description": "The petitioner kept working under the stay order.",
+      "evidence_text": "we note that there had been no break in service of the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V2-025_F13",
+      "target_fact_id": "SLLR-1998-V2-025_F15",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "QUASHING_TO_SERVICE",
+      "description": "The petitioner stays in the post.",
+      "evidence_text": "As such we direct the 1st to 6th respondents"
+    }
+  ],
+  "citations": []
+}

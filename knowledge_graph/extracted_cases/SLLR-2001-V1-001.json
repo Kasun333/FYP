@@ -1,0 +1,751 @@
+{
+  "case_id": "SLLR-2001-V1-001",
+  "case_title": "KAMALAWATHIE AND OTHERS v. THE PROVINCIAL PUBLIC SERVICE COMMISSION NORTH",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2000-10-03",
+    "case_number": "SC APPLICATION 300/2000"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2001-V1-001_E1",
+      "name": "Kamalawathie",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the petitioners in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E2",
+      "name": "Twenty petitioners",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Teachers in the Sri Lanka Teachers' Service who were transferred."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E3",
+      "name": "Provincial Public Service Commission, North-Western Province",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent, which has the power to transfer teachers."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E4",
+      "name": "Provincial Director of Education, North-Western Province",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourth respondent, who made the transfers."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E5",
+      "name": "Ministry of Education and Higher Education",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The ministry that issued the national policy."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E6",
+      "name": "Provincial Ministry of Education of the North-Western Provincial Council",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E7",
+      "name": "Teacher Transfer Board",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "A board that must advise on transfers; none was set up."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E9",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E10",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E11",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E12",
+      "name": "Upul Jayasuriya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E13",
+      "name": "Mahen Gopallawa",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "State Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E14",
+      "name": "Circular No. 95/11",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The national policy on teacher transfers, approved by the Cabinet in 1995."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E15",
+      "name": "Chapter III of the Establishments Code",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The rules on transfers of public officers."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E16",
+      "name": "Provincial Councils Act, No. 42 of 1987",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law that gives transfer powers to the provincial Commission."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-001_E17",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2001-V1-001_F1",
+      "fact_type": "STATE",
+      "description": "Circular No. 95/11 says that teachers may be transferred only on the recommendation of a transfer board, with a few exceptions, and gives an appeal board.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "in every other instance transfers should be on the recommendation of a duly established teacher transfer board"
+      },
+      "predicate": {
+        "raw_predicate": "NATIONAL_POLICY_REQUIRES_BOARD",
+        "description": "National policy requires board"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E14",
+          "raw_role": "Policy",
+          "role_description": "Policy"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E5",
+          "raw_role": "Ministry",
+          "role_description": "Ministry"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E7",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E15",
+          "raw_role": "Rules that also apply",
+          "role_description": "Rules that also apply"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F2",
+      "fact_type": "DECISION",
+      "description": "The Provincial Director transferred the twenty petitioners from 2 May 2000, giving as the only reason that they had less than three years of service in difficult areas.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "it had been decided to transfer teachers who had less than three years’ service in difficult areas"
+      },
+      "predicate": {
+        "raw_predicate": "TWENTY_TEACHERS_TRANSFERRED",
+        "description": "Twenty teachers transferred"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E4",
+          "raw_role": "Officer who transferred",
+          "role_description": "Officer who transferred"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E2",
+          "raw_role": "Teachers transferred",
+          "role_description": "Teachers transferred"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F3",
+      "fact_type": "STATE",
+      "description": "State Counsel accepted that no transfer board or appeal board had been set up and that none was asked.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "conceded that no teacher transfer board or appeal board had been set up"
+      },
+      "predicate": {
+        "raw_predicate": "NO_BOARDS_SET_UP",
+        "description": "No boards set up"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E7",
+          "raw_role": "Board not set up",
+          "role_description": "Board not set up"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E4",
+          "raw_role": "Officer who acted alone",
+          "role_description": "Officer who acted alone"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F4",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioners went to the Court and argued only on the missing transfer board.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Although the transfers were challenged for several different reasons"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFERS_CHALLENGED",
+        "description": "Transfers challenged"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E1",
+          "raw_role": "First-named petitioner",
+          "role_description": "First-named petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E2",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F5",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the transfers without a board took away the protection of the Circular and the Code, against Article 12(1).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the transfers had been effected without recourse to a Teacher Transfer Board"
+      },
+      "predicate": {
+        "raw_predicate": "PROTECTION_OF_BOARD_DENIED",
+        "description": "Protection of board denied"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E2",
+          "raw_role": "Persons represented",
+          "role_description": "Persons represented"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E14",
+          "raw_role": "Policy relied on",
+          "role_description": "Policy relied on"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E15",
+          "raw_role": "Rules relied on",
+          "role_description": "Rules relied on"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E17",
+          "raw_role": "Right relied on",
+          "role_description": "Right relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F6",
+      "fact_type": "CONTENTION",
+      "description": "The Provincial Director argued that the power to transfer belongs to the provincial Commission and had been given to the Director.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the power to transfer teachers was vested in the lsl Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "DIRECTOR_HAD_POWER",
+        "description": "Director had power"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E4",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E3",
+          "raw_role": "Body with the power",
+          "role_description": "Body with the power"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E16",
+          "raw_role": "Law relied on",
+          "role_description": "Law relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F7",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that the transfers were needed for the service, as some zones had too many teachers and others too few.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the impugned transfers had been effected to redress an imbalance of teachers"
+      },
+      "predicate": {
+        "raw_predicate": "NEEDS_OF_SERVICE",
+        "description": "Needs of service"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E4",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F8",
+      "fact_type": "DECISION",
+      "description": "Provinces must use their powers over education in line with national policy, and cannot have a conflicting policy.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "those powers must be exercised in conformity with national policy"
+      },
+      "predicate": {
+        "raw_predicate": "PROVINCES_MUST_FOLLOW_NATIONAL_POLICY",
+        "description": "Provinces must follow national policy"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E14",
+          "raw_role": "Policy that binds",
+          "role_description": "Policy that binds"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F9",
+      "fact_type": "DECISION",
+      "description": "The recommendation of the transfer board is an essential condition for using the power to transfer, and protects teachers; having no board does not make the power wider.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "an essential pre-requisite for the exercise of that power was the recommendations of the teacher transfer board"
+      },
+      "predicate": {
+        "raw_predicate": "BOARD_IS_ESSENTIAL",
+        "description": "Board is essential"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E7",
+          "raw_role": "Board needed",
+          "role_description": "Board needed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E4",
+          "raw_role": "Officer bound",
+          "role_description": "Officer bound"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that there was no urgency, as the shortages were known in 1999, and that even an urgent transfer must be told to the board.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "It was not reasonable to claim in March 2000 that there was some urgency"
+      },
+      "predicate": {
+        "raw_predicate": "NO_REAL_URGENCY",
+        "description": "No real urgency"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E4",
+          "raw_role": "Person whose reason was rejected",
+          "role_description": "Person whose reason was rejected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F11",
+      "fact_type": "DECISION",
+      "description": "Officers cannot give one reason in the transfer letter and rely on another in Court, as this defeats the right of appeal.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "It is not open to the Respondents to state one reason in the transfer letters and to rely upon another when they come to Court"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_CANNOT_CHANGE_IN_COURT",
+        "description": "Reason cannot change in court"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F12",
+      "fact_type": "DECISION",
+      "description": "The Court held that the transfer orders were bad and violated the petitioners' rights under Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "which were therefore in violation of the Petitioners’ fundamental rights under Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E4",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E2",
+          "raw_role": "Victims",
+          "role_description": "Victims"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E17",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F13",
+      "fact_type": "DECISION",
+      "description": "The Court did not quash the transfers, so that the children's education is not disturbed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "Having regard to the need to avoid disrupting the education of the children involved, I do not quash the impugned transfer orders"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFERS_NOT_QUASHED",
+        "description": "Transfers not quashed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E2",
+          "raw_role": "Teachers transferred",
+          "role_description": "Teachers transferred"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-001_F14",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the Provincial Ministry of Education to pay each petitioner Rs. 60,000 in two parts; a petitioner who is sent back to the old school for 2001 does not get the second part of Rs. 40,000.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "to pay each of the Petitioners compensation and costs in a sum of Rs. 60,000"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-001_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E6",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-001_E2",
+          "raw_role": "Persons to be paid",
+          "role_description": "Persons to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F1",
+      "target_fact_id": "SLLR-2001-V1-001_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "POLICY_THEN_TRANSFERS",
+      "description": "The letters name the policy as their basis.",
+      "evidence_text": "in accordance wath the national teacher transfer policy set out in Circular No. 9 5 /1 1"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F2",
+      "target_fact_id": "SLLR-2001-V1-001_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TRANSFERS_TO_CASE",
+      "description": "The teachers challenged the transfers.",
+      "evidence_text": "learned Counsel for the Petitioners confined his challenge to one ground"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F5",
+      "target_fact_id": "SLLR-2001-V1-001_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BOARD_ARGUMENT_ACCEPTED",
+      "description": "The Court agreed with counsel.",
+      "evidence_text": "That procedure constitutes a valuable safeguard for the protection of the rights of teachers"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F1",
+      "target_fact_id": "SLLR-2001-V1-001_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POLICY_MAKES_BOARD_ESSENTIAL",
+      "description": "The policy sets the procedure.",
+      "evidence_text": "made it very clear that the teacher transfer board and the appeal board were essential components of that procedure"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F8",
+      "target_fact_id": "SLLR-2001-V1-001_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NATIONAL_POLICY_BINDS_DIRECTOR",
+      "description": "The Director had to follow the policy.",
+      "evidence_text": "there cannot be any conflicting provincial policy on that same subject"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F7",
+      "target_fact_id": "SLLR-2001-V1-001_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NEEDS_ARGUMENT_REJECTED",
+      "description": "There was enough time to ask the board.",
+      "evidence_text": "only where there is genuine urgency"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F7",
+      "target_fact_id": "SLLR-2001-V1-001_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NEW_REASON_REJECTED",
+      "description": "The letters did not give this reason.",
+      "evidence_text": "the transfer letters did not allege “exigencies of sendee”"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F6",
+      "target_fact_id": "SLLR-2001-V1-001_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "POWER_ALONE_NOT_ENOUGH",
+      "description": "Having the power does not remove the need for the board.",
+      "evidence_text": "We are concerned in this case not with .the question who has the power to transfer teachers"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F3",
+      "target_fact_id": "SLLR-2001-V1-001_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_BOARD_TO_VIOLATION",
+      "description": "The board was never asked.",
+      "evidence_text": "His failure to obtain those recommendations vitiated the transfer orders"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F9",
+      "target_fact_id": "SLLR-2001-V1-001_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ESSENTIAL_STEP_MISSING",
+      "description": "A necessary step was missing.",
+      "evidence_text": "His failure to obtain those recommendations vitiated the transfer orders"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F10",
+      "target_fact_id": "SLLR-2001-V1-001_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_URGENCY_TO_VIOLATION",
+      "description": "No exception applied.",
+      "evidence_text": "even in cases of urgency the board must be promptly summoned and informed"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F12",
+      "target_fact_id": "SLLR-2001-V1-001_F14",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "The payment is for the violation.",
+      "evidence_text": "the Petitioners should be fully compensated for the violation of their rights"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-001_F13",
+      "target_fact_id": "SLLR-2001-V1-001_F14",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NO_QUASHING_TO_COMPENSATION",
+      "description": "Money is given in place of quashing.",
+      "evidence_text": "However, it is just and equitable"
+    }
+  ],
+  "citations": []
+}

@@ -1,0 +1,906 @@
+{
+  "case_id": "SLLR-2001-V1-016",
+  "case_title": "PRIYANTHA DIAS v. EKANAYAKE RESERVE POLICE CONSTABLE POLICE STATION POLP",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2001-03-27",
+    "case_number": "SC (APPLICATION) NO. 860/99"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2001-V1-016_E1",
+      "name": "Priyantha Dias",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a 42-year-old school teacher from Homagama."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E2",
+      "name": "Ekanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Reserve Police Constable of Polpithigama, named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E3",
+      "name": "First and second respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The two police officers who arrested and assaulted the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E4",
+      "name": "Principal of Kattamberiya Yaya Vidyalaya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The head of the petitioner's school, who was present at the arrest."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E5",
+      "name": "Community Health Officer of Kosgaha Ela",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person whose house the petitioner reached after escaping."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E6",
+      "name": "Acting Judicial Medical Officer, Kurunegala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The doctor who examined the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E7",
+      "name": "District Hospital, Polpithigama",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first hospital that treated the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E8",
+      "name": "Teaching Hospital, Kurunegala",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The second hospital that treated the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E10",
+      "name": "Shirani A. Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E11",
+      "name": "S.N. Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E12",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E13",
+      "name": "K. Tiranagama",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E14",
+      "name": "R. Abeysuriya, State Counsel",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the fourth respondent."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E15",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay part of the compensation."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E16",
+      "name": "Inspector General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person to whom a copy of the judgment must be sent."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E17",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to freedom from torture and cruel, inhuman or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E18",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to be arrested except by the lawful procedure."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E19",
+      "name": "Medico-Legal Report",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The medical report on the petitioner's injuries."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E20",
+      "name": "Batticaloa",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The petitioner's place of birth."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-016_E21",
+      "name": "Kattamberiya Junction, Makulpotha",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The place near which the arrest was made."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2001-V1-016_F1",
+      "fact_type": "EVENT",
+      "description": "On 2 September 1999 the two officers questioned the petitioner, who was waiting for a bus with the Principal.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "walked towards the Kattamberiya Junction to board a bus"
+      },
+      "predicate": {
+        "raw_predicate": "QUESTIONED_AT_BUS_STOP",
+        "description": "Questioned at bus stop"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Person questioned",
+          "role_description": "Person questioned"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E4",
+          "raw_role": "Companion",
+          "role_description": "Companion"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E21",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F2",
+      "fact_type": "ACTION",
+      "description": "When the petitioner said that Batticaloa was the place of birth, the first respondent said that the petitioner must be a \"tiger\" and asked for the identity card.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "responded by stating that the petitioner must be a ‘tiger’"
+      },
+      "predicate": {
+        "raw_predicate": "CALLED_A_TIGER_FOR_BIRTHPLACE",
+        "description": "Called a tiger for birthplace"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Group of the officer who spoke",
+          "role_description": "Group of the officer who spoke"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E20",
+          "raw_role": "Place of birth",
+          "role_description": "Place of birth"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F3",
+      "fact_type": "ACTION",
+      "description": "The officers assaulted the petitioner and made the petitioner sit on their motorcycle to go to the police station.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "again assaulted the petitioner and got him to sit on the motor cycle"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULTED_AND_TAKEN",
+        "description": "Assaulted and taken"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Attackers",
+          "role_description": "Attackers"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F4",
+      "fact_type": "ACTION",
+      "description": "The Principal explained who the petitioner was and asked them to stop, and was assaulted as well.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "had assaulted the Principal as well"
+      },
+      "predicate": {
+        "raw_predicate": "PRINCIPAL_ALSO_ASSAULTED",
+        "description": "Principal also assaulted"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Attackers",
+          "role_description": "Attackers"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E4",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F5",
+      "fact_type": "ACTION",
+      "description": "During the ride and near a teak forest the officers beat the petitioner and threatened a false cannabis case.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "they will Introduce a parcel of cannabis and send him to jail"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULT_AND_THREATS_ON_THE_WAY",
+        "description": "Assault and threats on the way"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Attackers",
+          "role_description": "Attackers"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F6",
+      "fact_type": "EVENT",
+      "description": "The petitioner ran away through the forest to the house of the Community Health Officer.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The petitioner ran across the teak forest and reached the house of the Community Health Officer"
+      },
+      "predicate": {
+        "raw_predicate": "ESCAPED",
+        "description": "Escaped"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Person who escaped",
+          "role_description": "Person who escaped"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E5",
+          "raw_role": "Person who gave shelter",
+          "role_description": "Person who gave shelter"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Officers",
+          "role_description": "Officers"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F7",
+      "fact_type": "EVENT",
+      "description": "The petitioner was in two hospitals from 2 to 8 September 1999.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The petitioner was warded in the District Hospital, Polpithlgama from 02nd to 06th September"
+      },
+      "predicate": {
+        "raw_predicate": "TREATED_IN_HOSPITAL",
+        "description": "Treated in hospital"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E7",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E8",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F8",
+      "fact_type": "STATE",
+      "description": "The medical report shows 23 injuries, 22 abrasions and one laceration, which agree with the petitioner's story.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "it is revealed that the petitioner had 23 injuries all over his body"
+      },
+      "predicate": {
+        "raw_predicate": "INJURIES_RECORDED",
+        "description": "Injuries recorded"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E19",
+          "raw_role": "Report",
+          "role_description": "Report"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E6",
+          "raw_role": "Doctor",
+          "role_description": "Doctor"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Injured person",
+          "role_description": "Injured person"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained of violations of Articles 11 and 13(1), and the Court gave leave to proceed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "This Court granted leave to proceed in respect of the alleged infringment of Articles 11 and 13(1)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E18",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E13",
+          "raw_role": "Counsel for the petitioner",
+          "role_description": "Counsel for the petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E14",
+          "raw_role": "Counsel for the fourth respondent",
+          "role_description": "Counsel for the fourth respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F10",
+      "fact_type": "CONTENTION",
+      "description": "The officers said that the arrest was made on suspicion, as there had been many robberies and the petitioner did not give the needed details.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "taken Into custody on suspicion as there had been many robberies In the area"
+      },
+      "predicate": {
+        "raw_predicate": "ARRESTED_ON_SUSPICION_OF_ROBBERY",
+        "description": "Arrested on suspicion of robbery"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Persons making the statement",
+          "role_description": "Persons making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F11",
+      "fact_type": "STATE",
+      "description": "The Court found no affidavit, document or reasonable suspicion to support the officers.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "there were no supportive affidavits or documents to substantiate the version"
+      },
+      "predicate": {
+        "raw_predicate": "NO_PROOF_FOR_POLICE_STORY",
+        "description": "No proof for police story"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Persons without proof",
+          "role_description": "Persons without proof"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F12",
+      "fact_type": "STATE",
+      "description": "Affidavits of the Principal and the Community Health Officer support the petitioner.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "Both these affidavits confirm the position taken up by the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "WITNESSES_SUPPORT_PETITIONER",
+        "description": "Witnesses support petitioner"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E4",
+          "raw_role": "Witness",
+          "role_description": "Witness"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E5",
+          "raw_role": "Witness",
+          "role_description": "Witness"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Person supported",
+          "role_description": "Person supported"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F13",
+      "fact_type": "DECISION",
+      "description": "The Court held that the arrest had no basis and violated Article 13(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "had violated the petitioner’s fundamental rights guaranteed under Article 13(1)"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_UNLAWFUL",
+        "description": "Arrest unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Violators",
+          "role_description": "Violators"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E18",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F14",
+      "fact_type": "DECISION",
+      "description": "The Court held that the treatment caused serious suffering, humiliated the petitioner and violated Article 11.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "fundamental right guaranteed under Article 11 of the Constitution has been violated"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_VIOLATED",
+        "description": "Article 11 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Violators",
+          "role_description": "Violators"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E17",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F15",
+      "fact_type": "DECISION",
+      "description": "The Court criticised the officers' lack of discipline and their view that a person born in Batticaloa must be a \"tiger\", which creates hatred.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "Such attitudes engender hatred and not peace"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_CONDUCT_CRITICISED",
+        "description": "Police conduct criticised"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Persons criticised",
+          "role_description": "Persons criticised"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E20",
+          "raw_role": "Place of birth",
+          "role_description": "Place of birth"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F16",
+      "fact_type": "DECISION",
+      "description": "The two officers must pay Rs. 5,000 each and the State Rs. 20,000 as compensation and costs, within three months.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "In all the petitioner will be entitled to a sum of Rs. 30,000/-"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E3",
+          "raw_role": "Persons ordered to pay",
+          "role_description": "Persons ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E15",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-016_F17",
+      "fact_type": "DECISION",
+      "description": "The Registrar must send a copy of the judgment to the Inspector General of Police.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "directed to send a copy of this judgment to the Inspector General of Police"
+      },
+      "predicate": {
+        "raw_predicate": "COPY_TO_POLICE_HEAD",
+        "description": "Copy to police head"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-016_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-016_E16",
+          "raw_role": "Receiver",
+          "role_description": "Receiver"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F1",
+      "target_fact_id": "SLLR-2001-V1-016_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "QUESTIONS_TO_ACCUSATION",
+      "description": "The place of birth caused the accusation.",
+      "evidence_text": "When the petitioner informed them that he was born in Batticaloa"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F2",
+      "target_fact_id": "SLLR-2001-V1-016_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ACCUSATION_TO_ASSAULT",
+      "description": "They assaulted the petitioner while saying it.",
+      "evidence_text": "they assaulted him stating that he is a 'tiger'"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F3",
+      "target_fact_id": "SLLR-2001-V1-016_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ASSAULT_TO_INTERVENTION",
+      "description": "The Principal tried to stop the assault.",
+      "evidence_text": "the Principal tried to intervene"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F3",
+      "target_fact_id": "SLLR-2001-V1-016_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_MORE_ASSAULT",
+      "description": "More assault followed on the ride.",
+      "evidence_text": "After the motorcycle proceeded a short distance"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F5",
+      "target_fact_id": "SLLR-2001-V1-016_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ASSAULT_THEN_ESCAPE",
+      "description": "They stopped when a cyclist came.",
+      "evidence_text": "Using that opportunity, the petitioner ran away from the scene"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F6",
+      "target_fact_id": "SLLR-2001-V1-016_F7",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ESCAPE_THEN_HOSPITAL",
+      "description": "The two principals found the petitioner.",
+      "evidence_text": "sent him to the Polpithigama District Hospital"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F5",
+      "target_fact_id": "SLLR-2001-V1-016_F8",
+      "relationship_type": "CAUSES",
+      "raw_relationship": "ASSAULT_TO_INJURIES",
+      "description": "The injuries come from the treatment.",
+      "evidence_text": "These injuries are consistent with the description given by the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F10",
+      "target_fact_id": "SLLR-2001-V1-016_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SUSPICION_REJECTED",
+      "description": "Nothing showed a reasonable suspicion.",
+      "evidence_text": "There was no evidence to indicate that there were reasonable complaints or a reasonable suspicion"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F11",
+      "target_fact_id": "SLLR-2001-V1-016_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_PROOF_TO_UNLAWFUL_ARREST",
+      "description": "There was no proof of an offence.",
+      "evidence_text": "was concerned in the commission of any cognizable offence"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F12",
+      "target_fact_id": "SLLR-2001-V1-016_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WITNESSES_TO_UNLAWFUL_ARREST",
+      "description": "The Court accepted the petitioner's story.",
+      "evidence_text": "I do not hesitate In accepting the allegation of the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F8",
+      "target_fact_id": "SLLR-2001-V1-016_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INJURIES_TO_ARTICLE_11",
+      "description": "The injuries and suffering prove the treatment.",
+      "evidence_text": "was of an aggravated kind which no doubt humiliated the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F2",
+      "target_fact_id": "SLLR-2001-V1-016_F15",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TIGER_REMARK_CRITICISED",
+      "description": "The remark shows a bad attitude.",
+      "evidence_text": "is a sad reflection of their mental make up"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F13",
+      "target_fact_id": "SLLR-2001-V1-016_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "UNLAWFUL_ARREST_TO_PAYMENT",
+      "description": "The payment is for the violations.",
+      "evidence_text": "I direct the 1st and 2nd respondents to pay"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-016_F14",
+      "target_fact_id": "SLLR-2001-V1-016_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "ARTICLE_11_TO_PAYMENT",
+      "description": "The payment is for the violations.",
+      "evidence_text": "I direct the 1st and 2nd respondents to pay"
+    }
+  ],
+  "citations": []
+}

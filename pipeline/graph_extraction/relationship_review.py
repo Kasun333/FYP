@@ -17,7 +17,7 @@ PART_WHOLE_CLAIM = re.compile(
     r"(?P<negative>not\s+)?part of (?:the\s+)?(?P<whole>\w+)\b", re.I,
 )
 CHUNK_FACT_ID = re.compile(r"(?<![\w:-])F[-_]?\d+(?![\w:-])")
-SCOPED_FACT_ID = re.compile(r"(?<![\w:-])SLLR-[A-Z0-9-]+:F-[0-9a-f]{20}(?![\w:-])")
+SCOPED_FACT_ID = re.compile(r"(?<![\w:-])SLLR-[A-Za-z0-9-]+:F-[0-9a-f]{20}(?![\w:-])")
 
 
 def scope_description_ids(description: str, chunk_facts: dict[str, str]) -> tuple[str, list[str]]:

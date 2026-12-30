@@ -1,0 +1,845 @@
+{
+  "case_id": "SLLR-1999-V2-012",
+  "case_title": "THILAYANADAN ADN OTHERS v. CAPT. THILAKARATNE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1998-11-25",
+    "case_number": "S.C. APPLICATION NO. 970/97 WITH"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1999-V2-012_E1",
+      "name": "Thilayanadan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the petitioners in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E2",
+      "name": "Petitioners",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The persons who stored or moved the goods and were arrested."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E3",
+      "name": "Capt. Thilakaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E4",
+      "name": "Commanding Officer of the Army Camp, Mannar",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who set up the check point."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E5",
+      "name": "Senior Superintendent of Police, Mannar",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The police officer who explained the suspicion."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E6",
+      "name": "A. M. M. Amanulla",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A trader who applied for two permits."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E7",
+      "name": "Gunaratnam of Ratnam Motors",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A trader who applied for one permit."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E8",
+      "name": "Francis Alphons of Francis Enterprises, Mannar",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A petitioner who kept the goods in a store."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E9",
+      "name": "Charles",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who said that there was a valid permit."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E10",
+      "name": "Co-ordinating officer of Mannar",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who approved the permits."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E11",
+      "name": "Mannar Island",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The island where the goods were kept."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E12",
+      "name": "Erunkulampitiya",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The small village to which the goods were going."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E13",
+      "name": "LTTE",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The armed group said to collect items near the village."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E14",
+      "name": "Magistrate of Mannar",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The judge who sent the petitioners to remand."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E15",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the applications."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E16",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E17",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E18",
+      "name": "Weerasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E19",
+      "name": "Regulations 32(a) and 18 of the Emergency Regulations No. 4 of 1994",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rules under which the petitioners could be arrested and held."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E20",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on lawful arrest."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E21",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on detention and on being brought before a judge."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E22",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom from torture and cruel, inhuman or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E23",
+      "name": "Two lorries with goods",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Lorries with motor spare parts, engine oil, batteries, tyres and tubes."
+    },
+    {
+      "entity_id": "SLLR-1999-V2-012_E24",
+      "name": "Permits",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The permits for moving the goods to Mannar."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1999-V2-012_F1",
+      "fact_type": "ACTION",
+      "description": "In October 1997 goods were brought to Mannar Island on permits asked for by Amanulla and Gunaratnam and were kept in the store of Francis Alphons.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The goods were then transported to the Mannar Island on the 22nd of October and the 24th of October, 1997"
+      },
+      "predicate": {
+        "raw_predicate": "GOODS_BROUGHT_ON_PERMITS",
+        "description": "Goods brought on permits"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E6",
+          "raw_role": "Permit holder",
+          "role_description": "Permit holder"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E7",
+          "raw_role": "Permit holder",
+          "role_description": "Permit holder"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E10",
+          "raw_role": "Officer who approved",
+          "role_description": "Officer who approved"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E8",
+          "raw_role": "Store owner",
+          "role_description": "Store owner"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E11",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E24",
+          "raw_role": "Permits",
+          "role_description": "Permits"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F2",
+      "fact_type": "ACTION",
+      "description": "The goods were then sent in two lorries from the store to Erunkulampitiya, about 6 kilometres away.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "arranged for the transport of the goods in two lorries from that store to Erunkulampitiya which was about 6 kilometres away"
+      },
+      "predicate": {
+        "raw_predicate": "GOODS_MOVED_AGAIN",
+        "description": "Goods moved again"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E2",
+          "raw_role": "Persons in the lorries",
+          "role_description": "Persons in the lorries"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E23",
+          "raw_role": "Lorries",
+          "role_description": "Lorries"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E12",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F3",
+      "fact_type": "ACTION",
+      "description": "The Commanding Officer was told that a large quantity of goods would go to Erunkulampitiya, a very small village without shops, and set up a check point.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the Commanding Officer had set up the check point at which the lorries were stopped"
+      },
+      "predicate": {
+        "raw_predicate": "ARMY_WAS_WARNED",
+        "description": "Army was warned"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E4",
+          "raw_role": "Officer who set it up",
+          "role_description": "Officer who set it up"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E12",
+          "raw_role": "Village",
+          "role_description": "Village"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E23",
+          "raw_role": "Lorries",
+          "role_description": "Lorries"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F4",
+      "fact_type": "EVENT",
+      "description": "The Army stopped the lorries; Charles spoke of a valid permit but could not show it, so the goods were guarded and the petitioners were released until the next day.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "instructed Charles to produce the permit referred to by him on the next day"
+      },
+      "predicate": {
+        "raw_predicate": "LORRIES_STOPPED",
+        "description": "Lorries stopped"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E4",
+          "raw_role": "Officer in charge",
+          "role_description": "Officer in charge"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E9",
+          "raw_role": "Person who spoke",
+          "role_description": "Person who spoke"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E2",
+          "raw_role": "Persons stopped",
+          "role_description": "Persons stopped"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E23",
+          "raw_role": "Goods guarded",
+          "role_description": "Goods guarded"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F5",
+      "fact_type": "STATE",
+      "description": "On 28 October 1997 only photocopies of permits were shown; they had no inspection lines, and the goods were far more than the permits allowed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the quantity of goods seized greatly exceeded the quantity of goods referred to in the permit"
+      },
+      "predicate": {
+        "raw_predicate": "PERMIT_COPIES_DOUBTFUL",
+        "description": "Permit copies doubtful"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E2",
+          "raw_role": "Persons who showed them",
+          "role_description": "Persons who showed them"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E24",
+          "raw_role": "Permits",
+          "role_description": "Permits"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E23",
+          "raw_role": "Goods",
+          "role_description": "Goods"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F6",
+      "fact_type": "STATE",
+      "description": "By practice a permit from the Brigadier of Thalladi Army Camp was needed to move certain goods inside the island, but none was obtained.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "no such permit had been obtained"
+      },
+      "predicate": {
+        "raw_predicate": "NO_LOCAL_PERMIT",
+        "description": "No local permit"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E2",
+          "raw_role": "Persons without the permit",
+          "role_description": "Persons without the permit"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E11",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E24",
+          "raw_role": "Permit missing",
+          "role_description": "Permit missing"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F7",
+      "fact_type": "EVENT",
+      "description": "The petitioners and lorries were handed to the police, and on 1 November 1997 the Magistrate sent the petitioners to remand.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The petitioners were produced before the Magistrate of Mannar on 1st November, 1997 and were remanded"
+      },
+      "predicate": {
+        "raw_predicate": "HANDED_TO_POLICE_AND_REMANDED",
+        "description": "Handed to police and remanded"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E2",
+          "raw_role": "Persons remanded",
+          "role_description": "Persons remanded"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E23",
+          "raw_role": "Lorries handed over",
+          "role_description": "Lorries handed over"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The two applications were heard together, and the petitioners argued only on Articles 13(1) and 13(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "confined their submissions to the alleged violation of Articles 13 (1) and 13 (2) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "TWO_APPLICATIONS_HEARD",
+        "description": "Two applications heard"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E1",
+          "raw_role": "First-named petitioner",
+          "role_description": "First-named petitioner"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E2",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E3",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F9",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners said that the goods were moved because the first store was in bad repair.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the store at which the goods were originally housed was in a bad state of repair"
+      },
+      "predicate": {
+        "raw_predicate": "STORE_IN_BAD_REPAIR",
+        "description": "Store in bad repair"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E2",
+          "raw_role": "Persons making the statement",
+          "role_description": "Persons making the statement"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E8",
+          "raw_role": "Store owner",
+          "role_description": "Store owner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F10",
+      "fact_type": "CONTENTION",
+      "description": "The Senior Superintendent of Police said that the goods were far more than Mannar Island needed.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "were far larger in quantity than was reasonably necessary for sale in Mannar Island"
+      },
+      "predicate": {
+        "raw_predicate": "TOO_MANY_GOODS_FOR_ISLAND",
+        "description": "Too many goods for island"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E5",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E11",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E23",
+          "raw_role": "Goods",
+          "role_description": "Goods"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F11",
+      "fact_type": "CONTENTION",
+      "description": "The Senior Superintendent of Police said that the LTTE was known to visit Erunkulampitiya to collect items for its camps.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "to have been a place visited by the LTTE to take items for their camps in the mainland area of Vidattativu"
+      },
+      "predicate": {
+        "raw_predicate": "VILLAGE_USED_BY_LTTE",
+        "description": "Village used by ltte"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E5",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E13",
+          "raw_role": "Group",
+          "role_description": "Group"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E12",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F12",
+      "fact_type": "STATE",
+      "description": "The Court found the petitioners' reason surprising, as the state of the store was not noticed when the goods first came.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "It is surprising that this fact was realised at the time the goods first arrived in Mannar Island"
+      },
+      "predicate": {
+        "raw_predicate": "REASON_FOR_MOVE_SURPRISING",
+        "description": "Reason for move surprising"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E2",
+          "raw_role": "Persons doubted",
+          "role_description": "Persons doubted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F13",
+      "fact_type": "STATE",
+      "description": "The Court agreed that the quantity was too large for the few people and vehicles on the island.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "Considering the small civilian population and the number of motor vehicles within the island"
+      },
+      "predicate": {
+        "raw_predicate": "QUANTITY_WAS_SUSPICIOUS",
+        "description": "Quantity was suspicious"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E5",
+          "raw_role": "Person whose view was accepted",
+          "role_description": "Person whose view was accepted"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E11",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F14",
+      "fact_type": "DECISION",
+      "description": "The Court held that there were reasonable grounds to arrest and hold the petitioners under the Emergency Regulations.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the respondents had reasonable grounds to arrest and detain the petitioners"
+      },
+      "predicate": {
+        "raw_predicate": "REASONABLE_GROUNDS_FOR_ARREST",
+        "description": "Reasonable grounds for arrest"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E2",
+          "raw_role": "Persons arrested",
+          "role_description": "Persons arrested"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E19",
+          "raw_role": "Rules used",
+          "role_description": "Rules used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1999-V2-012_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that Articles 11, 13(1) and 13(2) were not violated and dismissed the applications.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "I hold that there was no violation of Articles 11, 13 (1) or 13 (2) of the Constitution and dismiss the applications"
+      },
+      "predicate": {
+        "raw_predicate": "NO_VIOLATION_DISMISSED",
+        "description": "No violation dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1999-V2-012_E15",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E16",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E18",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E2",
+          "raw_role": "Unsuccessful petitioners",
+          "role_description": "Unsuccessful petitioners"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E20",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E21",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1999-V2-012_E22",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1999-V2-012_F1",
+      "target_fact_id": "SLLR-1999-V2-012_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "STORED_THEN_MOVED",
+      "description": "The goods were moved out of the store.",
+      "evidence_text": "kept at his store known as Topaz Building"
+    },
+    {
+      "source_fact_id": "SLLR-1999-V2-012_F3",
+      "target_fact_id": "SLLR-1999-V2-012_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "WARNING_TO_STOP",
+      "description": "The lorries were stopped at the check point.",
+      "evidence_text": "about 50 metres away the lorries were stopped by Army personnel"
+    },
+    {
+      "source_fact_id": "SLLR-1999-V2-012_F4",
+      "target_fact_id": "SLLR-1999-V2-012_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_COPIES",
+      "description": "The permits were asked for.",
+      "evidence_text": "came to the Mannar Town Army Camp on 28.10.97 and produced some photocopies of permits"
+    },
+    {
+      "source_fact_id": "SLLR-1999-V2-012_F5",
+      "target_fact_id": "SLLR-1999-V2-012_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DOUBTFUL_COPIES_TO_POLICE",
+      "description": "The doubts led to the handover.",
+      "evidence_text": "In the circumstances, the lorries and the suspects were handed over to the Police"
+    },
+    {
+      "source_fact_id": "SLLR-1999-V2-012_F7",
+      "target_fact_id": "SLLR-1999-V2-012_F8",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REMAND_THEN_CASES",
+      "description": "The cases are about this arrest.",
+      "evidence_text": "since they related to essentially the same facts"
+    },
+    {
+      "source_fact_id": "SLLR-1999-V2-012_F9",
+      "target_fact_id": "SLLR-1999-V2-012_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "STORE_REASON_DOUBTED",
+      "description": "The Court doubted this reason.",
+      "evidence_text": "why it was necessary to temporarily store them instead of being transported straight away to Erunkulampitiya"
+    },
+    {
+      "source_fact_id": "SLLR-1999-V2-012_F10",
+      "target_fact_id": "SLLR-1999-V2-012_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "QUANTITY_VIEW_ACCEPTED",
+      "description": "The Court agreed with this view.",
+      "evidence_text": "I am inclined to agree that his view"
+    },
+    {
+      "source_fact_id": "SLLR-1999-V2-012_F13",
+      "target_fact_id": "SLLR-1999-V2-012_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "QUANTITY_TO_GROUNDS",
+      "description": "The large quantity raised suspicion.",
+      "evidence_text": "he suspected, therefore, that the goods might be trans-shipped"
+    },
+    {
+      "source_fact_id": "SLLR-1999-V2-012_F5",
+      "target_fact_id": "SLLR-1999-V2-012_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COPIES_TO_GROUNDS",
+      "description": "The permits did not cover the goods.",
+      "evidence_text": "Having regard to the circumstances set out above"
+    },
+    {
+      "source_fact_id": "SLLR-1999-V2-012_F6",
+      "target_fact_id": "SLLR-1999-V2-012_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "MISSING_PERMIT_TO_GROUNDS",
+      "description": "The missing permit raised suspicion.",
+      "evidence_text": "The Commanding Officer was suspicious in the circumstances"
+    },
+    {
+      "source_fact_id": "SLLR-1999-V2-012_F11",
+      "target_fact_id": "SLLR-1999-V2-012_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LTTE_PLACE_TO_GROUNDS",
+      "description": "The place itself raised suspicion.",
+      "evidence_text": "Having regard to the circumstances set out above"
+    },
+    {
+      "source_fact_id": "SLLR-1999-V2-012_F14",
+      "target_fact_id": "SLLR-1999-V2-012_F15",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "GROUNDS_TO_DISMISSAL",
+      "description": "The arrest was lawful.",
+      "evidence_text": "In the circumstances, I hold that there was no violation"
+    }
+  ],
+  "citations": []
+}

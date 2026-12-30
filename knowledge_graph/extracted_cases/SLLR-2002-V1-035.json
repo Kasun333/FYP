@@ -1,0 +1,883 @@
+{
+  "case_id": "SLLR-2002-V1-035",
+  "case_title": "W. D. B. L. M. FERNANDO v. RANAWEERA SECRETARY MINISTRY OF CULTURA",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2002-05-24",
+    "case_number": "SC APPLICATION NO. 46/99"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2002-V1-035_E1",
+      "name": "W. D. B. L. M. Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a former Senior Superintendent of Police who later worked in a Ministry."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E2",
+      "name": "Ranaweera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, Secretary to the Ministry of Cultural and Religious Affairs."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E3",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who asked again for the return of the vehicle."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E4",
+      "name": "Director of Establishments",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent, who was asked if the petitioner could buy the vehicle."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E5",
+      "name": "Police Department",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The petitioner's employer until 1992."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E6",
+      "name": "Ministry of Cultural and Religious Affairs",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The Ministry where the petitioner worked until the end of 1998."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E7",
+      "name": "Cabinet of Ministers",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that decided on the petitioner's appointments."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E9",
+      "name": "Hector Yapa, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E10",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E11",
+      "name": "Edussuriya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E12",
+      "name": "Mohan Peiris",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E13",
+      "name": "N. Pulle, State Counsel",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E14",
+      "name": "Mazda car No. 15-9892",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The official vehicle used by the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E15",
+      "name": "Public Administration Circular No. 24/93 (P6)",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The rules on buying an official vehicle at retirement, in force from 1 October 1993."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E16",
+      "name": "Letter dated 4 January 1999 (X2)",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The Director of Establishments' letter that the petitioner could not buy the vehicle."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-035_E17",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2002-V1-035_F1",
+      "fact_type": "EVENT",
+      "description": "On 6 May 1992, eight days before turning 60, the petitioner left the police post for a post in the Ministry, by a Cabinet decision.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he assumed duties in that capacity 8 days prior to his reaching the age of 60 years"
+      },
+      "predicate": {
+        "raw_predicate": "MOVED_TO_MINISTRY",
+        "description": "Moved to ministry"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E5",
+          "raw_role": "Old employer",
+          "role_description": "Old employer"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E6",
+          "raw_role": "New employer",
+          "role_description": "New employer"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E7",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F2",
+      "fact_type": "EVENT",
+      "description": "In August 1998 the petitioner became Additional Secretary on contract until 31 December 1998.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was on a contract basis"
+      },
+      "predicate": {
+        "raw_predicate": "CONTRACT_POST_UNTIL_1998",
+        "description": "Contract post until 1998"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E6",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E7",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F3",
+      "fact_type": "ACTION",
+      "description": "The petitioner applied to buy the official car, and the first respondent forwarded this with a recommendation in December 1998.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "had recommended and forwarded the said application to the 3rd respondent"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_TO_BUY_VEHICLE",
+        "description": "Asked to buy vehicle"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E2",
+          "raw_role": "Person who recommended",
+          "role_description": "Person who recommended"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E4",
+          "raw_role": "Receiver",
+          "role_description": "Receiver"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E14",
+          "raw_role": "Vehicle",
+          "role_description": "Vehicle"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E15",
+          "raw_role": "Rules relied on",
+          "role_description": "Rules relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F4",
+      "fact_type": "ACTION",
+      "description": "In January 1999 the respondents asked twice for the return of the car, as it was State property.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "requested the petitioner to return the vehicle forthwith, since it was State property"
+      },
+      "predicate": {
+        "raw_predicate": "RETURN_OF_VEHICLE_REQUESTED",
+        "description": "Return of vehicle requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E2",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E3",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Person asked",
+          "role_description": "Person asked"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E14",
+          "raw_role": "Vehicle",
+          "role_description": "Vehicle"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F5",
+      "fact_type": "ACTION",
+      "description": "On 4 January 1999 the Director of Establishments wrote that the petitioner could not buy the car, and that Cabinet approval was needed for a re-employed person.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "very clearly stated that the petitioner was not eligible to purchase the official vehicle"
+      },
+      "predicate": {
+        "raw_predicate": "DIRECTOR_SAID_NOT_ELIGIBLE",
+        "description": "Director said not eligible"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E4",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E2",
+          "raw_role": "Receiver",
+          "role_description": "Receiver"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Person not eligible",
+          "role_description": "Person not eligible"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E16",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E15",
+          "raw_role": "Rules applied",
+          "role_description": "Rules applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 18 January 1999 the petitioner complained of a coming violation of Article 12(1) and asked for the car.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "sought a direction on the respondents to transfer the ownership of the said vehicle"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E14",
+          "raw_role": "Vehicle",
+          "role_description": "Vehicle"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F7",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 26 January 1999 the Court gave leave to proceed and an interim order that the car need not be returned yet, while the respondents were absent.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "was granted interim relief as prayed for"
+      },
+      "predicate": {
+        "raw_predicate": "INTERIM_ORDER_GIVEN",
+        "description": "Interim order given"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E14",
+          "raw_role": "Vehicle",
+          "role_description": "Vehicle"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the real retirement was on 31 December 1998, so the circular gives the right to buy the car.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner's date of retirement from the Public Service should be reckoned as from"
+      },
+      "predicate": {
+        "raw_predicate": "RETIRED_ONLY_IN_1998",
+        "description": "Retired only in 1998"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E15",
+          "raw_role": "Rules relied on",
+          "role_description": "Rules relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F9",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that refusing the sale would be unfair and arbitrary and violate Article 12(1).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "would be unfair, arbitrary, malicious and tantamount to an imminent infringement"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSAL_WOULD_BE_UNFAIR",
+        "description": "Refusal would be unfair"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F10",
+      "fact_type": "CONTENTION",
+      "description": "State Counsel argued that the petitioner retired on 14 May 1992, about sixteen months before the circular came into force.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the circular (P6) was not operative then"
+      },
+      "predicate": {
+        "raw_predicate": "RETIRED_IN_1992",
+        "description": "Retired in 1992"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E15",
+          "raw_role": "Rules not yet in force",
+          "role_description": "Rules not yet in force"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F11",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner retired at 60 on 14 May 1992; the later post was on contract.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the petitioner retired on 14. 05. 1992 should be accepted"
+      },
+      "predicate": {
+        "raw_predicate": "RETIREMENT_DATE_IS_1992",
+        "description": "Retirement date is 1992"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E5",
+          "raw_role": "Employer at retirement",
+          "role_description": "Employer at retirement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F12",
+      "fact_type": "DECISION",
+      "description": "The Court held that the circular does not allow the petitioner to buy the car, and that no violation was shown.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the petitioner is not entitled to purchase the vehicle he was using"
+      },
+      "predicate": {
+        "raw_predicate": "NO_RIGHT_TO_BUY_VEHICLE",
+        "description": "No right to buy vehicle"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E14",
+          "raw_role": "Vehicle",
+          "role_description": "Vehicle"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E15",
+          "raw_role": "Rules applied",
+          "role_description": "Rules applied"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E17",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F13",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner would have known of the Director's letter, hid it and so misled the Court.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the petitioner had been guilty of suppressing a material fact from Court"
+      },
+      "predicate": {
+        "raw_predicate": "LETTER_HIDDEN_FROM_COURT",
+        "description": "Letter hidden from court"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Person who hid the letter",
+          "role_description": "Person who hid the letter"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E16",
+          "raw_role": "Letter hidden",
+          "role_description": "Letter hidden"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F14",
+      "fact_type": "DECISION",
+      "description": "A person who asks a court for relief must tell all material facts fully and honestly, or gets no relief.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "This contractual relationship requires the petitioner to disclose all material facts correctly and frankly"
+      },
+      "predicate": {
+        "raw_predicate": "DUTY_OF_FULL_DISCLOSURE",
+        "description": "Duty of full disclosure"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner kept using government property without a right, and should have returned it when asked.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "had brought about a situation whereby he had continued to use the vehicle in question although he was not entitled to do so"
+      },
+      "predicate": {
+        "raw_predicate": "VEHICLE_SHOULD_HAVE_BEEN_RETURNED",
+        "description": "Vehicle should have been returned"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Person who kept the car",
+          "role_description": "Person who kept the car"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E14",
+          "raw_role": "Vehicle",
+          "role_description": "Vehicle"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-035_F16",
+      "fact_type": "DECISION",
+      "description": "The application was dismissed with costs of Rs. 15,000.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the petitioner's application is dismissed with costs fixed at Rs. 15,000"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-035_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-035_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F1",
+      "target_fact_id": "SLLR-2002-V1-035_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "FIRST_POST_THEN_CONTRACT",
+      "description": "The contract post came in 1998.",
+      "evidence_text": "by the suppression of the existing post of Senior Assistant Secretary"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F2",
+      "target_fact_id": "SLLR-2002-V1-035_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CONTRACT_THEN_APPLICATION",
+      "description": "The application was made near the end of the contract.",
+      "evidence_text": "the petitioner had submitted to the 1st respondent an"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F3",
+      "target_fact_id": "SLLR-2002-V1-035_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPLICATION_TO_REPLY",
+      "description": "The Director was asked for advice.",
+      "evidence_text": "The 1st respondent had sought clarification from the 3rd respondent"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F4",
+      "target_fact_id": "SLLR-2002-V1-035_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "RETURN_REQUEST_TO_CASE",
+      "description": "The petitioner feared a refusal.",
+      "evidence_text": "The petitioner fearing that respondents would refuse his application"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F6",
+      "target_fact_id": "SLLR-2002-V1-035_F7",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "APPLICATION_TO_INTERIM_ORDER",
+      "description": "The Court gave the interim order asked for.",
+      "evidence_text": "to defer the recall of the vehicle until the final determination of this application"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F8",
+      "target_fact_id": "SLLR-2002-V1-035_F11",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "LATER_RETIREMENT_REJECTED",
+      "description": "It would mean retirement at more than 66.",
+      "evidence_text": "Such a conclusion would create an absurd situation in the public service"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F10",
+      "target_fact_id": "SLLR-2002-V1-035_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATE_COUNSEL_ACCEPTED",
+      "description": "The Court agreed with State Counsel.",
+      "evidence_text": "the contention of learned State Counsel"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F2",
+      "target_fact_id": "SLLR-2002-V1-035_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTRACT_SHOWS_RETIREMENT",
+      "description": "The later work was only a contract.",
+      "evidence_text": "as seen from his letter of appointment marked P5"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F11",
+      "target_fact_id": "SLLR-2002-V1-035_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RETIREMENT_DATE_TO_NO_RIGHT",
+      "description": "The circular came after the retirement.",
+      "evidence_text": "about sixteen months after the date of the petitioner's retirement"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F5",
+      "target_fact_id": "SLLR-2002-V1-035_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DIRECTORS_LETTER_TO_NO_RIGHT",
+      "description": "The Director had said the same.",
+      "evidence_text": "finds further support from the letter written by the 3rd respondent"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F9",
+      "target_fact_id": "SLLR-2002-V1-035_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "UNFAIRNESS_CLAIM_REJECTED",
+      "description": "The Court found no violation.",
+      "evidence_text": "the petitioner has failed to establish that there has been an 150 infringement of a fundamental right"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F7",
+      "target_fact_id": "SLLR-2002-V1-035_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ORDER_GOT_BY_HIDING",
+      "description": "The Court would not have given the order if it knew.",
+      "evidence_text": "obtained an interim order which this Court would not have made"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F13",
+      "target_fact_id": "SLLR-2002-V1-035_F15",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "HIDDEN_LETTER_TO_USE_OF_CAR",
+      "description": "The order let the petitioner keep the car.",
+      "evidence_text": "the petitioner by suppressing a material fact from Court"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F12",
+      "target_fact_id": "SLLR-2002-V1-035_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "NO_RIGHT_TO_DISMISSAL",
+      "description": "This is one reason for the dismissal.",
+      "evidence_text": "For the aforesaid reasons"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F14",
+      "target_fact_id": "SLLR-2002-V1-035_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCLOSURE_RULE_TO_DISMISSAL",
+      "description": "Such a person gets no relief.",
+      "evidence_text": "will not be entitled to obtain redress from Court"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-035_F13",
+      "target_fact_id": "SLLR-2002-V1-035_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "HIDDEN_LETTER_TO_DISMISSAL",
+      "description": "This is the other reason for the dismissal.",
+      "evidence_text": "clearly showed a lack of uberrima tides on his part"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1997-V1-044",
+      "cited_case_title": "Blanca Diamonds (Pvt) Limited v. Wilfred Van Els and Two Others (1997) 1 Sri LR 360",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "that the contractual obligation which a party enters into with the Court, requires the need to disclose uberrima fides"
+    }
+  ]
+}

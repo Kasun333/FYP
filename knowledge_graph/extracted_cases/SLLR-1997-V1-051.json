@@ -1,0 +1,886 @@
+{
+  "case_id": "SLLR-1997-V1-051",
+  "case_title": "DHANAPALA v. DISSANAYAKE PROVINCIAL DIRECTOR OF EDUCATION AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1997-04-04",
+    "case_number": "S.C. APPLICATION NO. 145/95."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1997-V1-051_E1",
+      "name": "Dhanapala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Class II officer of the Sri Lanka Education Administrative Service."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E2",
+      "name": "Dissanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Provincial Director of Education, named first among the respondents."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E3",
+      "name": "Secretary of the Education Service Board",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who ordered the transfer."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E4",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer appointed to the petitioner's post."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E5",
+      "name": "Education Service Board of the Public Service Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The national body that appointed and promoted the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E6",
+      "name": "Public Service Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The national body with control over officers of a National Service."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E7",
+      "name": "North Central Provincial Council",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The council that the petitioner served."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E8",
+      "name": "Ministry of Education and Higher Education",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The Ministry to which the petitioner was transferred."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E9",
+      "name": "Minister of Education of the Provincial Council",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The provincial Minister who objected to the transfer."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E10",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E11",
+      "name": "Dr. Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E12",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E13",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E14",
+      "name": "L. C. Seneviratne, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E15",
+      "name": "Dimbulagala Division Education Office",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The office of which the petitioner was in charge."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E16",
+      "name": "Transfer letter of 31 March 1995",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The letter that ordered the transfer."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E17",
+      "name": "Public Administration Circular No. 25/91",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "A circular on officers released to Provincial Councils for four years."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E18",
+      "name": "Public Administration Circular No. 56/89 (1)",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "A circular of 23 April 1993 that keeps such officers under the national Board."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E19",
+      "name": "Letter of 19 October 1993",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "A letter (P9) asking the petitioner to agree to serve the provincial office."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E20",
+      "name": "Appendix III.3 of the Provincial Council List",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The part of the Thirteenth Amendment on the transfer and control of educational staff."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-051_E21",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1997-V1-051_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner became a teacher in 1967 and was appointed and promoted by the national Board from 1981, reaching Class II in 1992.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "All the appointments and promotions since 1981 were made by the Education Service Board of the Public Service Commission"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_IN_NATIONAL_SERVICE",
+        "description": "Petitioner in national service"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E5",
+          "raw_role": "Body that appointed",
+          "role_description": "Body that appointed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F2",
+      "fact_type": "STATE",
+      "description": "From 1989 the petitioner worked for the North Central Provincial Council and in 1994 was put in charge of the Dimbulagala Division.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "In 1994 he was appointed Deputy Director of Education in charge of the Dimbulagala Division"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_SERVED_PROVINCE",
+        "description": "Petitioner served province"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E7",
+          "raw_role": "Council served",
+          "role_description": "Council served"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E15",
+          "raw_role": "Office",
+          "role_description": "Office"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E2",
+          "raw_role": "Officer who made the 1993 and 1994 appointments",
+          "role_description": "Officer who made the 1993 and 1994 appointments"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F3",
+      "fact_type": "ACTION",
+      "description": "On 31 March 1995 the Secretary of the national Board transferred the petitioner to the Ministry, and the fourth respondent was put in the post.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "transferred the petitioner to the Ministry of Education and Higher Education"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_TRANSFERRED",
+        "description": "Petitioner transferred"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E3",
+          "raw_role": "Person who ordered it",
+          "role_description": "Person who ordered it"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E5",
+          "raw_role": "Board",
+          "role_description": "Board"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Officer transferred",
+          "role_description": "Officer transferred"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E8",
+          "raw_role": "New workplace",
+          "role_description": "New workplace"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E4",
+          "raw_role": "Officer who took over",
+          "role_description": "Officer who took over"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E16",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F4",
+      "fact_type": "ACTION",
+      "description": "The petitioner appealed on 18 April 1995 but got no answer.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "appealed against the transfer, but received no response"
+      },
+      "predicate": {
+        "raw_predicate": "APPEAL_NOT_ANSWERED",
+        "description": "Appeal not answered"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Person who appealed",
+          "role_description": "Person who appealed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E3",
+          "raw_role": "Person addressed",
+          "role_description": "Person addressed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that the transfer violated Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The petitioner alleged that his fundamental rights guaranteed by Article 12(1) of the Constitution have been violated by his transfer"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E21",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F6",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that there was a release to the Provincial Council, so no transfer was possible without its approval, which it refused.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he could not be transferred without the approval of the Head of the relevant Department of the Provincial Council"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASED_TO_PROVINCE",
+        "description": "Released to province"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Person making the argument",
+          "role_description": "Person making the argument"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E7",
+          "raw_role": "Council",
+          "role_description": "Council"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E9",
+          "raw_role": "Person who objected",
+          "role_description": "Person who objected"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E17",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that the Secretary had no power to make the transfer and broke a legitimate expectation of serving the Council.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "frustrate his legitimate expectation of serving the North Central Provincial Council"
+      },
+      "predicate": {
+        "raw_predicate": "EXPECTATION_TO_SERVE_PROVINCE",
+        "description": "Expectation to serve province"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Person making the argument",
+          "role_description": "Person making the argument"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E3",
+          "raw_role": "Person said to have no power",
+          "role_description": "Person said to have no power"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E7",
+          "raw_role": "Council",
+          "role_description": "Council"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that Circular No. 56/89 (1) goes against the Thirteenth Amendment, which gives control of such officers to the Provincial Council, and that the officer must agree.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "this circular is contrary to the Constitution which by the 13th Amendment Provincial Council List has vested the transfer and disciplinary control of such officers in the Provincial Council"
+      },
+      "predicate": {
+        "raw_predicate": "CIRCULAR_AGAINST_CONSTITUTION",
+        "description": "Circular against constitution"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E18",
+          "raw_role": "Circular challenged",
+          "role_description": "Circular challenged"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E20",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F9",
+      "fact_type": "STATE",
+      "description": "The Court held that there was no proof that the petitioner was formally released on secondment, and that the letter of October 1993 has little value.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "there was no evidence placed before us to show that he had been released to serve the Provincial Council on secondment"
+      },
+      "predicate": {
+        "raw_predicate": "SECONDMENT_NOT_PROVED",
+        "description": "Secondment not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Person who gave no proof",
+          "role_description": "Person who gave no proof"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E19",
+          "raw_role": "Letter of little value",
+          "role_description": "Letter of little value"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that on the date of the transfer the petitioner was under the national Board by Circular No. 56/89 (1), even if released on secondment.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner was subject to the authority of the Education Service Board of the Public Service Commission in terms of Circular No. 56/89 (1)"
+      },
+      "predicate": {
+        "raw_predicate": "NATIONAL_BOARD_HAD_CONTROL",
+        "description": "National board had control"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E5",
+          "raw_role": "Body with control",
+          "role_description": "Body with control"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E18",
+          "raw_role": "Circular applied",
+          "role_description": "Circular applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F11",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner never joined the provincial public service, so no consent was needed for the transfer.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the question of obtaining his consent before he was transferred does not arise"
+      },
+      "predicate": {
+        "raw_predicate": "CONSENT_NOT_NEEDED",
+        "description": "Consent not needed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F12",
+      "fact_type": "DECISION",
+      "description": "Under Appendix III.3 a Provincial Council controls only two groups of education officers: those on secondment and those in the provincial public service.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "there are two kinds of officers who are subject to the power of transfer and"
+      },
+      "predicate": {
+        "raw_predicate": "PROVINCE_CONTROLS_TWO_GROUPS",
+        "description": "Province controls two groups"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E20",
+          "raw_role": "Provision interpreted",
+          "role_description": "Provision interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F13",
+      "fact_type": "DECISION",
+      "description": "A third group, national officers who only help a Provincial Council without secondment, stays under the Public Service Commission; the petitioner belongs to it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "Persons in the third group would remain subject to the powers of transfer and disciplinary control of the Public Service Commission"
+      },
+      "predicate": {
+        "raw_predicate": "THIRD_GROUP_STAYS_NATIONAL",
+        "description": "Third group stays national"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E6",
+          "raw_role": "Body with control",
+          "role_description": "Body with control"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Member of the third group",
+          "role_description": "Member of the third group"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that other officers in the same position were also transferred, so there was no unfair discrimination.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "other officers having the status of the petitioner have also been transferred and that there has been no invidious discrimination"
+      },
+      "predicate": {
+        "raw_predicate": "NO_DISCRIMINATION_SHOWN",
+        "description": "No discrimination shown"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E3",
+          "raw_role": "Person who gave the evidence",
+          "role_description": "Person who gave the evidence"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Officer compared",
+          "role_description": "Officer compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that the transfer was valid and did not break any legitimate expectation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the transfer of the petitioner was valid and in no way frustrates his legitimate expectations"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFER_VALID",
+        "description": "Transfer valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E16",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-051_F16",
+      "fact_type": "DECISION",
+      "description": "The Court declared that Article 12(1) was not violated and dismissed the petition, without costs because the questions were important.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "have not been violated and make order dismissing the petition"
+      },
+      "predicate": {
+        "raw_predicate": "PETITION_DISMISSED",
+        "description": "Petition dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-051_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E1",
+          "raw_role": "Person who lost",
+          "role_description": "Person who lost"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-051_E21",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F1",
+      "target_fact_id": "SLLR-1997-V1-051_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "NATIONAL_SERVICE_THEN_PROVINCE",
+      "description": "The petitioner served the Council while in the National Service.",
+      "evidence_text": "The petitioner served as Education Officer of the North Central Provincial Council from July to September 1989"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F2",
+      "target_fact_id": "SLLR-1997-V1-051_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "PROVINCE_THEN_TRANSFER",
+      "description": "The petitioner was moved from this post.",
+      "evidence_text": "By a letter dated 31 March 1995"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F3",
+      "target_fact_id": "SLLR-1997-V1-051_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TRANSFER_TO_APPEAL",
+      "description": "The petitioner appealed to the Board.",
+      "evidence_text": "The petitioner in his letter dated 18 April 1995"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F3",
+      "target_fact_id": "SLLR-1997-V1-051_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "TRANSFER_TO_APPLICATION",
+      "description": "The petitioner challenged the transfer.",
+      "evidence_text": "by his transfer to the Ministry of Education and Higher Education"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F6",
+      "target_fact_id": "SLLR-1997-V1-051_F9",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "RELEASE_NOT_SHOWN",
+      "description": "The petitioner could not prove the release.",
+      "evidence_text": "it does not evidence the fact that the petitioner had been seconded for service"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F8",
+      "target_fact_id": "SLLR-1997-V1-051_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "FULL_PROVINCIAL_CONTROL_REJECTED",
+      "description": "Control is given to the provinces only in part.",
+      "evidence_text": "there is no unqualified devolution"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F9",
+      "target_fact_id": "SLLR-1997-V1-051_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_SECONDMENT_TO_THIRD_GROUP",
+      "description": "Without secondment the petitioner is in neither provincial group.",
+      "evidence_text": "he has not been seconded nor is he a member of the provincial public service"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F12",
+      "target_fact_id": "SLLR-1997-V1-051_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TWO_GROUPS_LEAVE_A_THIRD",
+      "description": "Officers outside the two groups form a third.",
+      "evidence_text": "The petitioner does not belong to either class of officers"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F1",
+      "target_fact_id": "SLLR-1997-V1-051_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STILL_NATIONAL_OFFICER",
+      "description": "The national Board promoted the petitioner while in the province.",
+      "evidence_text": "The petitioner continued to be a member of the Sri Lanka Education Service"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F10",
+      "target_fact_id": "SLLR-1997-V1-051_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CIRCULAR_TO_VALID_TRANSFER",
+      "description": "The Board had the power.",
+      "evidence_text": "could legitimately have been transferred by that Board"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F11",
+      "target_fact_id": "SLLR-1997-V1-051_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_CONSENT_TO_VALID_TRANSFER",
+      "description": "The transfer needed no consent.",
+      "evidence_text": "The petitioner was neither transferred nor appointed to the provincial Public Service"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F13",
+      "target_fact_id": "SLLR-1997-V1-051_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "THIRD_GROUP_TO_VALID_TRANSFER",
+      "description": "The Public Service Commission could transfer the petitioner.",
+      "evidence_text": "In the circumstances, I am of the view"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F7",
+      "target_fact_id": "SLLR-1997-V1-051_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EXPECTATION_REJECTED",
+      "description": "There was no such expectation.",
+      "evidence_text": "in no way frustrates his legitimate expectations"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F14",
+      "target_fact_id": "SLLR-1997-V1-051_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_DISCRIMINATION_TO_DISMISSAL",
+      "description": "The petitioner was not treated differently.",
+      "evidence_text": "there has been no invidious discrimination"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-051_F15",
+      "target_fact_id": "SLLR-1997-V1-051_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VALID_TRANSFER_TO_DISMISSAL",
+      "description": "A valid transfer does not break Article 12(1).",
+      "evidence_text": "For the reasons set out above"
+    }
+  ],
+  "citations": []
+}

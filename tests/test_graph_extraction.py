@@ -75,6 +75,66 @@ class GraphExtractionTests(TestCase):
         self.assertEqual(graph, self.run_offline("v16", run_case.OLLAMA))
         self.assertEqual(self.calls, ["combined"])
 
+    def test_v20_adds_cited_case_ids_and_v16_does_not(self):
+        original = self.reply_for
+
+        def with_citation(body, schema):
+            citation = {"cited_case_title": "Fernando v. Jayaratna", "citation_reference": "(1974) 78 NLR 123",
+                        "citation_treatment": "REFERRED_TO", "source": ["Q2"]}
+            return {**original(body, schema), "citations": [citation]}
+
+        text = self.case.text.replace(self.evidence, self.evidence + "\nFernando v. Jayaratna (1974) 78 NLR 123.")
+        self.case = Case(self.case.case_id, self.case.title, self.case.metadata, text, digest(text.encode()))
+        self.reply_for = with_citation
+        self.assertEqual([case_pipeline.uses_citation_ids(v) for v in ("v16", "v16-c600", "v16_x", "v20", "v20-c600")],
+                         [False, False, False, True, True])
+        old = self.run_offline("v16", run_case.OLLAMA)
+        new = self.run_offline("v20", run_case.OLLAMA, citation_ids=True)
+        self.assertEqual(new, self.run_offline("v20", run_case.OLLAMA, citation_ids=True))
+        self.assertIsNone(old["citations"][0]["cited_case_id"])
+        self.assertEqual(new["citations"][0]["cited_case_id"], "NLR-78-123")
+        self.assertEqual(new["facts"], old["facts"])
+        report = read_json(self.root / "runs/v20/SLLR-TEST/reports/pipeline_report.json")
+        self.assertEqual((report["citations_with_id"], report["citations_to_check"]), (1, []))
+
+    def test_v20_adds_a_listed_case_that_the_model_missed(self):
+        text = self.case.text.replace(self.evidence, self.evidence + "\nCases referred to:\n1. Dias v. Mendis 52 NLR 324.")
+        self.case = Case(self.case.case_id, self.case.title, self.case.metadata, text, digest(text.encode()))
+        graph = self.run_offline("v20", run_case.OLLAMA, citation_ids=True)
+        self.assertEqual(graph["citations"], [{
+            "cited_case_id": "NLR-52-324", "cited_case_title": "Dias v. Mendis 52 NLR 324",
+            "citation_treatment": "REFERRED_TO", "evidence_text": "Dias v. Mendis 52 NLR 324."}])
+        report = read_json(self.root / "runs/v20/SLLR-TEST/reports/pipeline_report.json")
+        self.assertEqual((report["citations_from_model"], report["citations_with_id"]), (0, 1))
+
+    def test_whole_case_links_are_added_only_when_asked(self):
+        original = self.reply_for
+
+        def reply(body, schema):
+            if "links" in schema["properties"]:
+                self.calls.append("case_links")
+                return {"links": [{"target": "F2", "source": "F1", "type": "PRECEDES"}]}
+            result = original(body, schema)
+            if result.get("facts"):
+                row = result["facts"][0]
+                result["facts"] = [row, {**row, "fact_id": "F2", "description": "The letter was returned later.", "source": ["Q2"],
+                                         "predicate": {"raw_predicate": "returned", "predicate_description": "Returned"}}]
+            return result
+
+        text = self.case.text.replace(self.evidence, self.evidence + "\nThe letter was returned later.")
+        self.case = Case(self.case.case_id, self.case.title, self.case.metadata, text, digest(text.encode()))
+        self.reply_for = reply
+        self.assertFalse(run_case.LINK_WHOLE_CASE)
+        self.assertEqual(self.run_offline("v20", run_case.OLLAMA, citation_ids=True)["fact_relationships"], [])
+        self.assertNotIn("case_links", self.calls)
+        # A finished case only sends the new requests, because its chunks are saved.
+        before = len(self.calls)
+        graph = self.run_offline("v20", run_case.OLLAMA, citation_ids=True, link_whole_case=True)
+        self.assertEqual(self.calls[before:], ["case_links"])
+        link, = graph["fact_relationships"]
+        self.assertEqual((link["source_fact_id"], link["target_fact_id"], link["relationship_type"], link["evidence_text"]),
+                         ("SLLR-TEST_F1", "SLLR-TEST_F2", "PRECEDES", "The letter was returned later."))
+
     def test_v16_record_requests(self):
         with patch.object(case_pipeline, "DIRECT_RECORD_TOKENS", 1):
             self.run_offline("v16-trial", run_case.OLLAMA)

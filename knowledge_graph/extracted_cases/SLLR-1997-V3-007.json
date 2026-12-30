@@ -1,0 +1,902 @@
+{
+  "case_id": "SLLR-1997-V3-007",
+  "case_title": "DONA DIANA PEARLY v. PREMARATNE ACTING SECRETARY EDUCATIONAL SERVICE BOARD",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1997-07-30",
+    "case_number": "S.C. APPLICATION NO. 790/96."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1997-V3-007_E1",
+      "name": "Dona Diana Pearly",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a candidate for a post of Assistant English Teacher."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E2",
+      "name": "Premaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, the Acting Secretary of the Education Services Committee."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E3",
+      "name": "Education Services Committee of the Public Service Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body responsible for choosing the teachers."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E4",
+      "name": "Commissioner-General of Examinations",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who held the examination and gave the wrong marks."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E5",
+      "name": "Thirty-three other candidates",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Candidates whose marks had the same error."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E6",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E8",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E9",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E10",
+      "name": "Anandacoomaraswamy, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E11",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Chula Bandara."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E12",
+      "name": "S. Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "State Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E13",
+      "name": "District English Language Improvement Centre course",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The training course (DELIC) for future English teachers."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E14",
+      "name": "Scheme of recruitment",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The gazetted rules for choosing Assistant English Teachers."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E15",
+      "name": "Letter of 23 January 1995",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The letter admitting the petitioner to the course."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E16",
+      "name": "Letter of 5 November 1995",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The letter correcting the petitioner's marks."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-007_E17",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality and the equal protection of the law."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1997-V3-007_F1",
+      "fact_type": "STATE",
+      "description": "Under the scheme, the best candidates in an examination get direct appointments, and the next in merit are chosen for a course and appointed after passing it.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "they would be considered for selection to follow the District English Language Improvement Centre"
+      },
+      "predicate": {
+        "raw_predicate": "RULES_FOR_TEACHERS",
+        "description": "Rules for teachers"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E14",
+          "raw_role": "Rules",
+          "role_description": "Rules"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E3",
+          "raw_role": "Body that made them",
+          "role_description": "Body that made them"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E13",
+          "raw_role": "Course",
+          "role_description": "Course"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner sat for the examination in June 1994 and was told that the mark was 53 out of 100, giving the 126th place.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "her total marks as“053 OUT OF 100 (ZERO-FIVE-THREE)\""
+      },
+      "predicate": {
+        "raw_predicate": "WRONG_MARKS_GIVEN",
+        "description": "Wrong marks given"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E4",
+          "raw_role": "Officer who gave the marks",
+          "role_description": "Officer who gave the marks"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F3",
+      "fact_type": "ACTION",
+      "description": "The petitioner was admitted to the course from February 1995, by a letter that promised a post after success but allowed removal if found ineligible.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "informing her of her selection for the 1995 DELIC course commencing 7.2.95"
+      },
+      "predicate": {
+        "raw_predicate": "ADMITTED_TO_COURSE",
+        "description": "Admitted to course"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E13",
+          "raw_role": "Course",
+          "role_description": "Course"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E15",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F4",
+      "fact_type": "ACTION",
+      "description": "In November 1995 the petitioner was told that the mark was 53 out of 200 and that the place had changed, but not how; it had fallen to 2403.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "she had received 53 marks out of 200, and that her place in order of merit had changed, but not how it had changed"
+      },
+      "predicate": {
+        "raw_predicate": "MARKS_CORRECTED",
+        "description": "Marks corrected"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E4",
+          "raw_role": "Officer who corrected it",
+          "role_description": "Officer who corrected it"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E16",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E2",
+          "raw_role": "Person who knew the new place",
+          "role_description": "Person who knew the new place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F5",
+      "fact_type": "EVENT",
+      "description": "The petitioner was still allowed to finish the course and was told in May 1996 of passing the final examination.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "She was nevertheless allowed to complete the course"
+      },
+      "predicate": {
+        "raw_predicate": "COURSE_COMPLETED",
+        "description": "Course completed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E13",
+          "raw_role": "Course",
+          "role_description": "Course"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "In November 1996 the petitioner learnt that others had got posts and complained of a violation of Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "she filed this application on 26.11.96 complaining that she had not been given one"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F7",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that, once admitted to the course, passing it was enough for a post.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "she was entitled to a teaching appointment"
+      },
+      "predicate": {
+        "raw_predicate": "COURSE_GIVES_RIGHT_TO_POST",
+        "description": "Course gives right to post"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E11",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E13",
+          "raw_role": "Course",
+          "role_description": "Course"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E14",
+          "raw_role": "Rules relied on",
+          "role_description": "Rules relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F8",
+      "fact_type": "CONTENTION",
+      "description": "State Counsel accepted the hardship but argued that the petitioner should sue for damages, and that the fault was of the Commissioner-General, who is not a party.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the petitioner's remedy was elsewhere"
+      },
+      "predicate": {
+        "raw_predicate": "REMEDY_IS_ELSEWHERE",
+        "description": "Remedy is elsewhere"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E4",
+          "raw_role": "Person said to be at fault",
+          "role_description": "Person said to be at fault"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F9",
+      "fact_type": "CONTENTION",
+      "description": "State Counsel argued that the complaint about delay was not in the petition and came more than a year after the correction.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "it was out of time because the petition was filed more than one year after the error was corrected"
+      },
+      "predicate": {
+        "raw_predicate": "DELAY_POINT_NEW_AND_LATE",
+        "description": "Delay point new and late"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F10",
+      "fact_type": "DECISION",
+      "description": "The Court held that a post needs both success in the course and merit in the examination, so an unqualified person cannot be appointed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "not only the successful completion of the DELIC course, but also merit"
+      },
+      "predicate": {
+        "raw_predicate": "MERIT_ALSO_REQUIRED",
+        "description": "Merit also required"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E14",
+          "raw_role": "Rules interpreted",
+          "role_description": "Rules interpreted"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Candidate not qualified",
+          "role_description": "Candidate not qualified"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F11",
+      "fact_type": "DECISION",
+      "description": "Making a mistake and correcting it does not by itself break equality.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "To make a mistake, and to correct it, by itself involves no breach of equality or equal protection"
+      },
+      "predicate": {
+        "raw_predicate": "CORRECTION_ITSELF_IS_FAIR",
+        "description": "Correction itself is fair"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E17",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F12",
+      "fact_type": "DECISION",
+      "description": "Public bodies must correct errors quickly and without undue harm, and must tell the person what the effect is.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the process of correcting errors must not cause undue harm, loss, or prejudice"
+      },
+      "predicate": {
+        "raw_predicate": "ERRORS_MUST_BE_CORRECTED_QUICKLY",
+        "description": "Errors must be corrected quickly"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E3",
+          "raw_role": "Body bound",
+          "role_description": "Body bound"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that it was unreasonable to take over eight months to correct the error, although it was suspected at the interview, and over a year without telling the petitioner the effect.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "a delay of over eight months in correcting the error, and the failure for over a year to say how it affected her"
+      },
+      "predicate": {
+        "raw_predicate": "DELAY_UNREASONABLE",
+        "description": "Delay unreasonable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E3",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Person harmed",
+          "role_description": "Person harmed"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E5",
+          "raw_role": "Candidates with the same error",
+          "role_description": "Candidates with the same error"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that the Committee was responsible for the whole selection, and that both it and the Commissioner-General acted for the State.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "both were acting as agencies of the State"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_IS_RESPONSIBLE",
+        "description": "State is responsible"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E3",
+          "raw_role": "State agency",
+          "role_description": "State agency"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E4",
+          "raw_role": "State agency",
+          "role_description": "State agency"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E6",
+          "raw_role": "Body responsible",
+          "role_description": "Body responsible"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F15",
+      "fact_type": "DECISION",
+      "description": "A court may give relief on what the facts show, even if the petition claimed more or claimed it differently.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "should not ordinarily debar a Court from granting relief on the basis of what the facts actually establish"
+      },
+      "predicate": {
+        "raw_predicate": "RELIEF_ON_PROVED_FACTS",
+        "description": "Relief on proved facts"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F16",
+      "fact_type": "STATE",
+      "description": "The Court held that the application was in time, because the petitioner knew of the violation only in November 1996.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "It was only when she became aware in November 1996 that others had received appointments that she knew that her rights had been infringed"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_IN_TIME",
+        "description": "Application in time"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F17",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner's right to the equal protection of the law was violated.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the petitioner’s fundamental right to the equal protection of the law has been infringed"
+      },
+      "predicate": {
+        "raw_predicate": "EQUAL_PROTECTION_VIOLATED",
+        "description": "Equal protection violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E3",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E17",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-007_F18",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay the petitioner Rs. 25,000 as compensation and costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "direct the State to pay her a sum of Rs. 25,000/- as compensation"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-007_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E6",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-007_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F1",
+      "target_fact_id": "SLLR-1997-V3-007_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RULES_THEN_EXAMINATION",
+      "description": "The examination was held under these rules.",
+      "evidence_text": "Having sat for the examination in June 1994"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F2",
+      "target_fact_id": "SLLR-1997-V3-007_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "WRONG_MARKS_TO_ADMISSION",
+      "description": "The wrong marks made the petitioner seem eligible.",
+      "evidence_text": "was thereby eligible for selection for the DELIC course"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F3",
+      "target_fact_id": "SLLR-1997-V3-007_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ADMISSION_THEN_CORRECTION",
+      "description": "The correction came near the end of the course.",
+      "evidence_text": "Shortly before the end of the DELIC course"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F4",
+      "target_fact_id": "SLLR-1997-V3-007_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CORRECTION_THEN_COMPLETION",
+      "description": "The petitioner was not removed.",
+      "evidence_text": "no action was taken to discontinue her from the DELIC course"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F5",
+      "target_fact_id": "SLLR-1997-V3-007_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "COMPLETION_THEN_APPLICATION",
+      "description": "The petitioner waited for a post.",
+      "evidence_text": "In November 1996, she came to know that some of her colleagues had received teaching appointments"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F7",
+      "target_fact_id": "SLLR-1997-V3-007_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "RIGHT_TO_POST_REJECTED",
+      "description": "Merit remains a condition.",
+      "evidence_text": "it did not cease to be relevant for appointment"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F12",
+      "target_fact_id": "SLLR-1997-V3-007_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "QUICK_CORRECTION_RULE_APPLIED",
+      "description": "The Committee was too slow.",
+      "evidence_text": "That was all the more reason why prompt action should have been taken"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F8",
+      "target_fact_id": "SLLR-1997-V3-007_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OTHER_REMEDY_ARGUMENT_REJECTED",
+      "description": "The State is responsible in any case.",
+      "evidence_text": "it is against the State that the petitioner now seeks relief"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F9",
+      "target_fact_id": "SLLR-1997-V3-007_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "TIME_ARGUMENT_REJECTED",
+      "description": "The petitioner did not know earlier.",
+      "evidence_text": "That objection fails"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F9",
+      "target_fact_id": "SLLR-1997-V3-007_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NEW_POINT_ARGUMENT_REJECTED",
+      "description": "The facts were already in the petition.",
+      "evidence_text": "the same facts on which she relied showed that she had been denied equal protection"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F13",
+      "target_fact_id": "SLLR-1997-V3-007_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DELAY_TO_VIOLATION",
+      "description": "The delay denied the protection of the law.",
+      "evidence_text": "constituting, in the circumstances, a denial of the equal protection of the law"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F14",
+      "target_fact_id": "SLLR-1997-V3-007_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATE_RESPONSIBILITY_TO_VIOLATION",
+      "description": "The delay was an act of the State.",
+      "evidence_text": "whether it was the responsibility of that Committee or the Commissioner-General"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F15",
+      "target_fact_id": "SLLR-1997-V3-007_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FACTS_TO_VIOLATION",
+      "description": "The Court could give this relief.",
+      "evidence_text": "a claim which is an alternative to that claimed in the petition"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F16",
+      "target_fact_id": "SLLR-1997-V3-007_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "IN_TIME_TO_VIOLATION",
+      "description": "The case could be decided.",
+      "evidence_text": "her rights had been infringed"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F11",
+      "target_fact_id": "SLLR-1997-V3-007_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAIR_CORRECTION_TO_NO_POST",
+      "description": "Refusing the post after the correction was fair.",
+      "evidence_text": "the consequent refusal of an appointment to her, did not deny her equal treatment"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-007_F17",
+      "target_fact_id": "SLLR-1997-V3-007_F18",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The payment is for the violation.",
+      "evidence_text": "for the breach of that right, and not on account of delictual damages"
+    }
+  ],
+  "citations": []
+}

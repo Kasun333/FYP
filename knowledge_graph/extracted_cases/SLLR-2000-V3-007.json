@@ -1,0 +1,1356 @@
+{
+  "case_id": "SLLR-2000-V3-007",
+  "case_title": "JAYARATNE v. FERNANDO AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2000-07-14",
+    "case_number": "SC APPLICATION NO. 333/98"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2000-V3-007_E1",
+      "name": "Jayaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a clerk in the Railway Department."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E2",
+      "name": "Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chairman of the Housing Committee, who supported the petitioner's claim."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Chief Mechanical Engineer, who is the Allocating Authority."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E5",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Senior Administrative Officer in the General Manager's Office."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E6",
+      "name": "Fourth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Additional General Manager, Administration."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E7",
+      "name": "Fifth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The General Manager of Railways."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E8",
+      "name": "Seventh respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Deputy Minister, who was acting Minister in November 1997."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E9",
+      "name": "Eighth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Minister of Transport and Highways."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E10",
+      "name": "Ninth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Another clerk, who wanted the same quarters."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E11",
+      "name": "Housing Committee",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The committee that advises on giving out quarters."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E12",
+      "name": "Mr G",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who shared quarters T.3/7 with the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E13",
+      "name": "Director of Establishments",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who advised on the five-year rule."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E14",
+      "name": "Railway quarters No. G.3/2 at Ratmalana",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The disputed quarters."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E15",
+      "name": "Railway quarters No. T.3/7",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The quarters shared by the petitioner from 1990 to 1994."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E16",
+      "name": "Railway quarters No. A.4",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The flat used by the ninth respondent since 1992."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E17",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E18",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E19",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E20",
+      "name": "Gunasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E21",
+      "name": "S. Rajaratnam",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Senior State Counsel for all respondents except the ninth."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E22",
+      "name": "Chapter xix of the Establishments Code",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The rules on giving out Government quarters."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E23",
+      "name": "Section 6.1.1 of the Establishments Code",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that an officer who has had quarters for more than half the full period must wait five years."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E24",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E25",
+      "name": "Government Quarters (Recovery of Possession) Act, No. 7 of 1969",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law used for the notice to quit."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-007_E26",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay compensation."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2000-V3-007_F1",
+      "fact_type": "DECISION",
+      "description": "On 6 June 1997 the Housing Committee decided to give the disputed quarters to the petitioner, who was first on the waiting list.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "she was the first on the waiting list (having 57 points, while the next officer, the 9th Respondent had 54 points)"
+      },
+      "predicate": {
+        "raw_predicate": "COMMITTEE_CHOSE_PETITIONER",
+        "description": "Committee chose petitioner"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E11",
+          "raw_role": "Committee",
+          "role_description": "Committee"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Person chosen",
+          "role_description": "Person chosen"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E10",
+          "raw_role": "Next on the list",
+          "role_description": "Next on the list"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E14",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E3",
+          "raw_role": "Chairman",
+          "role_description": "Chairman"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F2",
+      "fact_type": "ACTION",
+      "description": "The ninth respondent appealed to the General Manager and then to the Minister, saying that the flat was too small and that the petitioner was not eligible.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "She also claimed that the Petitioner was ineligible for allocation of quarters"
+      },
+      "predicate": {
+        "raw_predicate": "RIVAL_APPEALED",
+        "description": "Rival appealed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E10",
+          "raw_role": "Person who appealed",
+          "role_description": "Person who appealed"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E7",
+          "raw_role": "Person appealed to",
+          "role_description": "Person appealed to"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E9",
+          "raw_role": "Person appealed to",
+          "role_description": "Person appealed to"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E16",
+          "raw_role": "Flat",
+          "role_description": "Flat"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Person opposed",
+          "role_description": "Person opposed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F3",
+      "fact_type": "STATE",
+      "description": "By October 1997 six written reports supported the petitioner's claim, but the General Manager gave no decision and sent no reply to the Minister.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "There were thus in effect six reasoned written reports, all favourable to the Petitioner’s claim"
+      },
+      "predicate": {
+        "raw_predicate": "SIX_REPORTS_FOR_PETITIONER",
+        "description": "Six reports for petitioner"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Person supported",
+          "role_description": "Person supported"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E7",
+          "raw_role": "Person who did not decide",
+          "role_description": "Person who did not decide"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E3",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E4",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E11",
+          "raw_role": "Committee",
+          "role_description": "Committee"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E9",
+          "raw_role": "Person waiting for a reply",
+          "role_description": "Person waiting for a reply"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F4",
+      "fact_type": "ACTION",
+      "description": "On 4 November 1997 the petitioner met the acting Minister, who asked that the quarters be given promptly to the petitioner.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "requested that necessary action be taken to have the disputed quarters promptly allocated to her"
+      },
+      "predicate": {
+        "raw_predicate": "ACTING_MINISTER_WROTE",
+        "description": "Acting minister wrote"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E8",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E4",
+          "raw_role": "Receiver",
+          "role_description": "Receiver"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E14",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F5",
+      "fact_type": "DECISION",
+      "description": "By a letter of 6 November 1997 the quarters were given to the petitioner, who left rented premises and moved in on 10 November.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "The 1st Respondent issued the letter of allocation dated 06. 11. 97"
+      },
+      "predicate": {
+        "raw_predicate": "QUARTERS_GIVEN",
+        "description": "Quarters given"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E3",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E4",
+          "raw_role": "Allocating Authority",
+          "role_description": "Allocating Authority"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Person given quarters",
+          "role_description": "Person given quarters"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E14",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F6",
+      "fact_type": "DECISION",
+      "description": "On 11 November 1997 the allocation was cancelled and the petitioner was told to leave, without reasons, notice or a hearing.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "without any reason, without any opportunity of showing cause, and without any notice - that allocation was cancelled"
+      },
+      "predicate": {
+        "raw_predicate": "ALLOCATION_CANCELLED_NEXT_DAY",
+        "description": "Allocation cancelled next day"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E4",
+          "raw_role": "Person who cancelled",
+          "role_description": "Person who cancelled"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Person affected",
+          "role_description": "Person affected"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E5",
+          "raw_role": "Person who sent the instruction",
+          "role_description": "Person who sent the instruction"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E14",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F7",
+      "fact_type": "ACTION",
+      "description": "The petitioner was charged penal rent, equal to a quarter of gross salary, and was sent a notice to quit dated 31 March 1998.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "That penal rent not only amounted to 25% of gross salary"
+      },
+      "predicate": {
+        "raw_predicate": "PENAL_RENT_AND_NOTICE",
+        "description": "Penal rent and notice"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Person charged",
+          "role_description": "Person charged"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E7",
+          "raw_role": "Person who ordered it",
+          "role_description": "Person who ordered it"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E4",
+          "raw_role": "Person who informed the petitioner",
+          "role_description": "Person who informed the petitioner"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E25",
+          "raw_role": "Law used",
+          "role_description": "Law used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F8",
+      "fact_type": "EVENT",
+      "description": "In January 1998 the ninth respondent was given other quarters, so the disputed quarters were no longer needed for that clerk.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "the disputed quarters were no longer needed for her"
+      },
+      "predicate": {
+        "raw_predicate": "RIVAL_GOT_OTHER_QUARTERS",
+        "description": "Rival got other quarters"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E10",
+          "raw_role": "Person given quarters",
+          "role_description": "Person given quarters"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E14",
+          "raw_role": "Quarters no longer needed",
+          "role_description": "Quarters no longer needed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F9",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained that the cancellation was arbitrary and violated Article 12(1), and asked for five years of possession, a refund and Rs. 900,000.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "Her complaint is that the cancellation of that allocation was arbitrary, capricious and unreasonable"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E7",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E24",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F10",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the petitioner had used other quarters for over four years and so could not get quarters until September 1999, which made the cancellation lawful.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "had thereby become ineligible (under section 6.1.1) for another allocation until September 1999"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_NOT_ELIGIBLE",
+        "description": "Petitioner not eligible"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E21",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Person said to be ineligible",
+          "role_description": "Person said to be ineligible"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E23",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E15",
+          "raw_role": "Earlier quarters",
+          "role_description": "Earlier quarters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F11",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that no quarters should have been given while the ninth respondent's appeal to the Minister was pending.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "was still pending on 06. 11. 97"
+      },
+      "predicate": {
+        "raw_predicate": "APPEAL_WAS_PENDING",
+        "description": "Appeal was pending"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E21",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E10",
+          "raw_role": "Person who appealed",
+          "role_description": "Person who appealed"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E9",
+          "raw_role": "Person appealed to",
+          "role_description": "Person appealed to"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F12",
+      "fact_type": "CONTENTION",
+      "description": "The third respondent said that the Minister had ordered the cancellation by telephone to the fourth respondent.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "told him by phone to cancel the letter of allocation"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_ORDERED_CANCELLATION",
+        "description": "Minister ordered cancellation"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E5",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E9",
+          "raw_role": "Person said to have ordered it",
+          "role_description": "Person said to have ordered it"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E6",
+          "raw_role": "Person said to be told",
+          "role_description": "Person said to be told"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that an order by the Minister to cancel is not proved, because the accounts of it contradict each other and nothing was written down.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "the evidence does not establish that the 8,h Respondent gave an order for the cancellation of the Petitioner's allocation"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTERS_ORDER_NOT_PROVED",
+        "description": "Ministers order not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E9",
+          "raw_role": "Person not shown to have ordered it",
+          "role_description": "Person not shown to have ordered it"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E5",
+          "raw_role": "Person whose account was not accepted",
+          "role_description": "Person whose account was not accepted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F14",
+      "fact_type": "DECISION",
+      "description": "If a Minister gives an order that is not in writing, the officer who receives it must write it down at once, so that officers cannot avoid responsibility for their own acts.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "it should have been translated by the recipient into words in a document"
+      },
+      "predicate": {
+        "raw_predicate": "ORAL_ORDERS_MUST_BE_RECORDED",
+        "description": "Oral orders must be recorded"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F15",
+      "fact_type": "DECISION",
+      "description": "The Minister has no power under the Code to give or cancel quarters, so officers cannot rely on such orders.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "had no power under the Establishments Code to order the allocation of quarters or the cancellation of an allocation"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_HAS_NO_POWER_OVER_QUARTERS",
+        "description": "Minister has no power over quarters"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E9",
+          "raw_role": "Person without power",
+          "role_description": "Person without power"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E22",
+          "raw_role": "Rules interpreted",
+          "role_description": "Rules interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F16",
+      "fact_type": "STATE",
+      "description": "The Court held that a flat is also Government quarters, so the ninth respondent had to wait five years.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 19,
+        "evidence_text": "section 6.1.1 made her ineligible for another allocation for five years"
+      },
+      "predicate": {
+        "raw_predicate": "RIVAL_NOT_ELIGIBLE",
+        "description": "Rival not eligible"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E10",
+          "raw_role": "Person not eligible",
+          "role_description": "Person not eligible"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E16",
+          "raw_role": "Flat",
+          "role_description": "Flat"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E23",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E13",
+          "raw_role": "Officer who had advised the same",
+          "role_description": "Officer who had advised the same"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F17",
+      "fact_type": "DECISION",
+      "description": "The waiting rule covers only officers who had a right to stay for five years; a person who only shared quarters and had to leave on demand is not covered.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "An officer will not be subject to the disability unless he has first enjoyed the privilege"
+      },
+      "predicate": {
+        "raw_predicate": "SHARING_DOES_NOT_DISQUALIFY",
+        "description": "Sharing does not disqualify"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E23",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F18",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner was eligible and first on the list, as the petitioner had only shared T.3/7 with permission.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 21,
+        "evidence_text": "The Petitioner was eligible for allocation and was the first in the waiting list"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ELIGIBLE",
+        "description": "Petitioner eligible"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Person eligible",
+          "role_description": "Person eligible"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E15",
+          "raw_role": "Shared quarters",
+          "role_description": "Shared quarters"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E12",
+          "raw_role": "Main occupant",
+          "role_description": "Main occupant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F19",
+      "fact_type": "DECISION",
+      "description": "The Court held that the quarters were validly given by the second respondent's own decision, and not because of the acting Minister's letter.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "there was a valid allocation in favour of the Petitioner, duly made on 06. 11. 97 by the 2 nd Respondent acting in the exercise of his discretion"
+      },
+      "predicate": {
+        "raw_predicate": "ALLOCATION_VALID",
+        "description": "Allocation valid"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E4",
+          "raw_role": "Person who decided",
+          "role_description": "Person who decided"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Person given quarters",
+          "role_description": "Person given quarters"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E8",
+          "raw_role": "Person whose letter was not the cause",
+          "role_description": "Person whose letter was not the cause"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F20",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Code gives no power to cancel, that the second respondent only followed the General Manager's directions, and that giving no reasons, notice or hearing also made the cancellation bad.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "the Code contains no provision empowering or justifying its cancellation"
+      },
+      "predicate": {
+        "raw_predicate": "CANCELLATION_UNLAWFUL",
+        "description": "Cancellation unlawful"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E22",
+          "raw_role": "Rules interpreted",
+          "role_description": "Rules interpreted"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E4",
+          "raw_role": "Person who followed directions",
+          "role_description": "Person who followed directions"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E7",
+          "raw_role": "Person who gave directions",
+          "role_description": "Person who gave directions"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F21",
+      "fact_type": "STATE",
+      "description": "The Court held that the General Manager wanted the ninth respondent to have the quarters, knowing that this clerk was not eligible, and went on against the petitioner even when the quarters were no longer needed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "even though he knew full well that she was not eligible"
+      },
+      "predicate": {
+        "raw_predicate": "GENERAL_MANAGER_ACTED_UNFAIRLY",
+        "description": "General manager acted unfairly"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E7",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E10",
+          "raw_role": "Person favoured",
+          "role_description": "Person favoured"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F22",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the third and fifth respondents violated Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "her fundamental right under Article 12(1) has been infringed by the 3 rd and 5th Respondents"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E19",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E20",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E5",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E7",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E24",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F23",
+      "fact_type": "DECISION",
+      "description": "The Court quashed the cancellation, the penal rent and the notice to quit; the petitioner may stay under the Code and gets the penal rent back.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "I quash the order cancelling the allocation of the disputed quarters"
+      },
+      "predicate": {
+        "raw_predicate": "CANCELLATION_QUASHED_AND_REFUND",
+        "description": "Cancellation quashed and refund"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Person who may stay",
+          "role_description": "Person who may stay"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E14",
+          "raw_role": "Quarters",
+          "role_description": "Quarters"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E22",
+          "raw_role": "Rules that apply",
+          "role_description": "Rules that apply"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-007_F24",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay Rs. 100,000 as compensation, and the third and fifth respondents to pay Rs. 5,000 and Rs. 25,000 personally as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "the 3 rd Respondent will personally pay the Petitioner a sum of Rs. 5,000"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS",
+        "description": "Compensation and costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-007_E17",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E18",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E26",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E5",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E7",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-007_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F1",
+      "target_fact_id": "SLLR-2000-V3-007_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DECISION_TO_APPEAL",
+      "description": "The other clerk did not accept the decision.",
+      "evidence_text": "appealed against that decision by letter dated"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F2",
+      "target_fact_id": "SLLR-2000-V3-007_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPEALS_TO_REPORTS",
+      "description": "The claims were looked at again and again.",
+      "evidence_text": "The eligibility of the rival claimants and the merits of their claims were reviewed on several occasions thereafter"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F3",
+      "target_fact_id": "SLLR-2000-V3-007_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "DELAY_TO_MEETING",
+      "description": "The General Manager's delay sent the petitioner to the Ministry.",
+      "evidence_text": "who virtually induced her to do that"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F4",
+      "target_fact_id": "SLLR-2000-V3-007_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "LETTER_THEN_QUARTERS",
+      "description": "The quarters were given two days later.",
+      "evidence_text": "The 2 nd Respondent thereupon directed the 1st Respondent, the Chairman of the Housing Committee, to “implement accordingly\""
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F5",
+      "target_fact_id": "SLLR-2000-V3-007_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "QUARTERS_THEN_CANCELLATION",
+      "description": "The cancellation came the day after moving in.",
+      "evidence_text": "entered into occupation of the disputed quarters on 10. 11. 97. The very next day"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F6",
+      "target_fact_id": "SLLR-2000-V3-007_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CANCELLATION_TO_PENAL_RENT",
+      "description": "The petitioner stayed and was charged.",
+      "evidence_text": "she would be charged penal rent with effect from 11. 11. 97"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F7",
+      "target_fact_id": "SLLR-2000-V3-007_F9",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NOTICE_TO_CASE",
+      "description": "The petitioner filed the case after the notice came.",
+      "evidence_text": "That was received by her only on 13. 05. 98, whereupon she filed this application"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F12",
+      "target_fact_id": "SLLR-2000-V3-007_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "TELEPHONE_ORDER_REJECTED",
+      "description": "The fourth respondent gave no statement on this.",
+      "evidence_text": "that is only hearsay"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F14",
+      "target_fact_id": "SLLR-2000-V3-007_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RECORD_RULE_APPLIED",
+      "description": "There was no record of the order.",
+      "evidence_text": "The alleged Ministerial order was not in writing, and there is no contemporaneous record of it"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F11",
+      "target_fact_id": "SLLR-2000-V3-007_F19",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PENDING_APPEAL_ARGUMENT_REJECTED",
+      "description": "The Minister had no legal role in this.",
+      "evidence_text": "did not invalidate the allocation made on 06. 11.97"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F15",
+      "target_fact_id": "SLLR-2000-V3-007_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_MINISTER_POWER_TO_VALID",
+      "description": "The appeal to the Minister did not count.",
+      "evidence_text": "in respect of a matter in which he had no legal authority"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F10",
+      "target_fact_id": "SLLR-2000-V3-007_F18",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "INELIGIBLE_ARGUMENT_REJECTED",
+      "description": "The rule does not cover the petitioner.",
+      "evidence_text": "she was therefore never subject to the disability created by section 6.1.1"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F17",
+      "target_fact_id": "SLLR-2000-V3-007_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SHARING_RULE_APPLIED",
+      "description": "The petitioner had to leave on demand.",
+      "evidence_text": "she had no right of occupation for five years"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F1",
+      "target_fact_id": "SLLR-2000-V3-007_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIST_TO_ELIGIBLE",
+      "description": "The petitioner was first on the list.",
+      "evidence_text": "there was no reason to deny her that allocation"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F18",
+      "target_fact_id": "SLLR-2000-V3-007_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ELIGIBLE_TO_VALID",
+      "description": "An eligible officer was chosen.",
+      "evidence_text": "was no bar to the allocation made to her"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F19",
+      "target_fact_id": "SLLR-2000-V3-007_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "VALID_CHOICE_CANNOT_BE_CANCELLED",
+      "description": "A valid choice must stand.",
+      "evidence_text": "The allocation being valid"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F6",
+      "target_fact_id": "SLLR-2000-V3-007_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_HEARING_TO_UNLAWFUL",
+      "description": "The petitioner was not heard.",
+      "evidence_text": "Another matter which vitiates the cancellation"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F16",
+      "target_fact_id": "SLLR-2000-V3-007_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INELIGIBLE_RIVAL_TO_UNFAIR",
+      "description": "The favoured clerk could not have the quarters.",
+      "evidence_text": "he nevertheless wanted the 9 lh Respondent to have the disputed quarters"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F8",
+      "target_fact_id": "SLLR-2000-V3-007_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_NEED_TO_UNFAIR",
+      "description": "The eviction went on without need.",
+      "evidence_text": "he did not discontinue the efforts to evict the Petitioner and to levy penal rent"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F20",
+      "target_fact_id": "SLLR-2000-V3-007_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNLAWFUL_CANCELLATION_TO_VIOLATION",
+      "description": "The cancellation caused the violation.",
+      "evidence_text": "I grant the Petitioner a declaration"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F21",
+      "target_fact_id": "SLLR-2000-V3-007_F22",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNFAIR_CONDUCT_TO_VIOLATION",
+      "description": "The General Manager is one of the violators.",
+      "evidence_text": "I grant the Petitioner a declaration"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F22",
+      "target_fact_id": "SLLR-2000-V3-007_F23",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_QUASHING",
+      "description": "The orders were set aside.",
+      "evidence_text": "The allocation dated 06. 11. 97 will stand"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-007_F22",
+      "target_fact_id": "SLLR-2000-V3-007_F24",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "The payment is for the harsh treatment.",
+      "evidence_text": "was therefore wholly unreasonable and oppressive"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "NLR-66-321",
+      "cited_case_title": "Mallows v. Commissioner of Income Tax (1962) 66 NLR 321",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "translated into words in a document so as to serve as evidence to guide those functionaries"
+    }
+  ]
+}

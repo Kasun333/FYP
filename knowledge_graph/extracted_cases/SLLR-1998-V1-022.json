@@ -1,0 +1,698 @@
+{
+  "case_id": "SLLR-1998-V1-022",
+  "case_title": "SISIRA KUMARA v. SERGEANT PERERA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1997-12-19",
+    "case_number": "S.C. APPLICATION NO. 258/94"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1998-V1-022_E1",
+      "name": "Sisira Kumara",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who was arrested after a dispute with a neighbour."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E2",
+      "name": "Sergeant Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E3",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The police officer who arrested the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E4",
+      "name": "Sergeant Ranjan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent, who hit the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E5",
+      "name": "Somapala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The neighbour of the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E6",
+      "name": "S. Priyanthi Fernando and S. Wilfred Fernando",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The spouse and the father-in-law of the petitioner, who saw the assault."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E7",
+      "name": "Wellawatte Police Station",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The station where the petitioner was held."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E8",
+      "name": "General Hospital",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The hospital whose eye and ear doctors examined the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E9",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay part of the compensation."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E10",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer to whom the judgment was sent."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E11",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E12",
+      "name": "Shirani Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E13",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E14",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E15",
+      "name": "Counsel for the third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "L. C. M. Swarnadhipathi."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E16",
+      "name": "Medical reports of September 1994",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "Reports (P3 and P4) on the eye and the ear."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E17",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom from torture and cruel treatment."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-022_E18",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The protection from unlawful arrest."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1998-V1-022_F1",
+      "fact_type": "EVENT",
+      "description": "On the evening of 10 September 1994 the second respondent arrested the petitioner, after a report that the petitioner had assaulted Somapala.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The respondents do not dispute the fact that the petitioner was arrested around 9.15 p.m. on 10.09.1994"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_ARRESTED",
+        "description": "Petitioner arrested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-022_E3",
+          "raw_role": "Arresting officer",
+          "role_description": "Arresting officer"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E5",
+          "raw_role": "Person said to be assaulted",
+          "role_description": "Person said to be assaulted"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E7",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-022_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the third respondent hit the petitioner three times on the face while the petitioner sat on a bench at the station; two family members confirmed it.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "while abusing him had hit him hard thrice, on his face"
+      },
+      "predicate": {
+        "raw_predicate": "HIT_THREE_TIMES",
+        "description": "Hit three times"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-022_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E4",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E6",
+          "raw_role": "Witnesses",
+          "role_description": "Witnesses"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E7",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-022_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner was taken to a Magistrate the next day and released on bail on 12 September.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "on the 12th September he was released on bail"
+      },
+      "predicate": {
+        "raw_predicate": "REMANDED_AND_BAILED",
+        "description": "Remanded and bailed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-022_E1",
+          "raw_role": "Person released",
+          "role_description": "Person released"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-022_F4",
+      "fact_type": "EVENT",
+      "description": "On 16 September 1994 hospital doctors found an eye injury, mild hearing loss and a tender joint near the ear.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The petitioner was referred to the Eye Surgeon (P3) and the ENT Surgeon (P4) of the General Hospital"
+      },
+      "predicate": {
+        "raw_predicate": "EXAMINED_BY_DOCTORS",
+        "description": "Examined by doctors"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-022_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E8",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E16",
+          "raw_role": "Reports",
+          "role_description": "Reports"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-022_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner claimed violations of Articles 11 and 13(1); leave to proceed was given only on Article 11.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "This court granted leave to proceed only in respect of the alleged violation of Article 11 of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-022_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E17",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E18",
+          "raw_role": "Right claimed without leave",
+          "role_description": "Right claimed without leave"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-022_F6",
+      "fact_type": "CONTENTION",
+      "description": "The third respondent denied the assault and relied on the officer who recorded the petitioner's statement.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "this is completely denied by the 3rd respondent"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULT_DENIED",
+        "description": "Assault denied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-022_E4",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E1",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-022_F7",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that three blows are not serious enough to be torture.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "There must be a minimum level of severity"
+      },
+      "predicate": {
+        "raw_predicate": "THREE_BLOWS_NOT_TORTURE",
+        "description": "Three blows not torture"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-022_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E4",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E17",
+          "raw_role": "Right concerned",
+          "role_description": "Right concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-022_F8",
+      "fact_type": "STATE",
+      "description": "The Court held that the assault was proved, because the medical reports support it and the third respondent was at the station at that time.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The medical evidence provides strong corroboration of the petitioner's version of the assault"
+      },
+      "predicate": {
+        "raw_predicate": "ASSAULT_PROVED",
+        "description": "Assault proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-022_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E4",
+          "raw_role": "Person who did it",
+          "role_description": "Person who did it"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E1",
+          "raw_role": "Person believed",
+          "role_description": "Person believed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E16",
+          "raw_role": "Evidence",
+          "role_description": "Evidence"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E6",
+          "raw_role": "Witnesses",
+          "role_description": "Witnesses"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-022_F9",
+      "fact_type": "STATE",
+      "description": "The Court held that no force was needed, as the petitioner was sitting on a bench.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "There is no evidence before this Court to show that there was any need for the Police Officers to use 'minimum force'"
+      },
+      "predicate": {
+        "raw_predicate": "NO_NEED_FOR_FORCE",
+        "description": "No need for force"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-022_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E1",
+          "raw_role": "Person under control",
+          "role_description": "Person under control"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E4",
+          "raw_role": "Officer who used force",
+          "role_description": "Officer who used force"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-022_F10",
+      "fact_type": "DECISION",
+      "description": "The Court held that the assault was serious enough and violated Article 11.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner has succeeded in establishing the infringement of his fundamental right guaranteed under Article 11"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_11_VIOLATED",
+        "description": "Article 11 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-022_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E4",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E17",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-022_F11",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the third respondent to pay Rs. 5,000 as compensation and Rs. 1,000 as costs, and the State to pay Rs. 1,000 as compensation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "I direct the 3rd respondent to pay the petitioner a sum of Rs. 5,000 as compensation and Rs. 1,000 as costs"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_ORDERED",
+        "description": "Compensation ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-022_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E4",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E9",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-022_F12",
+      "fact_type": "DECISION",
+      "description": "The Court ordered that a copy of the judgment be sent to the Inspector-General of Police.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "The Registrar is directed to forward a copy of this judgment to Inspector General of Police"
+      },
+      "predicate": {
+        "raw_predicate": "JUDGMENT_SENT_TO_POLICE_HEAD",
+        "description": "Judgment sent to police head"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-022_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E12",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-022_E10",
+          "raw_role": "Person who gets the copy",
+          "role_description": "Person who gets the copy"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1998-V1-022_F1",
+      "target_fact_id": "SLLR-1998-V1-022_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ARREST_THEN_ASSAULT",
+      "description": "The assault came at the station.",
+      "evidence_text": "This had happened after waiting for"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-022_F2",
+      "target_fact_id": "SLLR-1998-V1-022_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ASSAULT_THEN_BAIL",
+      "description": "The petitioner was held until the next day.",
+      "evidence_text": "The petitioner was kept in the cell until 11.09.1994"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-022_F3",
+      "target_fact_id": "SLLR-1998-V1-022_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "BAIL_THEN_DOCTORS",
+      "description": "The doctors saw the petitioner some days later.",
+      "evidence_text": "by the JMO, Colombo on 16th September 1994"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-022_F4",
+      "target_fact_id": "SLLR-1998-V1-022_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "DOCTORS_THEN_APPLICATION",
+      "description": "The petitioner then came to the Court.",
+      "evidence_text": "The petitioner claimed that his fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-022_F6",
+      "target_fact_id": "SLLR-1998-V1-022_F8",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DENIAL_REJECTED",
+      "description": "The records show that the officer was there.",
+      "evidence_text": "was at the Police Station during the time of the assault"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-022_F2",
+      "target_fact_id": "SLLR-1998-V1-022_F8",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ACCOUNT_ACCEPTED",
+      "description": "The petitioner named the officer.",
+      "evidence_text": "the petitioner had identified the 3rd respondent as the person who assaulted him"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-022_F4",
+      "target_fact_id": "SLLR-1998-V1-022_F8",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REPORTS_TO_PROOF",
+      "description": "The injuries fit the blows.",
+      "evidence_text": "the medical reports (P3 and P4) corroborate the assault"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-022_F7",
+      "target_fact_id": "SLLR-1998-V1-022_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "SEVERITY_ARGUMENT_REJECTED",
+      "description": "The Court found the assault serious enough.",
+      "evidence_text": "I cannot agree with the submission that the petitioner's allegation is far short of the required minimum level of severity"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-022_F8",
+      "target_fact_id": "SLLR-1998-V1-022_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PROOF_TO_VIOLATION",
+      "description": "The proved assault breaks Article 11.",
+      "evidence_text": "In the circumstances, I hold"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-022_F9",
+      "target_fact_id": "SLLR-1998-V1-022_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_NEED_TO_VIOLATION",
+      "description": "The force had no purpose.",
+      "evidence_text": "he was seated on a bench, when the assault took place"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-022_F10",
+      "target_fact_id": "SLLR-1998-V1-022_F11",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The payment is for the violation.",
+      "evidence_text": "On a consideration of the totality of the facts and circumstances of this case"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1989-V2-031",
+      "cited_case_title": "Wijayasiriwardene v. Kumara, Inspector of Police, Kandy and two others (1989) 2 Sri LR 312",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "the use of force does not perse amount to cruel, inhuman or degrading treatment"
+    }
+  ]
+}

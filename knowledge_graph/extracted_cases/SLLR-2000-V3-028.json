@@ -1,0 +1,406 @@
+{
+  "case_id": "SLLR-2000-V3-028",
+  "case_title": "WARAPITIYA RAHULA THERO V COMMISSIONER GENERAL OF EXAMINATION AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2000-03-31",
+    "case_number": "SC (FR) 683/99"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2000-V3-028_E1",
+      "name": "Warapitiya Rahula Thero",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Buddhist monk who works as a Social Service Officer."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-028_E2",
+      "name": "Commissioner General of Examinations",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-028_E3",
+      "name": "Department of Examinations",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The department that rejected the application."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-028_E4",
+      "name": "Department of Social Service",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The petitioner's employer."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-028_E5",
+      "name": "Sri Lanka Administrative Service",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The service that the petitioner wanted to enter."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-028_E6",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-028_E7",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-028_E8",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-028_E9",
+      "name": "Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-028_E10",
+      "name": "Harsha Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "State Counsel for the respondents."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-028_E11",
+      "name": "Gazette notice of 2 March 1999",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The notice of the limited competitive examination."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-028_E12",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2000-V3-028_E13",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay costs."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2000-V3-028_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner has been a confirmed Social Service Officer since 1989.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "was confirmed in the post of Social Service Officer with effect from 01.11.89"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_IN_PUBLIC_SERVICE",
+        "description": "Petitioner in public service"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-028_E1",
+          "raw_role": "Public officer",
+          "role_description": "Public officer"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E4",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-028_F2",
+      "fact_type": "ACTION",
+      "description": "On 24 March 1999 the petitioner applied to sit the limited examination for the Sri Lanka Administrative Service.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the petitioner applied to sit the limited competitive examination for entry in to the Sri Lanka Administrative Service"
+      },
+      "predicate": {
+        "raw_predicate": "APPLIED_FOR_EXAMINATION",
+        "description": "Applied for examination"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-028_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E5",
+          "raw_role": "Service",
+          "role_description": "Service"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E11",
+          "raw_role": "Notice",
+          "role_description": "Notice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-028_F3",
+      "fact_type": "DECISION",
+      "description": "By a letter of 9 July 1999 the Department of Examinations rejected the application, because the petitioner is a member of the clergy.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "his application was rejected, since he was a member of the clergy"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_REJECTED",
+        "description": "Application rejected"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-028_E3",
+          "raw_role": "Body that rejected it",
+          "role_description": "Body that rejected it"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-028_F4",
+      "fact_type": "STATE",
+      "description": "State Counsel accepted that Article 12(1) was violated, but doubted whether a member of the clergy should work as an ordinary public officer.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "properly concedes that there has been a violation of petitioner’s fundamental rights guaranteed by Article, 12(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_ACCEPTED_VIOLATION",
+        "description": "State accepted violation"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-028_E10",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E12",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-028_F5",
+      "fact_type": "DECISION",
+      "description": "Nothing in the notice or the law stops members of the clergy from joining the Public Service, so they have equal treatment under Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "There is nothing in the gazette notification or in the law disqualifying the members of the clergy from serving in the Public Service"
+      },
+      "predicate": {
+        "raw_predicate": "CLERGY_MAY_JOIN_PUBLIC_SERVICE",
+        "description": "Clergy may join public service"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-028_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E11",
+          "raw_role": "Notice interpreted",
+          "role_description": "Notice interpreted"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E12",
+          "raw_role": "Right that applies",
+          "role_description": "Right that applies"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-028_F6",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the petitioner's rights under Article 12(1) were violated.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "we declare that the petitioner’s rights under Article 12(1) of the Constitution have been violated"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-028_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E8",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E12",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V3-028_F7",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay Rs. 25,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "as costs to the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "COSTS_ORDERED",
+        "description": "Costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V3-028_E6",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E7",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E13",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2000-V3-028_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2000-V3-028_F1",
+      "target_fact_id": "SLLR-2000-V3-028_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "SERVICE_THEN_APPLICATION",
+      "description": "The petitioner was already in the public service.",
+      "evidence_text": "He had served in the Department of Social Service as Social Service Officer Grade II since that time"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-028_F2",
+      "target_fact_id": "SLLR-2000-V3-028_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPLICATION_TO_REJECTION",
+      "description": "The application was refused.",
+      "evidence_text": "By letter dated 09. 07. 99 marked P2 in these proceedings the Department of Examinations informed the petitioner"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-028_F5",
+      "target_fact_id": "SLLR-2000-V3-028_F6",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_BAR_TO_VIOLATION",
+      "description": "The refusal had no legal reason.",
+      "evidence_text": "They are in the circumstances, entitled to the protection relating to equal treatment"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-028_F4",
+      "target_fact_id": "SLLR-2000-V3-028_F6",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "STATE_AGREEMENT_TO_VIOLATION",
+      "description": "The State did not dispute the violation.",
+      "evidence_text": "Indeed Learned Counsel for the respondents properly concedes"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-028_F3",
+      "target_fact_id": "SLLR-2000-V3-028_F6",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REJECTION_TO_VIOLATION",
+      "description": "The refusal caused the violation.",
+      "evidence_text": "In the circumstances, we declare"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V3-028_F6",
+      "target_fact_id": "SLLR-2000-V3-028_F7",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COSTS",
+      "description": "The petitioner gets costs.",
+      "evidence_text": "We made order that the State shall pay a sum of"
+    }
+  ],
+  "citations": []
+}

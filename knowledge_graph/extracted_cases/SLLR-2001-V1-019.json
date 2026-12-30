@@ -1,0 +1,1252 @@
+{
+  "case_id": "SLLR-2001-V1-019",
+  "case_title": "SIRIMAWATHIE FERNANDO v. WICKREMARATNE OFFICER IN CHARGE POLICE STATION",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2000-02-23",
+    "case_number": "SC APPLICATION NO. 255/98"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2001-V1-019_E1",
+      "name": "Sirimawathie Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who helped to run the shop of a sister."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E2",
+      "name": "Mrs. K.B. Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner's sister, who held shop No. 2."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E3",
+      "name": "Wickremaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, Officer-in-Charge of the Dehiwela Police Station."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E4",
+      "name": "Sergeant Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, a police officer."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E5",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A police officer accused of abusing the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E6",
+      "name": "Mayor of the Dehiwela-Mount Lavinia Municipal Council",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fifth respondent."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E7",
+      "name": "Municipal Engineer of the Dehiwela-Mount Lavinia Municipal Council",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The sixth respondent."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E8",
+      "name": "Ramyapala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A supervisor who led the Council employees."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E9",
+      "name": "S.I. Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A police officer sent first to the market."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E10",
+      "name": "Susil Chandrasiri Fernando",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who gave the police a certified copy of the stay order."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E11",
+      "name": "Dehiwela-Mount Lavinia Municipal Council",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The local authority that owns the market."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E12",
+      "name": "Court of Appeal",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that issued the stay order."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E13",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E14",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E15",
+      "name": "Weerasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E16",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E17",
+      "name": "Upul Jayasuriya",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E18",
+      "name": "Shop No. 2, Dehiwela market",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The shop in dispute."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E19",
+      "name": "Stay order of 17 March 1998",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The Court of Appeal order against ejecting the shopkeepers."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E20",
+      "name": "Kalubowila Hospital",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The hospital that treated the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E21",
+      "name": "Information Book extracts",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The police records of the events."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E22",
+      "name": "Article 11 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to freedom from torture and cruel, inhuman or degrading treatment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E23",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E24",
+      "name": "Article 13(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to be arrested except by the lawful procedure."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E25",
+      "name": "Article 13(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right not to be held in custody except by the lawful procedure."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E26",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that was not ordered to pay."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E27",
+      "name": "Jayalath Hissella",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first to third respondents."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-019_E28",
+      "name": "W. Dayaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the fifth and sixth respondents."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2001-V1-019_F1",
+      "fact_type": "STATE",
+      "description": "The Court found that the petitioner's sister lawfully took and kept possession of the shop.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "entered into possession of the shop, and remained in possession, lawfully"
+      },
+      "predicate": {
+        "raw_predicate": "SISTER_HELD_SHOP_LAWFULLY",
+        "description": "Sister held shop lawfully"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E2",
+          "raw_role": "Shopkeeper",
+          "role_description": "Shopkeeper"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E18",
+          "raw_role": "Shop",
+          "role_description": "Shop"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F2",
+      "fact_type": "STATE",
+      "description": "The petitioner helped with the business because the sister was old and weak.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "she was assisting her sister to continue with the business"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_HELPED_SISTER",
+        "description": "Petitioner helped sister"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E1",
+          "raw_role": "Helper",
+          "role_description": "Helper"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E2",
+          "raw_role": "Shopkeeper",
+          "role_description": "Shopkeeper"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E18",
+          "raw_role": "Shop",
+          "role_description": "Shop"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F3",
+      "fact_type": "ACTION",
+      "description": "The Mayor decided to build a new shopping area and asked the shopkeepers to move for a time; the petitioner and the sister did not agree.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "had not agreed to vacate the premises"
+      },
+      "predicate": {
+        "raw_predicate": "SHOPKEEPERS_ASKED_TO_MOVE",
+        "description": "Shopkeepers asked to move"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E6",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E7",
+          "raw_role": "Officer involved",
+          "role_description": "Officer involved"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E11",
+          "raw_role": "Council",
+          "role_description": "Council"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E1",
+          "raw_role": "Person who refused",
+          "role_description": "Person who refused"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E2",
+          "raw_role": "Person who refused",
+          "role_description": "Person who refused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F4",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The sister and four others asked the Court of Appeal for writs (CA Application No. 209/98).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "filed CA Application No. 209/98 for writs of Certiorari, Prohibition and Mandamus"
+      },
+      "predicate": {
+        "raw_predicate": "WRIT_APPLICATION_FILED",
+        "description": "Writ application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E2",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F5",
+      "fact_type": "DECISION",
+      "description": "On 17 March 1998 the Court of Appeal ordered the Mayor and the Engineer not to eject the five applicants.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "restraining the 5th and 6th Respondents from ejecting the five petitioners in that case"
+      },
+      "predicate": {
+        "raw_predicate": "STAY_ORDER_ISSUED",
+        "description": "Stay order issued"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E19",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E6",
+          "raw_role": "Person restrained",
+          "role_description": "Person restrained"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E7",
+          "raw_role": "Person restrained",
+          "role_description": "Person restrained"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E2",
+          "raw_role": "Person protected",
+          "role_description": "Person protected"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F6",
+      "fact_type": "ACTION",
+      "description": "On 18 March 1998 Ramyapala asked the police to help eject the occupants, saying that the Mayor had ordered it.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "requested Police assistance to implement a special order of the Mayor"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_HELP_REQUESTED",
+        "description": "Police help requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E8",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E3",
+          "raw_role": "Officer who received the request",
+          "role_description": "Officer who received the request"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E6",
+          "raw_role": "Person said to have given the order",
+          "role_description": "Person said to have given the order"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E21",
+          "raw_role": "Record",
+          "role_description": "Record"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F7",
+      "fact_type": "ACTION",
+      "description": "Council employees and about twelve police officers came, and barbed wire was ordered to be put across the shops.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "ordered the Council employees to fix barbed wire to the entrance of the shops"
+      },
+      "predicate": {
+        "raw_predicate": "POLICE_AND_COUNCIL_CAME",
+        "description": "Police and council came"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E8",
+          "raw_role": "Leader of the employees",
+          "role_description": "Leader of the employees"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E3",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E4",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E18",
+          "raw_role": "Shop",
+          "role_description": "Shop"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F8",
+      "fact_type": "ACTION",
+      "description": "The petitioner showed the stay order; the first respondent crumpled it and said that a court order did not matter.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the 1st Respondent crumpled it and threw it away"
+      },
+      "predicate": {
+        "raw_predicate": "STAY_ORDER_THROWN_AWAY",
+        "description": "Stay order thrown away"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E1",
+          "raw_role": "Person who showed the order",
+          "role_description": "Person who showed the order"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E3",
+          "raw_role": "Person who threw it away",
+          "role_description": "Person who threw it away"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E19",
+          "raw_role": "Order",
+          "role_description": "Order"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F9",
+      "fact_type": "ACTION",
+      "description": "The petitioner said that the officers abused, dragged and assaulted the petitioner at the scene and in the jeep.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "assaulted by the 2nd Respondent, and dragged to the Police jeep"
+      },
+      "predicate": {
+        "raw_predicate": "ABUSED_AND_ASSAULTED",
+        "description": "Abused and assaulted"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E4",
+          "raw_role": "Attacker named",
+          "role_description": "Attacker named"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E5",
+          "raw_role": "Person who abused",
+          "role_description": "Person who abused"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E3",
+          "raw_role": "Officer who watched",
+          "role_description": "Officer who watched"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F10",
+      "fact_type": "EVENT",
+      "description": "The petitioner was released on police bail at 6.30 p.m. and was treated in hospital for many abrasions.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "obtained treatment at the Kalubowila Hospital"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASED_AND_TREATED",
+        "description": "Released and treated"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E1",
+          "raw_role": "Patient",
+          "role_description": "Patient"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E20",
+          "raw_role": "Hospital",
+          "role_description": "Hospital"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F11",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained of violations of Articles 11, 12(1) and 13(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "infringed her fundamental rights under Articles 11, 12{ 1) and 13(1)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E6",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E7",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E22",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E23",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E24",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E17",
+          "raw_role": "Counsel",
+          "role_description": "Counsel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F12",
+      "fact_type": "CONTENTION",
+      "description": "The first respondent said that the stay order was first shown at 3.15 p.m., after the petitioner was arrested for obstruction and taken away.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the petitioner had been arrested and removed to the police station for conducting herself in a manner amounting to a breach of peace"
+      },
+      "predicate": {
+        "raw_predicate": "STAY_ORDER_SHOWN_LATER",
+        "description": "Stay order shown later"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E10",
+          "raw_role": "Person who showed the order",
+          "role_description": "Person who showed the order"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E19",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E27",
+          "raw_role": "Counsel",
+          "role_description": "Counsel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F13",
+      "fact_type": "CONTENTION",
+      "description": "The Mayor and the Engineer said that they got the stay order only on 19 March 1998.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "received a copy of the stay order issued by the Court of Appeal only on 19.3.98"
+      },
+      "predicate": {
+        "raw_predicate": "ORDER_RECEIVED_ON_19TH",
+        "description": "Order received on 19th"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E6",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E7",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E19",
+          "raw_role": "Order",
+          "role_description": "Order"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E28",
+          "raw_role": "Counsel",
+          "role_description": "Counsel"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F14",
+      "fact_type": "DECISION",
+      "description": "The Court did not accept this date, as the original telegram was not produced, but found no proof that they knew of the order.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "it would not be fair to assume that it was received only on the 19th"
+      },
+      "predicate": {
+        "raw_predicate": "RECEIPT_DATE_NOT_ACCEPTED",
+        "description": "Receipt date not accepted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E6",
+          "raw_role": "Person who had the telegram",
+          "role_description": "Person who had the telegram"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E7",
+          "raw_role": "Person who had the telegram",
+          "role_description": "Person who had the telegram"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F15",
+      "fact_type": "DECISION",
+      "description": "The Court found that there was probably no lawful order to eject, and that the police did not check.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "there was in fact no official or lawful order for the ejectment"
+      },
+      "predicate": {
+        "raw_predicate": "NO_LAWFUL_EJECTMENT_ORDER",
+        "description": "No lawful ejectment order"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E3",
+          "raw_role": "Officer who did not check",
+          "role_description": "Officer who did not check"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E8",
+          "raw_role": "Person who claimed an order",
+          "role_description": "Person who claimed an order"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E6",
+          "raw_role": "Mayor",
+          "role_description": "Mayor"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F16",
+      "fact_type": "DECISION",
+      "description": "The Court accepted the petitioner's story, as the first respondent's affidavit disagreed with the police entry and the copy was not produced.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "accepting the Petitioner’s affidavit in preference to those of the Police Respondents"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_BELIEVED",
+        "description": "Petitioner believed"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E1",
+          "raw_role": "Person believed",
+          "role_description": "Person believed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E3",
+          "raw_role": "Person not believed",
+          "role_description": "Person not believed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E21",
+          "raw_role": "Record that disagrees",
+          "role_description": "Record that disagrees"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F17",
+      "fact_type": "DECISION",
+      "description": "The Court held that the first respondent ignored the stay order, arrested the petitioner without checking and kept the petitioner for three more hours.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "needlessly kept her there for another three hours"
+      },
+      "predicate": {
+        "raw_predicate": "ARREST_IGNORED_COURT_ORDER",
+        "description": "Arrest ignored court order"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E3",
+          "raw_role": "Officer responsible",
+          "role_description": "Officer responsible"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E1",
+          "raw_role": "Person arrested",
+          "role_description": "Person arrested"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E19",
+          "raw_role": "Order ignored",
+          "role_description": "Order ignored"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F18",
+      "fact_type": "DECISION",
+      "description": "The Court accepted that the petitioner was treated in a degrading way while the first respondent was present, but could not say which officer did it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "she had been subjected to degrading treatment both at the time of arrest and while being taken to the Police station"
+      },
+      "predicate": {
+        "raw_predicate": "DEGRADING_TREATMENT_ACCEPTED",
+        "description": "Degrading treatment accepted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E3",
+          "raw_role": "Officer present",
+          "role_description": "Officer present"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E4",
+          "raw_role": "Officer possibly involved",
+          "role_description": "Officer possibly involved"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E9",
+          "raw_role": "Officer possibly involved",
+          "role_description": "Officer possibly involved"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F19",
+      "fact_type": "DECISION",
+      "description": "The Court held that this was a civil dispute, so the Mayor had no reason to use the police and is personally liable for their illegal acts.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "He is therefore personally liable for the illegal acts of the Police"
+      },
+      "predicate": {
+        "raw_predicate": "MAYOR_PERSONALLY_LIABLE",
+        "description": "Mayor personally liable"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E6",
+          "raw_role": "Person liable",
+          "role_description": "Person liable"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E8",
+          "raw_role": "Person who acted with approval",
+          "role_description": "Person who acted with approval"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F20",
+      "fact_type": "DECISION",
+      "description": "The Court held that the first respondent and the Mayor violated Articles 11, 13(1) and 13(2).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "under Articles 11, 13(1) and 13(2) have been violated by the 1st and 5th Respondents"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_VIOLATED",
+        "description": "Rights violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E6",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E22",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E24",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E25",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-019_F21",
+      "fact_type": "DECISION",
+      "description": "The first respondent and the Mayor must each personally pay Rs. 30,000, a total of Rs. 60,000 as compensation and costs; the State and the Council do not pay.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "I direct the 1st Respondent personally to pay a sum of Rs. 30,000"
+      },
+      "predicate": {
+        "raw_predicate": "PERSONAL_PAYMENT_ORDERED",
+        "description": "Personal payment ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-019_E13",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E14",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E3",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E6",
+          "raw_role": "Person ordered to pay",
+          "role_description": "Person ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E26",
+          "raw_role": "Body not ordered to pay",
+          "role_description": "Body not ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-019_E11",
+          "raw_role": "Body not ordered to pay",
+          "role_description": "Body not ordered to pay"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F3",
+      "target_fact_id": "SLLR-2001-V1-019_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_WRIT",
+      "description": "The pressure to leave led to the writ application.",
+      "evidence_text": "It was in that background that the Petitioner’s sister and four others filed"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F4",
+      "target_fact_id": "SLLR-2001-V1-019_F5",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "WRIT_TO_STAY_ORDER",
+      "description": "The Court of Appeal gave the order.",
+      "evidence_text": "On 17.3.98 the Court issued an exparte stay order"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F5",
+      "target_fact_id": "SLLR-2001-V1-019_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ORDER_THEN_EJECTMENT_ATTEMPT",
+      "description": "The ejectment was tried the next day.",
+      "evidence_text": "the stay order issued the previous day"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F6",
+      "target_fact_id": "SLLR-2001-V1-019_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_POLICE_VISIT",
+      "description": "The police went to the market.",
+      "evidence_text": "proceeded in a Police jeep to the market"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F7",
+      "target_fact_id": "SLLR-2001-V1-019_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "VISIT_TO_OBJECTION",
+      "description": "The petitioner objected to the wire.",
+      "evidence_text": "The Petitioner objected, producing a certified copy of the stay order"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F8",
+      "target_fact_id": "SLLR-2001-V1-019_F9",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "OBJECTION_THEN_ASSAULT",
+      "description": "The assault followed the objection.",
+      "evidence_text": "Thereafter, while being taken to the Police station the 2nd Respondent laid his booted foot"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F9",
+      "target_fact_id": "SLLR-2001-V1-019_F10",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "ASSAULT_THEN_TREATMENT",
+      "description": "The hospital found injuries.",
+      "evidence_text": "where she was found to have “multiple abrasions.”"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F13",
+      "target_fact_id": "SLLR-2001-V1-019_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "RECEIPT_DATE_REJECTED",
+      "description": "The respondents did not produce the original.",
+      "evidence_text": "It was the Respondents’ duty to have produced the original telegram"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F6",
+      "target_fact_id": "SLLR-2001-V1-019_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNCHECKED_CLAIM",
+      "description": "The police only had Ramyapala's word.",
+      "evidence_text": "much too readily accepted Ramyapala’s assertion"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F12",
+      "target_fact_id": "SLLR-2001-V1-019_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "POLICE_STORY_REJECTED",
+      "description": "The police entry shows something else.",
+      "evidence_text": "is flatly contradicted by his own entry made at 3.30 p.m"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F8",
+      "target_fact_id": "SLLR-2001-V1-019_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "THROWN_ORDER_MORE_PROBABLE",
+      "description": "The copy was not produced to answer this.",
+      "evidence_text": "his failure to produce it makes the Petitioner’s version more probable than his"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F16",
+      "target_fact_id": "SLLR-2001-V1-019_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BELIEVED_STORY_TO_FINDING",
+      "description": "The petitioner had shown the order.",
+      "evidence_text": "the Petitioner did assert her rights under a stay order"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F9",
+      "target_fact_id": "SLLR-2001-V1-019_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ASSAULT_ACCEPTED",
+      "description": "The Court accepted this evidence.",
+      "evidence_text": "1 accept her evidence that she had been subjected to degrading treatment"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F15",
+      "target_fact_id": "SLLR-2001-V1-019_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_LEGAL_DUTY_TO_LEAVE",
+      "description": "The Mayor had to use legal remedies.",
+      "evidence_text": "there was no suggestion that the Petitioner’s sister was under a legal obligation to vacate her shop"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F1",
+      "target_fact_id": "SLLR-2001-V1-019_F19",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LAWFUL_POSSESSION_TO_CIVIL_DISPUTE",
+      "description": "The possession had not become unlawful.",
+      "evidence_text": "it was not the Respondents’ case that the Petitioner's sister ’s possession had become wrongful or unlawful"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F17",
+      "target_fact_id": "SLLR-2001-V1-019_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARREST_TO_VIOLATION",
+      "description": "The arrest and custody broke the petitioner's rights.",
+      "evidence_text": "the 1st Respondent deprived the Petitioner of her liberty"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F18",
+      "target_fact_id": "SLLR-2001-V1-019_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TREATMENT_TO_VIOLATION",
+      "description": "The first respondent allowed the treatment.",
+      "evidence_text": "All this happened in the presence of the 1st Respondent and with his acquiescence if not approval"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F19",
+      "target_fact_id": "SLLR-2001-V1-019_F20",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIABILITY_TO_VIOLATION",
+      "description": "The Mayor is responsible for the police acts.",
+      "evidence_text": "there was no justification for setting the Police in motion"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-019_F20",
+      "target_fact_id": "SLLR-2001-V1-019_F21",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The payment is for the violations.",
+      "evidence_text": "award her a sum of Rs. 6 0 ,000 as compensation and costs"
+    }
+  ],
+  "citations": []
+}

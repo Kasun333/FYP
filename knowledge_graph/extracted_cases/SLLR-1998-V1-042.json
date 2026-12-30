@@ -1,0 +1,970 @@
+{
+  "case_id": "SLLR-1998-V1-042",
+  "case_title": "TRINITA PERERA v. JAYARATNE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1998-03-05",
+    "case_number": "S.C. APPLICATION NO. 8/96"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1998-V1-042_E1",
+      "name": "Trinita Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, who applied for the post at Bowela."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E2",
+      "name": "Jayaratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E3",
+      "name": "First respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who directed that the third respondent be appointed."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E4",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who called for applications and cancelled the notice."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E5",
+      "name": "Third respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person appointed as Sub Post Mistress of Bowela."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E6",
+      "name": "Cabinet of Ministers",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that approved the appointment."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E7",
+      "name": "Political Victimization Committee",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "A committee of the Ministry of Posts and Telecommunication that recommended the appointment."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E8",
+      "name": "Bowela Sub Post Office",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The office with the vacant post."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E9",
+      "name": "Bambarapana Sub Post Office",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The office where the third respondent acted before."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E10",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E11",
+      "name": "Shirani Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E12",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E13",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E14",
+      "name": "A. A. de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E15",
+      "name": "K. Tiranagama",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the third respondent."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E16",
+      "name": "Deputy Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "K. Siripavan, counsel for the first, second and fourth respondents."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E17",
+      "name": "Notice of 25 April 1995",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The notice calling for applications, with the recruitment scheme (P2)."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E18",
+      "name": "Circular 3R1",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "A circular on confirming acting officers after five years of service."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E19",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E20",
+      "name": "Article 55 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rules on holding public office at pleasure and on the power to make rules."
+    },
+    {
+      "entity_id": "SLLR-1998-V1-042_E21",
+      "name": "Article 4(d) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The duty of all organs of government to respect fundamental rights."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1998-V1-042_F1",
+      "fact_type": "ACTION",
+      "description": "By a notice of 25 April 1995 the second respondent called for applications for the post at Bowela; applicants had to live in the area for five years and be interviewed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the applicants should be residents of the area served by the Sub Post Office, at least for five years"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATIONS_CALLED",
+        "description": "Applications called"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E4",
+          "raw_role": "Officer who called",
+          "role_description": "Officer who called"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E8",
+          "raw_role": "Office with the vacancy",
+          "role_description": "Office with the vacancy"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E17",
+          "raw_role": "Notice",
+          "role_description": "Notice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F2",
+      "fact_type": "ACTION",
+      "description": "The petitioner said that a qualified application was sent on 24 May 1995, but no call for an interview came.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "she did not receive a notification calling her for an interview"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_APPLIED",
+        "description": "Petitioner applied"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E8",
+          "raw_role": "Office applied to",
+          "role_description": "Office applied to"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E17",
+          "raw_role": "Notice",
+          "role_description": "Notice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F3",
+      "fact_type": "ACTION",
+      "description": "On 31 May 1995, before the closing date, the notice was cancelled.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the notice calling for applications had been cancelled on 31.05.1995"
+      },
+      "predicate": {
+        "raw_predicate": "NOTICE_CANCELLED",
+        "description": "Notice cancelled"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E4",
+          "raw_role": "Officer who cancelled it",
+          "role_description": "Officer who cancelled it"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E17",
+          "raw_role": "Notice cancelled",
+          "role_description": "Notice cancelled"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F4",
+      "fact_type": "EVENT",
+      "description": "Counsel for the third respondent said that the third respondent was removed from the acting post at Bambarapana for political reasons, a month before completing five years.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "One month prior to her completion of 5 years' of service, denying her the benefit of Circular 3R1, she was removed from service for political reasons"
+      },
+      "predicate": {
+        "raw_predicate": "POLITICAL_VICTIMIZATION",
+        "description": "Political victimization"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E5",
+          "raw_role": "Person removed",
+          "role_description": "Person removed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E9",
+          "raw_role": "Office",
+          "role_description": "Office"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E18",
+          "raw_role": "Circular relied on",
+          "role_description": "Circular relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F5",
+      "fact_type": "ACTION",
+      "description": "The Political Victimization Committee recommended the third respondent for the vacant post at Bowela.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the Committee had recommended her appointment to the Post of Sub Post Mistress at the Bowela Sub Post Office"
+      },
+      "predicate": {
+        "raw_predicate": "COMMITTEE_RECOMMENDED",
+        "description": "Committee recommended"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E7",
+          "raw_role": "Committee",
+          "role_description": "Committee"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E5",
+          "raw_role": "Person recommended",
+          "role_description": "Person recommended"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E8",
+          "raw_role": "Office",
+          "role_description": "Office"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E16",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F6",
+      "fact_type": "DECISION",
+      "description": "On 18 October 1995 the Cabinet approved the appointment of the third respondent to Bowela.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was approved on 18.10.1995 (1R4) granting authority to appoint the 3rd respondent"
+      },
+      "predicate": {
+        "raw_predicate": "CABINET_APPROVED",
+        "description": "Cabinet approved"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E6",
+          "raw_role": "Body that approved",
+          "role_description": "Body that approved"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E5",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E8",
+          "raw_role": "Office",
+          "role_description": "Office"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F7",
+      "fact_type": "ACTION",
+      "description": "In December 1995 the first respondent directed the second respondent to appoint the third respondent, on the basis of the Cabinet decision.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "directing the 2nd respondent to appoint the 3rd respondent as the Sub Post Master of Bowela, on the basis of a Cabinet decision"
+      },
+      "predicate": {
+        "raw_predicate": "APPOINTMENT_DIRECTED",
+        "description": "Appointment directed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E3",
+          "raw_role": "Officer who directed",
+          "role_description": "Officer who directed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E4",
+          "raw_role": "Officer directed",
+          "role_description": "Officer directed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E5",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E8",
+          "raw_role": "Office",
+          "role_description": "Office"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F8",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner complained to the Court, which gave leave on Articles 12(1) and 12(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "This Court granted leave to proceed"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_GRANTED",
+        "description": "Leave granted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F9",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that the third respondent did not apply, does not live in the area, and was appointed against the recruitment scheme.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "is contrary to the Scheme of Recruitment set out in P2, and is unjust, arbitrary and violative of the fundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "APPOINTMENT_AGAINST_SCHEME",
+        "description": "Appointment against scheme"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E1",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E5",
+          "raw_role": "Person said to be unqualified",
+          "role_description": "Person said to be unqualified"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E6",
+          "raw_role": "Body blamed",
+          "role_description": "Body blamed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E17",
+          "raw_role": "Scheme",
+          "role_description": "Scheme"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F10",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the petitioner argued that the Cabinet was not told that applications had been called for, and that even the Cabinet cannot break Article 12(1).",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "cannot be violated by the Cabinet of Ministers"
+      },
+      "predicate": {
+        "raw_predicate": "CABINET_BOUND_BY_EQUALITY",
+        "description": "Cabinet bound by equality"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E6",
+          "raw_role": "Body bound",
+          "role_description": "Body bound"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E19",
+          "raw_role": "Right relied on",
+          "role_description": "Right relied on"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E5",
+          "raw_role": "Person equally placed",
+          "role_description": "Person equally placed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F11",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the third respondent argued that the appointment corrected repeated injustice and that five years of service made residence unnecessary.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "in order to rectify the injustice repeatedly done to her"
+      },
+      "predicate": {
+        "raw_predicate": "APPOINTMENT_CORRECTED_INJUSTICE",
+        "description": "Appointment corrected injustice"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E5",
+          "raw_role": "Person defended",
+          "role_description": "Person defended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F12",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that there was no unequal treatment, relying on Wijesinghe's case.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "there was no discrimination or unequal treatment of the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "NO_DISCRIMINATION",
+        "description": "No discrimination"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E19",
+          "raw_role": "Right discussed",
+          "role_description": "Right discussed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F13",
+      "fact_type": "CONTENTION",
+      "description": "The Deputy Solicitor-General argued that the post is held at pleasure under Article 55(1) and that the Court should not look into the Cabinet's reasons unless a fundamental right is involved.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "this Court would not probe into the motivations of the Cabinet"
+      },
+      "predicate": {
+        "raw_predicate": "CABINET_ACTS_AT_PLEASURE",
+        "description": "Cabinet acts at pleasure"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E16",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E6",
+          "raw_role": "Body defended",
+          "role_description": "Body defended"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E20",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F14",
+      "fact_type": "DECISION",
+      "description": "The power under Article 55 must be read so that it agrees with Article 12 and the Rule of Law, and all organs of government must respect fundamental rights.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "must be interpreted so as to avoid inconsistency with Article 12 and the Rule of law"
+      },
+      "predicate": {
+        "raw_predicate": "PLEASURE_RULE_LIMITED_BY_EQUALITY",
+        "description": "Pleasure rule limited by equality"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E20",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E19",
+          "raw_role": "Right that limits it",
+          "role_description": "Right that limits it"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E21",
+          "raw_role": "Duty relied on",
+          "role_description": "Duty relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that Wijesinghe's case took a view of Article 12(1) that was too narrow, that the law has developed since, and that its facts were different.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "an unduly narrow and restrictive view of the scope of Article 12 (1) was taken in that case"
+      },
+      "predicate": {
+        "raw_predicate": "OLD_VIEW_TOO_NARROW",
+        "description": "Old view too narrow"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E19",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E21",
+          "raw_role": "Rule not considered enough in that case",
+          "role_description": "Rule not considered enough in that case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F16",
+      "fact_type": "DECISION",
+      "description": "The Court held that the way the third respondent was appointed was against the recruitment scheme, arbitrary and unfair, and violated the petitioner's rights under Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "is contrary to the approved scheme of recruitment, is arbitrary, unfair, unreasonable and is violative of the petitioner's fundamental rights"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E5",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E17",
+          "raw_role": "Scheme broken",
+          "role_description": "Scheme broken"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E19",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F17",
+      "fact_type": "DECISION",
+      "description": "The Court held that the appointment of the third respondent has no legal effect.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the appointment of the 3rd respondent as the Sub Post Mistress, Bowela is null and void"
+      },
+      "predicate": {
+        "raw_predicate": "APPOINTMENT_VOID",
+        "description": "Appointment void"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E5",
+          "raw_role": "Person whose appointment is void",
+          "role_description": "Person whose appointment is void"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E8",
+          "raw_role": "Office",
+          "role_description": "Office"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1998-V1-042_F18",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the first and second respondents to make the appointment according to law, without compensation or costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "The 1st and 2nd respondents are directed to make the appointment according to law"
+      },
+      "predicate": {
+        "raw_predicate": "NEW_APPOINTMENT_BY_LAW",
+        "description": "New appointment by law"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1998-V1-042_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E3",
+          "raw_role": "Officer ordered",
+          "role_description": "Officer ordered"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E4",
+          "raw_role": "Officer ordered",
+          "role_description": "Officer ordered"
+        },
+        {
+          "entity_id": "SLLR-1998-V1-042_E8",
+          "raw_role": "Office",
+          "role_description": "Office"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F1",
+      "target_fact_id": "SLLR-1998-V1-042_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NOTICE_TO_APPLICATION",
+      "description": "The petitioner answered the notice.",
+      "evidence_text": "she submitted her application to the Sub Post Master on 24.05.1995"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F2",
+      "target_fact_id": "SLLR-1998-V1-042_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPLICATION_THEN_CANCELLATION",
+      "description": "The notice was cancelled a week later.",
+      "evidence_text": "by a notice dated 31.05.1995, cancelled P2"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F4",
+      "target_fact_id": "SLLR-1998-V1-042_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REMOVAL_TO_RECOMMENDATION",
+      "description": "The third respondent appealed to the Committee.",
+      "evidence_text": "against the manner of her termination as the Sub Post Mistress of Bambarapana"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F5",
+      "target_fact_id": "SLLR-1998-V1-042_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "RECOMMENDATION_TO_APPROVAL",
+      "description": "A Cabinet paper followed the recommendation.",
+      "evidence_text": "Pursuant to the said recommendation, a Cabinet Memorandum dated 03.10.1995"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F6",
+      "target_fact_id": "SLLR-1998-V1-042_F7",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "APPROVAL_TO_APPOINTMENT",
+      "description": "The appointment was made on the Cabinet decision.",
+      "evidence_text": "on the basis of a Cabinet decision"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F7",
+      "target_fact_id": "SLLR-1998-V1-042_F8",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "APPOINTMENT_TO_CASE",
+      "description": "The petitioner challenged the appointment.",
+      "evidence_text": "as they had appointed the 3rd respondent as the Sub Post Mistress of Bowela Sub Post Office, without considering the petitioner's application"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F10",
+      "target_fact_id": "SLLR-1998-V1-042_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EQUALITY_ARGUMENT_ACCEPTED",
+      "description": "The Court agreed with this argument.",
+      "evidence_text": "With this submission, I agree"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F13",
+      "target_fact_id": "SLLR-1998-V1-042_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "FREE_PLEASURE_REJECTED",
+      "description": "The Cabinet's power has limits.",
+      "evidence_text": "shall be respected, secured and advanced by all the organs of government"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F12",
+      "target_fact_id": "SLLR-1998-V1-042_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OLD_CASE_NOT_APPLIED",
+      "description": "The Court did not apply the case relied on.",
+      "evidence_text": "On the facts the present case is distinguishable from Wijesinghe's case"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F9",
+      "target_fact_id": "SLLR-1998-V1-042_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SCHEME_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted this argument.",
+      "evidence_text": "The manner in which the 3rd respondent was appointed as the Sub Post Mistress, Bowela, is flawed"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F11",
+      "target_fact_id": "SLLR-1998-V1-042_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CORRECTION_ARGUMENT_REJECTED",
+      "description": "The Court held that the petitioner's rights were violated all the same.",
+      "evidence_text": "it was not in violation of the petitioner's fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F14",
+      "target_fact_id": "SLLR-1998-V1-042_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMIT_APPLIED",
+      "description": "The appointment had to follow Article 12.",
+      "evidence_text": "mandates fairness and excludes arbitrariness"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F15",
+      "target_fact_id": "SLLR-1998-V1-042_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WIDER_VIEW_APPLIED",
+      "description": "The wider view of Article 12(1) was used.",
+      "evidence_text": "The law has developed considerably since then"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F16",
+      "target_fact_id": "SLLR-1998-V1-042_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_VOID",
+      "description": "The appointment cannot stand.",
+      "evidence_text": "For these reasons, the petitioner's application is allowed"
+    },
+    {
+      "source_fact_id": "SLLR-1998-V1-042_F17",
+      "target_fact_id": "SLLR-1998-V1-042_F18",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VOID_TO_NEW_APPOINTMENT",
+      "description": "A new appointment is needed.",
+      "evidence_text": "However, there will be no order for compensation and costs"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1994-V1-010",
+      "cited_case_title": "Bandara and another v. Premachandra, Secretary, Ministry of Lands, Irrigation and Mahaweli Development and others (1994) 1 Sri LR 301",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "is subject to the equality provision of"
+    },
+    {
+      "cited_case_id": "SLLR-1978-V1-011",
+      "cited_case_title": "Wijesinghe v. Attorney-General and Others (1978 - 1980) 1 Sri LR 102",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "On the facts the present case is distinguishable from Wijesinghe's case"
+    }
+  ]
+}

@@ -1,0 +1,908 @@
+{
+  "case_id": "SLLR-2000-V1-004",
+  "case_title": "BRIGADIER LIYANAGE v. CHANDRANANDA DE SILVA SECRETARY. MINISTRY OF DEFENCE",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1999-11-25",
+    "case_number": "S. C. APPLICATION 506/99 (F. R.)"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2000-V1-004_E1",
+      "name": "Brigadier R. P. Liyanage",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a senior Army officer who was not promoted."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E2",
+      "name": "Chandrananda de Silva",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, Secretary to the Ministry of Defence."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E3",
+      "name": "Commander of the Army",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who recommended the promotion."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E4",
+      "name": "Major General L. C. R. Goonawardena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An officer promoted ahead of the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E5",
+      "name": "Major General G. W. W. Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "An officer promoted ahead of the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E6",
+      "name": "Brigadier Vajira Wijeratne",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner's direct superior in 1989, later promoted."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E7",
+      "name": "Major D. J. R. Rupasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Battery Commander below the petitioner, later promoted."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E8",
+      "name": "Major R. M. Piyatilake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Battery Commander below the petitioner, later promoted."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E9",
+      "name": "Capt. K. V. V. Chamarasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A Detachment Commander who was charged in the same case and still promoted."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E10",
+      "name": "Attorney-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who appealed in respect of others, but not the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E11",
+      "name": "High Court",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that cleared the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E12",
+      "name": "Magistrate",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The judge whose reports on Habeas Corpus applications were relied on."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E13",
+      "name": "Sri Lanka Army",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The army in which the petitioner served."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E14",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E15",
+      "name": "Amerasinghe, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E16",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E17",
+      "name": "Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E18",
+      "name": "Counsel for the respondents",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Shavindra Fernando, who appeared with two other State Counsel."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E19",
+      "name": "Regulation 12 of the Army Officers' Service Regulations (Regular Force) 1992",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on promotion by record and the best interest of the Army."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E20",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E21",
+      "name": "Embilipitiya disappearances case",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The criminal case in which the petitioner was charged."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-004_E22",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2000-V1-004_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner joined the Army in 1968, became a Brigadier in 1995 and won several awards; the respondents do not dispute this record.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The respondents do not dispute the fact that the petitioner had an . outstanding career in the Army"
+      },
+      "predicate": {
+        "raw_predicate": "OUTSTANDING_CAREER",
+        "description": "Outstanding career"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E13",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F2",
+      "fact_type": "EVENT",
+      "description": "The petitioner was suspended from duty and not considered for promotion while the \"Embilipitiya disappearances case\" was pending.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner was suspended from duties until the hearing and determination of the case referred to above"
+      },
+      "predicate": {
+        "raw_predicate": "SUSPENDED_DURING_CASE",
+        "description": "Suspended during case"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Officer suspended",
+          "role_description": "Officer suspended"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E21",
+          "raw_role": "Case",
+          "role_description": "Case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F3",
+      "fact_type": "EVENT",
+      "description": "In that time two other officers were promoted to Major General ahead of the petitioner.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was superseded by two officers"
+      },
+      "predicate": {
+        "raw_predicate": "TWO_OFFICERS_PROMOTED_AHEAD",
+        "description": "Two officers promoted ahead"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E4",
+          "raw_role": "Officer promoted",
+          "role_description": "Officer promoted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E5",
+          "raw_role": "Officer promoted",
+          "role_description": "Officer promoted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Officer passed over",
+          "role_description": "Officer passed over"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F4",
+      "fact_type": "DECISION",
+      "description": "The High Court cleared the petitioner of all charges, and the Attorney-General did not appeal against this.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The petitioner was acquitted of all charges against him"
+      },
+      "predicate": {
+        "raw_predicate": "ACQUITTED",
+        "description": "Acquitted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E11",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E10",
+          "raw_role": "Officer who did not appeal",
+          "role_description": "Officer who did not appeal"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E21",
+          "raw_role": "Case",
+          "role_description": "Case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F5",
+      "fact_type": "ACTION",
+      "description": "In March 1999 the Commander recommended promotion to Major General from 4 December 1997, on an extra post, and in the permanent cadre from 10 February 1999.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "be promoted to the rank of Major General with effect from 04 December 1997 on a supernumerary vacancy"
+      },
+      "predicate": {
+        "raw_predicate": "COMMANDER_RECOMMENDED_PROMOTION",
+        "description": "Commander recommended promotion"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E3",
+          "raw_role": "Person who recommended",
+          "role_description": "Person who recommended"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E2",
+          "raw_role": "Person written to",
+          "role_description": "Person written to"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Officer recommended",
+          "role_description": "Officer recommended"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F6",
+      "fact_type": "STATE",
+      "description": "The petitioner worked as Quarter Master General, a post normally held by a Major General, but was not promoted.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner has not been promoted to the post of Major General"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_PROMOTED",
+        "description": "Not promoted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Officer not promoted",
+          "role_description": "Officer not promoted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E2",
+          "raw_role": "Person who did not act on the advice",
+          "role_description": "Person who did not act on the advice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner claimed that the failure to promote was arbitrary and violated Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "constitutes a violation of his fundamental rights guaranteed by Article 12(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that under Regulation 12 the promotion was not in the best interest of the Army, as the petitioner had not properly controlled persons who were later convicted.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the petitioner had failed to exercise due control over persons who were convicted in the abovementioned court case"
+      },
+      "predicate": {
+        "raw_predicate": "NOT_IN_ARMYS_INTEREST",
+        "description": "Not in armys interest"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E18",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Officer concerned",
+          "role_description": "Officer concerned"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E19",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E13",
+          "raw_role": "Army",
+          "role_description": "Army"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F9",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the other commanders were in a different position, because they were not charged.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "that they were n'ot indicted in the case referred to above"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_NOT_CHARGED",
+        "description": "Others not charged"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E18",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E6",
+          "raw_role": "Officer compared",
+          "role_description": "Officer compared"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E7",
+          "raw_role": "Officer compared",
+          "role_description": "Officer compared"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E8",
+          "raw_role": "Officer compared",
+          "role_description": "Officer compared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F10",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the case had caused concern at home and abroad, so wrongdoers must be seen to be dealt with.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "had attracted international as well as local concern"
+      },
+      "predicate": {
+        "raw_predicate": "PUBLIC_CONCERN",
+        "description": "Public concern"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E18",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E21",
+          "raw_role": "Case",
+          "role_description": "Case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F11",
+      "fact_type": "STATE",
+      "description": "The Court noted that officers above and below the petitioner in the chain of command were promoted.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "But so were others above and below him who were nevertheless promoted"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_IN_CHAIN_PROMOTED",
+        "description": "Others in chain promoted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E6",
+          "raw_role": "Officer promoted",
+          "role_description": "Officer promoted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E7",
+          "raw_role": "Officer promoted",
+          "role_description": "Officer promoted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E8",
+          "raw_role": "Officer promoted",
+          "role_description": "Officer promoted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Officer not promoted",
+          "role_description": "Officer not promoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F12",
+      "fact_type": "STATE",
+      "description": "The Court held that there is no explanation why Capt. Chamarasinghe, who was charged too, was promoted, which makes the treatment of the petitioner arbitrary.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "This makes the failure of the respondents to treat the petitioner in an even handed manner arbitrary and capricious"
+      },
+      "predicate": {
+        "raw_predicate": "CHARGED_OFFICER_ALSO_PROMOTED",
+        "description": "Charged officer also promoted"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E9",
+          "raw_role": "Officer promoted",
+          "role_description": "Officer promoted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Officer treated unequally",
+          "role_description": "Officer treated unequally"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the petitioner, once cleared, is in law in no worse position than the others in the chain of command.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "in the eyes of the law is in no worse position than those other persons who were in the chain of command"
+      },
+      "predicate": {
+        "raw_predicate": "ACQUITTED_PERSON_NO_WORSE",
+        "description": "Acquitted person no worse"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Person cleared",
+          "role_description": "Person cleared"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that the Magistrate's reports do not directly involve the petitioner, and that the first respondent should have read them with care.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "it is clear that the petitioner was not in any way directly implicated"
+      },
+      "predicate": {
+        "raw_predicate": "REPORTS_DO_NOT_BLAME_PETITIONER",
+        "description": "Reports do not blame petitioner"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E12",
+          "raw_role": "Writer of the reports",
+          "role_description": "Writer of the reports"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E2",
+          "raw_role": "Person who should have read them",
+          "role_description": "Person who should have read them"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Officer concerned",
+          "role_description": "Officer concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that the failure to promote the petitioner was unreasonable and arbitrary and violated Article 12(1).",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "was violative of the petitioner's fundamental rights guaranteed by Article 12(1) of the Constitution"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E16",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E17",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E20",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F16",
+      "fact_type": "DECISION",
+      "description": "The Court ordered that the Commander's recommendations of 8 March 1999 be carried out.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "addressed to the Secretary Defence"
+      },
+      "predicate": {
+        "raw_predicate": "RECOMMENDATION_TO_BE_FOLLOWED",
+        "description": "Recommendation to be followed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E3",
+          "raw_role": "Person who recommended",
+          "role_description": "Person who recommended"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E2",
+          "raw_role": "Person written to",
+          "role_description": "Person written to"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Officer to be promoted",
+          "role_description": "Officer to be promoted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-004_F17",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the State to pay Rs. 50,000 as compensation and Rs. 5,000 as costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "as compensation and a sum of Rs. 5000 as costs"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS",
+        "description": "Compensation and costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-004_E14",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E15",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E22",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-004_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F2",
+      "target_fact_id": "SLLR-2000-V1-004_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SUSPENSION_TO_PASSED_OVER",
+      "description": "The petitioner could not be considered in that time.",
+      "evidence_text": "He was not considered for promotion pending the above Court Case and as a result"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F4",
+      "target_fact_id": "SLLR-2000-V1-004_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "ACQUITTAL_TO_RECOMMENDATION",
+      "description": "The Commander wrote after the acquittal.",
+      "evidence_text": "Since he has been acquitted by the High Court I have the honour to recommend his reinstatement in the Army"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F5",
+      "target_fact_id": "SLLR-2000-V1-004_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "RECOMMENDATION_NOT_FOLLOWED",
+      "description": "The recommendation was not carried out.",
+      "evidence_text": "However, notwithstanding the recomm endation of the Army Commander"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F6",
+      "target_fact_id": "SLLR-2000-V1-004_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NO_PROMOTION_TO_CASE",
+      "description": "The petitioner went to the Court.",
+      "evidence_text": "He states that the failure to promote him is \"unreasonable\""
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F9",
+      "target_fact_id": "SLLR-2000-V1-004_F12",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DIFFERENCE_REJECTED",
+      "description": "A charged officer was promoted too.",
+      "evidence_text": "There is no explanation why Capt."
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F8",
+      "target_fact_id": "SLLR-2000-V1-004_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "CONTROL_ARGUMENT_REJECTED",
+      "description": "The petitioner was no more to blame than the others.",
+      "evidence_text": "neither more nor less than that which was attributable to all those in the chain of command"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F4",
+      "target_fact_id": "SLLR-2000-V1-004_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ACQUITTAL_TO_EQUAL_POSITION",
+      "description": "The petitioner was cleared by a court.",
+      "evidence_text": "The petitioner, as we have seen, was acquitted"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F10",
+      "target_fact_id": "SLLR-2000-V1-004_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PUBLIC_CONCERN_REJECTED",
+      "description": "Concern is no reason to single out one officer.",
+      "evidence_text": "There is no rational reason why the petitioner should be singled out"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F11",
+      "target_fact_id": "SLLR-2000-V1-004_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OTHERS_PROMOTED_TO_VIOLATION",
+      "description": "The petitioner was treated differently.",
+      "evidence_text": "those who might be held accountable because of their positions in the chain of command"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F12",
+      "target_fact_id": "SLLR-2000-V1-004_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNEVEN_TREATMENT_TO_VIOLATION",
+      "description": "The treatment was not even.",
+      "evidence_text": "For the reasons set out above I am of the view"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F13",
+      "target_fact_id": "SLLR-2000-V1-004_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EQUAL_POSITION_TO_VIOLATION",
+      "description": "There was no reason to treat the petitioner worse.",
+      "evidence_text": "For the reasons set out above I am of the view"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F14",
+      "target_fact_id": "SLLR-2000-V1-004_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REPORTS_TO_VIOLATION",
+      "description": "The reports gave no ground for the refusal.",
+      "evidence_text": "For the reasons set out above I am of the view"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F15",
+      "target_fact_id": "SLLR-2000-V1-004_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PROMOTION",
+      "description": "The order corrects the violation.",
+      "evidence_text": "dated 8th March 1999) be implemented"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-004_F15",
+      "target_fact_id": "SLLR-2000-V1-004_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "The payment is for the violation.",
+      "evidence_text": "I further make order that the State shall pay the petitioner"
+    }
+  ],
+  "citations": []
+}

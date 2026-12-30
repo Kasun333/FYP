@@ -5,6 +5,8 @@ What each Python script does, and which one to run for each job. All of them are
 
 | I want to | Run | Models | Saves to the CSV? |
 | --- | --- | --- | --- |
+| Run **everything for one case**: extract, validate and send to Neo4j | `knowledge_graph/run_pipeline.py` | Qwen Q4 through Ollama | `pipeline_progress.csv` |
+| Run **everything for the cases not in the CSV yet** | `knowledge_graph/run_pipeline_batch.py` | Qwen Q4 through Ollama | `pipeline_progress.csv` |
 | Extract one case with **one local LLM** | `run_case.py` | Qwen Q4 through Ollama | No |
 | Extract one case with **all my models**, in chunks | `run_all_models.py` | Every API with a key, then the local LLMs | `extraction_scores.csv` |
 | Extract one case with **API models only**, in chunks | `run_api_chunks.py` | Every API with a key | `extraction_scores.csv` |
@@ -33,14 +35,80 @@ flowchart TD
    pipeline\graph_extraction\.venv\Scripts\python.exe -m pip install -r pipeline\graph_extraction\model_api\requirements.txt
    ```
 
-2. Choose the case in `CASE_PATH` in `run_case.py`. The first three scripts all use it.
-   `run_all_models.py` and `run_full_case.py` also accept `--case <path to the .txt file>`.
+2. Choose the case in `CASE_PATH` in `run_case.py`, which the other single-case scripts also use.
+   `run_case.py`, `run_all_models.py` and `run_full_case.py` also accept `--case <path to the .txt file>`.
 3. For API models, add your keys to `pipeline/graph_extraction/.env`. The names are in
    [`.env.example`](../../pipeline/graph_extraction/.env.example).
    API runs send the judgment to that provider and are charged to your account.
 4. For local models, install Ollama and the model. The scripts start Ollama if it is not running.
 
 Run every command from the repository root. Close the score CSVs in Excel first.
+
+## Full pipeline: extract, validate, database
+
+```mermaid
+flowchart LR
+    A["Case text"] --> B["1. extract<br/>run_case.py"]
+    B --> C["2. validate<br/>validator.py"]
+    C --> D["3. database<br/>embeddings, then Neo4j"]
+```
+
+Both scripts use these stages and save the last finished one in `knowledge_graph/pipeline_progress.csv`.
+For now `STOP_AFTER` is `extract`, because there is no database for LLM cases yet.
+
+### One case: `run_pipeline.py`
+
+```powershell
+knowledge_graph\.venv\Scripts\python.exe knowledge_graph\run_pipeline.py
+```
+
+| Setting | Option | Meaning |
+| --- | --- | --- |
+| `CASE` | `--case` | The judgment to run. `CASE` is the path of its `.txt` file, starting at the script's folder, such as `../dataset/fundamental_rights/text_clean/SLLR-1978-V1-013.txt`. `--case` takes a path or just the case ID |
+| `START_AT` | `--start-at validate` | Skip the extraction and use the JSON that is already there |
+| `STOP_AFTER` | `--stop-after extract`, `validate` or `database` | The last stage to run |
+
+### Cases not in the CSV: `run_pipeline_batch.py`
+
+```powershell
+knowledge_graph\.venv\Scripts\python.exe knowledge_graph\run_pipeline_batch.py --dry-run
+knowledge_graph\.venv\Scripts\python.exe knowledge_graph\run_pipeline_batch.py
+```
+
+It takes the next cases in folder order and leaves out:
+
+- cases that `pipeline_progress.csv` shows as finished up to `STOP_AFTER`
+- cases that `extracted_cases/import_progress.csv` shows as already in Neo4j from Claude Code
+
+| Setting | Option | Meaning |
+| --- | --- | --- |
+| `LIMIT` | `--limit 10` | Cases per run. `0` runs all that are left |
+| `STOP_AFTER` | `--stop-after validate` | The last stage to run |
+| `SKIP_CLAUDE_CASES` | | `False` also extracts the cases that Claude Code has done |
+| `MOST_FAILURES` | | Stop after this many failures in a row, such as when Ollama is off |
+
+New cases come first, then the ones that failed before.
+
+### For both
+
+- `--status` shows every case and its last finished stage.
+- Run it again to continue. Extraction reuses its saved chunks, and a result that is already in Neo4j is not sent again.
+
+### Database for LLM cases
+
+Claude Code cases and LLM cases use the same IDs, such as `SLLR-1978-V1-009_F1`, so they need separate databases.
+
+| Cases | Settings in `knowledge_graph/.env` | Script |
+| --- | --- | --- |
+| Claude Code | `NEO4J_URI`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`, `NEO4J_DATABASE` | `run_all_cases.py` |
+| Qwen and other LLMs | the same names with `NEO4J_LLM_`, such as `NEO4J_LLM_DATABASE` | `run_pipeline.py`, `run_pipeline_batch.py` |
+
+- For another database on the same server, only `NEO4J_LLM_DATABASE` is needed. For another server, fill in all four.
+  [`.env.example`](../.env.example) shows the lines.
+- When the database exists, set `STOP_AFTER = "database"`. Cases that are already extracted reuse their saved chunks.
+- Without these settings, or if they point to the main database, the scripts stop before any work.
+- To keep each LLM in its own database, change `DATABASE_SETTINGS` in `run_pipeline.py`, for example to `NEO4J_GEMINI`.
+- A case that the LLM database already has from an older result is not written again, because its facts would mix.
 
 ## 1. One local LLM: `run_case.py`
 
@@ -53,16 +121,33 @@ flowchart LR
     A["Case text"] --> B["Split into chunks"]
     B --> C["Local LLM extracts<br/>one chunk at a time"]
     C --> D["Python merges the chunks<br/>and removes duplicates"]
-    D --> E["Final JSON<br/>runs/v16/case/merged/"]
+    D --> E["Final JSON<br/>runs/v20/case/merged/"]
 ```
 
 - To use another local model, change `model` in `OLLAMA` and give `RUN_VERSION` a new
-  name, such as `v16-nemotron`.
+  name, such as `v20-nemotron`.
 - To use another chunk size, change `CHUNK_TOKENS`. The normal size is 1250. A size of 600 is
-  saved in `runs/v16-c600/`, so it never replaces the v16 results.
+  saved in `runs/v20-c600/`, so it never replaces the normal results.
 - `run_all_models.py` does not read `CHUNK_TOKENS`. It uses `--chunk-tokens`. For Qwen Q4, both
   scripts share the same saved work.
 - It does not use API keys and costs nothing.
+
+### Links across the whole case (experimental, off)
+
+A chunk request sees only its own facts, so facts from different chunks are rarely linked. `case_links.py` sends the
+facts of the whole case after the merge and asks for the missing links. Python then turns or drops links that do not fit
+who says what.
+
+Set `LINK_WHOLE_CASE = True` in `run_case.py` to use it. Saved chunks are reused, so a finished case only sends the new
+requests. `run_all_models.py` uses the same setting. The report gives `relationships_from_whole_case`.
+
+Score the step before using it. This compares it with the links in the Claude Code extractions and changes no results:
+
+```powershell
+pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\evaluate_links.py --cases 6 --targets 0 4
+```
+
+Do not run it while another case is using the local model.
 
 ## 2. All models in chunks: `run_all_models.py`
 
@@ -107,16 +192,16 @@ pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\run
 
 ```mermaid
 flowchart TD
-    A["Same case, same models, same prompts"] --> B["600 tokens<br/>v16-c600"]
-    A --> C["1250 tokens, the normal size<br/>v16"]
-    A --> D["2500 tokens<br/>v16-c2500"]
+    A["Same case, same models, same prompts"] --> B["600 tokens<br/>v20-c600"]
+    A --> C["1250 tokens, the normal size<br/>v20"]
+    A --> D["2500 tokens<br/>v20-c2500"]
     B --> E["extraction_scores.csv<br/>one group of rows per size"]
     C --> E
     D --> E
 ```
 
 The sizes run one after another, and every model runs at every size. Each size is saved
-as its own version, such as `extracted_cases/v16-c600/`. Number of chunks per case:
+as its own version, such as `extracted_cases/v20-c600/`. Number of chunks per case:
 
 | Case | 600 | 1250 | 2500 |
 | --- | ---: | ---: | ---: |
@@ -126,7 +211,7 @@ as its own version, such as `extracted_cases/v16-c600/`. Number of chunks per ca
 | SLLR-2013-V1-P0367 | 40 | 17 | 8 |
 
 - The overlap stays at up to 200 tokens, and sizes must be above 400.
-- Normally, v16 sends a chunk under 900 tokens as one combined request. The other sizes always use
+- Normally, the pipeline sends a chunk under 900 tokens as one combined request. The other sizes always use
   separate requests, so mostly the size differs. At 1250, a short last chunk can still be combined.
 - Small chunks need more requests. Large chunks are more likely to hit the local model's output limit.
 - More facts does not mean better. Small chunks can repeat or split a fact. Compare F1 with a
@@ -180,6 +265,8 @@ pipeline/graph_extraction/.venv/Scripts/python.exe pipeline/graph_extraction/sav
 pipeline/graph_extraction/.venv/Scripts/python.exe pipeline/graph_extraction/save_extraction.py SLLR-1978-V1-014
 ```
 
+If a file also has pages of another case, the script can read the wrong date. Give the checked date for that one case with `--judgment-date YYYY-MM-DD`.
+
 `--next 5` lists the next cases that are not done. The results use the model name
 `claude-opus-5-6-claude-code`, so they are not mixed up with API results.
 `success` means that the quotes, labels and structure passed the checks. It does
@@ -213,7 +300,7 @@ knowledge_graph/.venv/Scripts/python.exe knowledge_graph/run_all_cases.py
 
 ### Cited case IDs: `citation_ids.py`
 
-Full-case results get a `cited_case_id` from fixed rules, not from the model:
+Full-case results, and chunk results from v20 on, get a `cited_case_id` from fixed rules, not from the model:
 
 | Printed reference | ID |
 |---|---|
@@ -233,11 +320,23 @@ The saved title keeps the reference from the judgment.
 Run `citation_ids.py` to write `citation_review.csv`. It lists citations without an ID, one ID with different names,
 and one name with different IDs. Some rows are correct, such as a High Court decision and its appeal.
 Results saved before this step keep `null` until their script is run again. Saved answers are reused.
-The chunk pipeline does not use these rules yet.
+
+The [pipeline guide](extraction_pipeline.md#how-a-cited-case-gets-its-id) shows the order of the lookups and how to add a missing ID.
+
+In the chunk pipeline, these rules run after the merge. That step also:
+
+- adds cited cases that the model missed. `citation_finder.py` reads the printed "Cases referred to" list, and any
+  "A v. B" in the text that is followed by a reference. These get the label `REFERRED_TO`
+- lists a case once, even if several chunks cite it, and gives a later mention by name only the same ID
+- ignores a record ID, such as `E6`, that the model wrote as the reference
+- withholds the ID when the reference has a number that is not printed in the judgment, or the scan broke a number
+
+Citations to check are printed and saved in `reports/pipeline_report.json` under `citations_to_check`.
+`citation_review.csv` covers the full-case results only.
 
 ## 4. Score against a trusted JSON: `compare_case.py`
 
-First save the trusted JSON as `docs/graph_extraction/references/<case_id>.json`.
+First save the trusted JSON as `knowledge_graph/graph_extraction/references/<case_id>.json`.
 
 ```powershell
 pipeline\graph_extraction\.venv\Scripts\python.exe pipeline\graph_extraction\compare_case.py
@@ -293,6 +392,8 @@ flowchart TD
 | `validate.py` | Checks that quotes and record IDs are real |
 | `schema.py` | Defines the JSON format and the allowed labels |
 | `export_case.py` | Writes the final JSON in the `samplecase.json` format |
+| `case_links.py` | Links facts from different chunks, in an optional step after the merge |
+| `citation_finder.py` | Finds cited cases in the judgment text, without a model |
 | `score_sheet.py` | Updates `extraction_scores.csv` without replacing recorded values |
 | `common.py` | Finds cases and reads and writes files |
 | `model_api/api_clients.py` | Connects to Gemini, ChatGPT and Claude |
@@ -310,11 +411,11 @@ The final JSON is checked with `knowledge_graph/validator.py`, which the scripts
 | Chunk results, one JSON per model | `dataset/fundamental_rights/graph_extraction/extracted_cases/` |
 | Full-case results, one JSON per model | `dataset/fundamental_rights/graph_extraction/full_cases/` |
 | Working files, raw replies and reports | `dataset/fundamental_rights/graph_extraction/runs/` |
-| Scores | `docs/graph_extraction/extraction_scores.csv` and `full_case_scores.csv` |
+| Scores | `knowledge_graph/graph_extraction/extraction_scores.csv` and `full_case_scores.csv` |
 
 ```text
 extracted_cases/
-  v16/                             version
+  v20/                             version
     SLLR-1978-V1-009/              case
       qwen3.5_9b_q4.json           local model
       nemotron_e4b.json            local model

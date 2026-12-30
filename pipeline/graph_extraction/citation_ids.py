@@ -3,11 +3,12 @@
   Sri Lankan reports in our catalogue   (1978-79-80) 1 Sri L.R. 128  ->  SLLR-1978-V1-014
   Our own cases by court case number    S.C. 57/80                   ->  SLLR-1978-V1-014
   Other reports                         A.I.R. 1952 (SC) 235         ->  AIR-1952-SC-235
+  European Human Rights Reports         (1979) 2 E.H.R.R. 245        ->  EHRR-1979-2-245
 
-Citations that were checked by hand are in docs/graph_extraction/confirmed_citations.csv and are used first.
+Citations that were checked by hand are in knowledge_graph/graph_extraction/confirmed_citations.csv and are used first.
 A row with the source ANY applies to every judgment, for a case that is cited from several law reports.
 The model only copies the reference. A case with no usable reference keeps a null ID and is listed for review.
-Run this file to write docs/graph_extraction/citation_review.csv for the saved full-case graphs.
+Run this file to write knowledge_graph/graph_extraction/citation_review.csv for the saved full-case graphs.
 """
 
 import csv
@@ -29,8 +30,8 @@ from databases.fr_extracted.resolve_citations import citation_keys, name_score
 from .common import FYP_DIR, OUTPUT_ROOT, read_json, read_manifest, write_bytes
 
 RESOLUTION_DIR = FYP_DIR / "dataset" / "fundamental_rights" / "citation_resolution"
-REVIEW_PATH = FYP_DIR / "docs" / "graph_extraction" / "citation_review.csv"
-CONFIRMED_PATH = FYP_DIR / "docs" / "graph_extraction" / "confirmed_citations.csv"
+REVIEW_PATH = FYP_DIR / "knowledge_graph" / "graph_extraction" / "citation_review.csv"
+CONFIRMED_PATH = FYP_DIR / "knowledge_graph" / "graph_extraction" / "confirmed_citations.csv"
 SAME_NAME = 0.85
 TEXT_DIR = FYP_DIR / "dataset" / "fundamental_rights" / "text_clean"
 # "57/80", "12 of 1979", "63 and 68 of 1980" and "351-361/2018", but not a date such as 15/08/2012.
@@ -58,6 +59,8 @@ PAGE = r"[\s,.:]*(?:(?:at|pp?|page)\b[\s.]*)?(?P<page>\d{1,4})(?!\w)"
 AIR = r"\bA[.\s]*[I1l\\|/][.\s]*R\b\.?"  # Scans print AIR as A\R or A1R.
 LED = r"L(?:aw(?:yers)?)?\.?\s?Ed?\b\.?"
 VOL = r"(?:Vol\b[.:\s]*)?"
+# One volume can cover two years, as in (1979-80) 2 E.H.R.R. 214. Commission decisions (C.D.) have their own pages.
+EHRR = rf"[\[(]?(?P<year>19\d\d|20\d\d)(?:\s*-\s*\d\d)?[\])]?[\s,]*{VOLUME}\s*E\.?\s?H\.?\s?R\.?\s?R\b\.?"
 
 
 def dated(name: str) -> str:
@@ -74,6 +77,8 @@ REPORTS = [(series, re.compile(pattern, re.IGNORECASE)) for series, pattern in (
     ("US", rf"\b{VOLUME}\s*U\.?\s?S\b\.?{PAGE}(?!\s*{LED})"),
     ("LED2D", rf"\b{VOLUME}\s*{LED}\s*2n?d\b\.?{PAGE}"),
     ("LED", rf"\b{VOLUME}\s*(?:U\.?\s?S\b\.?\s*)?{LED}{PAGE}"),
+    ("EHRRCD", rf"{EHRR}[\s,]*C\.?\s?D\b\.?{PAGE}"),
+    ("EHRR", rf"{EHRR}{PAGE}"),
     ("ALLER", dated(r"(?:All\s?E\.?\s?R|A\.?\s?E\.?\s?R)\b\.?")),
     ("WLR", dated(r"W\.?\s?L\.?\s?R\b\.?")),
     ("AC", dated(r"A\.?\s?C\b\.?")),
@@ -210,6 +215,7 @@ def same_docket(title: str, reference: str) -> bool:
 def identify(source_case_id: str, title: str) -> tuple[str | None, str]:
     """Return the ID of a cited case, or None and the reason it needs a person to check it."""
     owners, reviewed = catalogue()
+    title = re.sub(r"\bSri\.\s?L", "Sri L", title)
     keys = set(citation_keys(re.sub(r"\bpage\b", "p", title, flags=re.IGNORECASE)))
     name = case_name(title)
     rows = [row for row in confirmed()
@@ -250,6 +256,88 @@ def add_ids(case_id: str, citations: list[dict]) -> tuple[list[dict], list[str]]
         if reason:
             checks.append(f"{row['cited_case_title']}: {reason}")
     return rows, checks
+
+
+def full_title(row: dict) -> str:
+    """Join the names and the reference, which the chunk pipeline keeps in two fields."""
+    title, reference = row["cited_case_title"].strip(" ,"), (row["citation_reference"] or "").strip()
+    # A small model sometimes writes a record ID, such as E6, in the reference field.
+    if not reference or re.fullmatch(r"[EFQ]\d+", reference) or reference.casefold() in title.casefold():
+        return title
+    return f"{title} {reference}"
+
+
+def split_page(title: str) -> bool:
+    """True when the scan seems to split the page number, as in "NLR 45 7" or "US 10-6". A wrong page gives a wrong ID."""
+    for _, pattern in REPORTS:
+        match = pattern.search(title)
+        if match and match.groupdict().get("page"):
+            rest = re.match(r"\s\d|-(\d+)", title[match.end("page"):])
+            return bool(rest) and (rest[1] is None or len(rest[1]) < len(match["page"]))
+    return False
+
+
+def same_case(title: str, other: str) -> bool:
+    return name_score(case_name(title), case_name(other)) >= SAME_NAME and same_docket(title, other)
+
+
+def add_ids_to_chunks(case_id: str, text: str, citations: list[dict]) -> tuple[list[dict], list[str]]:
+    """Give the merged chunk citations their IDs and list each cited case once.
+
+    Chunks are read separately, so one case can come back with its reference from one chunk and only its name
+    from another. An ID is withheld when the reference has a number that is not printed in the judgment.
+    Rows with "printed" set were read from the judgment by citation_finder.py. Their spelling is kept."""
+    numbers = set(re.findall(r"\d+", text))
+    rows, reasons = [], []
+    for row in citations:
+        printed = row.get("printed", False)
+        title = full_title(row)
+        found, reason = identify(case_id, title)
+        invented = [] if printed else [n for n in re.findall(r"\d+", title[len(case_name(title)):]) if n not in numbers]
+        if found and invented:
+            found, reason = None, f"{', '.join(invented)} is not printed in the judgment, so {found} was not used"
+        elif found and found == report_id(title) and (split_page(title) or re.search(r"-0(?:-|$)", found)):
+            found, reason = None, f"the scan may have broken a number, so {found} was not used"
+        reference = row["citation_reference"] if title != row["cited_case_title"].strip(" ,") else None
+        rows.append({**{key: value for key, value in row.items() if key != "printed"}, "cited_case_title": title,
+                     "citation_reference": reference, "cited_case_id": found, "source": list(row["source"])})
+        reasons.append((reason, bool(invented)))
+
+    groups: list[dict] = []
+    # Rows with an ID come first, then full references, so that a mention by name only can join its case.
+    order = sorted(range(len(rows)), key=lambda i: (not rows[i]["cited_case_id"], reasons[i][1], not has_reference(rows[i]["cited_case_title"])))
+    checks: dict[int, str] = {}
+    for index in order:
+        row, title = rows[index], rows[index]["cited_case_title"]
+        if row["cited_case_id"]:
+            matches = [g for g in groups if g["row"]["cited_case_id"] == row["cited_case_id"]]
+        else:
+            matches = [g for g in groups if same_case(title, g["row"]["cited_case_title"])]
+        if len(matches) != 1:
+            groups.append({"row": row, "first": index})
+            if reasons[index][0]:
+                checks[index] = f"{title}: {reasons[index][0]}"
+            continue
+        group = matches[0]
+        kept, other = group["row"], row
+        old, new = kept["citation_treatment"], row["citation_treatment"]
+        if old == "REFERRED_TO" != new:
+            kept, other = row, kept  # The quote must show the treatment that is kept.
+        elif old == new == "REFERRED_TO" and citations[index].get("printed"):
+            kept, other = row, kept  # A model quote often stops at "v.", so show the whole printed line.
+        elif "REFERRED_TO" != new != old:
+            checks[index] = f"{title}: treated as both {old} and {new}"
+        named = group["row"]
+        if citations[index].get("printed") or (has_reference(title) and not has_reference(named["cited_case_title"])):
+            named = row
+        group["first"] = min(group["first"], index)
+        group["row"] = {
+            **kept, "cited_case_id": group["row"]["cited_case_id"],
+            "cited_case_title": named["cited_case_title"], "citation_reference": named["citation_reference"],
+            "source": kept["source"] + [quote for quote in other["source"] if quote not in kept["source"]],
+        }
+    groups.sort(key=lambda group: group["first"])
+    return [group["row"] for group in groups], [checks[index] for index in sorted(checks)]
 
 
 def find_reviews(citations: list[tuple[str, str]]) -> list[dict]:

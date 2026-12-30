@@ -1,0 +1,787 @@
+{
+  "case_id": "SLLR-2000-V1-019",
+  "case_title": "SUMANASIRI v. UNIVERSITY OF PERADENIYA AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2000-02-10",
+    "case_number": "SC APPLICATION NO. 739 /9 8"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2000-V1-019_E1",
+      "name": "Sumanasiri",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, an applicant for the post of Registrar."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E2",
+      "name": "University of Peradeniya",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E3",
+      "name": "M. K. S. Kumarage",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The twenty-third respondent, the Bursar chosen as Registrar."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E4",
+      "name": "Council of the University",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The body that chose the Registrar."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E5",
+      "name": "Selection Committee",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The committee that interviewed the candidates."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E6",
+      "name": "Auditor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The officer who questioned the diploma."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E7",
+      "name": "Minister of Education and Higher Education",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Minister who ordered an inquiry."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E8",
+      "name": "University Grants Commission",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body told to hold the inquiry."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E9",
+      "name": "Vice-Chancellor",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The head of the University, who was told of the problem."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E10",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E11",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E12",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E13",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E14",
+      "name": "Faisz Musthapha, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E15",
+      "name": "Diploma in Statistics",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The qualification that the twenty-third respondent had claimed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-019_E16",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2000-V1-019_F1",
+      "fact_type": "ACTION",
+      "description": "In 1983 the twenty-third respondent listed a Diploma in Statistics in an application for the post of Bursar, and declared that false details could lead to dismissal.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he had listed as one of his qualifications, a Diploma in Statistics"
+      },
+      "predicate": {
+        "raw_predicate": "DIPLOMA_CLAIMED_IN_1983",
+        "description": "Diploma claimed in 1983"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E3",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E15",
+          "raw_role": "Qualification",
+          "role_description": "Qualification"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F2",
+      "fact_type": "ACTION",
+      "description": "In 1998 the post of Registrar was advertised, and four applicants were interviewed.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "The post of Registrar of the University of Peradeniya was advertised in June 1998"
+      },
+      "predicate": {
+        "raw_predicate": "REGISTRAR_POST_ADVERTISED",
+        "description": "Registrar post advertised"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E2",
+          "raw_role": "University",
+          "role_description": "University"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E5",
+          "raw_role": "Interviewers",
+          "role_description": "Interviewers"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E3",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F3",
+      "fact_type": "ACTION",
+      "description": "On 12 November 1998 the Auditor-General told the Vice-Chancellor that no paper supported the diploma.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "that was not supported by any document in his personal file submitted for audit"
+      },
+      "predicate": {
+        "raw_predicate": "AUDITOR_QUESTIONED_DIPLOMA",
+        "description": "Auditor questioned diploma"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E6",
+          "raw_role": "Officer who wrote",
+          "role_description": "Officer who wrote"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E9",
+          "raw_role": "Receiver",
+          "role_description": "Receiver"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E3",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E15",
+          "raw_role": "Qualification",
+          "role_description": "Qualification"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F4",
+      "fact_type": "DECISION",
+      "description": "On 14 November 1998 the Council decided to appoint the twenty-third respondent as Registrar, subject to confirmation at its next meeting.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "to appoint the 23rd Respondent (who was then the Bursar) as Registrar"
+      },
+      "predicate": {
+        "raw_predicate": "COUNCIL_CHOSE_REGISTRAR",
+        "description": "Council chose registrar"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E4",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E3",
+          "raw_role": "Person chosen",
+          "role_description": "Person chosen"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F5",
+      "fact_type": "ACTION",
+      "description": "On 17 November 1998 the Minister told the University Grants Commission to look into the matter and report by 10 December, but this was not done.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "directed the University Grants Commission to investigate that matter"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_ORDERED_INQUIRY",
+        "description": "Minister ordered inquiry"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E7",
+          "raw_role": "Person who ordered",
+          "role_description": "Person who ordered"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E8",
+          "raw_role": "Body ordered",
+          "role_description": "Body ordered"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E3",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E9",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 23 November 1998 the petitioner claimed that the decision violated Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "alleging that his fundamental right under Article 12(1) had been infringed by that decision"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E4",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F7",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the twenty-third respondent was not eligible, that there were no proper criteria, and that the petitioner was the better candidate.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the appointment was flawed for three distinct reasons"
+      },
+      "predicate": {
+        "raw_predicate": "SELECTION_WAS_FLAWED",
+        "description": "Selection was flawed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E3",
+          "raw_role": "Person chosen",
+          "role_description": "Person chosen"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E5",
+          "raw_role": "Committee criticised",
+          "role_description": "Committee criticised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F8",
+      "fact_type": "EVENT",
+      "description": "The Court gave the twenty-third respondent time to show the diploma, but no certificate was produced.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "did not produce his Diploma certificate, nor even any documents relating to any such Diploma"
+      },
+      "predicate": {
+        "raw_predicate": "DIPLOMA_NOT_PROVED",
+        "description": "Diploma not proved"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E3",
+          "raw_role": "Person who could not prove it",
+          "role_description": "Person who could not prove it"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E15",
+          "raw_role": "Qualification",
+          "role_description": "Qualification"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F9",
+      "fact_type": "STATE",
+      "description": "The Court held that a serious claim of a false statement was pending when the Council chose the Registrar and when the decision was to be confirmed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "there was an allegation against him of misrepresentation involving moral turpitude and /or serious misconduct"
+      },
+      "predicate": {
+        "raw_predicate": "SERIOUS_ALLEGATION_PENDING",
+        "description": "Serious allegation pending"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E3",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E4",
+          "raw_role": "Body that knew",
+          "role_description": "Body that knew"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F10",
+      "fact_type": "STATE",
+      "description": "The Court held that a Registrar must deal with false claims by staff and students, and cannot do this well under such a doubt.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "his ability to act properly and effectively in such cases would be impaired so long as a cloud hangs over him"
+      },
+      "predicate": {
+        "raw_predicate": "REGISTRAR_NEEDS_CLEAN_RECORD",
+        "description": "Registrar needs clean record"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E3",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F11",
+      "fact_type": "DECISION",
+      "description": "The Court held that the only proper course was to wait until the inquiry was finished.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The only proper course open to the Council was to have deferred its decision"
+      },
+      "predicate": {
+        "raw_predicate": "COUNCIL_SHOULD_HAVE_WAITED",
+        "description": "Council should have waited"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E4",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F12",
+      "fact_type": "DECISION",
+      "description": "The Court held that the decision was arbitrary, unreasonable and against established practice, violated Article 12(1) and must be quashed.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was arbitrary, un reasonable and contrary to established practice"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E13",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E4",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E16",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F13",
+      "fact_type": "CONTENTION",
+      "description": "Counsel asked the Court to order the appointment of the petitioner.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "submitted that we should direct that the Petitioner be appointed"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_SHOULD_BE_APPOINTED",
+        "description": "Petitioner should be appointed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F14",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the post to be advertised again and the selection to start afresh, as the petitioner was ranked only third.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "The post must be re-advertised, enabling any other qualified candidates to apply"
+      },
+      "predicate": {
+        "raw_predicate": "SELECTION_STARTS_AGAIN",
+        "description": "Selection starts again"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E2",
+          "raw_role": "Body concerned",
+          "role_description": "Body concerned"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E1",
+          "raw_role": "Person not appointed",
+          "role_description": "Person not appointed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E5",
+          "raw_role": "Committee that ranked",
+          "role_description": "Committee that ranked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-019_F15",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the University to pay Rs. 50,000 as compensation and costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he is entitled to compensation and costs, which we fix at Rs 50,000, payable by the 1st Respondent"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS",
+        "description": "Compensation and costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-019_E10",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E11",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E2",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-019_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F1",
+      "target_fact_id": "SLLR-2000-V1-019_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "OLD_CLAIM_TO_AUDIT",
+      "description": "The audit found no proof of the old claim.",
+      "evidence_text": "although the 23rd Respondent had claimed to have obtained a Diploma in Statistics"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F2",
+      "target_fact_id": "SLLR-2000-V1-019_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "INTERVIEWS_TO_CHOICE",
+      "description": "The Council decided after the interviews.",
+      "evidence_text": "Thereafter the Council of the University decided at a meeting"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F3",
+      "target_fact_id": "SLLR-2000-V1-019_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "AUDIT_TO_INQUIRY",
+      "description": "The Minister acted on the letter.",
+      "evidence_text": "That letter had been copied to the Secretary, Ministry of Education and Higher Education"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F4",
+      "target_fact_id": "SLLR-2000-V1-019_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CHOICE_TO_CASE",
+      "description": "The petitioner challenged the decision.",
+      "evidence_text": "The Petitioner filed this application"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F3",
+      "target_fact_id": "SLLR-2000-V1-019_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AUDIT_SHOWS_ALLEGATION",
+      "description": "The Council knew of the doubt.",
+      "evidence_text": "the Auditor - General had brought this to the notice of the Vice- Chancellor"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F8",
+      "target_fact_id": "SLLR-2000-V1-019_F9",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_PROOF_SHOWS_SERIOUS_DOUBT",
+      "description": "A certificate would have ended the matter.",
+      "evidence_text": "a matter which he could easily and conclusively disprove, by simply producing his Diploma certificate"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F9",
+      "target_fact_id": "SLLR-2000-V1-019_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PENDING_CLAIM_TO_WAITING",
+      "description": "The matter had to be settled first.",
+      "evidence_text": "until the matter had been resolved after due inquiiy"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F10",
+      "target_fact_id": "SLLR-2000-V1-019_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CLEAN_RECORD_TO_WAITING",
+      "description": "The post needs a trusted person.",
+      "evidence_text": "The Council could not have ignored the fact"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F11",
+      "target_fact_id": "SLLR-2000-V1-019_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_WAITING_TO_VIOLATION",
+      "description": "The Council did not wait.",
+      "evidence_text": "contrary to established practice"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F13",
+      "target_fact_id": "SLLR-2000-V1-019_F14",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "DIRECT_APPOINTMENT_REFUSED",
+      "description": "The Court did not appoint the petitioner.",
+      "evidence_text": "But the Selection Committee ranked the Petitioner third"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F7",
+      "target_fact_id": "SLLR-2000-V1-019_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FLAWED_PROCESS_TO_NEW_START",
+      "description": "Counsel's own point calls for a new process.",
+      "evidence_text": "contention that the evaluation procedure was flawed"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F12",
+      "target_fact_id": "SLLR-2000-V1-019_F14",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "QUASHING_TO_NEW_START",
+      "description": "The post is open again.",
+      "evidence_text": "The selection process must therefore commence afresh"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-019_F12",
+      "target_fact_id": "SLLR-2000-V1-019_F15",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COMPENSATION",
+      "description": "The payment is for the violation.",
+      "evidence_text": "the decision of the Council was in violation of the Petitioner's fundamental right"
+    }
+  ],
+  "citations": []
+}

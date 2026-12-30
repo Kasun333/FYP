@@ -34,7 +34,7 @@ from .run_case import CASE_PATH, OLLAMA
 from .schema import NULLABLE_TEXT, TEXT, array, choice, obj
 
 PROMPT_DIR = Path(__file__).with_name("prompts") / "full_case"
-SCORES_PATH = FYP_DIR / "docs" / "graph_extraction" / "full_case_scores.csv"
+SCORES_PATH = FYP_DIR / "knowledge_graph" / "graph_extraction" / "full_case_scores.csv"
 VOCABULARY_PATH = FYP_DIR / "knowledge_graph" / "Vocabulary_V1.json"
 PROMPT_NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,31}")
 # The reply holds the whole graph. Gemini allows about 64K tokens, including the reasoning allowance.

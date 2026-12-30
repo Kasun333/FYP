@@ -1,0 +1,955 @@
+{
+  "case_id": "SLLR-1997-V1-043",
+  "case_title": "JEEVAKARAN v. RATNASIRI WICKREMANAYAKE AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1997-02-24",
+    "case_number": "SC"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1997-V1-043_E1",
+      "name": "Jeevakaran",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a Hindu who observes Maha Sivarathri."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E2",
+      "name": "Ratnasiri Wickremanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the respondents in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E3",
+      "name": "Minister",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, who approved the public holidays."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E4",
+      "name": "Secretary to the Ministry of Public Administration",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent, who issued the notice of holidays."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E5",
+      "name": "Government of Sri Lanka",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body that reduced the number of public holidays."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E6",
+      "name": "Ceylon National Chamber of Industries",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The body that asked for fewer holidays."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E7",
+      "name": "Petitioner in Application No. 624/96",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A person who filed a similar application."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E8",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E9",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E10",
+      "name": "Wijetunga, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E11",
+      "name": "Dr. Gunawardana, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E12",
+      "name": "Counsel for the petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "S. N. Vijithsinghe."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E13",
+      "name": "Maha Sivarathri Day",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "A Hindu holy day."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E14",
+      "name": "Hadji Festival Day",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "A Muslim holy day."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E15",
+      "name": "Notice of 6 August 1996",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The list of public holidays for 1997."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E16",
+      "name": "Holidays Act, No. 19 of 1971",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law that sets public holidays."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E17",
+      "name": "Section 4 of the Holidays Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Minister's power to change the list of holidays."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E18",
+      "name": "Article 14(1)(e) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom to practise one's religion."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E19",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E20",
+      "name": "Article 10 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The freedom of thought, conscience and religion."
+    },
+    {
+      "entity_id": "SLLR-1997-V1-043_E21",
+      "name": "Article 12(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule against discrimination, including on religion."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1997-V1-043_F1",
+      "fact_type": "STATE",
+      "description": "Under the Holidays Act, Maha Sivarathri and Hadji were public holidays from 1971 to 1996.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "from 1971 to 1996 Maha Sivarathri and Hadji had been public holidays"
+      },
+      "predicate": {
+        "raw_predicate": "DAYS_WERE_PUBLIC_HOLIDAYS",
+        "description": "Days were public holidays"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E13",
+          "raw_role": "Holiday",
+          "role_description": "Holiday"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E14",
+          "raw_role": "Holiday",
+          "role_description": "Holiday"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E16",
+          "raw_role": "Law",
+          "role_description": "Law"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F2",
+      "fact_type": "ACTION",
+      "description": "The Chamber of Industries told the Government that too many public holidays hurt the country's productivity.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the number of public holidays were excessive and that this affected the productivity of the country"
+      },
+      "predicate": {
+        "raw_predicate": "FEWER_HOLIDAYS_REQUESTED",
+        "description": "Fewer holidays requested"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E6",
+          "raw_role": "Body that asked",
+          "role_description": "Body that asked"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E5",
+          "raw_role": "Body asked",
+          "role_description": "Body asked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F3",
+      "fact_type": "DECISION",
+      "description": "On a committee's advice, the Government removed four public holidays, including Maha Sivarathri and Hadji, by a notice of 6 August 1996.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "by eliminating holidays for Maha Sivarathri, Hadji, National Heroes Day and Bandaranaike Commemoration Day"
+      },
+      "predicate": {
+        "raw_predicate": "FOUR_HOLIDAYS_REMOVED",
+        "description": "Four holidays removed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E5",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E3",
+          "raw_role": "Person who approved",
+          "role_description": "Person who approved"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E4",
+          "raw_role": "Person who issued the notice",
+          "role_description": "Person who issued the notice"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E15",
+          "raw_role": "Notice",
+          "role_description": "Notice"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E13",
+          "raw_role": "Holiday removed",
+          "role_description": "Holiday removed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E14",
+          "raw_role": "Holiday removed",
+          "role_description": "Holiday removed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F4",
+      "fact_type": "ACTION",
+      "description": "After protests, the Government made the two days special holidays for Hindus and Muslims.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the Government later declared Maha Sivarathri and Hadji as \"special holidays for the followers of Hinduism and Islam respectively\""
+      },
+      "predicate": {
+        "raw_predicate": "SPECIAL_HOLIDAYS_GRANTED",
+        "description": "Special holidays granted"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E5",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E13",
+          "raw_role": "Special holiday",
+          "role_description": "Special holiday"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E14",
+          "raw_role": "Special holiday",
+          "role_description": "Special holiday"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner asked for the two public holidays to be restored; leave to proceed was given only on Articles 12(1) and 14(1)(e).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "sought the restoration of Maha Sivarathri and Hadji as public holidays"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E7",
+          "raw_role": "Petitioner in a similar case",
+          "role_description": "Petitioner in a similar case"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E2",
+          "raw_role": "First-named respondent",
+          "role_description": "First-named respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E18",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E19",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E20",
+          "raw_role": "Right claimed without leave",
+          "role_description": "Right claimed without leave"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E21",
+          "raw_role": "Right claimed without leave",
+          "role_description": "Right claimed without leave"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F6",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that fasting, bathing and prayer on Maha Sivarathri need a public holiday, so its loss violates the freedom of religion.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it is important to have a public holiday to manifest (his) religion or belief"
+      },
+      "predicate": {
+        "raw_predicate": "HOLIDAY_NEEDED_FOR_WORSHIP",
+        "description": "Holiday needed for worship"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E1",
+          "raw_role": "Person making the argument",
+          "role_description": "Person making the argument"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E13",
+          "raw_role": "Holy day",
+          "role_description": "Holy day"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E18",
+          "raw_role": "Right relied on",
+          "role_description": "Right relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F7",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that people of other religions could no longer join in the worship, which harms unity in the country.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "such persons could not join with the petitioner in the performance of his religious observances on that day"
+      },
+      "predicate": {
+        "raw_predicate": "OTHERS_CANNOT_JOIN",
+        "description": "Others cannot join"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E1",
+          "raw_role": "Person who worships",
+          "role_description": "Person who worships"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E13",
+          "raw_role": "Holy day",
+          "role_description": "Holy day"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F8",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that the sudden change was arbitrary, against legitimate expectations and reduced only the holidays of minority religions.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was “against the legitimate expectations of the petitioner and is totally unilateral, unreasonable, arbitrary"
+      },
+      "predicate": {
+        "raw_predicate": "MINORITY_HOLIDAYS_CUT",
+        "description": "Minority holidays cut"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E1",
+          "raw_role": "Person making the argument",
+          "role_description": "Person making the argument"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E19",
+          "raw_role": "Right relied on",
+          "role_description": "Right relied on"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E21",
+          "raw_role": "Right relied on",
+          "role_description": "Right relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F9",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that holidays set by the Act can be removed only by changing the Act.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "it was only by a statutory amendment that they could be eliminated"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_PARLIAMENT_CAN_REMOVE",
+        "description": "Only parliament can remove"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E16",
+          "raw_role": "Law relied on",
+          "role_description": "Law relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F10",
+      "fact_type": "DECISION",
+      "description": "Article 14(1)(e) means that the State must not stop or disturb religious practice; it need not provide holidays or other help.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "must not prohibit or interfere with the citizen’s practice of his religion, but is not bound to extend patronage or provide facilities for such practice"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_NEED_NOT_PROVIDE_FACILITIES",
+        "description": "State need not provide facilities"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E18",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F11",
+      "fact_type": "DECISION",
+      "description": "The Court held that an unreasonable refusal of an employee's own leave for religious practice may violate this right.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the unreasonable denial of such leave may well amount to an infringement of Article 14(1 )(e)"
+      },
+      "predicate": {
+        "raw_predicate": "LEAVE_REFUSAL_MAY_VIOLATE",
+        "description": "Leave refusal may violate"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E18",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F12",
+      "fact_type": "STATE",
+      "description": "The Court held that the claim also fails on the facts, as Hindus already had a special holiday on that day.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "the Government had already granted Hindus a special holiday on that day"
+      },
+      "predicate": {
+        "raw_predicate": "HINDUS_HAD_THE_DAY",
+        "description": "Hindus had the day"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E13",
+          "raw_role": "Special holiday",
+          "role_description": "Special holiday"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F13",
+      "fact_type": "DECISION",
+      "description": "Article 14(1)(e) protects a person's own worship, alone or with others of the same religion; the absence of people of other religions does not affect it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "cannot give rise to a cause of compliant by the petitioner that his own freedom of worship was impaired"
+      },
+      "predicate": {
+        "raw_predicate": "OWN_RELIGION_ONLY",
+        "description": "Own religion only"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E18",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E1",
+          "raw_role": "Person who worships",
+          "role_description": "Person who worships"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F14",
+      "fact_type": "DECISION",
+      "description": "The Court cannot give a constitutional right an extended meaning just to serve goals that it finds good for the nation.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "cannot be expanded, directly or indirectly, by the Court under the guise of interpretation"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_CANNOT_STRETCH_MEANING",
+        "description": "Court cannot stretch meaning"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F15",
+      "fact_type": "STATE",
+      "description": "The Court held that it was legitimate to reduce the holidays, as employees worked for just over half the year, and that no discrimination against Hindus and Muslims was intended.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "it was legitimate and justifiable for the Government to form the opinion that the number of holidays should be reduced by four"
+      },
+      "predicate": {
+        "raw_predicate": "REDUCTION_LEGITIMATE",
+        "description": "Reduction legitimate"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E5",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F16",
+      "fact_type": "DECISION",
+      "description": "In choosing religious holidays the Government may weigh many matters and is not bound by a fixed rule, such as equal numbers for each religion.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "It cannot be said that that discretion is fettered by some rigid principle"
+      },
+      "predicate": {
+        "raw_predicate": "NO_FIXED_RULE_FOR_HOLIDAYS",
+        "description": "No fixed rule for holidays"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E5",
+          "raw_role": "Body with the choice",
+          "role_description": "Body with the choice"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E19",
+          "raw_role": "Right applied",
+          "role_description": "Right applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F17",
+      "fact_type": "STATE",
+      "description": "The Court held that section 4 lets the Minister change the list of holidays without a new law.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "that contention overlooks the power conferred on the Minister, by section 4, to vary the 1st Schedule"
+      },
+      "predicate": {
+        "raw_predicate": "MINISTER_CAN_CHANGE_LIST",
+        "description": "Minister can change list"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E3",
+          "raw_role": "Person with the power",
+          "role_description": "Person with the power"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E17",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V1-043_F18",
+      "fact_type": "DECISION",
+      "description": "The Court held that neither Article 14(1)(e) nor Article 12(1) was violated and dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "The petitioner's application therefore fails. I make no order for costs"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V1-043_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E1",
+          "raw_role": "Person who lost",
+          "role_description": "Person who lost"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E18",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        },
+        {
+          "entity_id": "SLLR-1997-V1-043_E19",
+          "raw_role": "Right not violated",
+          "role_description": "Right not violated"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F1",
+      "target_fact_id": "SLLR-1997-V1-043_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "HOLIDAYS_THEN_REMOVAL",
+      "description": "The days had been holidays for 25 years.",
+      "evidence_text": "These did not include Maha Sivarathri and Hadji"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F2",
+      "target_fact_id": "SLLR-1997-V1-043_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_REMOVAL",
+      "description": "The Government acted after these representations.",
+      "evidence_text": "the Government decided to curtail the number of public holidays"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F3",
+      "target_fact_id": "SLLR-1997-V1-043_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REMOVAL_TO_SPECIAL_HOLIDAYS",
+      "description": "People protested against the removal.",
+      "evidence_text": "consequent upon representations made by various persons and organisations"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F3",
+      "target_fact_id": "SLLR-1997-V1-043_F5",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REMOVAL_TO_APPLICATION",
+      "description": "The petitioner challenged the notice.",
+      "evidence_text": "Claiming that this was in violation of their fundamental rights"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F6",
+      "target_fact_id": "SLLR-1997-V1-043_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "WORSHIP_ARGUMENT_REJECTED",
+      "description": "The Court rejected this argument.",
+      "evidence_text": "infringed his fundamental right of freedom of worship is untenable"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F4",
+      "target_fact_id": "SLLR-1997-V1-043_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SPECIAL_HOLIDAY_MEETS_NEED",
+      "description": "The day was still free for Hindus.",
+      "evidence_text": "the Government had already granted Hindus a special holiday on that day"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F7",
+      "target_fact_id": "SLLR-1997-V1-043_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "OTHERS_ARGUMENT_REJECTED",
+      "description": "The Court did not accept this reading.",
+      "evidence_text": "That approach to interpretation does not commend itself to me"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F14",
+      "target_fact_id": "SLLR-1997-V1-043_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LIMITS_OF_INTERPRETATION",
+      "description": "The words cannot be stretched.",
+      "evidence_text": "Article 14(1)(e) cannot be given an artificial or extended meaning"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F8",
+      "target_fact_id": "SLLR-1997-V1-043_F16",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "UNFAIRNESS_NOT_SHOWN",
+      "description": "The petitioner did not show unfair treatment.",
+      "evidence_text": "the material adduced by the petitioner is quite insufficient"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F9",
+      "target_fact_id": "SLLR-1997-V1-043_F17",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NEW_LAW_ARGUMENT_REJECTED",
+      "description": "The Act itself gives this power.",
+      "evidence_text": "gave the Minister the power to"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F10",
+      "target_fact_id": "SLLR-1997-V1-043_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_DUTY_TO_DISMISSAL",
+      "description": "A lost holiday is not a violation.",
+      "evidence_text": "does not entitle a citizen to State patronage for the practice of his religion"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F12",
+      "target_fact_id": "SLLR-1997-V1-043_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FACTS_TO_DISMISSAL",
+      "description": "The claim fails on the facts too.",
+      "evidence_text": "must fail on the facts in any event"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F13",
+      "target_fact_id": "SLLR-1997-V1-043_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "OWN_WORSHIP_TO_DISMISSAL",
+      "description": "The petitioner's own worship was not affected.",
+      "evidence_text": "The lack of a public holiday will not impair his ability to do so"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F15",
+      "target_fact_id": "SLLR-1997-V1-043_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LEGITIMATE_AIM_TO_DISMISSAL",
+      "description": "The reduction had a good reason.",
+      "evidence_text": "the Government did not intend to discriminate against followers of Hinduism and Islam"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F16",
+      "target_fact_id": "SLLR-1997-V1-043_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WIDE_CHOICE_TO_DISMISSAL",
+      "description": "The choice was not arbitrary.",
+      "evidence_text": "Article 12(1) has not been infringed"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V1-043_F17",
+      "target_fact_id": "SLLR-1997-V1-043_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POWER_TO_DISMISSAL",
+      "description": "The Minister had the legal power.",
+      "evidence_text": "by section 4, to vary the 1st Schedule"
+    }
+  ],
+  "citations": []
+}

@@ -81,6 +81,43 @@ class CitationIdTests(TestCase):
         self.assertFalse(citation_ids.same_docket("Fernando v. Liyanage, S.C. Application No. 116/82", reference))
         self.assertFalse(citation_ids.same_docket("Maharaj v. A.G. (No. 2) [1979] AC 385", "(No. 1) [1977] 1 All ER 411"))
 
+    def test_chunk_citations_get_ids_and_are_listed_once(self):
+        def row(title, reference, treatment, quote):
+            return {"cited_case_title": title, "citation_reference": reference, "citation_treatment": treatment,
+                    "source": [{"evidence_text": quote}], "cited_case_id": None, "evidence_text": quote}
+        text = "Fernando v. Jayaratna (1974) 78 NLR 123. Dias v. Mendis AIR 1955 (SC) 191."
+        citations = [
+            row("Fernando v. Jayaratna", "(1974) 78 NLR 123", "REFERRED_TO", "full"),
+            row("Fernando v. Jayaratna", "E6", "FOLLOWED", "we follow Fernando"),
+            row("Dias v. Mendis", "AIR 1955 (SC) 999", "REFERRED_TO", "Dias"),
+            row("Weber v. Kaiser", None, "REFERRED_TO", "Weber"),
+        ]
+        with (patch.object(citation_ids, "confirmed", return_value=[]),
+              patch.object(citation_ids, "catalogue", return_value=({}, {"SLLR-A": []}))):
+            rows, checks = citation_ids.add_ids_to_chunks("SLLR-A", text, citations)
+        self.assertEqual([r["cited_case_id"] for r in rows], ["NLR-78-123", None, None])
+        self.assertEqual(rows[0]["cited_case_title"], "Fernando v. Jayaratna (1974) 78 NLR 123")
+        self.assertEqual((rows[0]["citation_treatment"], rows[0]["evidence_text"]), ("FOLLOWED", "we follow Fernando"))
+        self.assertEqual([q["evidence_text"] for q in rows[0]["source"]], ["we follow Fernando", "full"])
+        self.assertEqual(len(checks), 2)
+        self.assertIn("999 is not printed", checks[0])
+        self.assertEqual(citations[0]["source"], [{"evidence_text": "full"}], "The input must not change")
+
+    def test_printed_line_replaces_a_short_quote_but_not_a_treatment(self):
+        def rows(treatment):
+            model = {"cited_case_title": "Fernando v. Jayaratna", "citation_reference": None, "citation_treatment": treatment,
+                     "source": [{"evidence_text": "Fernando v."}], "cited_case_id": None, "evidence_text": "Fernando v."}
+            line = "Fernando v. Jayaratna (1974) 78 NLR 123"
+            printed = {**model, "cited_case_title": line, "citation_treatment": "REFERRED_TO",
+                       "source": [{"evidence_text": line}], "evidence_text": line, "printed": True}
+            with (patch.object(citation_ids, "confirmed", return_value=[]),
+                  patch.object(citation_ids, "catalogue", return_value=({}, {"SLLR-A": []}))):
+                return citation_ids.add_ids_to_chunks("SLLR-A", line, [model, printed])[0]
+        (plain,), (followed,) = rows("REFERRED_TO"), rows("FOLLOWED")
+        self.assertEqual((plain["cited_case_id"], plain["evidence_text"]), ("NLR-78-123", "Fernando v. Jayaratna (1974) 78 NLR 123"))
+        self.assertEqual((followed["citation_treatment"], followed["evidence_text"]), ("FOLLOWED", "Fernando v."))
+        self.assertNotIn("printed", plain)
+
     def test_import_keeps_the_cited_name(self):
         vocabulary = {"fact_relationship_types": ["SUPPORTS"], "citation_treatments": ["FOLLOWED"]}
         source = {"case_id": "SLLR-A", "case_title": "A v. B", "case_metadata": {}, "fact_relationships": [], "citations": [

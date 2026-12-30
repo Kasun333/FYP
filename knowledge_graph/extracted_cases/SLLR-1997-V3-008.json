@@ -1,0 +1,929 @@
+{
+  "case_id": "SLLR-1997-V3-008",
+  "case_title": "PINNAWALA v. SRI LANKA INSURANCE CORPORATION LTD. AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "1997-07-16",
+    "case_number": "S.C. APPLICATION NO. 583/95(FR)."
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-1997-V3-008_E1",
+      "name": "Pinnawala",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, the General Manager of the company."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E2",
+      "name": "Sri Lanka Insurance Corporation Ltd.",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The first respondent, a company fully owned by the State."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E3",
+      "name": "Chairman of the Sri Lanka Insurance Corporation Ltd.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who refused the extension."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E4",
+      "name": "Board of Directors",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The board of the company."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E5",
+      "name": "Committee of inquiry",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Mr. Ghazzali and Mr. Perera, who reported on the petitioner's work."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E6",
+      "name": "Secretary to the Treasury",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The holder of all the company's shares for the State."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E7",
+      "name": "United National Party",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The party for which a newspaper said the petitioner collected money."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E8",
+      "name": "Dinamina",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The newspaper that published the news item."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E9",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E10",
+      "name": "G. P. S. de Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E11",
+      "name": "Ramanathan, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E12",
+      "name": "Dr. Shirani Bandaranayake, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E13",
+      "name": "L. C. Seneviratne, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E14",
+      "name": "Upawansa Yapa, P.C.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Solicitor-General for the first, second and ninth respondents."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E15",
+      "name": "E. D. Wickramanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the third to eighth respondents."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E16",
+      "name": "Board Paper of 1 August 1995",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The paper (2R26) with the reasons for the refusal."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E17",
+      "name": "Memorandum and Articles of Association",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The documents that set up the company as successor to a public corporation."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E18",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E19",
+      "name": "Article 126 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The Supreme Court's power over executive or administrative action."
+    },
+    {
+      "entity_id": "SLLR-1997-V3-008_E20",
+      "name": "Article 12(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule against discrimination, including on political opinion."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-1997-V3-008_F1",
+      "fact_type": "STATE",
+      "description": "The petitioner joined in 1969, became General Manager in December 1993, and got two extensions of six months after the age of 55.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "In December 1993, he was appointed as the General Manager"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_WAS_GENERAL_MANAGER",
+        "description": "Petitioner was general manager"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F2",
+      "fact_type": "EVENT",
+      "description": "In January 1995 a newspaper said that the petitioner led a committee collecting money for the United National Party; the petitioner denied it.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "to collect funds for the UNP election fund"
+      },
+      "predicate": {
+        "raw_predicate": "NEWS_ITEM_PUBLISHED",
+        "description": "News item published"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E8",
+          "raw_role": "Newspaper",
+          "role_description": "Newspaper"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Person named",
+          "role_description": "Person named"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E7",
+          "raw_role": "Party",
+          "role_description": "Party"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F3",
+      "fact_type": "EVENT",
+      "description": "The petitioner said that the Chairman asked for a resignation after this and refused an inquiry.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the 2nd respondent summoned him to his office and requested him to resign from his post"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_TO_RESIGN",
+        "description": "Asked to resign"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E3",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F4",
+      "fact_type": "ACTION",
+      "description": "The Chairman issued memos that took away most of the General Manager's functions.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "most of his functions as General Manager were taken away by the 2nd respondent"
+      },
+      "predicate": {
+        "raw_predicate": "FUNCTIONS_TAKEN_AWAY",
+        "description": "Functions taken away"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E3",
+          "raw_role": "Person who issued the memos",
+          "role_description": "Person who issued the memos"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Officer affected",
+          "role_description": "Officer affected"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E4",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F5",
+      "fact_type": "ACTION",
+      "description": "The Chairman appointed a committee to report on allegations by staff and trade unions; the petitioner was never told of them or heard.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "at no time was the petitioner summoned before the committee of inquiry and questioned in regard to the allegations made against him"
+      },
+      "predicate": {
+        "raw_predicate": "COMMITTEE_APPOINTED",
+        "description": "Committee appointed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E3",
+          "raw_role": "Person who appointed it",
+          "role_description": "Person who appointed it"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E5",
+          "raw_role": "Committee",
+          "role_description": "Committee"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Person not heard",
+          "role_description": "Person not heard"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F6",
+      "fact_type": "DECISION",
+      "description": "On 14 September 1995 the Chairman refused the petitioner's third extension of service.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "was refused by letter dated 14.9.95 addressed to him by the Chairman"
+      },
+      "predicate": {
+        "raw_predicate": "THIRD_EXTENSION_REFUSED",
+        "description": "Third extension refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E3",
+          "raw_role": "Person who refused",
+          "role_description": "Person who refused"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Officer refused",
+          "role_description": "Officer refused"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E2",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F7",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner claimed that the refusal violated Articles 12(1) and 12(2).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "is violative of the fundamental rights guaranteed to him in terms of Articles 12( 1) and 12(2)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E18",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E20",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the petitioner has no right to an extension, but has a right to have the request considered fairly.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "he is entitled to have his application considered fairly and properly"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHT_TO_FAIR_CONSIDERATION",
+        "description": "Right to fair consideration"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E13",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F9",
+      "fact_type": "CONTENTION",
+      "description": "The Chairman said that the refusal was not political but because the petitioner had been negligent, as the committee reported.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "he was found wanting in the discharge of his duties"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSED_FOR_POOR_WORK",
+        "description": "Refused for poor work"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E3",
+          "raw_role": "Person making the statement",
+          "role_description": "Person making the statement"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E4",
+          "raw_role": "Body that decided",
+          "role_description": "Body that decided"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E5",
+          "raw_role": "Committee relied on",
+          "role_description": "Committee relied on"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E16",
+          "raw_role": "Paper relied on",
+          "role_description": "Paper relied on"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Officer criticised",
+          "role_description": "Officer criticised"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F10",
+      "fact_type": "CONTENTION",
+      "description": "The respondents argued that no explanation was needed, because the findings came from the petitioner's own documents and no punishment was planned.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "there was no need to call for an explanation from the petitioner"
+      },
+      "predicate": {
+        "raw_predicate": "NO_EXPLANATION_NEEDED",
+        "description": "No explanation needed"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Officer",
+          "role_description": "Officer"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F11",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the first respondent is an ordinary limited company since 1993, so its acts are not executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the 1st respondent Company was nothing but a commercial venture"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_A_COMMERCIAL_COMPANY",
+        "description": "Only a commercial company"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E15",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E2",
+          "raw_role": "Company",
+          "role_description": "Company"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E19",
+          "raw_role": "Provision relied on",
+          "role_description": "Provision relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F12",
+      "fact_type": "DECISION",
+      "description": "An extension is for the employer to decide, but this choice must be made fairly, reasonably and properly.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the discretion must be fairly, reasonably and properly exercised"
+      },
+      "predicate": {
+        "raw_predicate": "DISCRETION_MUST_BE_FAIR",
+        "description": "Discretion must be fair"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E2",
+          "raw_role": "Body with the choice",
+          "role_description": "Body with the choice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F13",
+      "fact_type": "STATE",
+      "description": "The Court held that the refusal was arbitrary, because it was based on an inquiry in which the petitioner was not heard and knew nothing of the allegations.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 1,
+        "evidence_text": "the exercise of the discretion was arbitrary, devoid of a rational basis"
+      },
+      "predicate": {
+        "raw_predicate": "REFUSAL_ARBITRARY",
+        "description": "Refusal arbitrary"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E3",
+          "raw_role": "Person at fault",
+          "role_description": "Person at fault"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E2",
+          "raw_role": "Body at fault",
+          "role_description": "Body at fault"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Person not heard",
+          "role_description": "Person not heard"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E5",
+          "raw_role": "Committee that did not hear the petitioner",
+          "role_description": "Committee that did not hear the petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that the State controls the company in all important matters: it succeeded a public corporation, and the Secretary to the Treasury holds all its shares and gives directions.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the 1st respondent is subject to the control of the State in all important matters of policy and management"
+      },
+      "predicate": {
+        "raw_predicate": "COMPANY_CONTROLLED_BY_STATE",
+        "description": "Company controlled by state"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E2",
+          "raw_role": "Company",
+          "role_description": "Company"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E6",
+          "raw_role": "Shareholder for the State",
+          "role_description": "Shareholder for the State"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E17",
+          "raw_role": "Documents considered",
+          "role_description": "Documents considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that the company is a governmental agency, so the refusal is executive or administrative action under Article 126.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the 1st respondent is a \"governmental agency or instrumentality\""
+      },
+      "predicate": {
+        "raw_predicate": "COMPANY_IS_STATE_AGENCY",
+        "description": "Company is state agency"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E2",
+          "raw_role": "State agency",
+          "role_description": "State agency"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E19",
+          "raw_role": "Provision applied",
+          "role_description": "Provision applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F16",
+      "fact_type": "DECISION",
+      "description": "The Court declared that the petitioner's right under Article 12(1) was violated.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the fundamental right guaranteed to him under Article 12(1) has been infringed"
+      },
+      "predicate": {
+        "raw_predicate": "ARTICLE_12_1_VIOLATED",
+        "description": "Article 12 1 violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E2",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E3",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E18",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-1997-V3-008_F17",
+      "fact_type": "DECISION",
+      "description": "The Court ordered the company to pay Rs. 70,000 as compensation and Rs. 5,000 as costs; the petitioner had asked for five million and no longer wanted the post back.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "I direct the first respondent to pay the petitioner a sum of Rs. 70,000/-"
+      },
+      "predicate": {
+        "raw_predicate": "COMPENSATION_AND_COSTS_ORDERED",
+        "description": "Compensation and costs ordered"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-1997-V3-008_E9",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E10",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E12",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E2",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-1997-V3-008_E1",
+          "raw_role": "Person to be paid",
+          "role_description": "Person to be paid"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F2",
+      "target_fact_id": "SLLR-1997-V3-008_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NEWS_TO_RESIGNATION_REQUEST",
+      "description": "The petitioner connects the request with the news item.",
+      "evidence_text": "He had told the 2nd respondent that the news item was false"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F3",
+      "target_fact_id": "SLLR-1997-V3-008_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REQUEST_THEN_LOST_FUNCTIONS",
+      "description": "The functions were taken away after this.",
+      "evidence_text": "The petitioner pleads that thereafter"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F5",
+      "target_fact_id": "SLLR-1997-V3-008_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REPORT_TO_REFUSAL",
+      "description": "The refusal was based on the committee's reports.",
+      "evidence_text": "was based largely, if not entirely, on the reports of the committee of inquiry"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F1",
+      "target_fact_id": "SLLR-1997-V3-008_F6",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "EXTENSIONS_THEN_REFUSAL",
+      "description": "Two earlier extensions had been given.",
+      "evidence_text": "He was granted the 1st and 2nd extensions of service"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F6",
+      "target_fact_id": "SLLR-1997-V3-008_F7",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REFUSAL_TO_APPLICATION",
+      "description": "The petitioner challenged the refusal.",
+      "evidence_text": "The petitioner complained that the refusal to grant him his 3rd extension"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F8",
+      "target_fact_id": "SLLR-1997-V3-008_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAIRNESS_ARGUMENT_ACCEPTED",
+      "description": "The Court accepted this argument.",
+      "evidence_text": "With these submissions I agree"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F12",
+      "target_fact_id": "SLLR-1997-V3-008_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAIRNESS_RULE_APPLIED",
+      "description": "The choice was not made properly.",
+      "evidence_text": "There was no valid and proper exercise of the discretion vested in the 1st and 2nd respondents"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F5",
+      "target_fact_id": "SLLR-1997-V3-008_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_HEARING_TO_ARBITRARY",
+      "description": "The petitioner had no chance to explain.",
+      "evidence_text": "he was never given an opportunity of being heard on the alleged acts of negligence"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F9",
+      "target_fact_id": "SLLR-1997-V3-008_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "POOR_WORK_REASON_NOT_ACCEPTED",
+      "description": "The findings came from a one-sided inquiry.",
+      "evidence_text": "on the basis of findings reached at an exparte inquiry"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F10",
+      "target_fact_id": "SLLR-1997-V3-008_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_EXPLANATION_ARGUMENT_REJECTED",
+      "description": "A fair hearing might have changed the result.",
+      "evidence_text": "With these submissions, I am afraid, I cannot agree"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F11",
+      "target_fact_id": "SLLR-1997-V3-008_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "COMPANY_ARGUMENT_REJECTED",
+      "description": "The legal form does not decide this.",
+      "evidence_text": "The nature of the incorporation is not the decisive test"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F14",
+      "target_fact_id": "SLLR-1997-V3-008_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "CONTROL_TO_AGENCY",
+      "description": "The State's control makes it an agency.",
+      "evidence_text": "The documents show the \"pervasive character of the control\" exercised by the State"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F13",
+      "target_fact_id": "SLLR-1997-V3-008_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ARBITRARY_TO_VIOLATION",
+      "description": "An arbitrary refusal breaks Article 12(1).",
+      "evidence_text": "was violative of Article 12(1)"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F15",
+      "target_fact_id": "SLLR-1997-V3-008_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "AGENCY_TO_VIOLATION",
+      "description": "The act falls under Article 126.",
+      "evidence_text": "The petitioner is accordingly entitled to a declaration"
+    },
+    {
+      "source_fact_id": "SLLR-1997-V3-008_F16",
+      "target_fact_id": "SLLR-1997-V3-008_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_PAYMENT",
+      "description": "The payment is for the violation.",
+      "evidence_text": "He confines his claim to compensation"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1987-V2-015",
+      "cited_case_title": "Rajaratne v. Air Lanka Ltd. and Others (1987) 2 Sri L.R. 128",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "by resorting to this device of the corporate entity the government cannot be permitted to liberate itself from its constitutional obligations"
+    }
+  ]
+}

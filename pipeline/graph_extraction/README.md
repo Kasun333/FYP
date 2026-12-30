@@ -1,8 +1,8 @@
 # Knowledge graph extraction
 
-Not sure which script to run? See the [scripts guide](../../docs/graph_extraction/scripts_guide.md).
+Not sure which script to run? See the [scripts guide](../../knowledge_graph/graph_extraction/scripts_guide.md).
 
-The [extraction pipeline guide](../../docs/graph_extraction/extraction_pipeline.md)
+The [extraction pipeline guide](../../knowledge_graph/graph_extraction/extraction_pipeline.md)
 shows an example judgment chunk, how its blocks become evidence in the case graph,
 and where each stage writes its results.
 
@@ -13,9 +13,9 @@ number stays in `case_metadata.case_number`. The default sample has dataset ID
 `SLLR-1978-V1-009` and docket number `S.C. APPLICATION NO. 17/79`.
 
 To run one case through every available API and local model, use `run_all_models.py`.
-See [Running every model on one case](../../docs/graph_extraction/pipeline_versions.md#running-every-model-on-one-case).
+See [Running every model on one case](../../knowledge_graph/graph_extraction/pipeline_versions.md#running-every-model-on-one-case).
 To send a whole judgment to the API models with one prompt, use `run_full_case.py`.
-See [Full case with one prompt](../../docs/graph_extraction/pipeline_versions.md#full-case-with-one-prompt).
+See [Full case with one prompt](../../knowledge_graph/graph_extraction/pipeline_versions.md#full-case-with-one-prompt).
 
 ## First trial
 
@@ -52,7 +52,7 @@ See [Full case with one prompt](../../docs/graph_extraction/pipeline_versions.md
    own server on exit. For startup failures, check `reports/pipeline_report.json`
    and, if the runner launched Ollama, `reports/ollama_server.log`.
 
-5. Use the default `STOP_AFTER = "merge"` and `RUN_VERSION = "v16"` to produce the
+5. Use the default `STOP_AFTER = "merge"` and `RUN_VERSION = "v20"` to produce the
    final JSON named after the input file, such as `merged/SLLR-1978-V1-009.json`.
    The runner also writes the complete graph in `merged/full/`. Independent
    validation compares the final JSON with a second model's extraction.
@@ -66,8 +66,8 @@ See [Full case with one prompt](../../docs/graph_extraction/pipeline_versions.md
 
 ## Case folder
 
-Keep `RUN_VERSION = "v16"` to resume. Choose a new `v16-` or `v16_` label such
-as `v16-trial2` for a fresh trial or changed settings. Each case and label has
+Keep `RUN_VERSION = "v20"` to resume. Choose a new `v20-` label such
+as `v20-trial2` for a fresh trial or changed settings. Each case and label has
 its own output and reports.
 
 | Path | Contents |
@@ -80,7 +80,7 @@ its own output and reports.
 | `merged/full/` | The complete graph with all evidence, aliases and attribution fields. |
 | `merged/entity_registry.json` and `merged/id_mapping.json` | Trace how chunk records were merged. |
 | `reports/export_report.json` | Record counts, final ID mappings, evidence offsets and label warnings. |
-| `reference/case_reference.json` | Optional trusted extraction for this run only. Shared ones go in `docs/graph_extraction/references/` |
+| `reference/case_reference.json` | Optional trusted extraction for this run only. Shared ones go in `knowledge_graph/graph_extraction/references/` |
 | `reports/reference_comparison.json` | Agreement scores and matched pairs from `compare_case.py` |
 | `reports/coverage/` | Passages reviewed, new facts, and verbatim qualification repairs by chunk |
 | `reports/invocations/` | Timing and status for each invocation |
@@ -90,10 +90,14 @@ its own output and reports.
 
 After adding the reference, run `python pipeline/graph_extraction/compare_case.py`
 with the case folder containing `merged/`.
-The [reference format and scoring rules](../../docs/graph_extraction/extraction_pipeline.md#independent-validation-after-extraction)
+The [reference format and scoring rules](../../knowledge_graph/graph_extraction/extraction_pipeline.md#independent-validation-after-extraction)
 describe how to interpret the scores and inspect disagreements.
 
-## Single-case extraction with v16
+## Single-case extraction with v20
+
+V20 is the v16 extraction below, followed by a Python step that finds cited cases
+the model missed and gives each cited case its `cited_case_id`. See [cited case IDs](../../knowledge_graph/graph_extraction/scripts_guide.md#cited-case-ids-citation_idspy).
+A version label that starts with `v16` runs without that step.
 
 See [Graph extraction through Modal](model_api/README.md) to run this pipeline through the API.
 
@@ -101,7 +105,7 @@ V16 uses v12's full-chunk requests. For chunks of at least 900 estimated tokens,
 it requests entities, facts and links with citations in three calls. Smaller
 chunks start with a combined request. Python enriches the results after coverage
 review and records unresolved links in `review/relationship_review.json`.
-See the [v16 audit](../../docs/graph_extraction/audits/v16-source-audit.md).
+See the [v16 audit](../../knowledge_graph/graph_extraction/audits/v16-source-audit.md).
 
 When run through `run_case.py` with `STOP_AFTER = "merge"`, v16 writes
 the Neo4j-compatible JSON directly to `merged/<source_stem>.json`. It reads

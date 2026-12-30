@@ -1,0 +1,1907 @@
+{
+  "case_id": "SLLR-2001-V1-014",
+  "case_title": "MEDIWAKE AND OTHERS v. DAYANANDA DISSANAYAKE COMMISSIONER OF ELECTIONS AN",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2001-04-03",
+    "case_number": "SC APPLICATION NO. 412/99"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2001-V1-014_E1",
+      "name": "Mediwake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person named first among the petitioners in the title of the case."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E2",
+      "name": "Petitioners",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Four registered voters of the Kandy District and members of the United National Party."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E3",
+      "name": "Fourth petitioner",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A polling agent of the United National Party."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E4",
+      "name": "Dayananda Dissanayake",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, Commissioner of Elections."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E5",
+      "name": "Second respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The Returning Officer of the Kandy District."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E6",
+      "name": "Twelfth to fifteenth respondents",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "Candidates of the Peoples' Alliance."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E7",
+      "name": "Sixteenth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A person accused of leading a mob at a polling station."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E8",
+      "name": "United National Party",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The political party of the petitioners."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E9",
+      "name": "Peoples' Alliance",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The political party whose supporters were accused."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E10",
+      "name": "Senior Presiding Officers",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The officers in charge of the polling stations."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E11",
+      "name": "Inspector-General of Police",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The head of the police."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E12",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E13",
+      "name": "Fernando, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E14",
+      "name": "Wadugodapitiya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E15",
+      "name": "Ismail, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E16",
+      "name": "Shibly Aziz, PC",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioners."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E17",
+      "name": "Saleem Marsoof, PC, Additional Solicitor-General",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first to third respondents."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E18",
+      "name": "Sanjeewa Jayawardena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the sixteenth respondent."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E19",
+      "name": "Kandy District",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "A district of the Central Province where the poll was held."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E20",
+      "name": "Polwatta KV polling station No. 19",
+      "raw_entity_type": "LOCATION",
+      "canonical_entity_type": "LOCATION",
+      "description": "The only polling station where the poll was annulled."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E21",
+      "name": "Provincial Council Elections Act, No. 2 of 1988",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law on provincial council elections, amended by Act No. 35 of 1988."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E22",
+      "name": "Section 46A of the Provincial Council Elections Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on disturbances, declaring a poll void and holding a new poll."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E23",
+      "name": "Section 33 of the Provincial Council Elections Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule on who may be present at a polling station."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E24",
+      "name": "Section 92(1) of the Provincial Council Elections Act",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The grounds of an election petition."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E25",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E26",
+      "name": "Article 14(1)(a) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to freedom of speech and expression."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E27",
+      "name": "Article 25 of the International Covenant on Civil and Political Rights",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The international right to vote at genuine elections."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E28",
+      "name": "Article 27(15) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The State's duty to foster respect for international law."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E29",
+      "name": "Senior Presiding Officer's journal",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The four-part record kept at each polling station; Part IV is the section 46A(2) form."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E30",
+      "name": "State",
+      "raw_entity_type": "GOVERNMENT_BODY",
+      "canonical_entity_type": "GOVERNMENT_BODY",
+      "description": "The body ordered to pay costs."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E31",
+      "name": "Secretary to the President",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person who was asked to bring the proposed changes to the President's notice."
+    },
+    {
+      "entity_id": "SLLR-2001-V1-014_E32",
+      "name": "Article 104 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The constitutional duty of the Commissioner of Elections."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2001-V1-014_F1",
+      "fact_type": "EVENT",
+      "description": "The provincial council election in the Kandy District was held on 6 April 1999.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "was held on 6.4.99 under the Provincial Council Elections Act"
+      },
+      "predicate": {
+        "raw_predicate": "ELECTION_HELD",
+        "description": "Election held"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E19",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E21",
+          "raw_role": "Law used",
+          "role_description": "Law used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F2",
+      "fact_type": "ACTION",
+      "description": "In February 1999 the Commissioner asked for section 46A to cover chasing out polling agents and stuffing ballots; there was no response.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "certain urgent amendments needed to section 46A"
+      },
+      "predicate": {
+        "raw_predicate": "COMMISSIONER_ASKED_FOR_CHANGE",
+        "description": "Commissioner asked for change"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person who asked",
+          "role_description": "Person who asked"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E31",
+          "raw_role": "Receiver",
+          "role_description": "Receiver"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E22",
+          "raw_role": "Rule to be changed",
+          "role_description": "Rule to be changed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F3",
+      "fact_type": "ACTION",
+      "description": "The Commissioner told officers to record and report incidents at once, using Part IV of the journal.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "the 1st Respondent issued severed circulars and instructions to all Returning Officers"
+      },
+      "predicate": {
+        "raw_predicate": "REPORTING_INSTRUCTIONS_GIVEN",
+        "description": "Reporting instructions given"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person who instructed",
+          "role_description": "Person who instructed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E10",
+          "raw_role": "Officers instructed",
+          "role_description": "Officers instructed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E29",
+          "raw_role": "Record to be used",
+          "role_description": "Record to be used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F4",
+      "fact_type": "EVENT",
+      "description": "Shortly before the poll the Court told the Commissioner and the Inspector-General of Police of three weak points, including the safety of voters and polling agents.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "the lack of adequate provision to ensure the safety and freedom of voters, counting agents, and, particularly, polling agents"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_WARNED_BEFORE_POLL",
+        "description": "Court warned before poll"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person warned",
+          "role_description": "Person warned"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E11",
+          "raw_role": "Person warned",
+          "role_description": "Person warned"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioners asked the Court to declare violations and to order a new poll at 25 polling stations; leave was given on Articles 12(1) and 14(1)(a).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "Leave to proceed was granted on 20.5.99 in respect of the alleged infringement of Articles 12(1) and 14(1) (a)"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E2",
+          "raw_role": "Petitioners",
+          "role_description": "Petitioners"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E6",
+          "raw_role": "Respondents",
+          "role_description": "Respondents"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E7",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E25",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E26",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F6",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners said that ballots were stuffed and polling agents were driven away at 25 polling stations, and one station was closed early.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "various incidents had occurred on election day at 25 named polling stations in that District"
+      },
+      "predicate": {
+        "raw_predicate": "VIOLENCE_AT_POLLING_STATIONS",
+        "description": "Violence at polling stations"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E2",
+          "raw_role": "Persons making the statement",
+          "role_description": "Persons making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E19",
+          "raw_role": "Place",
+          "role_description": "Place"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E8",
+          "raw_role": "Party whose agents were driven away",
+          "role_description": "Party whose agents were driven away"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E9",
+          "raw_role": "Party whose supporters were accused",
+          "role_description": "Party whose supporters were accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioners said that the officers did not report or check the incidents, and that all the ballots were counted.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "have failed to comply with their duties under the said section"
+      },
+      "predicate": {
+        "raw_predicate": "OFFICERS_FAILED_IN_DUTY",
+        "description": "Officers failed in duty"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E2",
+          "raw_role": "Persons making the statement",
+          "role_description": "Persons making the statement"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E10",
+          "raw_role": "Officers accused",
+          "role_description": "Officers accused"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E5",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Officer accused",
+          "role_description": "Officer accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F8",
+      "fact_type": "STATE",
+      "description": "The Commissioner and the Returning Officer admitted ballot stuffing at two named stations and at nine others, and left those ballots out of the count.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 15,
+        "evidence_text": "were identified and excluded from the count"
+      },
+      "predicate": {
+        "raw_predicate": "STUFFED_BALLOTS_REMOVED",
+        "description": "Stuffed ballots removed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person admitting",
+          "role_description": "Person admitting"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E5",
+          "raw_role": "Person admitting",
+          "role_description": "Person admitting"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F9",
+      "fact_type": "DECISION",
+      "description": "The poll at Polwatta was annulled, but no new poll was ordered and no reason was given.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "They did not explain why the 1st Respondent did not order a re-poll"
+      },
+      "predicate": {
+        "raw_predicate": "POLWATTA_POLL_ANNULLED",
+        "description": "Polwatta poll annulled"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person who annulled",
+          "role_description": "Person who annulled"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E20",
+          "raw_role": "Polling station",
+          "role_description": "Polling station"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F10",
+      "fact_type": "EVENT",
+      "description": "The sealed journals of 23 stations were opened during the hearing, and showed incidents at ten more stations.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 16,
+        "evidence_text": "were opened by the Registrar of this Court in the presence of Counsel"
+      },
+      "predicate": {
+        "raw_predicate": "JOURNALS_OPENED_IN_COURT",
+        "description": "Journals opened in court"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E29",
+          "raw_role": "Record opened",
+          "role_description": "Record opened"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F11",
+      "fact_type": "DECISION",
+      "description": "The Court found ballot stuffing at twelve polling stations and the chasing away of UNP polling agents by violence or threats at eleven others.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 20,
+        "evidence_text": "ballot - stuffing took place at twelve polling stations"
+      },
+      "predicate": {
+        "raw_predicate": "INCIDENTS_AT_23_STATIONS_PROVED",
+        "description": "Incidents at 23 stations proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E8",
+          "raw_role": "Party whose agents were chased away",
+          "role_description": "Party whose agents were chased away"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E19",
+          "raw_role": "Place",
+          "role_description": "Place"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F12",
+      "fact_type": "DECISION",
+      "description": "The Court found that the twelfth to fifteenth respondents took an active part in four incidents, which they did not deny.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the 12th to 15th Respondents were actively involved in four incidents"
+      },
+      "predicate": {
+        "raw_predicate": "CANDIDATES_TOOK_PART",
+        "description": "Candidates took part"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E6",
+          "raw_role": "Persons who took part",
+          "role_description": "Persons who took part"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F13",
+      "fact_type": "STATE",
+      "description": "Counsel for the petitioners accepted that the sixteenth respondent's part was not proved.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 18,
+        "evidence_text": "conceded that the Petitioners had failed to establish, on a balance of probability, that the 16th Respondent participated in that incident"
+      },
+      "predicate": {
+        "raw_predicate": "SIXTEENTH_RESPONDENT_NOT_PROVED",
+        "description": "Sixteenth respondent not proved"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E16",
+          "raw_role": "Counsel who accepted this",
+          "role_description": "Counsel who accepted this"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E7",
+          "raw_role": "Person not proved to be involved",
+          "role_description": "Person not proved to be involved"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F14",
+      "fact_type": "DECISION",
+      "description": "The Court found that the section 46A(2) forms were mostly not completed or sent, and that the Commissioner and the Returning Officer did not examine them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 22,
+        "evidence_text": "the lsl and 2Dd Respondents had not examined Part IV of the SPO's journals"
+      },
+      "predicate": {
+        "raw_predicate": "REPORT_FORMS_NOT_EXAMINED",
+        "description": "Report forms not examined"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person who did not examine",
+          "role_description": "Person who did not examine"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E5",
+          "raw_role": "Person who did not examine",
+          "role_description": "Person who did not examine"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E10",
+          "raw_role": "Officers who did not complete forms",
+          "role_description": "Officers who did not complete forms"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E29",
+          "raw_role": "Record",
+          "role_description": "Record"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that such violence also keeps other voters away, and that driving out polling agents is a sign of wider election offences.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 23,
+        "evidence_text": "Such incidents inevitably have an effect far beyond the actual number of ballots or polling agents involved"
+      },
+      "predicate": {
+        "raw_predicate": "EFFECT_ON_OTHER_VOTERS",
+        "description": "Effect on other voters"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F16",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that section 46A is only about starting time, closing time and delivery of ballot boxes, and does not let the Commissioner judge the quality of the poll.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 24,
+        "evidence_text": "the remedy of annulment was confined to the three specific grounds mentioned in section 46A"
+      },
+      "predicate": {
+        "raw_predicate": "ONLY_THREE_GROUNDS_TO_ANNUL",
+        "description": "Only three grounds to annul"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E22",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F17",
+      "fact_type": "DECISION",
+      "description": "The Court held that section 46A(1)(b) needs a genuine poll without interruption, and that the Commissioner must judge if it was free, equal and secret.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "compels the Commissioner to make a qualitative assessment as to whether the poll was free, equal and secret"
+      },
+      "predicate": {
+        "raw_predicate": "GENUINE_POLL_REQUIRED",
+        "description": "Genuine poll required"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person with the duty",
+          "role_description": "Person with the duty"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E22",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F18",
+      "fact_type": "DECISION",
+      "description": "The Court held that there was no proper poll at the 23 stations, and that the Commissioner had notice but did not make adequate inquiries.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "there was no proper poll in law"
+      },
+      "predicate": {
+        "raw_predicate": "NO_PROPER_POLL_AND_NO_INQUIRY",
+        "description": "No proper poll and no inquiry"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person who failed to inquire",
+          "role_description": "Person who failed to inquire"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E5",
+          "raw_role": "Person who had notice",
+          "role_description": "Person who had notice"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F19",
+      "fact_type": "DECISION",
+      "description": "The Commissioner's choice to annul comes with a duty, and must be used when a free, equal and secret ballot was disturbed, but not for trivial faults.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "that is a power coupled with a duty"
+      },
+      "predicate": {
+        "raw_predicate": "POWER_WITH_DUTY_TO_ANNUL",
+        "description": "Power with duty to annul"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person with the power",
+          "role_description": "Person with the power"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E22",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F20",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the result would not change, since the UNP would need 54,192 more votes to pass all the other parties together.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 31,
+        "evidence_text": "would have polled another 54,192 votes, making a total of 287,126"
+      },
+      "predicate": {
+        "raw_predicate": "RESULT_NOT_AFFECTED",
+        "description": "Result not affected"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E8",
+          "raw_role": "Party that needed votes",
+          "role_description": "Party that needed votes"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E9",
+          "raw_role": "Party with the most votes",
+          "role_description": "Party with the most votes"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F21",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Commissioner should have annulled the poll at all 23 stations, as section 46A(2) does not require an effect on the result.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 28,
+        "evidence_text": "the 1st Respondent should have annulled the poll, not only at Polwatta but also at the other 22 polling stations"
+      },
+      "predicate": {
+        "raw_predicate": "SHOULD_HAVE_ANNULLED_ALL",
+        "description": "Should have annulled all"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person who should have acted",
+          "role_description": "Person who should have acted"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E20",
+          "raw_role": "Station already annulled",
+          "role_description": "Station already annulled"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E22",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F22",
+      "fact_type": "DECISION",
+      "description": "The result of the election is which candidates are elected, not only the seats of each party.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "The fact that the party position might have remained unchanged does not mean that the “result” was not affected"
+      },
+      "predicate": {
+        "raw_predicate": "RESULT_MEANS_ELECTED_PERSONS",
+        "description": "Result means elected persons"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E22",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F23",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Commissioner had to order a new poll at the 23 stations, because the result would have been affected.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 32,
+        "evidence_text": "left him no choice but to order a re-poll at those 23 polling stations"
+      },
+      "predicate": {
+        "raw_predicate": "NEW_POLL_WAS_REQUIRED",
+        "description": "New poll was required"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person who should have acted",
+          "role_description": "Person who should have acted"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E22",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F24",
+      "fact_type": "DECISION",
+      "description": "The right to a free, equal and secret ballot is part of the freedom of expression, for every election.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the right to a free, equal and secret ballot is an integral part of the citizen’s freedom of expression"
+      },
+      "predicate": {
+        "raw_predicate": "FAIR_VOTING_IS_EXPRESSION",
+        "description": "Fair voting is expression"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E26",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F25",
+      "fact_type": "DECISION",
+      "description": "A court must read election laws in agreement with the State's international duties, unless the words clearly prevent it.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 35,
+        "evidence_text": "favour a construction which is consistent with the international obligations of the State"
+      },
+      "predicate": {
+        "raw_predicate": "LAWS_READ_WITH_TREATIES",
+        "description": "Laws read with treaties"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E27",
+          "raw_role": "International duty",
+          "role_description": "International duty"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E28",
+          "raw_role": "Constitutional rule used",
+          "role_description": "Constitutional rule used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F26",
+      "fact_type": "DECISION",
+      "description": "The petitioners could vote themselves, but a citizen also has a right that all the other voters can vote freely.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "he also has a right to a genuine election guaranteeing the free expression of the will of the entire electorate to which he belongs"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHT_TO_GENUINE_ELECTION_FOR_ALL",
+        "description": "Right to genuine election for all"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E2",
+          "raw_role": "Holders of the right",
+          "role_description": "Holders of the right"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E26",
+          "raw_role": "Right interpreted",
+          "role_description": "Right interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F27",
+      "fact_type": "DECISION",
+      "description": "The Commissioner must run every election so that the fundamental rights of every registered voter are safe.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 34,
+        "evidence_text": "conduct each and every election in such a manner as to safeguard the fundamental rights of every registered voter"
+      },
+      "predicate": {
+        "raw_predicate": "COMMISSIONER_MUST_PROTECT_RIGHTS",
+        "description": "Commissioner must protect rights"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person with the duty",
+          "role_description": "Person with the duty"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E32",
+          "raw_role": "Source of the duty",
+          "role_description": "Source of the duty"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F28",
+      "fact_type": "DECISION",
+      "description": "The Court held that the Commissioner violated the petitioners' rights by not ensuring a genuine poll, not annulling it and not ordering a new poll.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 37,
+        "evidence_text": "infringed the right of the Petitioners to the freedom of expression under Article 14(1) (a), and to equality and equal protection under Article 12(1)"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_VIOLATED",
+        "description": "Rights violated"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E14",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E15",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E2",
+          "raw_role": "Victims",
+          "role_description": "Victims"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E25",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E26",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F29",
+      "fact_type": "CONTENTION",
+      "description": "Counsel objected that the presiding officers and the Inspector-General of Police were not made respondents.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 38,
+        "evidence_text": "had not been made respondents"
+      },
+      "predicate": {
+        "raw_predicate": "NEEDED_PARTIES_MISSING",
+        "description": "Needed parties missing"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E10",
+          "raw_role": "Persons not joined",
+          "role_description": "Persons not joined"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E11",
+          "raw_role": "Person not joined",
+          "role_description": "Person not joined"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F30",
+      "fact_type": "DECISION",
+      "description": "The Court rejected this, as the judgment rests only on the failures of the first and second respondents.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 39,
+        "evidence_text": "the need to join them does not arise"
+      },
+      "predicate": {
+        "raw_predicate": "MISSING_PARTIES_OBJECTION_FAILS",
+        "description": "Missing parties objection fails"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person whose failure matters",
+          "role_description": "Person whose failure matters"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E5",
+          "raw_role": "Person whose failure matters",
+          "role_description": "Person whose failure matters"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F31",
+      "fact_type": "CONTENTION",
+      "description": "Counsel for the sixteenth respondent argued that the acts of a private person are not executive or administrative action.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 38,
+        "evidence_text": "the 16th Respondent was a private individual"
+      },
+      "predicate": {
+        "raw_predicate": "PRIVATE_PERSON_NOT_EXECUTIVE",
+        "description": "Private person not executive"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E18",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E7",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F32",
+      "fact_type": "DECISION",
+      "description": "The Court held that the four candidates misused their right to enter polling stations and caused an executive wrong, so they were properly made respondents; no relief was asked against them.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 40,
+        "evidence_text": "they abused their statutory right, and procured an executive or administrative injustice"
+      },
+      "predicate": {
+        "raw_predicate": "CANDIDATES_CAUSED_EXECUTIVE_WRONG",
+        "description": "Candidates caused executive wrong"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E6",
+          "raw_role": "Persons responsible",
+          "role_description": "Persons responsible"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E23",
+          "raw_role": "Right misused",
+          "role_description": "Right misused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F33",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that election disputes can only be decided in an election petition, not under Article 126.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 40,
+        "evidence_text": "is the exclusive remedy for the fair or effective determination of election disputes"
+      },
+      "predicate": {
+        "raw_predicate": "ELECTION_PETITION_IS_ONLY_REMEDY",
+        "description": "Election petition is only remedy"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E17",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E21",
+          "raw_role": "Law relied on",
+          "role_description": "Law relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F34",
+      "fact_type": "DECISION",
+      "description": "The Court held that a fundamental rights case is different from an election petition, and that ordinary law cannot reduce the constitutional power of the Court.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 41,
+        "evidence_text": "cannot dilute or diminish any constitutional jurisdiction of this Court"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHTS_CASE_IS_DIFFERENT",
+        "description": "Rights case is different"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E24",
+          "raw_role": "Limits of an election petition",
+          "role_description": "Limits of an election petition"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F35",
+      "fact_type": "DECISION",
+      "description": "The Court did not order a new poll, as the ballots are now mixed and the voters would not be the same after nearly two years.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 42,
+        "evidence_text": "It is therefore not feasible for this Court now to order"
+      },
+      "predicate": {
+        "raw_predicate": "NEW_POLL_NOT_POSSIBLE_NOW",
+        "description": "New poll not possible now"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E2",
+          "raw_role": "Persons who asked for a new poll",
+          "role_description": "Persons who asked for a new poll"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F36",
+      "fact_type": "DECISION",
+      "description": "The Court declared that Articles 12(1) and 14(1)(a) were violated at the 23 polling stations.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 42,
+        "evidence_text": "I grant the Petitioners a declaration that their fundamental rights under Articles 12(1) and 14(1) (a) have been infringed"
+      },
+      "predicate": {
+        "raw_predicate": "DECLARATION_GIVEN",
+        "description": "Declaration given"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E2",
+          "raw_role": "Persons given the declaration",
+          "role_description": "Persons given the declaration"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Violator",
+          "role_description": "Violator"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E25",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E26",
+          "raw_role": "Right violated",
+          "role_description": "Right violated"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F37",
+      "fact_type": "DECISION",
+      "description": "The State must pay Rs. 50,000 as costs, not the Commissioner, who made an honest effort without enough support.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 42,
+        "evidence_text": "The State is directed to pay the Petitioners a sum of Rs 50,000 as costs"
+      },
+      "predicate": {
+        "raw_predicate": "STATE_PAYS_COSTS",
+        "description": "State pays costs"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E12",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E13",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E30",
+          "raw_role": "Body ordered to pay",
+          "role_description": "Body ordered to pay"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E2",
+          "raw_role": "Persons to be paid",
+          "role_description": "Persons to be paid"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E4",
+          "raw_role": "Person not ordered to pay",
+          "role_description": "Person not ordered to pay"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2001-V1-014_F38",
+      "fact_type": "EVENT",
+      "description": "The petitioners said that the fourth petitioner was assaulted at Kalugaloya and suffered a broken hand; the fifteenth respondent did not deny it.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 17,
+        "evidence_text": "threatened the 4th Petitioner, a UNP polling agent, and assaulted him with the Presiding Officer's chair"
+      },
+      "predicate": {
+        "raw_predicate": "FOURTH_PETITIONER_ATTACKED",
+        "description": "Fourth petitioner attacked"
+      },
+      "legal_status": "ALLEGED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2001-V1-014_E3",
+          "raw_role": "Victim",
+          "role_description": "Victim"
+        },
+        {
+          "entity_id": "SLLR-2001-V1-014_E6",
+          "raw_role": "Group of the person accused",
+          "role_description": "Group of the person accused"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F2",
+      "target_fact_id": "SLLR-2001-V1-014_F3",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REQUEST_THEN_INSTRUCTIONS",
+      "description": "The instructions came after no answer was received.",
+      "evidence_text": "There was no response. Shortly thereafter"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F4",
+      "target_fact_id": "SLLR-2001-V1-014_F1",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "WARNING_THEN_POLL",
+      "description": "The Court spoke before the poll.",
+      "evidence_text": "Upon a complaint of imminent infringement (in respect of the poll to be conducted on 6.4.99)"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F1",
+      "target_fact_id": "SLLR-2001-V1-014_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "POLL_THEN_APPLICATION",
+      "description": "The application is about that poll.",
+      "evidence_text": "The Petitioners alleged that various incidents had occurred on election day"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F8",
+      "target_fact_id": "SLLR-2001-V1-014_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ADMISSIONS_AS_PROOF",
+      "description": "The admissions prove some of the incidents.",
+      "evidence_text": "filed affidavits nearly four months later in which they admitted certain incidents"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F9",
+      "target_fact_id": "SLLR-2001-V1-014_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "POLWATTA_AS_PROOF",
+      "description": "The poll there was admitted to be bad.",
+      "evidence_text": "the poll [at that polling station] was annulled under section 46A"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F10",
+      "target_fact_id": "SLLR-2001-V1-014_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "JOURNALS_AS_PROOF",
+      "description": "The journals recorded more incidents.",
+      "evidence_text": "Those journals contained entries regarding incidents"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F6",
+      "target_fact_id": "SLLR-2001-V1-014_F11",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ALLEGATIONS_PARTLY_ACCEPTED",
+      "description": "Most named stations were proved, but eleven were left out.",
+      "evidence_text": "The Petitioners alleged incidents at eleven other polling stations"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F38",
+      "target_fact_id": "SLLR-2001-V1-014_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ATTACK_NOT_DENIED",
+      "description": "The fifteenth respondent did not answer the affidavit.",
+      "evidence_text": "The 15th Respondent did not file an affidavit denying the 4th Petitioner’s affidavit"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F14",
+      "target_fact_id": "SLLR-2001-V1-014_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "UNREAD_FORMS_TO_NO_INQUIRY",
+      "description": "They did not know what the journals said.",
+      "evidence_text": "They were therefore unaware of all those incidents"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F16",
+      "target_fact_id": "SLLR-2001-V1-014_F17",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NARROW_READING_REJECTED",
+      "description": "The Court read the section with its context and its words.",
+      "evidence_text": "I reject, without hesitation, such a narrow and mechanical interpretation"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F2",
+      "target_fact_id": "SLLR-2001-V1-014_F17",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "COMMISSIONERS_OWN_VIEW",
+      "description": "The changes asked for show what the Commissioner thought.",
+      "evidence_text": "fully realised that ballot-stuffing and chasing away polling agents were factors which prevented a proper poll"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F11",
+      "target_fact_id": "SLLR-2001-V1-014_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "INCIDENTS_TO_NO_POLL",
+      "description": "The incidents broke the poll.",
+      "evidence_text": "those incidents prevented the “continuation” of a poll at 23 polling stations"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F15",
+      "target_fact_id": "SLLR-2001-V1-014_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "WIDER_EFFECT_TO_NO_POLL",
+      "description": "The harm went beyond the stuffed ballots.",
+      "evidence_text": "certainly not where ballot-stuffing is accompanied by other factors which vitiate a proper poll"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F17",
+      "target_fact_id": "SLLR-2001-V1-014_F18",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "GENUINE_POLL_RULE_APPLIED",
+      "description": "No proper inquiry could find a genuine poll.",
+      "evidence_text": "he could not reasonably have concluded that there had been a genuine and uninterrupted poll"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F18",
+      "target_fact_id": "SLLR-2001-V1-014_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_POLL_TO_ANNULMENT",
+      "description": "The poll should have been annulled.",
+      "evidence_text": "declared the poll at the relevant polling stations void"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F19",
+      "target_fact_id": "SLLR-2001-V1-014_F21",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DUTY_TO_ANNUL_APPLIED",
+      "description": "The disturbance here was not trivial.",
+      "evidence_text": "very different considerations apply to organized violence"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F20",
+      "target_fact_id": "SLLR-2001-V1-014_F22",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PARTY_TOTAL_ARGUMENT_REJECTED",
+      "description": "A provincial election is not like a presidential one.",
+      "evidence_text": "In any event, a Provincial Council election is quite different"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F22",
+      "target_fact_id": "SLLR-2001-V1-014_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RESULT_WOULD_CHANGE",
+      "description": "Other candidates could have been elected.",
+      "evidence_text": "very likely that a re-poll would have significantly affected the preference obtained by the “borderline” candidates"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F21",
+      "target_fact_id": "SLLR-2001-V1-014_F23",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ANNULMENT_THEN_NEW_POLL",
+      "description": "A new poll follows an annulment.",
+      "evidence_text": "Had that been done, section 46A (7) (a) would have required him to consider the cumulative effect"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F25",
+      "target_fact_id": "SLLR-2001-V1-014_F24",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TREATY_TO_EXPRESSION",
+      "description": "The treaty's guarantees are part of the right.",
+      "evidence_text": "those guarantees are an essential part of the freedom of expression recognized by Article 14(1) (a)"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F24",
+      "target_fact_id": "SLLR-2001-V1-014_F26",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "EXPRESSION_IS_ALSO_COLLECTIVE",
+      "description": "Voting has an effect only together with others.",
+      "evidence_text": "The true value of a citizen’s vote can never be ascertained in isolation"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F26",
+      "target_fact_id": "SLLR-2001-V1-014_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "RIGHTS_OF_OTHERS_TO_VIOLATION",
+      "description": "The petitioners were harmed although they could vote.",
+      "evidence_text": "a poll which gave true expression to the will of all the electors"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F27",
+      "target_fact_id": "SLLR-2001-V1-014_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DUTY_TO_VIOLATION",
+      "description": "The Commissioner had to protect these rights.",
+      "evidence_text": "The duty imposed by Article 4(d) on all organs of government"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F23",
+      "target_fact_id": "SLLR-2001-V1-014_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "NO_NEW_POLL_TO_VIOLATION",
+      "description": "The missing new poll is part of the violation.",
+      "evidence_text": "his failure thereafter to annul the poll, and to order a re-poll"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F7",
+      "target_fact_id": "SLLR-2001-V1-014_F28",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "FAILED_DUTY_ACCEPTED",
+      "description": "The Court agreed that the Commissioner failed in this duty.",
+      "evidence_text": "the failure of the 1st Respondent to ensure a genuine, free, equal and secret poll"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F29",
+      "target_fact_id": "SLLR-2001-V1-014_F30",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "PARTIES_OBJECTION_REJECTED",
+      "description": "Their acts are not the basis of the judgment.",
+      "evidence_text": "it does not depend on allegations against or defaults by the SPO’s or the police"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F12",
+      "target_fact_id": "SLLR-2001-V1-014_F32",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TAKING_PART_TO_RESPONSIBILITY",
+      "description": "Their violence stopped the Commissioner from doing the duty.",
+      "evidence_text": "effectively prevented the ls[ Respondent (through his officers) from discharging the duty"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F13",
+      "target_fact_id": "SLLR-2001-V1-014_F31",
+      "relationship_type": "OTHER",
+      "raw_relationship": "OBJECTION_NOT_DECIDED",
+      "description": "This argument did not need an answer.",
+      "evidence_text": "it is unnecessary to consider this objection in relation to the 16th Respondent"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F33",
+      "target_fact_id": "SLLR-2001-V1-014_F34",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "ONLY_REMEDY_ARGUMENT_REJECTED",
+      "description": "An election petition could not give this relief.",
+      "evidence_text": "relief which could not have been granted in an election petition"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F28",
+      "target_fact_id": "SLLR-2001-V1-014_F36",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_DECLARATION",
+      "description": "The Court gave a declaration.",
+      "evidence_text": "have been infringed by the failure of the 1st Respondent to conduct a proper poll"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F35",
+      "target_fact_id": "SLLR-2001-V1-014_F36",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "NO_NEW_POLL_SO_DECLARATION",
+      "description": "A declaration was given as a new poll was not possible.",
+      "evidence_text": "a re-poll would be futile"
+    },
+    {
+      "source_fact_id": "SLLR-2001-V1-014_F28",
+      "target_fact_id": "SLLR-2001-V1-014_F37",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "VIOLATION_TO_COSTS",
+      "description": "The petitioners get costs.",
+      "evidence_text": "they have come to Court to vindicate important fundamental rights, and are entitled to costs"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Edrisinha v. Dissanayake SC No. 265/99 SCM 23.3.99",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "these three matters will also be given due consideration by the Commissioner of Elections"
+    },
+    {
+      "cited_case_id": "SLLR-1992-V2-001",
+      "cited_case_title": "Bandaranaike v. Premadasa (1992) 2 Sri L.R. 1 at 54",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "is inapplicable to the Petitioners’ claims in this application"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Karunatilleke v. Dissanayake (1999) 1 Sri L.R. 157",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "was a form of “expression” guaranteed by Article 14(1) (a), as I held in"
+    },
+    {
+      "cited_case_id": "SLLR-1993-V1-029",
+      "cited_case_title": "Amaratunga v. Sirimal (1993) 1 Sri L.R. 264",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "may decide to support a peaceful noise protest"
+    },
+    {
+      "cited_case_id": "SLLR-1995-V1-035",
+      "cited_case_title": "Faiz v. Attorney-General (1995) 1 Sri L.R. 372 at 383, 403-4",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "their conduct fell within the principle laid down in"
+    },
+    {
+      "cited_case_id": "NLR-49-202",
+      "cited_case_title": "Don Alexander v. Fernando (1948) 49 NLR 202",
+      "citation_treatment": "DISTINGUISHED",
+      "evidence_text": "That decision does not in any way support the plainly fallacious proposition that a candidate ever acts on behalf of all the voters"
+    }
+  ]
+}

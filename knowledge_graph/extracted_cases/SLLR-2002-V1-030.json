@@ -1,0 +1,965 @@
+{
+  "case_id": "SLLR-2002-V1-030",
+  "case_title": "JAYASINGHE v. THE NATIONAL INSTITUTE OF FISHERIES AND NAUTICAL ENG",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2002-03-20",
+    "case_number": "SC APPLICATION NO. 692/2000"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2002-V1-030_E1",
+      "name": "Jayasinghe",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, Director of the National Institute of Fisheries and Nautical Engineering."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E2",
+      "name": "National Institute of Fisheries and Nautical Engineering",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The first respondent, called NIFNE, set up by Act No. 36 of 1999."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E3",
+      "name": "Minister of Fisheries and Aquatic Resources Development",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The second respondent, who made the appointment."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E4",
+      "name": "Secretary to the Ministry of Fisheries and Aquatic Resources Development",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The third respondent."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E5",
+      "name": "Eighteenth respondent",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The person appointed as Director-General of NIFNE."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E6",
+      "name": "Governing Council of NIFNE",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The body that recommended the appointment; its Chairman is the fourth respondent."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E8",
+      "name": "Court of Appeal",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court where the petitioner filed another application."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E9",
+      "name": "Hector Yapa, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E10",
+      "name": "Gunasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E11",
+      "name": "Edussuriya, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E12",
+      "name": "Elmo Perera",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the petitioner."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E13",
+      "name": "D. S. Wijesinghe, PC",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the first, fourth and eighteenth respondents."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E14",
+      "name": "S. Rajaratnam, Senior State Counsel",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "Counsel for the second, third and twelfth to fifteenth respondents."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E15",
+      "name": "National Institute of Fisheries and Nautical Engineering Act, No. 36 of 1999",
+      "raw_entity_type": "STATUTE",
+      "canonical_entity_type": "STATUTE",
+      "description": "The law that created NIFNE."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E16",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E17",
+      "name": "Article 126(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that an application must be filed within one month."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E18",
+      "name": "Letter dated 10 July 2000 (1 R8)",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The petitioner's letter asking the Minister for another post."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E19",
+      "name": "Letter dated 1 November 2000 (P33)",
+      "raw_entity_type": "OBJECT",
+      "canonical_entity_type": "OBJECT",
+      "description": "The petitioner's letter to the eighteenth respondent."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E20",
+      "name": "Court of Appeal Application No. 1569/2000",
+      "raw_entity_type": "LEGAL_INSTRUMENT",
+      "canonical_entity_type": "LEGAL_INSTRUMENT",
+      "description": "The petitioner's other application for the same relief."
+    },
+    {
+      "entity_id": "SLLR-2002-V1-030_E21",
+      "name": "Post of Director-General of NIFNE",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The post in dispute."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2002-V1-030_F1",
+      "fact_type": "DECISION",
+      "description": "On 14 January 2000 the Minister appointed the eighteenth respondent as Director-General, on the Council's recommendation.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "appointed the 18th respondent as the Director-General of NIFNE"
+      },
+      "predicate": {
+        "raw_predicate": "DIRECTOR_GENERAL_APPOINTED",
+        "description": "Director general appointed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E3",
+          "raw_role": "Person who appointed",
+          "role_description": "Person who appointed"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E5",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E6",
+          "raw_role": "Body that recommended",
+          "role_description": "Body that recommended"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E21",
+          "raw_role": "Post",
+          "role_description": "Post"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E15",
+          "raw_role": "Law used",
+          "role_description": "Law used"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F2",
+      "fact_type": "ACTION",
+      "description": "On 10 July 2000 the petitioner asked the Minister for a Director's post in the Ministry, and wrote of \"the present Director-General\".",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "requesting him to consider appointing him (petitioner) to a post of Director"
+      },
+      "predicate": {
+        "raw_predicate": "ASKED_MINISTER_FOR_POST",
+        "description": "Asked minister for post"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E3",
+          "raw_role": "Receiver",
+          "role_description": "Receiver"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E18",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E5",
+          "raw_role": "Person meant in the letter",
+          "role_description": "Person meant in the letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F3",
+      "fact_type": "ACTION",
+      "description": "Following this request, steps were taken in October 2000 to release the petitioner to the Ministry.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "steps were taken to release the petitioner from NIFNE to the Ministry of Fisheries"
+      },
+      "predicate": {
+        "raw_predicate": "RELEASE_ARRANGED",
+        "description": "Release arranged"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Officer to be released",
+          "role_description": "Officer to be released"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E4",
+          "raw_role": "Person who asked for the release",
+          "role_description": "Person who asked for the release"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E5",
+          "raw_role": "Person who informed the petitioner",
+          "role_description": "Person who informed the petitioner"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E2",
+          "raw_role": "Institute",
+          "role_description": "Institute"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F4",
+      "fact_type": "ACTION",
+      "description": "On 1 November 2000 the petitioner refused to go to the Ministry, in a letter to the eighteenth respondent as Director-General.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the petitioner had expressed his unwillingness to be attached to the Ministry of Fisheries"
+      },
+      "predicate": {
+        "raw_predicate": "TRANSFER_REFUSED",
+        "description": "Transfer refused"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Writer",
+          "role_description": "Writer"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E5",
+          "raw_role": "Receiver",
+          "role_description": "Receiver"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E19",
+          "raw_role": "Letter",
+          "role_description": "Letter"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F5",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 15 December 2000 the petitioner asked the Court to cancel this appointment and to order the petitioner's own appointment.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 2,
+        "evidence_text": "the petitioner has moved this Court to set aside the said appointment of the 18th respondent"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E16",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "The petitioner also filed an application in the Court of Appeal for the same relief.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 8,
+        "evidence_text": "he had filed an application in the Court of Appeal seeking identical relief"
+      },
+      "predicate": {
+        "raw_predicate": "COURT_OF_APPEAL_CASE_FILED",
+        "description": "Court of appeal case filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Applicant",
+          "role_description": "Applicant"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E8",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E20",
+          "raw_role": "Application",
+          "role_description": "Application"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F7",
+      "fact_type": "CONTENTION",
+      "description": "Counsel objected that the application was filed more than one month after the event.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "it had been filed more than one month after the infringement complained of"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_OUT_OF_TIME",
+        "description": "Application out of time"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E13",
+          "raw_role": "Advocate who supported",
+          "role_description": "Advocate who supported"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E17",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F8",
+      "fact_type": "CONTENTION",
+      "description": "Counsel objected that the petitioner hid important facts from the Court.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 3,
+        "evidence_text": "the petitioner was guilty of suppressing material facts from Court"
+      },
+      "predicate": {
+        "raw_predicate": "FACTS_WERE_HIDDEN",
+        "description": "Facts were hidden"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E14",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E13",
+          "raw_role": "Advocate who supported",
+          "role_description": "Advocate who supported"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Person accused",
+          "role_description": "Person accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F9",
+      "fact_type": "CONTENTION",
+      "description": "Counsel argued that the petitioner did not know of the appointment, and that it could not be made before the staff posts and salaries were approved.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "was not aware of the appointment of the 18th respondent as Director-General NIFNE"
+      },
+      "predicate": {
+        "raw_predicate": "DID_NOT_KNOW_OF_APPOINTMENT",
+        "description": "Did not know of appointment"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E12",
+          "raw_role": "Advocate",
+          "role_description": "Advocate"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Person represented",
+          "role_description": "Person represented"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E5",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F10",
+      "fact_type": "DECISION",
+      "description": "The Court held that letters and signed papers show that the petitioner knew of the appointment months before the application.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "it was a fact within the knowledge of the petitioner, when he wrote 1 R8 on 10. 07. 2000"
+      },
+      "predicate": {
+        "raw_predicate": "PETITIONER_KNEW_EARLIER",
+        "description": "Petitioner knew earlier"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Person who knew",
+          "role_description": "Person who knew"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E5",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E18",
+          "raw_role": "Proof",
+          "role_description": "Proof"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E19",
+          "raw_role": "Proof",
+          "role_description": "Proof"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F11",
+      "fact_type": "DECISION",
+      "description": "The time limit in Article 126(2) must be followed, except when a delay is not the petitioner's fault.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "the provisions of Article 160 126 (2) are mandatory"
+      },
+      "predicate": {
+        "raw_predicate": "TIME_LIMIT_IS_MANDATORY",
+        "description": "Time limit is mandatory"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E17",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F12",
+      "fact_type": "DECISION",
+      "description": "The Court held that the application is out of time and that the petitioner had no reason for the delay.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "it is abundantly clear that the petitioner's application is out of time"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_TIME_BARRED",
+        "description": "Application time barred"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E17",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F13",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner hid the July letter to make the transfer look like harassment and to avoid the time limit.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the petitioner sought to suppress 1 R8 to mislead Court"
+      },
+      "predicate": {
+        "raw_predicate": "LETTER_HIDDEN_TO_MISLEAD",
+        "description": "Letter hidden to mislead"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Person who hid the letter",
+          "role_description": "Person who hid the letter"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E18",
+          "raw_role": "Letter hidden",
+          "role_description": "Letter hidden"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F14",
+      "fact_type": "DECISION",
+      "description": "The Court held that not telling it of the Court of Appeal case is a serious hiding of a material fact.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "is a serious suppression of a material fact"
+      },
+      "predicate": {
+        "raw_predicate": "OTHER_CASE_HIDDEN",
+        "description": "Other case hidden"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Person who hid the case",
+          "role_description": "Person who hid the case"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E20",
+          "raw_role": "Case hidden",
+          "role_description": "Case hidden"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E8",
+          "raw_role": "Court of the other case",
+          "role_description": "Court of the other case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F15",
+      "fact_type": "DECISION",
+      "description": "A person who asks a court for relief must tell all material facts fully and honestly, or relief is refused without a full hearing.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 10,
+        "evidence_text": "Any party who misleads Court, misrepresents facts 250 to Court or utters falsehood in Court will not be entitled to obtain redress"
+      },
+      "predicate": {
+        "raw_predicate": "DUTY_OF_FULL_DISCLOSURE",
+        "description": "Duty of full disclosure"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F16",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner broke this duty.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "the petitioner has failed to make a full and frank disclosure of all material facts"
+      },
+      "predicate": {
+        "raw_predicate": "DISCLOSURE_DUTY_BROKEN",
+        "description": "Disclosure duty broken"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Person who broke the duty",
+          "role_description": "Person who broke the duty"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2002-V1-030_F17",
+      "fact_type": "DECISION",
+      "description": "The Court accepted both objections and rejected the application, with costs of Rs. 10,000.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 11,
+        "evidence_text": "I uphold the two preliminary objections raised in this application"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_REJECTED",
+        "description": "Application rejected"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2002-V1-030_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E9",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E11",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2002-V1-030_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F1",
+      "target_fact_id": "SLLR-2002-V1-030_F2",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "APPOINTMENT_THEN_LETTER",
+      "description": "The letter came six months later.",
+      "evidence_text": "the 18th respondent had been functioning as the Director-General NIFNE since"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F2",
+      "target_fact_id": "SLLR-2002-V1-030_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "REQUEST_TO_RELEASE",
+      "description": "The release followed the request.",
+      "evidence_text": "It was consequent to the request made in 1 R8"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F3",
+      "target_fact_id": "SLLR-2002-V1-030_F4",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "RELEASE_TO_REFUSAL",
+      "description": "The petitioner had a change of mind.",
+      "evidence_text": "the petitioner had changed his mind"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F4",
+      "target_fact_id": "SLLR-2002-V1-030_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REFUSAL_THEN_APPLICATION",
+      "description": "The application came one and a half months later.",
+      "evidence_text": "one and a half months before he filed this application"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F6",
+      "target_fact_id": "SLLR-2002-V1-030_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "SECOND_CASE_TO_HIDDEN_FACT",
+      "description": "The petitioner knew of the other case and did not say so.",
+      "evidence_text": "a fact known to him when he supported this application in the Supreme Court"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F9",
+      "target_fact_id": "SLLR-2002-V1-030_F10",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "NO_KNOWLEDGE_CLAIM_REJECTED",
+      "description": "The Court did not accept this claim.",
+      "evidence_text": "is untenable"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F2",
+      "target_fact_id": "SLLR-2002-V1-030_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "LETTER_SHOWS_KNOWLEDGE",
+      "description": "The letter speaks of the Director-General.",
+      "evidence_text": "he was clearly referring to the 18th respondent and no other"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F4",
+      "target_fact_id": "SLLR-2002-V1-030_F10",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "REPLY_SHOWS_KNOWLEDGE",
+      "description": "The petitioner wrote to the Director-General by that title.",
+      "evidence_text": "the petitioner had addressed P33 to the 18th respondent in his capacity as Director-General NIFNE"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F10",
+      "target_fact_id": "SLLR-2002-V1-030_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "KNOWLEDGE_TO_TIME_BAR",
+      "description": "One month had passed long ago.",
+      "evidence_text": "the petitioner's 140 cause of complaint arose several months prior to 15. 12. 2000"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F11",
+      "target_fact_id": "SLLR-2002-V1-030_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TIME_RULE_APPLIED",
+      "description": "There was no excuse for the delay.",
+      "evidence_text": "the petitioner had no such reasons for any delay"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F7",
+      "target_fact_id": "SLLR-2002-V1-030_F12",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TIME_OBJECTION_ACCEPTED",
+      "description": "The first objection was correct.",
+      "evidence_text": "The preliminary objection must therefore be upheld"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F8",
+      "target_fact_id": "SLLR-2002-V1-030_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HIDDEN_FACTS_OBJECTION_ACCEPTED",
+      "description": "The Court agreed with counsel.",
+      "evidence_text": "had wilfully suppressed material facts from Court"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F13",
+      "target_fact_id": "SLLR-2002-V1-030_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HIDDEN_LETTER_TO_BREACH",
+      "description": "This is the first hidden fact.",
+      "evidence_text": "by withholding his own letter 1 R8"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F14",
+      "target_fact_id": "SLLR-2002-V1-030_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "HIDDEN_CASE_TO_BREACH",
+      "description": "This is the second hidden fact.",
+      "evidence_text": "by non-disclosure of his application to the Court of Appeal"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F15",
+      "target_fact_id": "SLLR-2002-V1-030_F16",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "DISCLOSURE_RULE_APPLIED",
+      "description": "The petitioner did not follow this rule.",
+      "evidence_text": "by this conduct the petitioner had violated his contractual obligation to Court"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F12",
+      "target_fact_id": "SLLR-2002-V1-030_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "TIME_BAR_TO_REJECTION",
+      "description": "This is one reason for the rejection.",
+      "evidence_text": "the petition has to be dismissed on this ground"
+    },
+    {
+      "source_fact_id": "SLLR-2002-V1-030_F16",
+      "target_fact_id": "SLLR-2002-V1-030_F17",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "HIDDEN_FACTS_TO_REJECTION",
+      "description": "This is the other reason for the rejection.",
+      "evidence_text": "I proceed to dismiss and reject the 280 application in limine"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": "SLLR-1988-V1-036",
+      "cited_case_title": "Gamaethige v. Siriwardena and Others (1980) 1 Sri LR 384 at 397",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the remedy under Article 126 must be availed of at the earliest possible opportunity"
+    },
+    {
+      "cited_case_id": "SLLR-1997-V1-044",
+      "cited_case_title": "Blanca Diamonds (Pvt) Limited v. Wilfred Van Els and Two Others (1997) 1 Sri LR 360",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the Court highlighted this contractual obligation which a party enters into with the Court"
+    },
+    {
+      "cited_case_id": "KB-1917-1-486",
+      "cited_case_title": "Rex v. Kensington Income Tax Commissioners; Princess Edmond De Polignac Ex Parte (1917) 1 KB 486",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "Court will not go into the merits of the case in such situations"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Castelli v. Cook (1948) 7 HARE 89 at 94",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "a plaintiff applying exparte comes under a contract with the Court"
+    }
+  ]
+}

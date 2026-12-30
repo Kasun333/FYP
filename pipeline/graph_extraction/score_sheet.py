@@ -1,4 +1,4 @@
-"""Keep docs/graph_extraction/extraction_scores.csv up to date."""
+"""Keep knowledge_graph/graph_extraction/extraction_scores.csv up to date."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ from pathlib import Path
 
 from .common import FYP_DIR, write_bytes
 
-SCORES_PATH = FYP_DIR / "docs" / "graph_extraction" / "extraction_scores.csv"
+SCORES_PATH = FYP_DIR / "knowledge_graph" / "graph_extraction" / "extraction_scores.csv"
 KEYS = ["version", "case_id", "score"]
 REFERENCE = "trusted_reference"
 COUNT_ROWS = ("entities", "facts", "relationships", "citations", "relationships_supported", "minutes")

@@ -1,0 +1,922 @@
+{
+  "case_id": "SLLR-2000-V1-023",
+  "case_title": "NARENDRAKUMAR v. ZIYARD AND OTHERS",
+  "case_metadata": {
+    "court": "Supreme Court",
+    "judgment_date": "2000-03-31",
+    "case_number": "S. C. (FR) APPLICATION No. 777/96"
+  },
+  "entities": [
+    {
+      "entity_id": "SLLR-2000-V1-023_E1",
+      "name": "Narendrakumar",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The petitioner, a legal officer of the Bank."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E2",
+      "name": "Ziyard",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The first respondent, a legal officer who filed the earlier cases."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E3",
+      "name": "Jayawardena",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The ninth respondent, chosen as Deputy Chief Legal Officer."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E4",
+      "name": "Kiritharan",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The fourteenth respondent, a legal officer who tried to join the earlier case."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E5",
+      "name": "Respondent Bank",
+      "raw_entity_type": "ORGANIZATION",
+      "canonical_entity_type": "ORGANIZATION",
+      "description": "The bank that employed all four officers."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E6",
+      "name": "Board of Directors of the Bank",
+      "raw_entity_type": "GROUP",
+      "canonical_entity_type": "GROUP",
+      "description": "The board that interviewed the candidates."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E7",
+      "name": "Supreme Court of Sri Lanka",
+      "raw_entity_type": "COURT",
+      "canonical_entity_type": "COURT",
+      "description": "The court that heard the application."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E8",
+      "name": "S. N. Silva, C.J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "The judge who wrote the judgment."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E9",
+      "name": "Perera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E10",
+      "name": "Gunasekera, J.",
+      "raw_entity_type": "PERSON",
+      "canonical_entity_type": "PERSON",
+      "description": "A judge who agreed."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E11",
+      "name": "Post of Deputy Chief Legal Officer",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "The single post wanted by all four officers."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E12",
+      "name": "S.C. (FR) 483/95",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "Ziyard's first case, against the choice of Jayawardena."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E13",
+      "name": "S.C. (FR) 240/96",
+      "raw_entity_type": "OTHER",
+      "canonical_entity_type": "OTHER",
+      "description": "Ziyard's second case, against the refusal of an extension of service."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E14",
+      "name": "Article 12(1) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to equality before the law."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E15",
+      "name": "Article 126(2) of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The rule that a person must apply within one month of the violation."
+    },
+    {
+      "entity_id": "SLLR-2000-V1-023_E16",
+      "name": "Article 17 of the Constitution",
+      "raw_entity_type": "LEGAL_PROVISION",
+      "canonical_entity_type": "LEGAL_PROVISION",
+      "description": "The right to apply to the Supreme Court over fundamental rights."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "SLLR-2000-V1-023_F1",
+      "fact_type": "STATE",
+      "description": "In 1995 four legal officers of the Bank could be chosen for the single post of Deputy Chief Legal Officer.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "the four persons referred to above were eligible and were required to submit their bio-data"
+      },
+      "predicate": {
+        "raw_predicate": "FOUR_OFFICERS_ELIGIBLE",
+        "description": "Four officers eligible"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E1",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E2",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E3",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E4",
+          "raw_role": "Candidate",
+          "role_description": "Candidate"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E5",
+          "raw_role": "Employer",
+          "role_description": "Employer"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E11",
+          "raw_role": "Post",
+          "role_description": "Post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F2",
+      "fact_type": "DECISION",
+      "description": "After the interviews of 4 August 1995 Jayawardena was chosen, and the petitioner knew this soon after; the letter came on 31 August.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "he was informed that Jayawardena has been selected for the post of Deputy Chief Legal Officer"
+      },
+      "predicate": {
+        "raw_predicate": "JAYAWARDENA_CHOSEN",
+        "description": "Jayawardena chosen"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E6",
+          "raw_role": "Body that chose",
+          "role_description": "Body that chose"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E3",
+          "raw_role": "Person chosen",
+          "role_description": "Person chosen"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E1",
+          "raw_role": "Person informed",
+          "role_description": "Person informed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E11",
+          "raw_role": "Post",
+          "role_description": "Post"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F3",
+      "fact_type": "LEGAL_ACTION",
+      "description": "Ziyard challenged this choice, and later the Bank's refusal of an extension of service, in two cases.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 4,
+        "evidence_text": "alleging that the selection of Jayawardena constituted an infringement ofhis fundamental right to equality"
+      },
+      "predicate": {
+        "raw_predicate": "ZIYARD_FILED_TWO_CASES",
+        "description": "Ziyard filed two cases"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E2",
+          "raw_role": "Petitioner in both cases",
+          "role_description": "Petitioner in both cases"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E12",
+          "raw_role": "First case",
+          "role_description": "First case"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E13",
+          "raw_role": "Second case",
+          "role_description": "Second case"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F4",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 30 September 1996 the Court refused Kiritharan's request to join the first case.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "the Court refused the application of K iritharan for intervention"
+      },
+      "predicate": {
+        "raw_predicate": "KIRITHARAN_NOT_ALLOWED_TO_JOIN",
+        "description": "Kiritharan not allowed to join"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E4",
+          "raw_role": "Person refused",
+          "role_description": "Person refused"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E12",
+          "raw_role": "Case",
+          "role_description": "Case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F5",
+      "fact_type": "PROCEDURAL_EVENT",
+      "description": "On 23 October 1996 the cases were settled: Ziyard got the post in name only, went on leave before retirement and got a pension on that basis.",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 5,
+        "evidence_text": "agreeing to place the Petitioner in the post of Deputy Chief Legal Officer (Supernumerary) with effect from today"
+      },
+      "predicate": {
+        "raw_predicate": "ZIYARDS_CASES_SETTLED",
+        "description": "Ziyards cases settled"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E2",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E5",
+          "raw_role": "Party",
+          "role_description": "Party"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E12",
+          "raw_role": "Case",
+          "role_description": "Case"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E13",
+          "raw_role": "Case",
+          "role_description": "Case"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E3",
+          "raw_role": "Person whose rights were kept",
+          "role_description": "Person whose rights were kept"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F6",
+      "fact_type": "LEGAL_ACTION",
+      "description": "On 25 November 1996 the petitioner asked for the appointments of both Jayawardena and Ziyard to be cancelled under Article 12(1).",
+      "source_type": "NEUTRAL",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "This application was filed by N arendrakum ar on 25.1 1.96"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_FILED",
+        "description": "Application filed"
+      },
+      "legal_status": "ESTABLISHED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E1",
+          "raw_role": "Petitioner",
+          "role_description": "Petitioner"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E2",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E3",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E4",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E5",
+          "raw_role": "Respondent",
+          "role_description": "Respondent"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E14",
+          "raw_role": "Right claimed",
+          "role_description": "Right claimed"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F7",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that the selection of Jayawardena was arbitrary, as no rule or principle was known in advance.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "has been arbitrary and not guided by any rule or principle known in advance"
+      },
+      "predicate": {
+        "raw_predicate": "SELECTION_ARBITRARY",
+        "description": "Selection arbitrary"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E1",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E6",
+          "raw_role": "Body accused",
+          "role_description": "Body accused"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E3",
+          "raw_role": "Person chosen",
+          "role_description": "Person chosen"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F8",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner argued that Ziyard's appointment was arbitrary and against the Bank's own rules on posts.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 7,
+        "evidence_text": "in violation of the 2nd Respondent’s own cadre and procedure"
+      },
+      "predicate": {
+        "raw_predicate": "ZIYARDS_POST_IRREGULAR",
+        "description": "Ziyards post irregular"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E1",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E2",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E5",
+          "raw_role": "Body accused",
+          "role_description": "Body accused"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F9",
+      "fact_type": "CONTENTION",
+      "description": "The respondents objected that the application was too late and wrongly made.",
+      "source_type": "RESPONDENT_ARGUMENT",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 6,
+        "evidence_text": "Two preliminary objections have been raised by the Respondents"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_LATE_AND_MISCONCEIVED",
+        "description": "Application late and misconceived"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E5",
+          "raw_role": "Party making the objection",
+          "role_description": "Party making the objection"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E1",
+          "raw_role": "Person concerned",
+          "role_description": "Person concerned"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E15",
+          "raw_role": "Rule relied on",
+          "role_description": "Rule relied on"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F10",
+      "fact_type": "CONTENTION",
+      "description": "The petitioner explained the delay by saying that Ziyard had complained in time and that the petitioner stood behind that case.",
+      "source_type": "PETITIONER_ALLEGATION",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the Petitioner and Kiritharan identified themselves with the complaint of Ziyard"
+      },
+      "predicate": {
+        "raw_predicate": "RELIED_ON_ZIYARDS_CASE",
+        "description": "Relied on ziyards case"
+      },
+      "legal_status": "ARGUED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E1",
+          "raw_role": "Party making the argument",
+          "role_description": "Party making the argument"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E4",
+          "raw_role": "Person in the same position",
+          "role_description": "Person in the same position"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E2",
+          "raw_role": "Person who had complained",
+          "role_description": "Person who had complained"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E12",
+          "raw_role": "Case",
+          "role_description": "Case"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F11",
+      "fact_type": "DECISION",
+      "description": "An application must be made within one month of learning of the violation; the Court may accept a late one only with a good excuse.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 9,
+        "evidence_text": "the Petitioner must provide an adequate excuse for the delay in presenting the petition"
+      },
+      "predicate": {
+        "raw_predicate": "ONE_MONTH_RULE",
+        "description": "One month rule"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E15",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F12",
+      "fact_type": "DECISION",
+      "description": "The right to apply under Article 126(2) belongs to each person, so nobody may wait because another person has already gone to Court over the same matter.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 12,
+        "evidence_text": "cannot stay his hand on the basis that the infringement perceived by him is already before Court through a proceeding instituted by another similarly situated"
+      },
+      "predicate": {
+        "raw_predicate": "RIGHT_TO_APPLY_IS_PERSONAL",
+        "description": "Right to apply is personal"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E15",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E16",
+          "raw_role": "Rule interpreted",
+          "role_description": "Rule interpreted"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F13",
+      "fact_type": "DECISION",
+      "description": "The Court held that the claim about Jayawardena's appointment was too late.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "I uphold the preliminary objection of time bar"
+      },
+      "predicate": {
+        "raw_predicate": "CLAIM_ON_JAYAWARDENA_TOO_LATE",
+        "description": "Claim on jayawardena too late"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E1",
+          "raw_role": "Person who was late",
+          "role_description": "Person who was late"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E3",
+          "raw_role": "Person appointed",
+          "role_description": "Person appointed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E15",
+          "raw_role": "Rule applied",
+          "role_description": "Rule applied"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F14",
+      "fact_type": "STATE",
+      "description": "The Court held that what Ziyard really got was a better retirement benefit and not a working post.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "in effect what he has received is a retiral benefit"
+      },
+      "predicate": {
+        "raw_predicate": "ZIYARD_GOT_RETIREMENT_BENEFIT",
+        "description": "Ziyard got retirement benefit"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E2",
+          "raw_role": "Person who got the benefit",
+          "role_description": "Person who got the benefit"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E5",
+          "raw_role": "Body that gave it",
+          "role_description": "Body that gave it"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F15",
+      "fact_type": "DECISION",
+      "description": "The Court held that the petitioner, who has not reached the retirement age, is not in the same class as Ziyard and cannot complain about this.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 13,
+        "evidence_text": "He is thus not in the same class of persons as Ziyard"
+      },
+      "predicate": {
+        "raw_predicate": "CLAIM_ON_ZIYARD_MISCONCEIVED",
+        "description": "Claim on ziyard misconceived"
+      },
+      "legal_status": "HELD",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E1",
+          "raw_role": "Person whose claim failed",
+          "role_description": "Person whose claim failed"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E2",
+          "raw_role": "Person compared",
+          "role_description": "Person compared"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E14",
+          "raw_role": "Right considered",
+          "role_description": "Right considered"
+        }
+      ]
+    },
+    {
+      "fact_id": "SLLR-2000-V1-023_F16",
+      "fact_type": "DECISION",
+      "description": "The Court accepted the objections and dismissed the application without costs.",
+      "source_type": "COURT_FINDING",
+      "source": {
+        "paragraph_number": null,
+        "page_number": 14,
+        "evidence_text": "I uphold the preliminary objections that have been raised and dismiss the application"
+      },
+      "predicate": {
+        "raw_predicate": "APPLICATION_DISMISSED",
+        "description": "Application dismissed"
+      },
+      "legal_status": "ORDERED",
+      "participants": [
+        {
+          "entity_id": "SLLR-2000-V1-023_E7",
+          "raw_role": "Court",
+          "role_description": "Court"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E8",
+          "raw_role": "Judge",
+          "role_description": "Judge"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E9",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E10",
+          "raw_role": "Judge agreeing",
+          "role_description": "Judge agreeing"
+        },
+        {
+          "entity_id": "SLLR-2000-V1-023_E1",
+          "raw_role": "Unsuccessful petitioner",
+          "role_description": "Unsuccessful petitioner"
+        }
+      ]
+    }
+  ],
+  "fact_relationships": [
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F1",
+      "target_fact_id": "SLLR-2000-V1-023_F2",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CANDIDATES_TO_CHOICE",
+      "description": "One of the four was chosen.",
+      "evidence_text": "They were interviewed by the Board of Directors of the Bank on 4.8.1995"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F2",
+      "target_fact_id": "SLLR-2000-V1-023_F3",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "CHOICE_TO_ZIYARDS_CASE",
+      "description": "Ziyard challenged the choice.",
+      "evidence_text": "Ziyard filed application bearing No. S. C. 483/95 in this court"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F3",
+      "target_fact_id": "SLLR-2000-V1-023_F4",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "CASE_THEN_REFUSED_JOINING",
+      "description": "Kiritharan tried to join late.",
+      "evidence_text": "When that case was called on 30.9.96, an application was made by Kiritharan to intervene in that case"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F4",
+      "target_fact_id": "SLLR-2000-V1-023_F5",
+      "relationship_type": "PRECEDES",
+      "raw_relationship": "REFUSAL_THEN_SETTLEMENT",
+      "description": "The settlement came the next month.",
+      "evidence_text": "The case was then fixed for 23.10.96"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F5",
+      "target_fact_id": "SLLR-2000-V1-023_F6",
+      "relationship_type": "LEADS_TO",
+      "raw_relationship": "SETTLEMENT_TO_NEW_CASE",
+      "description": "The petitioner filed after the settlement.",
+      "evidence_text": "within one month of the application filed by Ziyard being concluded upon the settlement referred to above"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F9",
+      "target_fact_id": "SLLR-2000-V1-023_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TIME_OBJECTION_ACCEPTED",
+      "description": "The Court accepted this objection.",
+      "evidence_text": "For these reasons, I uphold the preliminary objection of time bar"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F11",
+      "target_fact_id": "SLLR-2000-V1-023_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "ONE_MONTH_RULE_APPLIED",
+      "description": "More than a year had passed.",
+      "evidence_text": "way outside the period of one month from the date the Petitioner became aware of the alleged infringement"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F12",
+      "target_fact_id": "SLLR-2000-V1-023_F13",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "PERSONAL_RIGHT_RULE_APPLIED",
+      "description": "The petitioner should have filed alone in time.",
+      "evidence_text": "If he elects to do so, he puts in peril the right he has in terms of Article 17 to apply to this Court"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F10",
+      "target_fact_id": "SLLR-2000-V1-023_F13",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "EXCUSE_REJECTED",
+      "description": "The Court believed the explanation, but did not accept it as an excuse in law.",
+      "evidence_text": "cannot be resolved on such a simplistic factual basis"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F5",
+      "target_fact_id": "SLLR-2000-V1-023_F14",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "TERMS_SHOW_BENEFIT",
+      "description": "The terms show this.",
+      "evidence_text": "an examination of the terms of settlement reveals"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F14",
+      "target_fact_id": "SLLR-2000-V1-023_F15",
+      "relationship_type": "SUPPORTS",
+      "raw_relationship": "BENEFIT_TO_DIFFERENT_CLASS",
+      "description": "Only retiring persons get such benefits.",
+      "evidence_text": "is precluded from alleging an infringement in relation to retiral benefits"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F8",
+      "target_fact_id": "SLLR-2000-V1-023_F15",
+      "relationship_type": "CONTRADICTED_BY",
+      "raw_relationship": "IRREGULAR_POST_ARGUMENT_REJECTED",
+      "description": "The Court did not accept this claim.",
+      "evidence_text": "The application is therefore misconceived in this respect"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F13",
+      "target_fact_id": "SLLR-2000-V1-023_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "LATE_CLAIM_TO_DISMISSAL",
+      "description": "The first claim failed.",
+      "evidence_text": "Accordingly, I uphold the preliminary objections"
+    },
+    {
+      "source_fact_id": "SLLR-2000-V1-023_F15",
+      "target_fact_id": "SLLR-2000-V1-023_F16",
+      "relationship_type": "RESULTS_IN",
+      "raw_relationship": "WRONG_CLAIM_TO_DISMISSAL",
+      "description": "The second claim failed.",
+      "evidence_text": "Accordingly, I uphold the preliminary objections"
+    }
+  ],
+  "citations": [
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Gunawardena v. Senanayake FRD Vol. 1 p. 177",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "an application has to be made within one month of the petitioner becoming aware of the alleged infringement"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Jayawardena v. Attorney-General FRD Vol. 1 p. 175",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the period is computed from the date the Petitioner had an apprehension that his fundamental rights are about to be infringed"
+    },
+    {
+      "cited_case_id": "SLLR-1996-V2-032",
+      "cited_case_title": "Krishna Mining Co. Ltd. v. JEDB (1996) 2 SRI LR 209",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "he was nevertheless entitled to wait until there was an actual infringement"
+    },
+    {
+      "cited_case_id": "SLLR-1988-V1-036",
+      "cited_case_title": "Gamaethige v. Siriwardena and others (1998) 1 SRI LR 384",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the time limit was mandatory and the pursuit of other remedies judicial or administrative does not prevent or interrupt the operation of the time limit"
+    },
+    {
+      "cited_case_id": null,
+      "cited_case_title": "Ramanathan v. Tennakoon (1988) 2 CALR 187",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the delay cannot be excused on the basis of an application to a commission"
+    },
+    {
+      "cited_case_id": "SLLR-1985-V1-012",
+      "cited_case_title": "Edirisinghe v. Navaratne (1985) 1 SRI LR 100 at 106",
+      "citation_treatment": "FOLLOWED",
+      "evidence_text": "the Petitioner must provide an adequate excuse for the delay in presenting the petition"
+    },
+    {
+      "cited_case_id": "SLLR-1989-V1-001",
+      "cited_case_title": "Saman v. Leeladasa (1989) 1 SRI LR 1",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "which has been recognised in several cases relating to alleged infringements of Articles 13(1) and 13(2) of the Constitution"
+    },
+    {
+      "cited_case_id": "SLLR-1989-V1-034",
+      "cited_case_title": "Namasivayam v. Gunawardena (1989) 1 SRI LR 394",
+      "citation_treatment": "REFERRED_TO",
+      "evidence_text": "which has been recognised in several cases relating to alleged infringements of Articles 13(1) and 13(2) of the Constitution"
+    }
+  ]
+}
