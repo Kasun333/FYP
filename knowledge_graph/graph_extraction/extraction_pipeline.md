@@ -39,12 +39,16 @@ flowchart TD
 | Extract entities, facts, links and citations | Qwen | `extract.py`, `case_pipeline.py` |
 | Look for facts that were missed | Qwen | `case_pipeline.py` |
 | Replace the Q numbers with exact quotes and pages | Python | `validate.py` |
+| Replace IDs such as E1 in the sentences with names | Python | `description_ids.py` |
 | Merge the chunks and remove duplicates | Python | `merge.py`, `case_pipeline.py` |
 | Find cited cases that Qwen missed | Python | `citation_finder.py` |
 | Give each cited case an ID | Python | `citation_ids.py` |
 | Write and check the final JSON | Python | `export_case.py` |
 
 - Qwen never writes a quote. It gives a sentence number, and Python copies the sentence.
+- Each chunk numbers its own entities, and the merge gives them new numbers. So "the petitioner (E1)" becomes "the
+  petitioner", and "the arrest of E1" gets the name. An ID that is also printed in that chunk, such as an exhibit, is kept
+  and listed in `pipeline_report.json` under `description_ids_to_check`.
 - A chunk under 900 tokens starts with one request for everything instead of three.
 - Every accepted answer is saved, so a stopped run continues where it was.
 

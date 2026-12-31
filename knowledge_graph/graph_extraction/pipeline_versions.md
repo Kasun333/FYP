@@ -4,7 +4,8 @@ What each extraction version does. The scores for each version are in
 [extraction_scores.csv](extraction_scores.csv). The full guide to running the
 pipeline is [extraction_pipeline.md](extraction_pipeline.md).
 
-**Current version: v20 with `qwen3.5:9b-q4_K_M`.** It is the v16 flow below plus cited case IDs.
+**Current version: v20 with `qwen3.5:9b-q4_K_M`.** It is the v16 flow below plus cited case IDs and
+sentences without temporary IDs.
 
 ## v16 flow
 
@@ -70,7 +71,7 @@ All versions used Qwen 3.5 9B Q4 unless the CSV column says otherwise.
 | v17 | Resumes v16 and splits the fact task when output repeats | Finished case 010 (29 chunks) |
 | v18 | The model reviews its own facts and links | Rejected every fact in the last two chunks |
 | v19 | Context rules and bounded gap checks, no self-review | Better quotes, weaker links |
-| **v20** | v16 extraction, then Python adds cited cases the model missed, gives each an ID and lists it once | See [v20 citations](#v20-citations). Entities, facts and relationships are the same as v16 |
+| **v20** | v16 extraction, then Python adds cited cases the model missed, gives each an ID and lists it once. It also replaces IDs such as E1 in the sentences with names | See [v20 citations](#v20-citations). Entities, facts and relationships are the same as v16, except for those IDs |
 
 There is no v13 audit in this folder. The code for v17 to v19 is in Git at
 `fa8fbd8`.

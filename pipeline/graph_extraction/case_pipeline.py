@@ -19,6 +19,7 @@ from .case_links import propose_case_links
 from .chunking import write_chunks
 from .citation_finder import printed_cases
 from .citation_ids import add_ids_to_chunks
+from .description_ids import clean_chunks
 from .common import (
     Case, case_workspace, fingerprint, merged_graph_path, read_json, write_json,
 )
@@ -1888,6 +1889,16 @@ def run_loaded_case(
                     if settings.target_labels:
                         full_path = final_path.parent / "full" / final_path.name
                         full_path.parent.mkdir(exist_ok=True)
+                    if citation_ids:  # v20 also takes temporary IDs such as E1 out of the sentences.
+                        texts = {key: "\n".join(case.text[b["start_char"]:b["end_char"]] for b in chunk.values())
+                                 for key, chunk in blocks.items()}
+                        extractions, changed, id_checks = clean_chunks(extractions, reviews, texts)
+                        report["facts_with_ids_removed"] = changed
+                        report["description_ids_to_check"] = id_checks
+                        if changed or id_checks:
+                            print(f"Facts with temporary IDs replaced by names: {changed}. To check: {len(id_checks)}", flush=True)
+                        for check in id_checks:
+                            print(f"  Check description: {check}", flush=True)
                     graph, review = merge_case(
                         case, extractions, blocks, rows, case_dir, verifier,
                         graph_path=full_path, refine_links=settings.review_relationships,

@@ -393,6 +393,7 @@ flowchart TD
 | `schema.py` | Defines the JSON format and the allowed labels |
 | `export_case.py` | Writes the final JSON in the `samplecase.json` format |
 | `case_links.py` | Links facts from different chunks, in an optional step after the merge |
+| `description_ids.py` | Replaces temporary IDs such as E1 in the sentences with names, before the merge |
 | `citation_finder.py` | Finds cited cases in the judgment text, without a model |
 | `score_sheet.py` | Updates `extraction_scores.csv` without replacing recorded values |
 | `common.py` | Finds cases and reads and writes files |

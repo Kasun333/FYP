@@ -97,6 +97,21 @@ class GraphExtractionTests(TestCase):
         report = read_json(self.root / "runs/v20/SLLR-TEST/reports/pipeline_report.json")
         self.assertEqual((report["citations_with_id"], report["citations_to_check"]), (1, []))
 
+    def test_v20_takes_temporary_ids_out_of_descriptions_and_v16_does_not(self):
+        original = self.reply_for
+
+        def with_id(body, schema):
+            result = original(body, schema)
+            result["facts"][0]["description"] = "The applicant (E1) received a letter."
+            return {**result, "entities": [{
+                "entity_id": "E1", "name": "Alpha", "raw_entity_type": "person", "canonical_entity_type": "PERSON",
+                "description": "The applicant", "aliases": [], "source": ["Q1"]}]}
+
+        self.reply_for = with_id
+        old = self.run_offline("v16", run_case.OLLAMA)["facts"][0]["description"]
+        new = self.run_offline("v20", run_case.OLLAMA, citation_ids=True)["facts"][0]["description"]
+        self.assertEqual((old, new), ("The applicant (E1) received a letter.", "The applicant received a letter."))
+
     def test_v20_adds_a_listed_case_that_the_model_missed(self):
         text = self.case.text.replace(self.evidence, self.evidence + "\nCases referred to:\n1. Dias v. Mendis 52 NLR 324.")
         self.case = Case(self.case.case_id, self.case.title, self.case.metadata, text, digest(text.encode()))
