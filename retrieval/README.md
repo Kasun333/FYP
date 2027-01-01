@@ -10,7 +10,6 @@ evaluation or supporting-authority classification.
 From the repository root, using the existing embedding environment:
 
 ```powershell
-.\databases\fr_extracted\.venv-embeddings\Scripts\python.exe legislation/scripts/local_postgres.py start
 .\databases\fr_extracted\.venv-embeddings\Scripts\python.exe -m retrieval.server
 ```
 
@@ -19,10 +18,23 @@ Use `--port 8766` if the default port is occupied. The server binds only to the
 local loopback address. No frontend framework, package download or build is needed.
 
 The existing dependencies in `databases/fr_extracted/requirements-embeddings.txt`
-and `requirements-bm25.txt` are sufficient. On another machine, first follow the
-BGE/BM25 setup and restoration instructions in `databases/fr_extracted/` and
-provide that machine's local database configuration. A Git clone alone does not
-include the database, BM25 artifact or BGE model weights.
+and `requirements-bm25.txt` are sufficient. Search reads the published `fr` and
+`retrieval` schemas on the same Neon database as the relevance dataset. Use the
+single Neon URL in the Git-ignored repository `.env` or set the process variable
+`FR_RELEVANCE_DATABASE_URL`. Use a role with read access for search. Connections
+verify TLS and searches run inside read-only transactions. Check `database` in
+`/api/status` to see which source the running process uses.
+
+Keep the matching local manifest and extracted JSONs for source validation.
+Neon supplies the saved BM25 JSON from `retrieval.bm25_artifact` and the indexed
+vectors. Semantic and combined searches still need the
+[local BGE model files](../databases/fr_extracted/BGE_README.md) for new queries.
+PDF links also use local files.
+
+To search a local offline build, start the workspace PostgreSQL server and set
+`$env:FR_RETRIEVAL_SOURCE = 'local'` before launching the app. This mode uses the
+local BM25 file and `fr_research`. Set `$env:FR_RETRIEVAL_SOURCE = 'neon'` and
+restart to switch back. A Neon connection error never silently switches sources.
 
 The UI provides a query field, three search modes, ranked case titles/IDs, facts
 previews, expandable full facts, local judgment PDFs, component scores and CSV
@@ -57,7 +69,7 @@ The existing retrospective benchmarks are unchanged.
 ## Retrieval recipe
 
 1. Validate that the active BGE and BM25 builds use the same current source corpus.
-   Read the saved BM25 artifact and the case-level BGE vectors from `fr_research`.
+   Read the saved BM25 artifact and the case-level BGE vectors from the selected database.
 2. **BM25:** use the saved tokenizer, document mapping and Okapi parameters.
    All-years searches use the saved IDF and average length.
    Rank cases by descending score. Omit non-positive scores; a query with no lexical
@@ -135,8 +147,9 @@ accepts local same-origin requests; it does not enable cross-origin access.
 All database connections are read-only. Startup checks stored vector hashes,
 dimensions/norms, BM25 artifact/mapping, model metadata, and source agreement.
 Each search rechecks current builds and original extraction/database agreement;
-an offline rebuild requires restarting the app. Changed BM25 files are checked
-against the registered checksum. Local model files are fully verified before
+the source comparison uses per-table digests to minimize network traffic.
+Restart after publishing a new build. BM25 data is checked against the
+registered checksum. Local model files are fully verified before
 loading and must match the files recorded for the indexed model.
 
 With 754 cases, an in-memory matrix loaded from PostgreSQL is small and exact

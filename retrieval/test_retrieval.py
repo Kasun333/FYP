@@ -1,7 +1,9 @@
 import json
+import os
 import threading
 import unittest
-from unittest.mock import Mock
+from hashlib import sha256
+from unittest.mock import Mock, patch
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
@@ -11,6 +13,52 @@ from rank_bm25 import BM25Okapi
 from retrieval.service import (rank_scores, validate_query, display_name, SearchInputError,
                                SearchEngine, decision_year, validate_year, TOP_K, RRF_K)
 from retrieval.server import SearchServer
+from retrieval import storage
+
+
+class StorageTests(unittest.TestCase):
+    @patch.dict(os.environ, {}, clear=True)
+    def test_neon_default_and_local_opt_in(self):
+        self.assertEqual(storage.database_source(), 'neon')
+        os.environ['FR_RETRIEVAL_SOURCE'] = 'local'
+        self.assertEqual(storage.database_source(), 'local')
+        os.environ['FR_RETRIEVAL_SOURCE'] = 'unknown'
+        with self.assertRaises(ValueError):
+            storage.database_source()
+
+    @patch.object(storage.store, 'connect_local')
+    @patch.object(storage.store, 'connect', side_effect=RuntimeError('unavailable'))
+    def test_failed_neon_connection_stays_offline(self, neon, local):
+        with self.assertRaisesRegex(RuntimeError, 'unavailable'):
+            with storage.read_connection('neon'):
+                self.fail('Unexpected connection')
+        local.assert_not_called()
+
+    @patch.object(storage.bm25, 'schema')
+    def test_cloud_index_requires_matching_bytes_and_document_map(self, schema):
+        db = Mock()
+        raw = b'{"build_id":"test","documents":[]}'
+        db.execute.return_value.fetchone.return_value = (raw,)
+        with self.assertRaisesRegex(ValueError, 'corrupt'):
+            storage.neon_bm25(db, 'test', 'wrong checksum')
+        db.execute.return_value.fetchall.return_value = [(1, 'unexpected')]
+        with self.assertRaisesRegex(ValueError, 'mapping'):
+            storage.neon_bm25(db, 'test', sha256(raw).hexdigest())
+
+    def test_source_digest_accounts_for_duplicates_and_nulls(self):
+        a, b = ('abc', 1, None), ('abc', 1, '')
+        self.assertEqual(storage.row_digest([a, b]), storage.row_digest([b, a]))
+        self.assertNotEqual(storage.row_digest([a]), storage.row_digest([b]))
+        self.assertNotEqual(storage.row_digest([a]), storage.row_digest([a, a]))
+
+    @unittest.skipUnless(os.getenv('FR_TEST_DB') == '1', 'Set FR_TEST_DB=1 for local PostgreSQL')
+    def test_check_source_in_read_only_snapshot(self):
+        with storage.read_connection('local') as db:
+            self.assertEqual(db.execute('SHOW transaction_read_only').fetchone(), ('on',))
+            storage.verify_source(db)
+            with patch.object(storage.manage, 'load', return_value={'fact': []}):
+                with self.assertRaisesRegex(ValueError, 'fr.fact'):
+                    storage.verify_source(db)
 
 
 class RankingTests(unittest.TestCase):

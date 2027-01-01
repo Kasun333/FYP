@@ -2,22 +2,20 @@
 from __future__ import annotations
 
 from collections import Counter, OrderedDict
-from contextlib import contextmanager
 from datetime import date, datetime
 from hashlib import sha256
-import json
 from pathlib import Path
 import re
 import threading
 import time
 
 import numpy as np
-import psycopg
 from pgvector.psycopg import register_vector
 from rank_bm25 import BM25Okapi
 
 from databases.fr_extracted import build_bm25 as bm25, embed_bge as bge, manage
 from databases.fr_extracted.prepare_bge import MODEL_ID, REVISION, MODEL_DIR
+from retrieval.storage import database_source, neon_bm25, read_connection, verify_source
 
 TOP_K = 25
 RRF_K = 60
@@ -117,14 +115,6 @@ def rank_scores(case_ids, lexical, dense, mode, excluded=()):
             for n, key in enumerate(ordered, 1)]
 
 
-@contextmanager
-def read_connection():
-    config = json.loads(manage.CONFIG.read_text(encoding='utf-8'))
-    with psycopg.connect(**{**config, 'dbname': manage.DATABASE, 'connect_timeout': 10}) as conn:
-        conn.execute('SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY')
-        yield conn
-
-
 def active_builds(conn):
     row = conn.execute("""SELECT b.build_id, b.model_version_id, b.corpus_sha256,
         m.model_name, m.revision, m.dimensions, m.configuration
@@ -148,7 +138,8 @@ class SearchEngine:
         self.tokenizer = None
         self.query_cache = OrderedDict()
         self.model_state = 'not_loaded'
-        with read_connection() as conn:
+        self.source = database_source()
+        with read_connection(self.source) as conn:
             model, lexical = active_builds(conn)
             self.build_ids = {'bge': model[0], 'bm25': lexical[0], 'corpus_sha256': model[2]}
             self.model_config = model[6]
@@ -161,17 +152,20 @@ class SearchEngine:
             if any(self.model_config.get(k) != v for k, v in required.items()):
                 raise IndexUnavailable('The active BGE embedding recipe is incompatible with this query encoder.')
             # This compares every original source field, not just the facts hashes.
-            manage.verify(conn, manage.load())
-            self.payload, self.lexical = bm25.load_active(conn)
+            verify_source(conn)
             self.artifact_hash = lexical[3]
-            path = conn.execute('SELECT artifact_path FROM retrieval.bm25_build WHERE build_id=%s', (lexical[0],)).fetchone()[0]
-            self.artifact_path = ROOT / path
-            self.artifact_stat = self._stat(self.artifact_path)
+            if self.source == 'neon':
+                self.payload, self.lexical = neon_bm25(conn, lexical[0], self.artifact_hash)
+            else:
+                self.payload, self.lexical = bm25.load_active(conn)
+                path = conn.execute('SELECT artifact_path FROM retrieval.bm25_build WHERE build_id=%s', (lexical[0],)).fetchone()[0]
+                self.artifact_path = ROOT / path
+                self.artifact_stat = self._stat(self.artifact_path)
             register_vector(conn)
             rows = conn.execute('''SELECT c.case_id,c.extraction_sha256,c.facts_sha256,c.facts_text,
                 c.embedding,c.embedding_sha256,j.case_name,j.manifest_year,j.judgment_date_text,j.pdf_path
                 FROM retrieval.bge_case c JOIN fr.judgment j USING(case_id)
-                WHERE c.build_id=%s ORDER BY c.case_id''', (model[0],)).fetchall()
+                WHERE c.build_id=%s ORDER BY c.case_id''', (model[0],), binary=True).fetchall()
             parties = {}
             for key, role, name in conn.execute('SELECT case_id,role,name FROM fr.party ORDER BY case_id,role,ordinal'):
                 parties.setdefault(key, {}).setdefault(role, []).append(name)
@@ -208,11 +202,17 @@ class SearchEngine:
         return stat.st_size, stat.st_mtime_ns
 
     def _check_current(self):
-        with read_connection() as conn:
+        with read_connection(self.source) as conn:
             model, lexical = active_builds(conn)
             if (model[0], lexical[0], model[2], lexical[3]) != (self.build_ids['bge'], self.build_ids['bm25'], self.build_ids['corpus_sha256'], self.artifact_hash):
                 raise IndexUnavailable('The indexes changed. Restart the search app to load the new builds.')
-            manage.verify(conn, manage.load())
+            verify_source(conn)
+            if self.source == 'neon':
+                row = conn.execute("""SELECT encode(sha256(content),'hex') FROM retrieval.bm25_artifact
+                    WHERE build_id=%s""", (lexical[0],)).fetchone()
+                if not row or row[0] != self.artifact_hash:
+                    raise IndexUnavailable('The published BM25 index changed. Check the Neon snapshot.')
+                return
         current = self._stat(self.artifact_path)
         if current != self.artifact_stat:
             if sha256(self.artifact_path.read_bytes()).hexdigest() != self.artifact_hash:
@@ -253,7 +253,7 @@ class SearchEngine:
         return result
 
     def status(self):
-        return {'status': 'ready', 'case_count': len(self.case_ids), 'top_k': TOP_K,
+        return {'status': 'ready', 'database': self.source, 'case_count': len(self.case_ids), 'top_k': TOP_K,
                 'model_state': self.model_state, 'modes': list(MODES), 'builds': self.build_ids}
 
     def case_details(self, key):

@@ -1,4 +1,4 @@
-"""Neon storage for relevance data. Source judgments and indexes stay local."""
+"""Verified Neon connections for relevance and retrieval, plus explicit local access."""
 from hashlib import sha256
 import json
 import os

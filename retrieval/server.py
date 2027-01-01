@@ -118,7 +118,7 @@ class Handler(BaseHTTPRequestHandler):
             self.respond(503, {'error': str(exc)})
         except Exception:
             logging.exception('Search failed')
-            self.respond(503, {'error': 'Search is unavailable. Check the local database, index and model setup; see the server log for details.'})
+            self.respond(503, {'error': 'Search is unavailable. Check the database, index and model setup. See the server log for details.'})
         finally:
             self.server.search_slot.release()
 

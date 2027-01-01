@@ -19,7 +19,7 @@ one Neon PostgreSQL URL in the repository's Git-ignored `.env` file, or set
 `FR_RELEVANCE_DATABASE_URL` in the process environment to select a connection.
 The client verifies TLS using `certifi`. If the connection fails the command stops.
 The pre-migration copy on local PostgreSQL stays intact and receives no new labels.
-The labeler needs only Neon access and the Groq key to run a live batch.
+The labeler needs Neon access and a key for the selected provider to run a live batch.
 
 The initial migration has already run. For a fresh destination only,
 `python -m databases.fr_relevance.migrate_neon --copy` copies the five tables
@@ -28,10 +28,10 @@ It refuses to overwrite an existing schema. The read-only `--verify` option chec
 for exact equality with the local snapshot. Differences are expected once new
 labels are saved on Neon.
 
-## Build from local indexes or verify against Neon
+## Build or verify against Neon
 
 From the repository root, use the existing [retrieval environment](../../retrieval/README.md)
-and active local PostgreSQL indexes. These commands do not call Groq.
+and published Neon indexes. These commands do not call either model.
 
 ```powershell
 $python = '.\databases\fr_extracted\.venv-embeddings\Scripts\python.exe'
@@ -47,59 +47,114 @@ It searches the entire indexed collection across all years, including undated ca
 It removes the source and its duplicate family before ranking, using the existing
 [duplicate detection rules](../../evaluation/fr_citations/build_dataset.py).
 
-Each method contributes 25 cases. Combined uses reciprocal rank fusion over the
-full eligible component rankings with constant 60. The union is taken separately
-for each query. A to B and B to A are separate comparisons. The initial build
-has 754 queries, 18,850 ranks per method and 30,850 distinct pairs.
+Only the combined top 25 enter the dataset and labeling queue. Combined uses
+reciprocal rank fusion over the eligible BM25 and BGE-M3 rankings with constant
+60. A result can qualify even if neither individual method ranked it in its top
+25. A to B and B to A are separate comparisons. The combined dataset contains
+754 queries and 18,850 distinct pairs. Its dataset ID changed when the pooled
+results were filtered. Use the current Neon ID for commands that specify one.
 
 * `dataset` records the retrieval recipe and index identifiers. Identical builds
   verify the existing rows. Different inputs or rankings create a separate snapshot.
 * `query` stores frozen facts once per case and its excluded IDs. `result` stores each
-  pair once, with ranks and scores for methods that returned it in their top 25.
-  A null rank means the method did not return this case in its top 25.
+  combined pair once. BM25 and BGE-M3 ranks and scores are recorded only when
+  the pair also appears in that method's top 25.
 * `pairs` joins both texts to the result. `protocol` records model, prompt and settings.
   `label` stores a grade, short justification, response ID, usage and timestamp.
 
-## Label only when ready to send facts to Groq
+## Labeling with Groq or Gemini
 
-The default label command reads progress from Neon. A live run sends both complete
+Groq remains the default. Both providers use the same facts-only rubric and
+deterministic candidate order. Each provider saves independent grades and
+justifications. Gemini includes pairs already judged by Groq. The protocol ID
+separates progress, labels, claims and oversized pairs in Neon. Both commands
+can run concurrently. Repeating a command skips its own completed pairs.
+
+A live run sends both complete
 facts sections, which may contain identifying or sensitive information. It sends
 no separate IDs, ranks, scores, treatment labels or case metadata. API charges and
-account limits may apply. In PowerShell at the repository root, set up the current
-session using the single Groq key in the Git-ignored `.env` file and check progress.
+account limits may apply. Check progress in PowerShell at the repository root.
+Without `--send` this command only reads Neon.
 
 ```powershell
 $python = '.\databases\fr_extracted\.venv-embeddings\Scripts\python.exe'
-$env:GROQ_API_KEY = [regex]::Match((Get-Content -Raw .env), 'gsk_[A-Za-z0-9_-]+').Value
 & $python -m databases.fr_relevance.label
 ```
 
-Run this command once per batch. Change 10 to the desired number of pairs.
+### Gemini
+
+The [Gemini adapter](gemini.py) uses
+[Gemini 3.1 Flash-Lite](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite)
+with structured JSON output. Set `GEMINI_API_KEY` in the environment or root
+`.env`. The file also accepts `Gemini: "your-key"` and `GOOGLE_API_KEY`.
+With one key, use one worker (the default). For up to 10 workers supply
+distinct `GEMINI_API_KEY_1` through `GEMINI_API_KEY_N` values.
+
+Check progress first. The second command sends up to ten pairs to Gemini.
 
 ```powershell
-& $python -m databases.fr_relevance.label --send --limit 10 --skip-oversized
+& $python -m databases.fr_relevance.label --provider gemini
+& $python -m databases.fr_relevance.label --provider gemini --send --limit 10 --skip-oversized
 ```
 
-Each run attempts at most the requested number of distinct pairs. Saved labels
-are skipped automatically. With `--skip-oversized`, HTTP 413 responses leave
-the full pair unjudged and count toward the current batch limit. The worker
-records those pair IDs in a dataset- and protocol-specific file under
-`legislation/.local/fr_relevance_413_*.jsonl` and skips them on later flagged
-runs on this machine. They still count as pending. Omit the flag to retry them
-when the account limit allows it. No facts are truncated.
+The Gemini protocol appears in SQL after its first live batch starts.
+[queries.sql](queries.sql) compares both models on the pairs they have both
+judged. A blocked or malformed response leaves the pair pending and stops the batch.
 
-Use `--dataset <full-id>` when multiple snapshots exist. The single worker uses
-a deterministic shuffled order, one pair per request and a separate commit for
-each successful response on Neon. A transaction-scoped lock and a fresh check
-for the pair prevent duplicate judgments on pooled connections.
-It backs off on rate limits and stops on persistent
-errors, invalid responses or timeouts. If Groq processed a request before its
-response was lost, that unsaved pair may incur another charge on retry.
+### Groq
+
+Use `GROQ_API_KEY_1` through `GROQ_API_KEY_24` in the Git-ignored project `.env`
+or process environment. Both `NAME=value` and `NAME:"value"` work in the file.
+An environment variable overrides the same name in the file. Each worker uses
+its own numbered key for the entire run. A single worker (the default) accepts
+`GROQ_API_KEY` when `GROQ_API_KEY_1` is absent. Multiple workers ignore the
+unnumbered variable.
+
+Finish or stop batches using the previous limiter before restarting with the
+updated command. Previous successful labels are automatically skipped.
+
+The following command attempts up to 50 pairs **total** across 24 workers.
+Repeat to resume. Set `--workers` to a number from 1 to 24 and provide one
+distinct numbered key per worker, starting with slot 1. The command checks
+the selected slots for missing or duplicate keys before sending any pairs.
+
+```powershell
+& $python -m databases.fr_relevance.label --send --workers 24 --limit 50 --skip-oversized
+```
+
+### Rate limits and retries
+
+Workers send each new pair immediately. Only an HTTP 429 triggers a
+rate-limit pause. The affected worker respects `Retry-After` and Gemini's
+`retryDelay`, using the longer interval when both are present. The wait is
+rounded up to whole seconds with a 60-second fallback when neither is usable.
+Other workers continue. The worker retries the same pair with the same key. After four
+rate-limit responses for one pair, that worker stops. The pair stays pending
+until its cooldown expires. Other workers finish their work before the command
+reports the incomplete batch. Temporary network errors and selected server
+errors get two retries. Persistent failures or invalid responses stop the batch.
+Completed labels are retained. A timeout or crash after the provider
+accepted a request can cause another charge when the pair is retried.
+
+### Recovery and concurrency
+
+The first live run installs [workers.sql](workers.sql) in Neon and imports
+any existing local HTTP 413 deferrals for this dataset and protocol.
+Stop older single-worker scripts before using the new queue. Workers claim
+different pairs with `FOR UPDATE SKIP LOCKED` and commit the claim before
+making an API call. Each claim expires after five minutes and is renewed during
+long retry waits. An expired claim can be picked up by a subsequent worker.
+Only the current owner can commit the label. Successful labels are skipped on
+later runs. Use `--dataset <full-id>` when multiple snapshots exist.
+
+With `--skip-oversized`, HTTP 413 pairs count toward the batch limit and stay
+unjudged. Neon records them so all machines skip them on future flagged runs.
+Omit the flag to retry them when the limit allows it. No facts are truncated.
 A change to the prompt or model starts a separate protocol.
 
 The default model is `openai/gpt-oss-120b` with
 [Groq structured outputs](https://console.groq.com/docs/structured-outputs).
-The [rubric](label.py) compares material facts and the underlying rights dispute.
+The [shared rubric](judgment.py) compares material facts and the underlying rights dispute.
 
 | Grade | Label | Meaning |
 |---|---|---|
@@ -109,14 +164,15 @@ The [rubric](label.py) compares material facts and the underlying rights dispute
 | 0 | Not relevant | No meaningful analogy |
 
 Review a sample against human judgments before treating model labels as evidence.
-Unjudged pairs have **no grade**. Even after labeling the pool, cases outside it
-remain unjudged. The resulting data can compare top-25 ranking quality within this
-pool. It cannot establish complete corpus recall or whether a precedent supports a ruling.
+Unjudged pairs have **no grade**. These labels cover the combined top 25 only.
+Evaluating standalone BM25 or BGE-M3 top-25 lists requires judging any additional
+pairs they return. These labels cannot establish corpus recall or whether a
+precedent supports a ruling.
 
 ## Tests
 
-The optional PostgreSQL test uses simulated responses and rolls back its fixtures.
-No test requires an API key.
+The optional PostgreSQL tests use local synthetic rows and remove them after
+each test. Both providers’ responses are simulated. No test requires an API key.
 
 ```powershell
 $env:FR_TEST_DB = '1'

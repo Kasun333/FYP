@@ -18,11 +18,12 @@ facts retain separate case IDs. There is no chunking or truncation for BM25.
 - `databases/fr_extracted/bm25_build_report.json`: latest successful build or
   verification report, suitable for recording the experiment.
 
-SQL can inspect metadata and case mappings; this implementation calculates
-BM25 scores in Python using the local artifact. It does not add a PostgreSQL
-BM25 search extension or store BM25 vectors in pgvector. The database and index
-files are both required when moving the setup to another machine. Paths in
-the database are relative to the repository root. Index files are Git-ignored.
+The [search service](../../retrieval/README.md) reads the published JSON bytes
+from Neon in `retrieval.bm25_artifact` and verifies the checksum and case
+mapping before calculating BM25 scores in Python. The local offline build and
+local search mode still use the Git-ignored index file at the repository-relative
+path recorded in the build. Publishing a new index requires copying both the
+registered build and its matching JSON.
 
 ## Recipe
 

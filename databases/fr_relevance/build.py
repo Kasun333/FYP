@@ -1,4 +1,4 @@
-"""Build and verify an all-years, full-facts pool without external API calls."""
+"""Build and verify the combined top 25 for each full-facts query."""
 import argparse
 from collections import Counter
 import json
@@ -10,7 +10,7 @@ from evaluation.fr_citations.build_dataset import duplicate_groups
 from retrieval.service import SearchEngine, rank_scores, bm25, manage, RRF_K, TOP_K
 from .store import HERE, connect, digest
 
-METHODS = ("bm25", "bge", "hybrid")
+METHODS = ("hybrid",)
 QUERY_FIELDS = "case_id,facts,excluded_case_ids"
 RESULT_FIELDS = "query_id,result_id,bm25_rank,bm25_score,bge_rank,bge_score,hybrid_rank,hybrid_score"
 
@@ -34,20 +34,21 @@ def query_rows(engine):
 
 
 def pool(case_ids, query_id, excluded, lexical, dense):
-    """Pool by directed pair. Keep only actual top-25 memberships and scores."""
-    merged = {}
-    for i, method in enumerate(METHODS):
-        hits = rank_scores(case_ids, None if method == "bge" else lexical,
-                           None if method == "bm25" else dense, method, excluded)
-        if len(hits) != TOP_K:
-            raise ValueError(f"{query_id} has only {len(hits)} results for {method}")
-        for hit in hits:
-            key = hit["case_id"]
-            if key in excluded or key == query_id:
-                raise ValueError(f"Excluded result {key} in {query_id}")
-            fields = merged.setdefault(key, [None] * 6)
-            fields[2*i:2*i+2] = [hit["rank"], hit["score"]]
-    return [(query_id, key, *fields) for key, fields in sorted(merged.items())]
+    """Select by fusion rank. Retain top-25 component ranks only as metadata."""
+    hits = rank_scores(case_ids, lexical, dense, "hybrid", excluded)
+    if len(hits) != TOP_K:
+        raise ValueError(f"{query_id} has only {len(hits)} combined results")
+    rows = []
+    for hit in hits:
+        key = hit["case_id"]
+        if key in excluded or key == query_id:
+            raise ValueError(f"Excluded result {key} in {query_id}")
+        fields = []
+        for method in ("bm25", "bge"):
+            rank = hit[method + "_rank"]
+            fields.extend((rank, hit[method + "_score"]) if rank and rank <= TOP_K else (None, None))
+        rows.append((query_id, key, *fields, hit["rank"], hit["score"]))
+    return sorted(rows)
 
 
 def collect(engine, queries):
@@ -107,7 +108,7 @@ def main():
         key = save(db, recipe, queries, results, args.verify)
     sizes = Counter(row[0] for row in results)
     print(json.dumps(dict(dataset_id=key, queries=len(queries), pairs=len(results),
-                          per_method=len(queries)*TOP_K, smallest_pool=min(sizes.values()),
+                          combined_top_k=TOP_K, smallest_pool=min(sizes.values()),
                           largest_pool=max(sizes.values()),
                           sources_with_duplicates=sum(len(row[2])>1 for row in queries)), indent=2))
 

@@ -9,6 +9,18 @@ SQL files are grouped by PostgreSQL schema. Each folder contains the table defin
 
 The [fr_relevance dataset](../fr_relevance/README.md) has its own project directory.
 
+## Published snapshot on Neon
+
+The [search service](../../retrieval/README.md) reads `fr` and `retrieval` from the
+Neon database configured for `fr_relevance`. Inspect [coverage and index integrity](schemas/retrieval/neon_queries.sql)
+in its SQL Editor. The active BM25 JSON is stored as `bytea` in `retrieval.bm25_artifact`
+to preserve its exact checksum. The original build paths are local provenance.
+The workspace copy and published snapshot are independent. The offline commands
+below update or verify local data only. A later offline rebuild needs a separate
+publication step before Neon search can use it.
+
+## Local import and verification
+
 Connect to `fr_research` and expand **Schemas → fr → Tables** in VS Code. [queries.sql](schemas/fr/queries.sql) includes examples for finding a case, reading its issues and holdings, and looking up cases by a cited provision.
 
 The importer reads every JSON file in `dataset/fundamental_rights/extracted`. It joins the filename's case ID to `dataset/fundamental_rights/manifest.csv` for the case name, catalogue year, source URL, and PDF and clean-text references. PDF and clean-text paths are relative to `dataset/fundamental_rights`. The extraction path is relative to the repository root. The database stores the source JSON fingerprint and the hashes recorded in the manifest.
